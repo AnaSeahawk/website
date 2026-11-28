@@ -101,10 +101,10 @@ try {
  assert.equal(await page.locator('.site-section').getAttribute('href'),'/Shivambu/');
  await page.getByRole('link',{name:'← Shivambu',exact:true}).click();await page.waitForURL('**/Shivambu/');
  await page.getByRole('link',{name:'First Waters'}).click();await page.waitForURL('**/The-Living-Year/shivambu-beginning/');
- for(const [label,url,fragment] of [[/Reading the Waters/,'**/The-Living-Year/#circles','circles'],[/The Living Waters/,'**/The-Living-Year/#circles','circles'],[/A conversation/,'**/conversations/#subjects','subjects']]){
+ for(const [label,url,fragment] of [[/Reading the Waters/,'**/The-Living-Year/#circles','circles'],[/The Living Waters/,'**/The-Living-Year/living-waters/',null],[/A conversation/,'**/conversations/#subjects','subjects']]){
   await page.goto(base+'/Shivambu/');await page.locator('main').getByRole('link',{name:label}).first().click();
   await page.waitForURL(url);
-  assert.equal(await page.locator('#'+fragment).count(),1);
+  if(fragment) assert.equal(await page.locator('#'+fragment).count(),1);
  }
  await page.goto(base+'/Ways-of-Living/');
  assert.equal(await page.locator('main').getByText('Home & Habitat',{exact:false}).count(),1);

@@ -172,3 +172,59 @@
   .opening-card,
   .opening-art img { transition: none; }
 }
+
+
+/* Three-part contents under the hero, and a single threshold card. */
+.book-contents {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.book-contents a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  padding: 1.1rem 1rem;
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  text-decoration: none;
+  transition: color 160ms ease, background 160ms ease;
+}
+.book-contents a + a { border-left: 1px solid var(--line); }
+.book-contents a span {
+  color: var(--gold);
+  font-size: 0.8em;
+}
+.book-contents a:hover,
+.book-contents a:focus-visible { color: var(--gold); background: var(--paper); }
+
+.opening-card--single {
+  max-width: 56rem;
+  min-height: 0;
+  margin-top: 2rem;
+  grid-template-columns: minmax(160px, 0.5fr) minmax(0, 1fr);
+}
+.opening-card--single .opening-card__art { aspect-ratio: 4 / 5; min-height: 0; }
+.opening-card--single .opening-card__action { padding-top: 1.5rem; }
+
+.opening-then {
+  margin: 1.5rem 0 0;
+  color: var(--ink-soft);
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-style: italic;
+}
+.opening-then a { color: var(--gold); font-style: normal; font-weight: 600; text-decoration: none; }
+.opening-then a:hover, .opening-then a:focus-visible { text-decoration: underline; }
+
+@media (max-width: 720px) {
+  .book-contents { grid-template-columns: 1fr; }
+  .book-contents a + a { border-left: 0; border-top: 1px solid var(--line); }
+  .opening-card--single { grid-template-columns: 1fr; }
+  .opening-card--single .opening-card__art { aspect-ratio: 16 / 9; }
+  .opening-card--single .opening-card__copy { min-height: 0; }
+}
