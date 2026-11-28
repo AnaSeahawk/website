@@ -96,8 +96,7 @@ try {
  assert.equal(await page.locator('.skip-link').getAttribute('href'),'#main');
  await page.getByRole('link',{name:/Beginning with the Body/}).click();
  await page.waitForURL('**/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html');
- assert.equal(await page.locator('h1').textContent(),'Shivambu');
- assert.equal(await page.locator('.hero-deck').textContent(),'Beginning with the Body’s Own Waters');
+ assert.equal(await page.locator('h1').textContent(),'Beginning with the Body’s Own Waters');
  assert.equal(await page.locator('.site-section').getAttribute('href'),'/Shivambu/');
  await page.getByRole('link',{name:'← Shivambu',exact:true}).click();await page.waitForURL('**/Shivambu/');
  await page.getByRole('link',{name:'First Waters'}).click();await page.waitForURL('**/The-Living-Year/shivambu-beginning/');

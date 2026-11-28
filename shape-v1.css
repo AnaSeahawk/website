@@ -369,11 +369,13 @@ a.door:focus-visible {
 .ly-roundel { width: clamp(10rem, 22vw, 17rem); height: auto; }
 .gift-mark { display: block; width: clamp(7rem, 13vw, 10rem); height: auto; margin: 0 auto 1.6rem; }
 .writing-painting, .wol-painting { width: clamp(18rem, 42vw, 34rem); height: auto; }
+.shivambu-painting { width: clamp(15rem, 30vw, 26rem); height: auto; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
 .about-portrait { width: clamp(16rem, 38vw, 30rem); height: auto; border-radius: 3px; }
 @media (max-width: 40rem) {
   .hero-with-mark { grid-template-columns: minmax(0, 1fr); }
   .ly-roundel { order: -1; width: 8.5rem; }
   .writing-painting, .wol-painting { order: -1; width: 100%; }
+  .shivambu-painting { order: -1; width: min(100%, 22rem); justify-self: center; }
   .about-portrait { width: 100%; }
 }
 
