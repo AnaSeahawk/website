@@ -33,6 +33,12 @@
 .ly-seats{margin:1.4rem 0 .4rem}
 @media (max-width:40rem){.now-card:has(.now-card__photo){grid-template-columns:1fr}.now-card__photo{grid-row:auto;aspect-ratio:3/2}.ly-glow{order:-1;justify-self:start}.ly-guide{grid-template-columns:80px 1fr;gap:1rem}.ly-guide img{width:80px}}
 @media (prefers-reduced-motion:reduce){.ly-glow::before,.ly-glow::after{animation:none}}
+.ly-contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:2rem 0 2.6rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ly-contents a{display:flex;align-items:baseline;gap:.6rem;padding:.85rem .9rem;color:var(--ink);font-family:var(--display);font-size:1.18rem;text-decoration:none}
+.ly-contents a:nth-child(even){border-left:1px solid var(--line)}.ly-contents a:nth-child(n+3){border-top:1px solid var(--line)}
+.ly-contents a span{color:var(--gold);font-size:.8em}.ly-contents a:hover,.ly-contents a:focus-visible{color:var(--gold);background:var(--paper)}
+#calendar,#circles,#keeping-the-year,#the-year-as-a-wave{scroll-margin-top:2rem}
+@media (max-width:40rem){.ly-contents{grid-template-columns:1fr}.ly-contents a:nth-child(even){border-left:0}.ly-contents a+a{border-top:1px solid var(--line)}}
 </style></head>
 <body>
   <a class="skip-link" href="/The-Living-Year/#main">Skip to the page</a>
@@ -63,7 +69,10 @@
 <p>The Living Year is a gathering place for exploring the rhythms of the Sun and Moon, the living arts, and the relationships that unfold through conversation, observation and practice.</p>
 <p>The Sun sets the year and its four seasons. The Moon sets the months. Through Circles and the Soli Lunar Guide, the turning year is followed together, along with the processes taking shape in each life, with curiosity and attention.</p>
 
-<p><a class="read-more" href="/The-Living-Year/phoenix/">The Phoenix →</a></p>
+
+<nav class="ly-contents" aria-label="On this page">
+<a href="#calendar"><span>1</span>On the calendar</a><a href="#circles"><span>2</span>Circles</a><a href="#keeping-the-year"><span>3</span>Keeping the Year</a><a href="#the-year-as-a-wave"><span>4</span>The year as a wave</a>
+</nav>
 
 <h2 id="calendar">On the calendar</h2>
 <a class="now-card" href="https://circle.mother-spirit.com/" target="_blank" rel="noopener"><img class="now-card__photo" src="/assets/living-year/womens-circle-three.webp" width="520" height="345" alt="Ana Seahawk, Megan Macdonald and Fiona Gardner together in sunlit woodland"><span class="now-card__when"><time datetime="2026-12-11">Friday 11 December 2026</time> · online · drop-in · 90 minutes</span><b>Women’s Shivambu Circle</b><p>Body autonomy through direct experience, for women long in practice or only curious. Held with Fiona Gardner and Megan Macdonald through Mother Spirit.</p><span class="now-card__go">Details and registration at circle.mother-spirit.com ↗</span></a>
@@ -74,7 +83,57 @@
 <p class="wave-caption">The Women’s Shivambu Circle keeps its own rhythm, set with Fiona and Megan, and appears here wherever it falls. The year opens in full at the spring gate, or in the week before it. A Circle may come sooner, when it is ready, and every Circle is announced at least one week ahead, here and in the new-moon letter.</p>
 </div></section>
 
-<section class="chapter-section"><div class="reading-shell">
+<section class="chapter-section" id="circles"><div class="reading-shell">
+<h2>Circles</h2>
+<p>A Circle is a gathering around one subject. <b>Every voice counts.</b> Each person speaks from their own experience, and the others listen with care. What one brings meets what another brings, and in that meeting the Circle comes alive.</p>
+<p>A seat can be taken in two ways: a speaking seat, to join the conversation, or a listening seat, at a lower cost, to be present and receive. Each listing gives its seats and costs, and seats are booked one at a time. Every Circle is announced at least one week ahead. Any Circle can also be taken alone, as a <a href="/conversations/">conversation</a>.</p>
+<div class="cc-seat-pair ly-seats">
+<span class="cc-seat"><span class="cc-seat__art"><img src="/assets/conversations/speaking-seat.webp" width="400" height="400" loading="lazy" alt="A speaking seat: someone at their laptop and microphone, leaning in mid-sentence"><svg class="cc-seat__waves" viewBox="0 0 30 40" aria-hidden="true"><path d="M4 14a8 8 0 0 1 0 12M11 9a15 15 0 0 1 0 22M18 4a22 22 0 0 1 0 32"/></svg></span><span class="cc-seat__name">speaking seat</span></span>
+<span class="cc-seat"><span class="cc-seat__art"><img src="/assets/conversations/listening-seat.webp" width="400" height="400" loading="lazy" alt="A listening seat: someone wrapped in a shawl with tea, a hand on the heart, listening"><span class="cc-seat__glow" aria-hidden="true"></span></span><span class="cc-seat__name">listening seat</span></span>
+</div>
+<h3>The Circles in the seasons</h3>
+<p class="wave-caption">A first sketch. Each season’s dates are set as it nears.</p>
+<div class="seasons">
+<div class="season season--spring"><h3><svg class="ss ss--spring" viewBox="0 0 48 48" aria-hidden="true"><path class="ss-stem" pathLength="1" d="M24 44V20"/><path class="ss-leaf ss-leaf-l" d="M24 30c-10 0-14-6-14-12 8 0 14 4 14 12z"/><path class="ss-leaf ss-leaf-r" d="M24 25c0-8 6-12 14-12 0 6-4 12-14 12z"/></svg>Spring</h3><p class="gate">From 20 March 2027 · Aries, Taurus, Gemini</p><ul class="circle-list">
+<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>In the seventeen days before the first new moon on 6 April, so the year’s first lunation is written from its start.</span></li>
+<li><b><a href="/The-Living-Year/living-waters/">The Living Waters</a></b><span>In the year’s first lunation, after the new moon of 6 April. Told in pictures: the body as the first vessel, the still and its three waters, Mary the Jewess and the women of alchemy.</span></li>
+<li><b><a href="/The-Living-Year/shivambu-beginning/">First Waters</a></b><span>Beginning Shivambu: the name, the practice, menstruation, and room for every question. A season of beginnings.</span></li>
+<li><b>Soil Makers</b><span>Urbaculture: bokashi, the Phoenix Fly and humanure as one system, as the soil wakes.</span></li>
+</ul></div>
+<div class="season season--summer"><h3><svg class="ss ss--summer" viewBox="0 0 48 48" aria-hidden="true"><g class="ss-rays"><path d="M24 3v6"/><path d="M24 39v6"/><path d="M3 24h6"/><path d="M39 24h6"/><path d="M9.2 9.2l4.2 4.2"/><path d="M34.6 34.6l4.2 4.2"/><path d="M38.8 9.2l-4.2 4.2"/><path d="M13.4 34.6l-4.2 4.2"/></g><circle class="ss-core" cx="24" cy="24" r="8"/></svg>Summer</h3><p class="gate">From 21 June 2027 · Cancer, Leo, Virgo</p><ul class="circle-list">
+<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>At the gate.</span></li>
+<li><b>The Peel Jar</b><span>Eco enzymes, in the season of fruit: peels, sugar and water, made together.</span></li>
+<li><b><a href="/The-Living-Year/somatic-awareness/">Edges and Play</a></b><span>A movement Circle grown from Somatic Awareness: balance, edges, curiosity and play, in the long light.</span></li>
+</ul></div>
+<div class="season season--autumn"><h3><svg class="ss ss--autumn" viewBox="0 0 48 48" aria-hidden="true"><g class="ss-fall"><path class="ss-leaf" d="M12 38C12 21 21 11 37 11c0 16-9 27-25 27z"/><path d="M12 38L29 21"/><path d="M18 32l-1-6M23 27l-1-6M18 32l6 1M23 27l6 1"/></g></svg>Autumn</h3><p class="gate">From 23 September 2027 · Libra, Scorpio, Sagittarius</p><ul class="circle-list">
+<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>At the gate.</span></li>
+<li><b>Reading the Waters</b><span>Shivambu, the deeper work. A study Circle for those already in the practice: fresh and aged waters, topical practice, reading what the body says.</span></li>
+</ul></div>
+<div class="season season--winter"><h3><svg class="ss ss--winter" viewBox="0 0 48 48" aria-hidden="true"><g class="ss-flake"><path transform="rotate(0 24 24)" d="M24 5v38M19 9l5 5 5-5M19 39l5-5 5 5M21 15l3 3 3-3M21 33l3-3 3 3"/><path transform="rotate(60 24 24)" d="M24 5v38M19 9l5 5 5-5M19 39l5-5 5 5M21 15l3 3 3-3M21 33l3-3 3 3"/><path transform="rotate(120 24 24)" d="M24 5v38M19 9l5 5 5-5M19 39l5-5 5 5M21 15l3 3 3-3M21 33l3-3 3 3"/></g></svg>Winter</h3><p class="gate">From 22 December 2027 · Capricorn, Aquarius, Pisces</p><ul class="circle-list">
+<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>At the gate.</span></li>
+<li><b>The Winter Shelf</b><span>A reading Circle for the quiet season: books from the shelf, read together.</span></li>
+<li><b>The Year Gathered</b><span>The year’s observations: what it has shown, gathered before Aries returns.</span></li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="chapter-section" id="keeping-the-year"><div class="reading-shell">
+<h2 class="ly-mark-h2"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg>Keeping the Year</h2>
+<p>Keeping the Year is the Circle that opens each season: learning to keep a notebook by the Sun’s year and the cycles of the Moon, as the old makers kept their work by the season and the Moon, with the Soli Lunar Guide in hand. Complete on its own, and the natural way into the rest of the year.</p>
+<p class="journal-line">The calendar names it. The sky locates it.</p>
+<p><a class="read-more" href="/The-Living-Year/keeping-the-year/">The Circle: Keeping the Year →</a></p>
+<figure class="story-figure">
+<img src="/assets/living-year/ring-dial-and-nocturnal.webp" srcset="/assets/living-year/ring-dial-and-nocturnal-700.webp 700w, /assets/living-year/ring-dial-and-nocturnal.webp 1400w" sizes="(max-width: 40rem) 100vw, 40rem" width="1400" height="787" alt="Two brass pocket instruments on grey wool: a star clock with a long pointer arm, and a ring sundial on a cord" loading="lazy">
+<figcaption>Two pocket instruments in brass. The ring dial reads the hour from the Sun and needs only the latitude. The nocturnal reads it from the stars at night. Both small enough to carry, and both kept by degrees, as the guide is.</figcaption>
+</figure>
+<h2 id="guide">The Soli Lunar Guide</h2>
+<div class="ly-guide"><a href="/#guide"><img src="/assets/keeping-the-year/guide-cover-240.webp" width="240" height="340" loading="lazy" alt="The cover of A Soli Lunar Guide"></a><div>
+<p>A short guide to dating any notebook by the sky: where the Sun stands in its year, the phase of the Moon, and the place on Earth where the page was written. The line at the top of this page is written the same way. The guide is free, and arrives at the new moon of 9 December. After it comes a short letter at each new moon, with what the lunation brings: new writing, observations, and the Circles ahead.</p>
+<p><a class="read-more" href="/#guide">Receive the guide →</a></p>
+</div></div>
+</div></section>
+
+<section class="chapter-section" id="the-year-as-a-wave"><div class="reading-shell">
 <h2>The year as a wave</h2>
 <p>Seen from Earth, the Sun climbs north through spring, stands highest at the Cancer gate, crosses back at Libra and stands lowest at Capricorn. Drawn across the year, that climb and descent is a wave.</p>
 <figure class="story-figure">
@@ -156,56 +215,7 @@
 <tr><th scope="row">Winter</th><td>22 December 2027, 02:42<small>Sun enters Capricorn</small></td><td>27 December, 20:12<br>26 January 2028, 15:12<br>25 February 2028, 10:37</td></tr>
 </tbody></table></div>
 <p class="wave-caption">The year turns again when the Sun enters Aries on 20 March 2028, at 02:17. Dates and times are in Universal Time. Ana travels, and the Circles come from wherever the year finds her, so no single place sets the clock. Each Circle is listed in Universal Time and in the reader’s own time.</p>
-</div></section>
-
-<section class="chapter-section" id="circles"><div class="reading-shell">
-<h2>Circles</h2>
-<p>A Circle is a gathering around one subject. <b>Every voice counts.</b> Each person speaks from their own experience, and the others listen with care. What one brings meets what another brings, and in that meeting the Circle comes alive.</p>
-<p>A seat can be taken in two ways: a speaking seat, to join the conversation, or a listening seat, at a lower cost, to be present and receive. Each listing gives its seats and costs, and seats are booked one at a time. Every Circle is announced at least one week ahead. Any Circle can also be taken alone, as a <a href="/conversations/">conversation</a>.</p>
-<div class="cc-seat-pair ly-seats">
-<span class="cc-seat"><span class="cc-seat__art"><img src="/assets/conversations/speaking-seat.webp" width="400" height="400" loading="lazy" alt="A speaking seat: someone at their laptop and microphone, leaning in mid-sentence"><svg class="cc-seat__waves" viewBox="0 0 30 40" aria-hidden="true"><path d="M4 14a8 8 0 0 1 0 12M11 9a15 15 0 0 1 0 22M18 4a22 22 0 0 1 0 32"/></svg></span><span class="cc-seat__name">speaking seat</span></span>
-<span class="cc-seat"><span class="cc-seat__art"><img src="/assets/conversations/listening-seat.webp" width="400" height="400" loading="lazy" alt="A listening seat: someone wrapped in a shawl with tea, a hand on the heart, listening"><span class="cc-seat__glow" aria-hidden="true"></span></span><span class="cc-seat__name">listening seat</span></span>
-</div>
-<h3>The Circles in the seasons</h3>
-<p class="wave-caption">A first sketch. Each season’s dates are set as it nears.</p>
-<div class="seasons">
-<div class="season season--spring"><h3><svg class="ss ss--spring" viewBox="0 0 48 48" aria-hidden="true"><path class="ss-stem" pathLength="1" d="M24 44V20"/><path class="ss-leaf ss-leaf-l" d="M24 30c-10 0-14-6-14-12 8 0 14 4 14 12z"/><path class="ss-leaf ss-leaf-r" d="M24 25c0-8 6-12 14-12 0 6-4 12-14 12z"/></svg>Spring</h3><p class="gate">From 20 March 2027 · Aries, Taurus, Gemini</p><ul class="circle-list">
-<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>In the seventeen days before the first new moon on 6 April, so the year’s first lunation is written from its start.</span></li>
-<li><b><a href="/The-Living-Year/living-waters/">The Living Waters</a></b><span>In the year’s first lunation, after the new moon of 6 April. Told in pictures: the body as the first vessel, the still and its three waters, Mary the Jewess and the women of alchemy.</span></li>
-<li><b><a href="/The-Living-Year/shivambu-beginning/">First Waters</a></b><span>Beginning Shivambu: the name, the practice, menstruation, and room for every question. A season of beginnings.</span></li>
-<li><b>Soil Makers</b><span>Urbaculture: bokashi, the Phoenix Fly and humanure as one system, as the soil wakes.</span></li>
-</ul></div>
-<div class="season season--summer"><h3><svg class="ss ss--summer" viewBox="0 0 48 48" aria-hidden="true"><g class="ss-rays"><path d="M24 3v6"/><path d="M24 39v6"/><path d="M3 24h6"/><path d="M39 24h6"/><path d="M9.2 9.2l4.2 4.2"/><path d="M34.6 34.6l4.2 4.2"/><path d="M38.8 9.2l-4.2 4.2"/><path d="M13.4 34.6l-4.2 4.2"/></g><circle class="ss-core" cx="24" cy="24" r="8"/></svg>Summer</h3><p class="gate">From 21 June 2027 · Cancer, Leo, Virgo</p><ul class="circle-list">
-<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>At the gate.</span></li>
-<li><b>The Peel Jar</b><span>Eco enzymes, in the season of fruit: peels, sugar and water, made together.</span></li>
-<li><b><a href="/The-Living-Year/somatic-awareness/">Edges and Play</a></b><span>A movement Circle grown from Somatic Awareness: balance, edges, curiosity and play, in the long light.</span></li>
-</ul></div>
-<div class="season season--autumn"><h3><svg class="ss ss--autumn" viewBox="0 0 48 48" aria-hidden="true"><g class="ss-fall"><path class="ss-leaf" d="M12 38C12 21 21 11 37 11c0 16-9 27-25 27z"/><path d="M12 38L29 21"/><path d="M18 32l-1-6M23 27l-1-6M18 32l6 1M23 27l6 1"/></g></svg>Autumn</h3><p class="gate">From 23 September 2027 · Libra, Scorpio, Sagittarius</p><ul class="circle-list">
-<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>At the gate.</span></li>
-<li><b>Reading the Waters</b><span>Shivambu, the deeper work. A study Circle for those already in the practice: fresh and aged waters, topical practice, reading what the body says.</span></li>
-</ul></div>
-<div class="season season--winter"><h3><svg class="ss ss--winter" viewBox="0 0 48 48" aria-hidden="true"><g class="ss-flake"><path transform="rotate(0 24 24)" d="M24 5v38M19 9l5 5 5-5M19 39l5-5 5 5M21 15l3 3 3-3M21 33l3-3 3 3"/><path transform="rotate(60 24 24)" d="M24 5v38M19 9l5 5 5-5M19 39l5-5 5 5M21 15l3 3 3-3M21 33l3-3 3 3"/><path transform="rotate(120 24 24)" d="M24 5v38M19 9l5 5 5-5M19 39l5-5 5 5M21 15l3 3 3-3M21 33l3-3 3 3"/></g></svg>Winter</h3><p class="gate">From 22 December 2027 · Capricorn, Aquarius, Pisces</p><ul class="circle-list">
-<li><b><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><a href="/The-Living-Year/keeping-the-year/">Keeping the Year</a></b><span>At the gate.</span></li>
-<li><b>The Winter Shelf</b><span>A reading Circle for the quiet season: books from the shelf, read together.</span></li>
-<li><b>The Year Gathered</b><span>The year’s observations: what it has shown, gathered before Aries returns.</span></li>
-</ul></div>
-</div>
-</div></section>
-
-<section class="chapter-section" id="keeping-the-year"><div class="reading-shell">
-<h2 class="ly-mark-h2"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg>Keeping the Year</h2>
-<p>Keeping the Year is the Circle that opens each season: learning to keep a notebook by the Sun’s year and the cycles of the Moon, as the old makers kept their work by the season and the Moon, with the Soli Lunar Guide in hand. Complete on its own, and the natural way into the rest of the year.</p>
-<p class="journal-line">The calendar names it. The sky locates it.</p>
-<p><a class="read-more" href="/The-Living-Year/keeping-the-year/">The Circle: Keeping the Year →</a></p>
-<figure class="story-figure">
-<img src="/assets/living-year/ring-dial-and-nocturnal.webp" srcset="/assets/living-year/ring-dial-and-nocturnal-700.webp 700w, /assets/living-year/ring-dial-and-nocturnal.webp 1400w" sizes="(max-width: 40rem) 100vw, 40rem" width="1400" height="787" alt="Two brass pocket instruments on grey wool: a star clock with a long pointer arm, and a ring sundial on a cord" loading="lazy">
-<figcaption>Two pocket instruments in brass. The ring dial reads the hour from the Sun and needs only the latitude. The nocturnal reads it from the stars at night. Both small enough to carry, and both kept by degrees, as the guide is.</figcaption>
-</figure>
-<h2 id="guide">The Soli Lunar Guide</h2>
-<div class="ly-guide"><a href="/#guide"><img src="/assets/keeping-the-year/guide-cover-240.webp" width="240" height="340" loading="lazy" alt="The cover of A Soli Lunar Guide"></a><div>
-<p>A short guide to dating any notebook by the sky: where the Sun stands in its year, the phase of the Moon, and the place on Earth where the page was written. The line at the top of this page is written the same way. The guide is free, and arrives this winter. After it comes a short letter at each new moon, with what the lunation brings: new writing, observations, and the Circles ahead.</p>
-<p><a class="read-more" href="/#guide">Receive the guide →</a></p>
-</div></div>
+<p><a class="read-more" href="/The-Living-Year/phoenix/">The Phoenix →</a></p>
 </div></section>
 
 <section class="chapter-section"><div class="reading-shell">
