@@ -17,17 +17,36 @@
   function deg(lon) { return Math.floor(lon % 30) + 1 + 'º'; }
   function place(lon) { return deg(lon) + ' ' + SIGNS[Math.floor(lon / 30)]; }
   function glyph(lon) { return GLYPHS[Math.floor(lon / 30)] + '\uFE0E'; }
-  function phase(e) {
-    if (e < 6 || e > 354) return 'new';
-    if (e > 174 && e < 186) return 'full';
-    return e < 180 ? 'waxing' : 'waning';
+  /* The eight phases of the Soli Lunar Guide, 45 degrees each, counted from
+     the Sun on to the Moon; the lunation degree is ordinal like the rest. */
+  var PHASES = ['new', 'crescent', 'first quarter', 'gibbous', 'full', 'disseminating', 'last quarter', 'balsamic'];
+  function phase(e) { return PHASES[Math.min(7, Math.floor(e / 45))]; }
+  function lunDeg(e) { return Math.min(360, Math.floor(e) + 1) + 'º'; }
+  /* The Moon as it looks tonight: lit on the right while waxing. */
+  function moonIcon(e) {
+    var NS = 'http://www.w3.org/2000/svg', r = 6, c = 7;
+    var k = Math.cos(e * Math.PI / 180), waxing = e < 180, rx = Math.abs(k) * r;
+    var s1 = waxing ? 1 : 0, s2 = ((k > 0) === waxing) ? 0 : 1;
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 14 14');
+    svg.setAttribute('class', 'sky-moon');
+    function el(tag, attrs) {
+      var n = document.createElementNS(NS, tag);
+      for (var a in attrs) n.setAttribute(a, attrs[a]);
+      svg.appendChild(n);
+    }
+    el('circle', { cx: c, cy: c, r: r, fill: 'currentColor', opacity: '0.28' });
+    el('path', { d: 'M' + c + ' ' + (c - r) + ' A' + r + ' ' + r + ' 0 0 ' + s1 + ' ' + c + ' ' + (c + r) +
+      ' A' + rx.toFixed(2) + ' ' + r + ' 0 0 ' + s2 + ' ' + c + ' ' + (c - r) + ' Z', fill: 'currentColor' });
+    el('circle', { cx: c, cy: c, r: r, fill: 'none', stroke: 'currentColor', 'stroke-width': '0.8' });
+    return svg;
   }
   var hours = (Date.now() - Date.parse(T.start)) / 3600000;
   var x = hours / T.stepHours, i = Math.floor(x);
   if (i < 0 || i >= T.sun.length - 1) return;
   var sun = at(T.sun, i, x - i), moon = at(T.moon, i, x - i);
-  var p = phase((moon - sun + 360) % 360);
-  var words = 'Sun ' + place(sun) + ' · Moon ' + place(moon) + ', ' + p;
+  var e = (moon - sun + 360) % 360, p = phase(e);
+  var words = 'Sun ' + place(sun) + ' · Moon ' + place(moon) + ' · the lunation ' + lunDeg(e) + ', ' + p;
   function span(cls, t) {
     var s = document.createElement('span');
     if (cls) s.className = cls;
@@ -45,7 +64,9 @@
     shown.appendChild(span('sky-g', '\u263D\uFE0E'));
     shown.appendChild(document.createTextNode(' ' + deg(moon) + ' '));
     shown.appendChild(span('sky-g', glyph(moon)));
-    shown.appendChild(document.createTextNode(' ' + p));
+    shown.appendChild(document.createTextNode('  ·  '));
+    shown.appendChild(moonIcon(e));
+    shown.appendChild(document.createTextNode(' ' + lunDeg(e) + ' ' + p));
     box.textContent = '';
     box.appendChild(span('visually-hidden', words));
     box.appendChild(shown);
