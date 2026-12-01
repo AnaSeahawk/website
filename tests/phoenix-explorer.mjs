@@ -6,6 +6,40 @@ const base = process.env.ANA_TEST_BASE_URL || 'http://127.0.0.1:18770';
 const workedPath = '/The-Living-Year/phoenix/';
 const position = page => page.locator('[data-position]').textContent();
 
+test('the Phoenix cover loads beside the introduction on desktop and stacks on phones in either theme', async () => {
+  const browser = await chromium.launch({
+    executablePath: process.env.ANA_TEST_CHROME || undefined,
+    args: ['--no-sandbox']
+  });
+  try {
+    const page = await browser.newPage({ colorScheme: 'light' });
+    for (const width of [320, 390, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(base + workedPath);
+      const cover = page.locator('.phoenix-hero').getByRole('img', { name: /phoenix/i });
+      const intro = page.getByRole('region', { name: 'A personal solar cycle' });
+      for (const theme of ['dark', 'light']) {
+        await page.getByRole('button', { name: `Switch to ${theme} theme` }).click();
+        assert.equal(await page.locator('html').getAttribute('data-theme'), theme);
+        await cover.evaluate(img => img.decode());
+        const imageBox = await cover.boundingBox();
+        const introBox = await intro.boundingBox();
+        assert.ok(imageBox.width > 0 && imageBox.x + imageBox.width <= width);
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+        if (width === 1440) {
+          assert.ok(imageBox.x >= introBox.x + introBox.width);
+          assert.ok(imageBox.y < introBox.y + introBox.height);
+          assert.ok(imageBox.y + imageBox.height > introBox.y);
+        } else {
+          assert.ok(imageBox.y >= introBox.y + introBox.height);
+        }
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
 test('one wheel supports the worked example and a personal longitude', async () => {
   const browser = await chromium.launch({
     executablePath: process.env.ANA_TEST_CHROME || undefined,
