@@ -6,6 +6,32 @@ const base = process.env.ANA_TEST_BASE_URL || 'http://127.0.0.1:18770';
 const workedPath = '/The-Living-Year/phoenix/';
 const position = page => page.locator('[data-position]').textContent();
 
+test('The Living Year links to The Phoenix from an illustrated card before the calendar', async () => {
+  const browser = await chromium.launch({
+    executablePath: process.env.ANA_TEST_CHROME || undefined,
+    args: ['--no-sandbox']
+  });
+  try {
+    const page = await browser.newPage();
+    for (const width of [320, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(base + '/The-Living-Year/');
+      const card = page.getByRole('link', { name: 'The Phoenix', exact: true });
+      const calendar = page.getByRole('heading', { name: 'On the calendar' });
+      await card.locator('img').evaluate(img => img.decode());
+      const cardBox = await card.boundingBox();
+      assert.ok(cardBox.x >= 0 && cardBox.x + cardBox.width <= width);
+      assert.ok(cardBox.y + cardBox.height < (await calendar.boundingBox()).y);
+      if (width === 320) await card.click();
+      else await card.press('Enter');
+      await page.waitForURL(base + workedPath);
+      assert.ok(await page.getByRole('heading', { name: 'The Phoenix', level: 1 }).isVisible());
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
 test('the Phoenix cover loads beside the introduction on desktop and stacks on phones in either theme', async () => {
   const browser = await chromium.launch({
     executablePath: process.env.ANA_TEST_CHROME || undefined,

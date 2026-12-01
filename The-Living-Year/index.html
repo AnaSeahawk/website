@@ -24,6 +24,16 @@
 @keyframes ly-star{0%,100%{opacity:.15;transform:scale(.8)}50%{opacity:.9;transform:scale(1.1)}}
 .now-card:has(.now-card__photo){display:grid;grid-template-columns:minmax(0,230px) 1fr;column-gap:1.5rem;row-gap:.45rem;align-items:start}
 .now-card__photo{grid-row:1/5;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;border-radius:2px}
+.ly-phoenix-card{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.45rem 1.35rem;align-items:center;margin-top:1.75rem}
+.ly-phoenix-card img{grid-row:span 2;display:block;width:100%;height:auto}
+.ly-phoenix-card h2{align-self:end;margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);line-height:1.1}
+.ly-phoenix-card p{align-self:start}
+@media (max-width:40rem){
+  .ly-phoenix-card{grid-template-columns:6rem minmax(0,1fr);gap:.65rem .8rem;padding:1rem}
+  .ly-phoenix-card img{grid-row:auto}
+  .ly-phoenix-card h2{align-self:center}
+  .ly-phoenix-card p{grid-column:1/-1}
+}
 .season h3{display:flex;align-items:center;gap:.6rem}.season h3 .ss{width:40px;height:40px}
 .circle-list .ss{width:22px;height:22px;vertical-align:-5px;margin-right:.35rem}
 .ly-mark-h2{display:flex;align-items:center;gap:.7rem}.ly-mark-h2 .ss{width:44px;height:44px}
@@ -69,6 +79,11 @@
 <p>The Living Year is a gathering place for exploring the rhythms of the Sun and Moon, the living arts, and the relationships that unfold through conversation, observation and practice.</p>
 <p>The Sun sets the year and its four seasons. The Moon sets the months. Through Circles and the Soli Lunar Guide, the turning year is followed together, along with the processes taking shape in each life, with curiosity and attention.</p>
 
+<a class="now-card ly-phoenix-card" href="/The-Living-Year/phoenix/" aria-labelledby="phoenix-card-title" aria-describedby="phoenix-card-intro">
+  <img src="/assets/living-year/phoenix-card-v1.webp" width="480" height="297" alt="" loading="lazy">
+  <h2 id="phoenix-card-title" class="now-card__go">The Phoenix <span aria-hidden="true">→</span></h2>
+  <p id="phoenix-card-intro">A personal timeline begins with the Sun’s position at birth. Each time the Sun moves another 138° along the zodiac, it marks a date to look back on what has changed.</p>
+</a>
 
 <nav class="ly-contents" aria-label="On this page">
 <a href="#calendar"><span>1</span>On the calendar</a><a href="#circles"><span>2</span>Circles</a><a href="#keeping-the-year"><span>3</span>Keeping the Year</a><a href="#the-year-as-a-wave"><span>4</span>The year as a wave</a>
@@ -215,7 +230,6 @@
 <tr><th scope="row">Winter</th><td>22 December 2027, 02:42<small>Sun enters Capricorn</small></td><td>27 December, 20:12<br>26 January 2028, 15:12<br>25 February 2028, 10:37</td></tr>
 </tbody></table></div>
 <p class="wave-caption">The year turns again when the Sun enters Aries on 20 March 2028, at 02:17. Dates and times are in Universal Time. Ana travels, and the Circles come from wherever the year finds her, so no single place sets the clock. Each Circle is listed in Universal Time and in the reader’s own time.</p>
-<p><a class="read-more" href="/The-Living-Year/phoenix/">The Phoenix →</a></p>
 </div></section>
 
 <section class="chapter-section"><div class="reading-shell">
