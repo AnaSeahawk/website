@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" role="img" aria-labelledby="ao-t ao-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-core{fill:#3a3125}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="ao-t">The Art of Observation</title><desc id="ao-d">The Art of Observation at the centre, with four paths around it: Āyurveda, language of life; Ways of Living, habitation; The Circles, shared exploration; Alchemy, transformation.</desc>
+<rect width="680" height="680" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="340.0" cy="340.0" r="226" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" stroke-dasharray="4 9"/>
+<path d="M340.0 340.0 L340.0 114.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M340.0 340.0 L566.0 340.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M340.0 340.0 L340.0 566.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M340.0 340.0 L114.0 340.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<ellipse cx="340.0" cy="114.0" rx="108" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="340.0" y="110.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Āyurveda</text>
+<text x="340.0" y="138.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Language of life</text>
+<ellipse cx="566.0" cy="340.0" rx="108" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="566.0" y="336.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Ways of Living</text>
+<text x="566.0" y="364.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Habitation</text>
+<ellipse cx="340.0" cy="566.0" rx="108" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="340.0" y="562.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">The Circles</text>
+<text x="340.0" y="590.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Shared exploration</text>
+<ellipse cx="114.0" cy="340.0" rx="108" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="114.0" y="336.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Alchemy</text>
+<text x="114.0" y="364.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Transformation</text>
+<circle cx="340.0" cy="340.0" r="114" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<text x="340.0" y="334.0" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="600" fill="#393d35" class="dg-f-ink">The Art of</text>
+<text x="340.0" y="364.0" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#393d35" class="dg-f-ink">Observation</text>
+</svg>

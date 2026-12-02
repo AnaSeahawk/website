@@ -1,0 +1,585 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Classical Foundations: passages from the Caraka Saṃhitā, Suśruta Saṃhitā and Aṣṭāṅga Hṛdaya in Devanagari, IAST and English, each checked against a printed edition.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eee9dd">
+  <title>The Classical Foundations · Āyurveda · Ana Seahawk</title>
+  <link rel="icon" href="/assets/ana-seahawk-emblem.jpg">
+  <script src="/theme-init-v1.js"></script>
+  <link rel="stylesheet" href="/theme-system-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/chapter-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
+  <link rel="stylesheet" href="/site-menu-v1.css">
+  <link rel="stylesheet" href="/navigation-v2.css">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261129a">
+  <link rel="stylesheet" href="/motion-v1.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500&display=swap">
+  <meta name="status" content="published"><meta name="visibility" content="public"><meta name="claim_tier" content="anumana">
+  <style>
+    :root { --dg-bg: #faf8f1; --dg-ink: #393d35; --dg-soft: #5d6156; --dg-gold: #a38c60; --dg-sage: #849575; --dg-tan: #b59a78; --dg-leaf: #e5eadc; --dg-core: #efe6d0; --dg-core2: #e0d2b6; --dg-pale: #f4efe2; }
+    :root[data-theme='dark'] { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-sage: #97b08f; --dg-tan: #c9a882; --dg-leaf: #27302a; --dg-core: #3a3125; --dg-core2: #4a3d2b; --dg-pale: #242027; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme]) { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-sage: #97b08f; --dg-tan: #c9a882; --dg-leaf: #27302a; --dg-core: #3a3125; --dg-core2: #4a3d2b; --dg-pale: #242027; } }
+    .diagram .dg-f-bg { fill: var(--dg-bg); } .diagram .dg-s-bg { stroke: var(--dg-bg); } .diagram .dg-f-ink { fill: var(--dg-ink); } .diagram .dg-s-ink { stroke: var(--dg-ink); } .diagram .dg-f-soft { fill: var(--dg-soft); } .diagram .dg-s-soft { stroke: var(--dg-soft); } .diagram .dg-f-gold { fill: var(--dg-gold); } .diagram .dg-s-gold { stroke: var(--dg-gold); } .diagram .dg-f-sage { fill: var(--dg-sage); } .diagram .dg-s-sage { stroke: var(--dg-sage); } .diagram .dg-f-tan { fill: var(--dg-tan); } .diagram .dg-s-tan { stroke: var(--dg-tan); } .diagram .dg-f-leaf { fill: var(--dg-leaf); } .diagram .dg-s-leaf { stroke: var(--dg-leaf); } .diagram .dg-f-core { fill: var(--dg-core); } .diagram .dg-s-core { stroke: var(--dg-core); } .diagram .dg-f-core2 { fill: var(--dg-core2); } .diagram .dg-s-core2 { stroke: var(--dg-core2); } .diagram .dg-f-pale { fill: var(--dg-pale); } .diagram .dg-s-pale { stroke: var(--dg-pale); }
+    .diagram rect.dg-f-bg { fill: none; }
+    [lang="sa"] { font-family: "Noto Serif Devanagari", serif; }
+    .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: .4rem; }
+    .word-line [lang="sa"] { font-size: 1.7rem; line-height: 1.4; color: var(--room-accent, var(--verdigris)); }
+    .word-line em { font-size: 1.3rem; }
+    .words { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: .35rem 1.1rem; margin: 1.2rem 0 1.4rem; align-items: baseline; }
+    .words .w { display: contents; }
+    .w-dev [lang="sa"] { font-size: 1.3rem; color: var(--verdigris); }
+    .w-iast { font-style: italic; }
+    .w-iast em { font-style: italic; }
+    .w-gloss { color: var(--ink-soft); }
+    @media (max-width: 40rem) { .words { grid-template-columns: max-content minmax(0, 1fr); } .w-gloss { grid-column: 1 / -1; margin-bottom: .5rem; } }
+    .pathways { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .8rem; }
+    .pathway { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: 1rem; align-items: start; padding: 1.1rem 1.2rem; background: var(--paper); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+    .pathway__mark, .page-mark { display: flex; align-items: center; justify-content: center; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--dg-sage); background: var(--paper); }
+    .pathway__mark { width: 4.25rem; height: 4.25rem; }
+    .pathway__mark svg { width: 3rem; height: 3rem; }
+    .page-mark { width: 5rem; height: 5rem; margin: .3rem 0 .6rem; }
+    .page-mark svg { width: 3.6rem; height: 3.6rem; }
+    .room-emblem { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 6rem; height: 6rem; margin: .3rem 0 .6rem; border-radius: 50%; border: 3px solid var(--dg-sage); background: var(--paper); font-family: "Noto Serif Devanagari", serif; font-size: 1.15rem; line-height: 1; color: var(--ink); }
+    a.pathway:hover, a.pathway:focus-visible { box-shadow: var(--interactive-shadow); }
+    .pathway--later { opacity: .72; }
+    .pathway__num { font-family: var(--display); font-size: 1.2rem; color: var(--verdigris); line-height: 1.1; }
+    .pathway__body { display: grid; gap: .15rem; }
+    .pathway__title { font-family: var(--display); font-size: 1.45rem; font-weight: 600; line-height: 1.15; }
+    .pathway__sub { font-style: italic; color: var(--ink-soft); }
+    .pathway__desc { font-size: .96rem; }
+    .pathway__state { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-top: .2rem; }
+    .plate { margin: 2rem 0; padding: 1rem; background: var(--plate-background, var(--paper)); border: 1px solid var(--plate-border, var(--line)); }
+    .plate img, .plate svg.diagram { display: block; width: 100%; height: auto; }
+    .plate--wide { max-width: 72rem; margin-inline: auto; }
+    .wm-narrow { display: none; }
+    @media (max-width: 40rem) { .wm-wide { display: none; } .wm-narrow { display: block; } }
+    .plate figcaption { margin-top: .7rem; font-size: .9rem; color: var(--ink-soft); font-style: italic; }
+    .source-note { font-size: .9rem; color: var(--ink-soft); }
+    h3.sub { margin: 1.8rem 0 .5rem; font-family: var(--display); font-size: 1.25rem; font-weight: 600; letter-spacing: .02em; color: var(--verdigris); }
+    .reading-column > p.verse { margin: .4rem 0; padding-left: 1.1rem; border-left: 2px solid var(--line); }
+    .reading-column > p.verse--dev { font-family: "Noto Serif Devanagari", serif; font-size: 1.4rem; line-height: 1.8; color: var(--ink); }
+    .reading-column > p.verse--iast { font-style: italic; font-size: 1.08rem; line-height: 1.7; color: var(--ink-soft); margin-bottom: 1rem; }
+    .reading-column > p.mantra { font-family: var(--display); font-size: 1.55rem; line-height: 1.5; margin: .6rem 0 1.1rem; color: var(--ink); }
+    .literal { margin: -.3rem 0 1rem; font-size: .95rem; }
+    .entry { margin: 1rem 0; padding: .9rem 1.1rem; border-left: 2px solid var(--line); font-style: italic; color: var(--ink-soft); }
+    .entry p { margin: 0; }
+    .inquiries { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .97rem; }
+    .inquiries th { text-align: left; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); padding: .4rem .6rem; border-bottom: 1px solid var(--line); }
+    .inquiries td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .inquiries td:first-child { font-family: var(--display); font-size: 1.1rem; font-weight: 600; white-space: nowrap; color: var(--verdigris); }
+    @media (max-width: 40rem) { .inquiries td:first-child { white-space: normal; } }
+    .literal summary { cursor: pointer; color: var(--verdigris); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+    .literal p { margin: .5rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--line); color: var(--ink-soft); }
+    .reading-column > p.contemplation { padding: .9rem 1.1rem; background: var(--surface-wash, var(--paper)); border-left: 3px solid var(--verdigris); }
+    .sources { font-size: .9rem; overflow-wrap: anywhere; }
+    .draft-badge { position: fixed; left: 1rem; bottom: 1rem; z-index: 50; padding: .45rem .8rem; border-radius: 99px; background: var(--oxblood); color: #fff; font: 600 .72rem/1 var(--body); letter-spacing: .12em; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the page</a>
+
+  <header class="book-masthead">
+    <nav class="shell site-nav" aria-label="Primary navigation">
+      <div class="site-brand"><a class="wordmark" href="/">Ana Seahawk</a><a class="site-section" href="./">Āyurveda</a></div>
+      <div class="nav-context site-menu" id="primary-menu"><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/" aria-current="page">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu <span aria-hidden="true">☰</span></button><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__sun">✦</span>
+            <span class="theme-toggle__moon">☾</span>
+            <span class="theme-toggle__knob"></span>
+          </span>
+          <span class="visually-hidden theme-toggle__label">Switch to dark theme</span>
+        </button></nav>
+  </header>
+
+  <main id="main">
+    <header class="chapter-hero page-hero"><div class="shell"><div class="hero-copy">
+      <p class="eyebrow"><a href="./">Āyurveda</a> · Pathway I</p>
+      <span class="page-mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<path d="M32.0 18.0 L14.0 44.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<path d="M32.0 18.0 L32.0 51.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<path d="M32.0 18.0 L50.0 44.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<circle cx="32.0" cy="16.0" r="9" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
+<circle cx="14.0" cy="44.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="50.0" cy="44.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="32.0" cy="51.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+</svg>
+</span>
+      <h1>The Classical Foundations</h1>
+      <p class="hero-deck">Returning to the source</p>
+    </div></div></header>
+    <section class="chapter-section">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">THE SOURCE</span></aside>
+        <div class="reading-column">
+          <p class="verse verse--dev" lang="sa">रागादिरोगान् सततानुषक्ता-<br>नशेषकायप्रसृतानशेषान् ।<br>औत्सुक्यमोहारतिदाञ्जघान<br>योऽपूर्ववैद्याय नमोऽस्तु तस्मै ॥</p>
+          <p class="verse verse--iast"><em>rāgādirogān satatānuṣaktān</em><br><em>aśeṣakāyaprasṛtān aśeṣān |</em><br><em>autsukyamohāratidāñ jaghāna</em><br><em>yo 'pūrvavaidyāya namo 'stu tasmai ||</em></p>
+          <p>Passion and every illness of its kind cling always and spread through the whole body, bringing longing, bewilderment and unrest. To the one who ended them all, the physician like no other: homage.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Homage to that unprecedented physician who destroyed all the diseases, passion and the rest, which cling constantly, spread through the whole body, and give rise to longing, delusion and discontent.</p></details>
+          <p><em>Rāga</em>, passion, is also the word for a melody. A śāstra begins in homage, writes Aruṇadatta, its commentator, so that it may reach completion. He hears <em>apūrva</em>, “with none before”, two ways: a physician who is a wonder, and the first of all physicians. The verse names no one.</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.1, its opening verse.</em></p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">शास्त्र</span></span><span class="w-iast"><em>śāstra</em></span><span class="w-gloss">a teaching, and the body of knowledge it holds; from √<em>śās</em>, to teach, to govern</span></p></div>
+          <p>The ending <em>-tra</em> makes a tool. A śāstra is a tool for teaching, as a <em>mantra</em> is a tool of the mind (√<em>man</em>, to think) and a <em>yantra</em> a tool that holds (√<em>yam</em>). A <em>tantra</em> (√<em>tan</em>, to stretch) is the warp on a loom, the threads a teaching is woven on. Caraka calls his own book a tantra. In later centuries the word came to name whole traditions of practice, where mantra and yantra meet.</p>
+          <p>Grammar has its śāstra (<em>vyākaraṇa</em>), and so do music (<em>saṅgīta</em>), the building of a house (<em>vāstu</em>) and the reading of the sky (<em>jyotiṣa</em>). So do right living, prosperity, pleasure and liberation. A śāstra teaches, and it also governs: in the <em>Bhagavad Gītā</em>, śāstra is the measure of what to do and what to leave undone (16.24). Āyurveda is the śāstra of life.</p>
+          <p>Its name keeps it close to the Vedas. Asked which of the four Vedas Āyurveda follows, a physician names the Atharvaveda, whose healing works through gifts and offerings, fasting and mantras (Caraka Saṃhitā, Sūtrasthāna 30.21). Veda is its root; śāstra, its place among the sciences.</p>
+          <p>Its thought moves with the <em>darśanas</em>, the philosophies, each a way of seeing. Likeness and difference, in passage 6, are two of six categories Caraka shares with Vaiśeṣika (Sūtrasthāna 1.28–29). Rajas and tamas, the doṣas of the mind in passage 11, are two of Sāṃkhya's three <em>guṇas</em>; the third, <em>sattva</em>, is Caraka's word for the mind in passage 5. Like the philosophies, Caraka asks how anything is known, and answers with four means: trustworthy teaching, perception, inference and reasoning (Sūtrasthāna 11.17).</p>
+          <p>Caraka gives Āyurveda seven names, and śāstra is one.</p>
+          <p class="verse verse--dev" lang="sa">तत्रायुर्वेदः शाखा विद्या सूत्रं ज्ञानं शास्त्रं लक्षणं तन्त्रमित्यनर्थान्तरम् ॥</p>
+          <p class="verse verse--iast"><em>tatrāyurvedaḥ śākhā vidyā sūtraṃ jñānaṃ</em><br><em>śāstraṃ lakṣaṇaṃ tantram ity anarthāntaram ||</em></p>
+          <p>Āyurveda is a branch, a knowledge, a thread, a knowing, a teaching, a sign, a loom: many names, one meaning.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Āyurveda, branch, knowledge, thread, knowing, teaching, sign and system: these words do not differ in meaning.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 30.31, in prose.</em></p>
+          <p>These are fifty passages from its classical texts, in Sanskrit and in English.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">चरकसंहिता</span></span><span class="w-iast"><em>Caraka Saṃhitā</em></span><span class="w-gloss">Caraka's compendium, the foundation of Āyurvedic medicine</span></p><p class="w"><span class="w-dev"><span lang="sa">सुश्रुतसंहिता</span></span><span class="w-iast"><em>Suśruta Saṃhitā</em></span><span class="w-gloss">Suśruta's compendium, known above all for its surgery</span></p><p class="w"><span class="w-dev"><span lang="sa">अष्टाङ्गहृदय</span></span><span class="w-iast"><em>Aṣṭāṅga Hṛdaya</em></span><span class="w-gloss">the heart of the eight branches, Vāgbhaṭa's synthesis of the two</span></p></div>
+          <p>Some are verses in their metre, some prose, a few half a verse, marked as such. They are the texts' own teachings. The other pathways branch from them, and the mantras there are new, written in English. A passage keeps its number wherever it is cited.</p>
+          <p>Each is read against a printed edition: Caraka in P. V. Sharma's (Chaukhambha Orientalia, 2014); Suśruta in the Nirṇaya Sāgar edition with Ḍalhaṇa's commentary (Bombay, 1931); the <em>Aṣṭāṅga Hṛdaya</em> in the Nirṇaya Sāgar edition with the commentaries of Aruṇadatta and Hemādri (Bombay, 1939), and the GRETIL e-text. The <em>Bhagavad Gītā</em> is quoted from the critical edition, through GRETIL. Verse numbers follow these editions, and others sometimes differ. The Devanagari joins the words as the printed texts do; the IAST spaces them for reading aloud.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="health-and-life">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">1–7</span></aside>
+        <div class="reading-column">
+          <h2>Health and life</h2>
+          <p>Before any remedy, the texts ask what life is, and what it is for.</p>
+          <h3 class="sub">1 · Health, the highest root</h3>
+          <p class="verse verse--dev" lang="sa">धर्मार्थकाममोक्षाणामारोग्यं मूलमुत्तमम् ॥</p>
+          <p class="verse verse--iast"><em>dharmārthakāmamokṣāṇām</em><br><em>ārogyaṃ mūlam uttamam ||</em></p>
+          <p>For right living, for prosperity, for pleasure, for liberation: health is the highest root.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Health, freedom from disease, is the supreme root of dharma, prosperity, pleasure and liberation.</p></details>
+          <p>The four are the <em>puruṣārthas</em>, the aims of a human life.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.15, a half-verse.</em></p>
+          <h3 class="sub">2 · Regard for the knowledge of life</h3>
+          <p class="verse verse--dev" lang="sa">आयुः कामयमानेन धर्मार्थसुखसाधनम् ।<br>आयुर्वेदोपदेशेषु विधेयः परमादरः ॥</p>
+          <p class="verse verse--iast"><em>āyuḥ kāmayamānena</em><br><em>dharmārthasukhasādhanam |</em><br><em>āyurvedopadeśeṣu</em><br><em>vidheyaḥ param ādaraḥ ||</em></p>
+          <p>Life is the means to right living, to prosperity and to joy. Whoever longs for life should give the teachings of Āyurveda the highest regard.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One who desires life, the means of dharma, prosperity and happiness, should hold the teachings of Āyurveda in the highest regard.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.2.</em></p>
+          <h3 class="sub">3 · What Āyurveda holds</h3>
+          <p class="verse verse--dev" lang="sa">हिताहितं सुखं दुःखमायुस्तस्य हिताहितम् ।<br>मानं च तच्च यत्रोक्तमायुर्वेदः स उच्यते ॥</p>
+          <p class="verse verse--iast"><em>hitāhitaṃ sukhaṃ duḥkham</em><br><em>āyus tasya hitāhitam |</em><br><em>mānaṃ ca tac ca yatroktam</em><br><em>āyurvedaḥ sa ucyate ||</em></p>
+          <p>Life that is good and life that is not, life in happiness and life in sorrow; what is good for life and what is not; its measure, and life itself: where these are spoken, that is called Āyurveda.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>That in which wholesome and unwholesome life, happy and unhappy life, what is wholesome and unwholesome for life, its measure, and life itself are described is called Āyurveda.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.41.</em></p>
+          <h3 class="sub">4 · Life, a joining</h3>
+          <p class="verse verse--dev" lang="sa">शरीरेन्द्रियसत्त्वात्मसंयोगो धारि जीवितम् ।<br>नित्यगश्चानुबन्धश्च पर्यायैरायुरुच्यते ॥</p>
+          <p class="verse verse--iast"><em>śarīrendriyasattvātmasaṃyogo</em><br><em>dhāri jīvitam |</em><br><em>nityagaś cānubandhaś ca</em><br><em>paryāyair āyur ucyate ||</em></p>
+          <p>Body, senses, mind and self, joined together: this is life. Its other names are the one that holds, the living, the ever-moving and the continuing.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>The joining of body, senses, mind and self is life. By its synonyms it is called dhāri, the sustaining; jīvita, the living; nityaga, the ever-moving; and anubandha, the continuing.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.42.</em></p>
+          <h3 class="sub">5 · The tripod</h3>
+          <p class="verse verse--dev" lang="sa">सत्त्वमात्मा शरीरं च त्रयमेतत्त्रिदण्डवत् ।<br>लोकस्तिष्ठति संयोगात्तत्र सर्वं प्रतिष्ठितम् ॥</p>
+          <p class="verse verse--iast"><em>sattvam ātmā śarīraṃ ca</em><br><em>trayam etat tridaṇḍavat |</em><br><em>lokas tiṣṭhati saṃyogāt</em><br><em>tatra sarvaṃ pratiṣṭhitam ||</em></p>
+          <p>Mind, self and body: three, like the legs of a tripod. By their joining the living world stands, and on it all things rest.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Mind, self and body, these three, are like a tripod. Through their conjunction the living world stands; in it everything is established.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.46.</em></p>
+          <figure class="plate"><a href="assets/caraka-threefold-support-of-life.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="tsl-t tsl-d">
+
+<title id="tsl-t">The threefold support of life</title><desc id="tsl-d">Saṃyoga, conjunction, held up by three legs, as on a tripod: sattva, mind; ātmā, self; and śarīra, body. After Caraka Saṃhitā, Sūtrasthāna 1.46.</desc>
+<rect width="600" height="470" fill="#faf8f1" class="dg-f-bg"/>
+<ellipse cx="300.0" cy="362.0" rx="262" ry="50" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.5" stroke-dasharray="4 5" fill-opacity="0.06"/>
+<path d="M300 122 L104 318" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L300 384" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L496 318" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<circle cx="300.0" cy="122.0" r="88" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
+<text x="300.0" y="108.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="32" fill="#393d35" class="dg-f-ink" xml:lang="sa">संयोग</text>
+<text x="300.0" y="138.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">saṃyoga</text>
+<text x="300.0" y="166.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">conjunction</text>
+<circle cx="104.0" cy="318.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="104.0" y="306.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="28" fill="#393d35" class="dg-f-ink" xml:lang="sa">सत्त्व</text>
+<text x="104.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">sattva</text>
+<text x="104.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">mind</text>
+<circle cx="300.0" cy="384.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="300.0" y="372.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="28" fill="#393d35" class="dg-f-ink" xml:lang="sa">शरीर</text>
+<text x="300.0" y="398.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">śarīra</text>
+<text x="300.0" y="422.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">body</text>
+<circle cx="496.0" cy="318.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="496.0" y="306.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="28" fill="#393d35" class="dg-f-ink" xml:lang="sa">आत्मा</text>
+<text x="496.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">ātmā</text>
+<text x="496.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">self</text>
+</svg>
+</a><figcaption>Mind, self and body, meeting in <em>saṃyoga</em>, their joining: the tripod of Sūtrasthāna 1.46, drawn anew.</figcaption></figure>
+          <h3 class="sub">6 · Likeness and difference</h3>
+          <p class="verse verse--dev" lang="sa">सर्वदा सर्वभावानां सामान्यं वृद्धिकारणम् ।<br>ह्रासहेतुर्विशेषश्च प्रवृत्तिरुभयस्य तु ॥</p>
+          <p class="verse verse--iast"><em>sarvadā sarvabhāvānāṃ</em><br><em>sāmānyaṃ vṛddhikāraṇam |</em><br><em>hrāsahetur viśeṣaś ca</em><br><em>pravṛttir ubhayasya tu ||</em></p>
+          <p>Always, in everything, likeness brings increase and difference brings decrease. Each comes alive only in its use.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>In all things, similarity is a cause of increase, and difference is a cause of decrease. Both principles operate through their application.</p></details>
+          <p><em>Sāmānya</em> is likeness, <em>viśeṣa</em> difference. Much of the choosing of food and remedies rests on these two.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.44.</em></p>
+          <h3 class="sub">7 · The purpose: equilibrium</h3>
+          <p class="verse verse--dev" lang="sa">इत्युक्तं कारणं कार्यं धातुसाम्यमिहोच्यते ।<br>धातुसाम्यक्रिया चोक्ता तन्त्रस्यास्य प्रयोजनम् ॥</p>
+          <p class="verse verse--iast"><em>ity uktaṃ kāraṇaṃ kāryaṃ</em><br><em>dhātusāmyam ihocyate |</em><br><em>dhātusāmyakriyā coktā</em><br><em>tantrasyāsya prayojanam ||</em></p>
+          <p>The causes have been spoken. What they serve is balance among the body's tissues, and to bring that balance about is the whole purpose of this teaching.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Having described the causes, we now declare the intended result: equilibrium among the bodily constituents. The restoration of this equilibrium is the purpose of this teaching.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.53.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="equilibrium-and-the-mind">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">8–16</span></aside>
+        <div class="reading-column">
+          <h2>Equilibrium and the mind</h2>
+          <p>Health is described as balance, in the body and in the mind. Healing begins in close looking, and stands on four feet.</p>
+          <h3 class="sub">8 · Svastha</h3>
+          <p class="verse verse--dev" lang="sa">समदोषः समाग्निश्च समधातुमलक्रियः ।<br>प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते ॥</p>
+          <p class="verse verse--iast"><em>samadoṣaḥ samāgniś ca</em><br><em>samadhātumalakriyaḥ |</em><br><em>prasannātmendriyamanāḥ</em><br><em>svastha ity abhidhīyate ||</em></p>
+          <p>Doṣas in balance, the fire even, the tissues and the body's releasing in harmony; self, senses and mind clear and serene: such a one is called svastha, at home in oneself.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One whose doṣas and digestive fire are balanced, whose bodily constituents and processes of elimination are harmonious, and whose self, senses, and mind are serene is called healthy.</p></details>
+          <p class="source-note"><em>Suśruta Saṃhitā, Sūtrasthāna 15.44 in the 1931 edition; 15.41 or 15.48 in others.</em></p>
+          <h3 class="sub">9 · Balance and imbalance</h3>
+          <p class="verse verse--dev" lang="sa">रोगस्तु दोषवैषम्यं दोषसाम्यमरोगता ।<br>निजागन्तुविभागेन तत्र रोगा द्विधा स्मृताः ॥</p>
+          <p class="verse verse--iast"><em>rogas tu doṣavaiṣamyaṃ</em><br><em>doṣasāmyam arogatā |</em><br><em>nijāgantuvibhāgena</em><br><em>tatra rogā dvidhā smṛtāḥ ||</em></p>
+          <p>Illness is the doṣas out of balance; their balance is freedom from illness. Illness comes in two kinds: born within, or arriving from outside.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Disease is imbalance of the doṣas; their equilibrium is freedom from disease. Diseases are held to be twofold, divided into those arising within and those coming from outside.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.20.</em></p>
+          <h3 class="sub">10 · Measure</h3>
+          <p class="verse verse--dev" lang="sa">कालार्थकर्मणां योगो हीनमिथ्यातिमात्रकः ।<br>सम्यग्योगश्च विज्ञेयो रोगारोग्यैककारणम् ॥</p>
+          <p class="verse verse--iast"><em>kālārthakarmaṇāṃ yogo</em><br><em>hīnamithyātimātrakaḥ |</em><br><em>samyagyogaś ca vijñeyo</em><br><em>rogārogyaikakāraṇam ||</em></p>
+          <p>Time, the objects of the senses, and action, met too little, wrongly or too much: this is the chief cause of illness. Met rightly, they are the chief cause of health.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Deficient, wrong or excessive engagement with time, the objects of the senses and action, and their right engagement, are to be known as the principal causes of illness and of health.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.19. Aruṇadatta reads eka, “one”, as “principal”, as in “Arjuna is the one archer”.</em></p>
+          <h3 class="sub">11 · The doṣas of body and mind</h3>
+          <p class="verse verse--dev" lang="sa">वायुः पित्तं कफश्चोक्तः शारीरो दोषसंग्रहः ।<br>मानसः पुनरुद्दिष्टो रजश्च तम एव च ॥</p>
+          <p class="verse verse--iast"><em>vāyuḥ pittaṃ kaphaś coktaḥ</em><br><em>śārīro doṣasaṃgrahaḥ |</em><br><em>mānasaḥ punar uddiṣṭo</em><br><em>rajaś ca tama eva ca ||</em></p>
+          <p>Vāyu, pitta and kapha are named the doṣas of the body. For the mind, two are named: rajas and tamas.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Vāyu, pitta and kapha are declared the group of bodily doṣas; rajas and tamas are named as the doṣas of the mind.</p></details>
+          <p><em>Vāyu</em>, wind, is the doṣa more often called <em>vāta</em>; both come from √<em>vā</em>, to blow. The texts also call it <em>anila</em> and <em>māruta</em>.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.57.</em></p>
+          <h3 class="sub">12 · Remedies for body and mind</h3>
+          <p class="verse verse--dev" lang="sa">प्रशाम्यत्यौषधैः पूर्वो दैवयुक्तिव्यपाश्रयैः ।<br>मानसो ज्ञानविज्ञानधैर्यस्मृतिसमाधिभिः ॥</p>
+          <p class="verse verse--iast"><em>praśāmyaty auṣadhaiḥ pūrvo</em><br><em>daivayuktivyapāśrayaiḥ |</em><br><em>mānaso jñānavijñāna-</em><br><em>dhairyasmṛtisamādhibhiḥ ||</em></p>
+          <p>The doṣas of the body are calmed by remedies that rest on the divine and on reason. Those of the mind are calmed by knowing and understanding, by steadiness, by recollection, and by a collected mind.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>The former are pacified by remedies relying on the divine and on reasoned application; the mental, by knowledge, understanding, steadiness, recollection and concentration.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.58.</em></p>
+          <h3 class="sub">13 · The finest medicine for the mind</h3>
+          <p class="verse verse--dev" lang="sa">धीधैर्यात्मादिविज्ञानं मनोदोषौषधं परम् ॥</p>
+          <p class="verse verse--iast"><em>dhīdhairyātmādivijñānaṃ</em><br><em>manodoṣauṣadhaṃ param ||</em></p>
+          <p>For the troubles of the mind, the finest medicine is understanding, steadiness, and knowing the self.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Intelligence, steadfastness, and knowledge of the self and related matters are the foremost remedies for disturbances of the mind.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.26cd, the second half of a verse whose first half lists the body's finest remedies.</em></p>
+          <h3 class="sub">14 · Seeing, touching, asking</h3>
+          <p class="verse verse--dev" lang="sa">दर्शनस्पर्शनप्रश्नैः परीक्षेत च रोगिणम् ।<br>रोगं निदानप्राग्रूपलक्षणोपशयाप्तिभिः ॥</p>
+          <p class="verse verse--iast"><em>darśanasparśanapraśnaiḥ</em><br><em>parīkṣeta ca rogiṇam |</em><br><em>rogaṃ nidānaprāgrūpa-</em><br><em>lakṣaṇopaśayāptibhiḥ ||</em></p>
+          <p>Look at the one who is ill, touch, and ask. Know the illness by its cause, its early signs and its full signs, by what brings relief, and by how it unfolds.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>The patient should be examined by seeing, touching and questioning; the disease, by its cause, early signs, symptoms, response to relieving measures and pathogenesis.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.22.</em></p>
+          <h3 class="sub">15 · The four feet of healing</h3>
+          <p class="verse verse--dev" lang="sa">भिषग्द्रव्याण्युपस्थाता रोगी पादचतुष्टयम् ।<br>चिकित्सितस्य निर्दिष्टं प्रत्येकं तच्चतुर्गुणम् ॥</p>
+          <p class="verse verse--iast"><em>bhiṣag dravyāṇy upasthātā</em><br><em>rogī pādacatuṣṭayam |</em><br><em>cikitsitasya nirdiṣṭaṃ</em><br><em>pratyekaṃ tac caturguṇam ||</em></p>
+          <p>The healer, the medicines, the one who tends, and the one who is ill: these are the four feet of healing, and each has four qualities.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>The physician, the medicinal substances, the attendant and the patient are declared the four feet of treatment, each with four qualities.</p></details>
+          <p>The verses that follow name the four qualities of each.</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.27.</em></p>
+          <figure class="plate"><a href="assets/four-feet-of-healing.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 530" role="img" aria-labelledby="ffh-t ffh-d">
+
+<title id="ffh-t">The four feet of healing</title><desc id="ffh-d">Healing, चिकित्सित cikitsita, stands on four feet: भिषक् bhiṣak, the healer; द्रव्याणि dravyāṇi, the medicines; उपस्थाता upasthātā, the one who tends; रोगी rogī, the one who is ill. After Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.27.</desc>
+<rect width="600" height="530" fill="#faf8f1" class="dg-f-bg"/>
+<ellipse cx="300.0" cy="386.0" rx="290" ry="36" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.5" stroke-dasharray="4 5" fill-opacity="0.06"/>
+<path d="M300 122 L81 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L227 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L373 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L519 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<circle cx="300.0" cy="122.0" r="88" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
+<text x="300.0" y="108.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">चिकित्सित</text>
+<text x="300.0" y="138.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">cikitsita</text>
+<text x="300.0" y="166.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">healing</text>
+<circle cx="81.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="81.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">भिषक्</text>
+<text x="81.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">bhiṣak</text>
+<text x="81.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the healer</text>
+<circle cx="227.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="227.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">द्रव्याणि</text>
+<text x="227.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">dravyāṇi</text>
+<text x="227.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the medicines</text>
+<circle cx="373.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="373.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">उपस्थाता</text>
+<text x="373.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">upasthātā</text>
+<text x="373.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the one</text>
+<text x="373.0" y="489.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">who tends</text>
+<circle cx="519.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="519.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">रोगी</text>
+<text x="519.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">rogī</text>
+<text x="519.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the one</text>
+<text x="519.0" y="489.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">who is ill</text>
+</svg>
+</a><figcaption>The healer, the medicines, the one who tends and the one who is ill: the four feet that healing stands on, after Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.27.</figcaption></figure>
+          <h3 class="sub">16 · The two purposes</h3>
+          <p class="verse verse--dev" lang="sa">प्रयोजनं चास्य स्वस्थस्य स्वास्थ्यरक्षणमातुरस्य विकारप्रशमनं च ॥</p>
+          <p class="verse verse--iast"><em>prayojanaṃ cāsya svasthasya</em><br><em>svāsthyarakṣaṇam āturasya</em><br><em>vikārapraśamanaṃ ca ||</em></p>
+          <p>And this is its purpose: to keep the health of those who are well, and to bring the disorders of the sick to rest.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Its purpose is the preservation of health in the healthy and the alleviation of disorders in the sick.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 30.26, in prose.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="nourishment-and-the-rhythm-of-the-day">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">17–26</span></aside>
+        <div class="reading-column">
+          <h2>Nourishment and the rhythm of the day</h2>
+          <p>Day by day, health is kept: in how much is eaten, when the day begins, how the body is tended and moved.</p>
+          <h3 class="sub">17 · Measure, always</h3>
+          <p class="verse verse--dev" lang="sa">मात्राशी सर्वकालं स्यान्मात्रा ह्यग्नेः प्रवर्तिका ।<br>मात्रां द्रव्याण्यपेक्षन्ते गुरूण्यपि लघून्यपि ॥</p>
+          <p class="verse verse--iast"><em>mātrāśī sarvakālaṃ syān</em><br><em>mātrā hy agneḥ pravartikā |</em><br><em>mātrāṃ dravyāṇy apekṣante</em><br><em>gurūṇy api laghūny api ||</em></p>
+          <p>Eat in measure, always: measure is what kindles the fire. Heavy or light, every food asks for its measure.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should always eat in proper measure, for proper measure supports the digestive fire. All foods depend upon appropriate quantity, whether heavy or light.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 8.1.</em></p>
+          <h3 class="sub">18 · As much as digests with ease</h3>
+          <p class="verse verse--dev" lang="sa">गुरूणामर्धसौहित्यं लघूनां नातितृप्तता ।<br>मात्राप्रमाणं निर्दिष्टं सुखं यावद्विजीर्यति ॥</p>
+          <p class="verse verse--iast"><em>gurūṇām ardhasauhityaṃ</em><br><em>laghūnāṃ nātitṛptatā |</em><br><em>mātrāpramāṇaṃ nirdiṣṭaṃ</em><br><em>sukhaṃ yāvad vijīryati ||</em></p>
+          <p>Heavy food to half of fullness, light food not past it: the measure is as much as digests with ease.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Of heavy foods, half satiety; of light foods, not too much fullness. The measure of quantity is taught as that which is digested comfortably.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 8.2.</em></p>
+          <h3 class="sub">19 · Too little</h3>
+          <p class="verse verse--dev" lang="sa">भोजनं हीनमात्रं तु न बलोपचयौजसे ।<br>सर्वेषां वातरोगाणां हेतुतां च प्रपद्यते ॥</p>
+          <p class="verse verse--iast"><em>bhojanaṃ hīnamātraṃ tu</em><br><em>na balopacayaujase |</em><br><em>sarveṣāṃ vātarogāṇāṃ</em><br><em>hetutāṃ ca prapadyate ||</em></p>
+          <p>Too little food builds no strength, no growth, no ojas. It becomes the cause of every illness of vāta.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Food deficient in quantity does not serve strength, growth or ojas, and becomes a cause of all the diseases of vāta.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 8.3.</em></p>
+          <h3 class="sub">20 · As the fire allows</h3>
+          <p class="verse verse--dev" lang="sa">मात्राशी स्यात् ।<br>आहारमात्रा पुनरग्निबलापेक्षिणी ॥</p>
+          <p class="verse verse--iast"><em>mātrāśī syāt |</em><br><em>āhāramātrā punar</em><br><em>agnibalāpekṣiṇī ||</em></p>
+          <p>Eat in measure. And the measure of food looks to the strength of the fire.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should eat in proper measure. The measure of food, in turn, depends on the strength of agni, the digestive fire.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 5.3, in prose.</em></p>
+          <h3 class="sub">21 · When the last meal has digested</h3>
+          <p class="verse verse--dev" lang="sa">जीर्णे हितं मितं चाद्यान्न वेगानीरयेद्बलात् ।<br>न वेगितोऽन्यकार्यः स्यान्नाजित्वा साध्यमामयम् ॥</p>
+          <p class="verse verse--iast"><em>jīrṇe hitaṃ mitaṃ cādyān</em><br><em>na vegān īrayed balāt |</em><br><em>na vegito 'nyakāryaḥ syān</em><br><em>nājitvā sādhyam āmayam ||</em></p>
+          <p>Eat when the last meal has digested: what is good, in measure. Force no urge of the body. When one comes, let other work wait; let it wait, too, for an illness that can be healed.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>When the previous meal is digested, one should eat what is wholesome and measured. One should not force the natural urges, nor turn to other work while an urge is pressing, nor before overcoming a curable illness.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.19.</em></p>
+          <h3 class="sub">22 · Before dawn</h3>
+          <p class="verse verse--dev" lang="sa">ब्राह्मे मुहूर्त उत्तिष्ठेत्स्वस्थो रक्षार्थमायुषः ।<br>शरीरचिन्तां निर्वर्त्य कृतशौचविधिस्ततः ॥</p>
+          <p class="verse verse--iast"><em>brāhme muhūrta uttiṣṭhet</em><br><em>svastho rakṣārtham āyuṣaḥ |</em><br><em>śarīracintāṃ nirvartya</em><br><em>kṛtaśaucavidhis tataḥ ||</em></p>
+          <p>One at home in oneself rises in the hour before dawn, to keep life safe; attends to the body, then to its cleansing.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>A healthy person should rise at the brāhma muhūrta for the protection of life. Having attended to the body, one then performs the rites of cleansing.</p></details>
+          <p><em>Brāhma muhūrta</em>, says Aruṇadatta, is the night’s fourteenth muhūrta, a span of about forty-eight minutes, the last but one before dawn. He reads the care of the body as noticing whether the last meal has digested, as in passage 21.</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.1.</em></p>
+          <h3 class="sub">23 · Abhyaṅga</h3>
+          <p class="verse verse--dev" lang="sa">अभ्यङ्गमाचरेन्नित्यं<br>स जराश्रमवातहा ।<br>दृष्टिप्रसादपुष्ट्यायुः-<br>स्वप्नसुत्वक्त्वदार्ढ्यकृत् ॥</p>
+          <p class="verse verse--iast"><em>abhyaṅgam ācaren nityaṃ</em><br><em>sa jarāśramavātahā |</em><br><em>dṛṣṭiprasādapuṣṭyāyuḥ-</em><br><em>svapnasutvaktvadārḍhyakṛt ||</em></p>
+          <p>Oil the body every day. It takes away age, weariness and vāta, and brings clear sight, nourishment, long life, sleep, fine skin and a sturdy body.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should practise abhyaṅga, oil massage, daily. It removes ageing, fatigue and vāta, and brings clarity of sight, nourishment, long life, good sleep, fine skin and firmness of body.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.8.</em></p>
+          <h3 class="sub">24 · Exercise</h3>
+          <p class="verse verse--dev" lang="sa">लाघवं कर्मसामर्थ्यं दीप्तोऽग्निर्मेदसः क्षयः ।<br>विभक्तघनगात्रत्वं व्यायामादुपजायते ॥</p>
+          <p class="verse verse--iast"><em>lāghavaṃ karmasāmarthyaṃ</em><br><em>dīpto 'gnir medasaḥ kṣayaḥ |</em><br><em>vibhaktaghanagātratvaṃ</em><br><em>vyāyāmād upajāyate ||</em></p>
+          <p>Lightness, the strength to act, a bright fire, fat that wanes, limbs firm and shapely: these come from exercise.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Lightness, capacity for work, a kindled digestive fire, the reduction of fat, and firm, well-proportioned limbs arise from exercise.</p></details>
+          <p>The next verse sets its limit: up to half of one’s strength in winter and spring, and lightly at other times.</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.10.</em></p>
+          <h3 class="sub">25 · Now one way, now another</h3>
+          <p class="verse verse--dev" lang="sa">मात्राकालक्रियाभूमिदेहदोषगुणान्तरम् ।<br>प्राप्य तत्तद्धि दृश्यन्ते ते ते भावास्तथा तथा ॥</p>
+          <p class="verse verse--iast"><em>mātrākālakriyābhūmi-</em><br><em>dehadoṣaguṇāntaram |</em><br><em>prāpya tattaddhi dṛśyante</em><br><em>te te bhāvās tathā tathā ||</em></p>
+          <p>Through measure and season, preparation and place, the body, its doṣas and its qualities, each thing shows itself now one way, now another.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Things are observed to act differently according to quantity, time, preparation, place, body, doṣas, and qualities.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 25.46.</em></p>
+          <h3 class="sub">26 · Nature and circumstance</h3>
+          <p class="verse verse--dev" lang="sa">तस्मात्स्वभावो निर्दिष्टस्तथा मात्रादिराश्रयः ।<br>तदपेक्ष्योभयं कर्म प्रयोज्यं सिद्धिमिच्छता ॥</p>
+          <p class="verse verse--iast"><em>tasmāt svabhāvo nirdiṣṭas</em><br><em>tathā mātrādir āśrayaḥ |</em><br><em>tadapekṣyobhayaṃ karma</em><br><em>prayojyaṃ siddhim icchatā ||</em></p>
+          <p>So each thing has its own nature, and a ground it acts on: measure and the rest. Whoever wishes to succeed acts with an eye to both.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Therefore the inherent nature of a substance has been stated, and likewise its ground: quantity and the rest. Having regard to both, one who wishes for success should apply treatment.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 25.47.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="changing-habits">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">27–28</span></aside>
+        <div class="reading-column">
+          <h2>Changing habits</h2>
+          <p>A habit is changed the way it was formed, a little at a time.</p>
+          <h3 class="sub">27 · Letting go of the familiar</h3>
+          <p class="verse verse--dev" lang="sa">उचितादहिताद्धीमान्क्रमशो विरमेन्नरः ।<br>हितं क्रमेण सेवेत क्रमश्चात्रोपदिश्यते ॥</p>
+          <p class="verse verse--iast"><em>ucitād ahitād dhīmān</em><br><em>kramaśo viramen naraḥ |</em><br><em>hitaṃ krameṇa seveta</em><br><em>kramaś cātropadiśyate ||</em></p>
+          <p>Step by step, the wise let go of what harms, even when it has grown familiar. Step by step, they take up what is wholesome. Here the teaching is: gradually.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>An intelligent person should gradually withdraw from unwholesome habits, even those to which one is accustomed. One should cultivate what is wholesome in a gradual and orderly manner.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.36.</em></p>
+          <h3 class="sub">28 · What is changed slowly holds</h3>
+          <p class="verse verse--dev" lang="sa">क्रमेणापचिता दोषाः क्रमेणोपचिता गुणाः ।<br>सन्तो यान्त्यपुनर्भावमप्रकम्प्या भवन्ति च ॥</p>
+          <p class="verse verse--iast"><em>krameṇāpacitā doṣāḥ</em><br><em>krameṇopacitā guṇāḥ |</em><br><em>santo yānty apunarbhāvam</em><br><em>aprakampyā bhavanti ca ||</em></p>
+          <p>Faults let go of step by step do not return. Good qualities gathered step by step stand firm, and nothing shakes them.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Faults reduced gradually go to non-recurrence, and good qualities increased gradually become unshakeable.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.38.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="perception-and-judgement">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">29–40</span></aside>
+        <div class="reading-column">
+          <h2>Perception and judgement</h2>
+          <p>Illness can begin in a mistake of seeing. The texts name that error, and what steadies a life against it.</p>
+          <h3 class="sub">29 · Seeing evenly</h3>
+          <p class="verse verse--dev" lang="sa">विषमाभिनिवेशो यो नित्यानित्ये हिताहिते ।<br>ज्ञेयः स बुद्धिविभ्रंशः समं बुद्धिर्हि पश्यति ॥</p>
+          <p class="verse verse--iast"><em>viṣamābhiniveśo yo</em><br><em>nityānitye hitāhite |</em><br><em>jñeyaḥ sa buddhivibhraṃśaḥ</em><br><em>samaṃ buddhir hi paśyati ||</em></p>
+          <p>To take the passing for the lasting, or harm for good, is understanding gone astray. Understanding sees evenly.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>A wrong conviction about the eternal and the non-eternal, the wholesome and the unwholesome, is to be known as derangement of the intellect, for the intellect sees things evenly.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.99.</em></p>
+          <h3 class="sub">30 · Steadiness</h3>
+          <p class="verse verse--dev" lang="sa">विषयप्रवणं सत्त्वं धृतिभ्रंशान्न शक्यते ।<br>नियन्तुमहितादर्थाद्धृतिर्हि नियमात्मिका ॥</p>
+          <p class="verse verse--iast"><em>viṣayapravaṇaṃ sattvaṃ</em><br><em>dhṛtibhraṃśān na śakyate |</em><br><em>niyantum ahitād arthād</em><br><em>dhṛtir hi niyamātmikā ||</em></p>
+          <p>When steadiness is lost, a mind that leans toward the world of the senses cannot be held back from what harms it. Steadiness is the power to hold.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>When fortitude is impaired, the mind inclined toward sense objects cannot be restrained from what is harmful, for fortitude is of the nature of restraint.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.100.</em></p>
+          <h3 class="sub">31 · The error of understanding</h3>
+          <p class="verse verse--dev" lang="sa">धीधृतिस्मृतिविभ्रष्टः कर्म यत्कुरुतेऽशुभम् ।<br>प्रज्ञापराधं तं विद्यात्सर्वदोषप्रकोपणम् ॥</p>
+          <p class="verse verse--iast"><em>dhīdhṛtismṛtivibhraṣṭaḥ</em><br><em>karma yat kurute 'śubham |</em><br><em>prajñāparādhaṃ taṃ vidyāt</em><br><em>sarvadoṣaprakopaṇam ||</em></p>
+          <p>When discernment slips, when steadiness and memory fall away, and an unwholesome act is done, know it as prajñāparādha, the error of understanding, which stirs every doṣa.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>An unwholesome act performed when discernment, fortitude, and recollection have failed is called prajñāparādha, an error of understanding. It is said to aggravate all the doṣas.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.102.</em></p>
+          <h3 class="sub">32 · In the mind's own field</h3>
+          <p class="verse verse--dev" lang="sa">बुद्ध्या विषमविज्ञानं विषमं च प्रवर्तनम् ।<br>प्रज्ञापराधं जानीयान्मनसो गोचरं हि तत् ॥</p>
+          <p class="verse verse--iast"><em>buddhyā viṣamavijñānaṃ</em><br><em>viṣamaṃ ca pravartanam |</em><br><em>prajñāparādhaṃ jānīyān</em><br><em>manaso gocaraṃ hi tat ||</em></p>
+          <p>To know unevenly and to act unevenly: know this as prajñāparādha, for it lies in the mind's own field.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Uneven knowing by the intellect, and uneven action, are to be known as prajñāparādha, for that lies within the domain of the mind.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.109.</em></p>
+          <h3 class="sub">33 · The work of the mind</h3>
+          <p class="verse verse--dev" lang="sa">इन्द्रियाभिग्रहः कर्म मनसः स्वस्य निग्रहः ।<br>ऊहो विचारश्च ततः परं बुद्धिः प्रवर्तते ॥</p>
+          <p class="verse verse--iast"><em>indriyābhigrahaḥ karma</em><br><em>manasaḥ svasya nigrahaḥ |</em><br><em>ūho vicāraś ca tataḥ</em><br><em>paraṃ buddhiḥ pravartate ||</em></p>
+          <p>The mind’s work is to guide the senses and to hold itself, to wonder and to weigh. Beyond these, discernment takes up its own work.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>The functions of the mind are to direct the senses, restrain itself, form hypotheses, and examine. Beyond these functions, discriminating intelligence proceeds.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.21.</em></p>
+          <h3 class="sub">34 · Three kinds of medicine</h3>
+          <p class="verse verse--dev" lang="sa">त्रिविधमौषधमिति—दैवव्यपाश्रयं,<br>युक्तिव्यपाश्रयं, सत्त्वावजयश्च ।<br>तत्र दैवव्यपाश्रयं—मन्त्रौषधिमणिमङ्गल-<br>बल्युपहारहोमनियम-<br>प्रायश्चित्तोपवास-<br>स्वस्त्ययनप्रणिपातगमनादि,<br>युक्तिव्यपाश्रयं—पुनराहारौषधद्रव्याणां योजना,<br>सत्त्वावजयः—पुनरहितेभ्योऽर्थेभ्यो मनोनिग्रहः ॥</p>
+          <p class="verse verse--iast"><em>trividham auṣadham iti —</em><br><em>daivavyapāśrayaṃ, yuktivyapāśrayaṃ,</em><br><em>sattvāvajayaś ca |</em><br><em>tatra daivavyapāśrayaṃ —</em><br><em>mantrauṣadhimaṇimaṅgala-</em><br><em>balyupahārahomaniyama-</em><br><em>prāyaścittopavāsa-</em><br><em>svastyayanapraṇipātagamanādi,</em><br><em>yuktivyapāśrayaṃ — punar</em><br><em>āhārauṣadhadravyāṇāṃ yojanā,</em><br><em>sattvāvajayaḥ — punar</em><br><em>ahitebhyo 'rthebhyo manonigrahaḥ ||</em></p>
+          <p>Medicine is of three kinds: what rests on the divine, what rests on reason, and the mastery of the mind. Resting on the divine: mantras, herbs and gems, blessings, offerings and gifts, oblations, vows, atonements, fasting, rites for well-being, bowing, pilgrimage and the like. Resting on reason: the joining of food and medicines. And mastery of the mind: holding the mind back from what harms it.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Medicine is threefold: that resting on the divine, that resting on reasoning, and the conquest of the mind. Of these, that resting on the divine comprises mantras, herbs, gems, auspicious rites, offerings, gifts, oblations, observances, atonements, fasting, rites for well-being, prostration, pilgrimage and the like. That resting on reasoning is the combining of diet and medicinal substances. The conquest of the mind is the restraint of the mind from unwholesome objects.</p></details>
+          <p>Passage 12 names the first two; here each is filled in. <em>Sattvāvajaya</em>, mastery of the mind: <em>sattva</em> is the mind, as in passage 5.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 11.54, in prose.</em></p>
+          <h3 class="sub">35 · Letting go, remembering</h3>
+          <p class="verse verse--dev" lang="sa">त्यागः प्रज्ञापराधानामिन्द्रियोपशमः स्मृतिः ।<br>देशकालात्मविज्ञानं सद्वृत्तस्यानुवर्तनम् ॥</p>
+          <p class="verse verse--iast"><em>tyāgaḥ prajñāparādhānām</em><br><em>indriyopaśamaḥ smṛtiḥ |</em><br><em>deśakālātmavijñānaṃ</em><br><em>sadvṛttasyānuvartanam ||</em></p>
+          <p>Letting go of the errors of understanding; calming the senses; remembering; knowing place, time and oneself; following good conduct.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Abandoning errors of understanding, calming the senses, recollection, knowledge of place, time and self, and following good conduct.</p></details>
+          <p>The list runs on into the next verse, passage 36.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.53.</em></p>
+          <h3 class="sub">36 · Before it is needed</h3>
+          <p class="verse verse--dev" lang="sa">आगन्तूनामनुत्पत्तावेष मार्गो निदर्शितः ।<br>प्राज्ञः प्रागेव तत्कुर्याद्धितं विद्याद्यदात्मनः ॥</p>
+          <p class="verse verse--iast"><em>āgantūnām anutpattāv</em><br><em>eṣa mārgo nidarśitaḥ |</em><br><em>prājñaḥ prāg eva tat kuryād</em><br><em>dhitaṃ vidyād yad ātmanaḥ ||</em></p>
+          <p>This is the way shown for keeping outer harm from arising: the wise, before anything is needed, do what they know is good for them.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>This is the path described for preventing disturbances arising from outside. The wise person should undertake in advance whatever is known to be beneficial for oneself.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.54.</em></p>
+          <h3 class="sub">37 · Teaching, understood and lived</h3>
+          <p class="verse verse--dev" lang="sa">आप्तोपदेशप्रज्ञानं प्रतिपत्तिश्च कारणम् ।<br>विकाराणामनुत्पत्तावुत्पन्नानां च शान्तये ॥</p>
+          <p class="verse verse--iast"><em>āptopadeśaprajñānaṃ</em><br><em>pratipattiś ca kāraṇam |</em><br><em>vikārāṇām anutpattāv</em><br><em>utpannānāṃ ca śāntaye ||</em></p>
+          <p>Knowing the teaching of those who can be trusted, and living by it: this keeps disorders from arising, and brings those that have arisen to rest.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Understanding the instruction of the trustworthy, and putting it into practice, is the cause of the non-arising of disorders and of the calming of those that have arisen.</p></details>
+          <p><em>Āptopadeśa</em>, trustworthy teaching, is the first of the four means of knowing named at the start of this page.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.55.</em></p>
+          <h3 class="sub">38 · Three pillars</h3>
+          <p class="verse verse--dev" lang="sa">त्रय उपस्तम्भा इति—आहारः, स्वप्नो, ब्रह्मचर्यमिति …</p>
+          <p class="verse verse--iast"><em>traya upastambhā iti —</em><br><em>āhāraḥ, svapno,</em><br><em>brahmacaryam iti …</em></p>
+          <p>Three pillars hold life up: food, sleep and brahmacarya.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>The three supports are food, sleep and brahmacarya.</p></details>
+          <p><em>Brahmacarya</em>: here, the senses and sexual life held in measure.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 11.35, the opening of a prose passage.</em></p>
+          <h3 class="sub">39 · Neither torment nor coddle</h3>
+          <p class="verse verse--dev" lang="sa">न पीडयेदिन्द्रियाणि न चैतान्यति लालयेत् ॥</p>
+          <p class="verse verse--iast"><em>na pīḍayed indriyāṇi</em><br><em>na caitāny ati lālayet ||</em></p>
+          <p>Neither torment the senses nor coddle them.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should not afflict the senses, nor indulge them too much.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.29cd, a half-verse.</em></p>
+          <h3 class="sub">40 · The middle way</h3>
+          <p class="verse verse--dev" lang="sa">त्रिवर्गशून्यं नारम्भं भजेत्तं चाविरोधयन् ।<br>अनुयायात्प्रतिपदं सर्वधर्मेषु मध्यमाम् ॥</p>
+          <p class="verse verse--iast"><em>trivargaśūnyaṃ nārambhaṃ</em><br><em>bhajet taṃ cāvirodhayan |</em><br><em>anuyāyāt pratipadaṃ</em><br><em>sarvadharmeṣu madhyamām ||</em></p>
+          <p>Begin nothing empty of the three aims, and pursue them without setting one against another. In all ways of living, follow the middle way.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should undertake nothing devoid of the three aims, and pursue them without setting them against one another. In all ways of conduct one should follow the middle way.</p></details>
+          <p>The three aims, <em>trivarga</em>, are right living, prosperity and pleasure: passage 1’s four, without liberation. <em>Madhyamā pratipad</em>, the middle way, is also the Buddha’s name for his own path, in his first teaching.</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.30.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="compassion-and-conduct">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">41–44</span></aside>
+        <div class="reading-column">
+          <h2>Compassion and conduct</h2>
+          <p>Health reaches outward, into how others are seen, met and spoken to.</p>
+          <h3 class="sub">41 · As oneself</h3>
+          <p class="verse verse--dev" lang="sa">अवृत्तिव्याधिशोकार्ताननुवर्तेत शक्तितः ।<br>आत्मवत्सततं पश्येदपि कीटपिपीलिकम् ॥</p>
+          <p class="verse verse--iast"><em>avṛttivyādhiśokārtān</em><br><em>anuvarteta śaktitaḥ |</em><br><em>ātmavat satataṃ paśyed</em><br><em>api kīṭapipīlikam ||</em></p>
+          <p>Stand by those worn down by want, by illness and by grief, as far as strength allows. See every creature as oneself, always, down to the insect and the ant.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should support, as far as one is able, those afflicted by want of livelihood, by illness and by grief. One should always regard even insects and ants as oneself.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.23.</em></p>
+          <h3 class="sub">42 · One mind in fortune and misfortune</h3>
+          <p class="verse verse--dev" lang="sa">उपकारप्रधानः स्यादपकारपरेऽप्यरौ ।<br>सम्पद्विपत्स्वेकमना हेतावीर्ष्येत्फले न तु ॥</p>
+          <p class="verse verse--iast"><em>upakārapradhānaḥ syād</em><br><em>apakārapare 'py arau |</em><br><em>sampadvipatsv ekamanā</em><br><em>hetāv īrṣyet phale na tu ||</em></p>
+          <p>Be first to do good, even to an enemy bent on harm. In fortune and misfortune, keep one mind. Envy the cause, if anything, never the fruit.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One should be intent on helping, even toward an enemy set on harm; of one mind in prosperity and adversity; envious of the cause, but not of the result.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.25.</em></p>
+          <h3 class="sub">43 · Words in season</h3>
+          <p class="verse verse--dev" lang="sa">काले हितं मितं ब्रूयादविसंवादि पेशलम् ।<br>पूर्वाभिभाषी सुमुखः सुशीलः करुणामृदुः ॥</p>
+          <p class="verse verse--iast"><em>kāle hitaṃ mitaṃ brūyād</em><br><em>avisaṃvādi peśalam |</em><br><em>pūrvābhibhāṣī sumukhaḥ</em><br><em>suśīlaḥ karuṇāmṛduḥ ||</em></p>
+          <p>Speak in season: words that help, in measure, true and gentle. Be the first to greet, with an open face, kind in nature, soft with compassion.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Speak at the proper time. Speak what is beneficial and measured, truthful and gentle. Be welcoming, pleasant in manner, of good conduct, compassionate, and tender toward others.</p></details>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.26.</em></p>
+          <h3 class="sub">44 · Happiness and dharma</h3>
+          <p class="verse verse--dev" lang="sa">सुखार्थाः सर्वभूतानां मताः सर्वाः प्रवृत्तयः ।<br>सुखं च न विना धर्मात्तस्माद्धर्मपरो भवेत् ॥</p>
+          <p class="verse verse--iast"><em>sukhārthāḥ sarvabhūtānāṃ</em><br><em>matāḥ sarvāḥ pravṛttayaḥ |</em><br><em>sukhaṃ ca na vinā dharmāt</em><br><em>tasmād dharmaparo bhavet ||</em></p>
+          <p>Everything that every being does is done for happiness. There is no happiness without dharma; so let dharma come first.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>All the activities of all beings are held to be for the sake of happiness, and there is no happiness without dharma; therefore one should be devoted to dharma.</p></details>
+          <p>Hemādri, the other commentator, reads happiness here as health, quoting Caraka: “health is called happiness, and disorder sorrow.”</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.20.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="discernment-in-treatment">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">45–50</span></aside>
+        <div class="reading-column">
+          <h2>Discernment in treatment</h2>
+          <p>A medicine is known by its use, and a healer by what is healed.</p>
+          <h3 class="sub">45 · More than names</h3>
+          <p class="verse verse--dev" lang="sa">न नामज्ञानमात्रेण रूपज्ञानेन वा पुनः ।<br>ओषधीनां परां प्राप्तिं कश्चिद्वेदितुमर्हति ॥</p>
+          <p class="verse verse--iast"><em>na nāmajñānamātreṇa</em><br><em>rūpajñānena vā punaḥ |</em><br><em>oṣadhīnāṃ parāṃ prāptiṃ</em><br><em>kaścid veditum arhati ||</em></p>
+          <p>Knowing a plant's name, or even its form, is not enough: by these alone no one comes to know the full reach of the herbs.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>By mere knowledge of their names, or again by knowledge of their form, no one can know the full attainment of medicinal plants.</p></details>
+          <p>Just before, Caraka names those who know the plants by name and form: goatherds, shepherds, cowherds, and others who live in the forest.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.121.</em></p>
+          <h3 class="sub">46 · Each person</h3>
+          <p class="verse verse--dev" lang="sa">योगमासां तु यो विद्याद्देशकालोपपादितम् ।<br>पुरुषं पुरुषं वीक्ष्य स विज्ञेयो भिषक्तमः ॥</p>
+          <p class="verse verse--iast"><em>yogam āsāṃ tu yo vidyād</em><br><em>deśakālopapāditam |</em><br><em>puruṣaṃ puruṣaṃ vīkṣya</em><br><em>sa vijñeyo bhiṣaktamaḥ ||</em></p>
+          <p>Whoever knows how to use them as place and time require, looking at each person, one by one: know that one as the finest of healers.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>One who knows their application as suited to place and time, having examined each individual person, is to be known as the best of physicians.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.123.</em></p>
+          <h3 class="sub">47 · Poison or nectar</h3>
+          <p class="verse verse--dev" lang="sa">यथा विषं यथा शस्त्रं यथाऽग्निरशनिर्यथा ।<br>तथौषधमविज्ञातं विज्ञातममृतं यथा ॥</p>
+          <p class="verse verse--iast"><em>yathā viṣaṃ yathā śastraṃ</em><br><em>yathā 'gnir aśanir yathā |</em><br><em>tathauṣadham avijñātaṃ</em><br><em>vijñātam amṛtaṃ yathā ||</em></p>
+          <p>Like poison, like a blade, like fire, like lightning: so is medicine not understood. Understood, it is like amṛta, the nectar of deathlessness.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>As poison, as a weapon, as fire, as a thunderbolt, so is a medicine not properly known; properly known, it is like nectar.</p></details>
+          <p><em>Śastra</em>, a blade, has a short <em>a</em>: a different word from <em>śāstra</em>.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.124.</em></p>
+          <h3 class="sub">48 · By use</h3>
+          <p class="verse verse--dev" lang="sa">योगादपि विषं तीक्ष्णमुत्तमं भेषजं भवेत् ।<br>भेषजं चापि दुर्युक्तं तीक्ष्णं संपद्यते विषम् ॥</p>
+          <p class="verse verse--iast"><em>yogād api viṣaṃ tīkṣṇam</em><br><em>uttamaṃ bheṣajaṃ bhavet |</em><br><em>bheṣajaṃ cāpi duryuktaṃ</em><br><em>tīkṣṇaṃ saṃpadyate viṣam ||</em></p>
+          <p>By right use, even a sharp poison becomes the finest medicine. Wrongly used, even medicine turns to sharp poison.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Through proper application even a strong poison may become an excellent medicine, and a medicine wrongly applied becomes a strong poison.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.126.</em></p>
+          <h3 class="sub">49 · Fitting medicine</h3>
+          <p class="verse verse--dev" lang="sa">तदेव युक्तं भैषज्यं यदारोग्याय कल्पते ।<br>स चैव भिषजां श्रेष्ठो रोगेभ्यो यः प्रमोचयेत् ॥</p>
+          <p class="verse verse--iast"><em>tad eva yuktaṃ bhaiṣajyaṃ</em><br><em>yad ārogyāya kalpate |</em><br><em>sa caiva bhiṣajāṃ śreṣṭho</em><br><em>rogebhyo yaḥ pramocayet ||</em></p>
+          <p>Fitting medicine is whatever leads to health, and the best of physicians is the one who frees people from illness.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>That is the appropriate medicine which brings about health. That is the finest physician who frees people from illness.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.134.</em></p>
+          <h3 class="sub">50 · Success</h3>
+          <p class="verse verse--dev" lang="sa">सम्यक्प्रयोगं सर्वेषां सिद्धिराख्याति कर्मणाम् ।<br>सिद्धिराख्याति सर्वैश्च गुणैर्युक्तं भिषक्तमम् ॥</p>
+          <p class="verse verse--iast"><em>samyakprayogaṃ sarveṣāṃ</em><br><em>siddhir ākhyāti karmaṇām |</em><br><em>siddhir ākhyāti sarvaiś ca</em><br><em>guṇair yuktaṃ bhiṣaktamam ||</em></p>
+          <p>Success tells whether every treatment was rightly given. Success tells, too, which healer is finest, endowed with every quality.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Success proclaims the right application of all treatments, and success proclaims the best physician, endowed with all qualities.</p></details>
+          <p><em>Siddhi</em> is success, and also accomplishment, an aim fulfilled. Caraka names his last section for it, the <em>Siddhisthāna</em>.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.135.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section"><div class="reading-shell"><nav class="reading-path" aria-label="Continue reading"><a href="./">← Āyurveda</a><a href="the-language-of-life.html">The Language of Life →</a></nav></div></section>
+  </main>
+  <footer class="shell site-footer"><div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div><p class="closing">What matters most is the path of Heart.</p><p>© Ana Seahawk</p></div></div><nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></nav></footer>
+  <script src="/theme-v1.js" defer></script>
+  <script src="/navigation-v2.js" defer></script>
+  <script src="/sky-v1.js?v=20261129a" defer></script>
+</body></html>

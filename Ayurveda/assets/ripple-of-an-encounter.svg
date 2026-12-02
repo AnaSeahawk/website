@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 660" role="img" aria-labelledby="re-t re-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-f-sage{fill:#97b08f}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="re-t">Ripple of an encounter</title><desc id="re-d">An encounter at the centre, with recognition, reflection, expression and conversation in widening circles, and the unfolding relationships beyond what can be traced.</desc>
+<rect width="660" height="660" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="330.0" cy="330.0" r="84" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="1"/>
+<circle cx="330.0" cy="330.0" r="150" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.8"/>
+<circle cx="330.0" cy="330.0" r="216" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.6"/>
+<circle cx="330.0" cy="330.0" r="276" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.42"/>
+<circle cx="330.0" cy="330.0" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="330.0" y="324.0" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#393d35" class="dg-f-ink">An</text>
+<text x="330.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="29" font-weight="600" fill="#393d35" class="dg-f-ink">encounter</text>
+<circle cx="330.0" cy="180.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="330.0" y="158.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Recognition</text>
+<circle cx="180.0" cy="330.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="180.0" y="308.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Reflection</text>
+<circle cx="480.0" cy="330.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="480.0" y="308.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Expression</text>
+<circle cx="330.0" cy="480.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="330.0" y="458.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Conversation</text>
+<circle cx="486.0" cy="172.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="152.0" cy="462.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="110.0" cy="264.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="540.0" cy="382.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="528.0" cy="128.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="86.0" cy="488.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<text x="330.0" y="38.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#393d35" class="dg-f-ink">The unfolding relationships</text>
+<text x="330.0" y="640.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Beyond what we can trace</text>
+</svg>

@@ -1,0 +1,313 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Spoken Word: how a Sanskrit word comes to live in us, the body as a resonance chamber, and the silence in which resonance becomes perceptible.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eee9dd">
+  <title>The Spoken Word · Āyurveda · Ana Seahawk</title>
+  <link rel="icon" href="/assets/ana-seahawk-emblem.jpg">
+  <script src="/theme-init-v1.js"></script>
+  <link rel="stylesheet" href="/theme-system-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/chapter-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
+  <link rel="stylesheet" href="/site-menu-v1.css">
+  <link rel="stylesheet" href="/navigation-v2.css">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261129a">
+  <link rel="stylesheet" href="/motion-v1.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500&display=swap">
+  <meta name="status" content="published"><meta name="visibility" content="public"><meta name="claim_tier" content="aptopadesha">
+  <style>
+    :root { --dg-bg: #faf8f1; --dg-ink: #393d35; --dg-soft: #5d6156; --dg-gold: #a38c60; --dg-sage: #849575; --dg-tan: #b59a78; --dg-leaf: #e5eadc; --dg-core: #efe6d0; --dg-core2: #e0d2b6; --dg-pale: #f4efe2; }
+    :root[data-theme='dark'] { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-sage: #97b08f; --dg-tan: #c9a882; --dg-leaf: #27302a; --dg-core: #3a3125; --dg-core2: #4a3d2b; --dg-pale: #242027; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme]) { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-sage: #97b08f; --dg-tan: #c9a882; --dg-leaf: #27302a; --dg-core: #3a3125; --dg-core2: #4a3d2b; --dg-pale: #242027; } }
+    .diagram .dg-f-bg { fill: var(--dg-bg); } .diagram .dg-s-bg { stroke: var(--dg-bg); } .diagram .dg-f-ink { fill: var(--dg-ink); } .diagram .dg-s-ink { stroke: var(--dg-ink); } .diagram .dg-f-soft { fill: var(--dg-soft); } .diagram .dg-s-soft { stroke: var(--dg-soft); } .diagram .dg-f-gold { fill: var(--dg-gold); } .diagram .dg-s-gold { stroke: var(--dg-gold); } .diagram .dg-f-sage { fill: var(--dg-sage); } .diagram .dg-s-sage { stroke: var(--dg-sage); } .diagram .dg-f-tan { fill: var(--dg-tan); } .diagram .dg-s-tan { stroke: var(--dg-tan); } .diagram .dg-f-leaf { fill: var(--dg-leaf); } .diagram .dg-s-leaf { stroke: var(--dg-leaf); } .diagram .dg-f-core { fill: var(--dg-core); } .diagram .dg-s-core { stroke: var(--dg-core); } .diagram .dg-f-core2 { fill: var(--dg-core2); } .diagram .dg-s-core2 { stroke: var(--dg-core2); } .diagram .dg-f-pale { fill: var(--dg-pale); } .diagram .dg-s-pale { stroke: var(--dg-pale); }
+    .diagram rect.dg-f-bg { fill: none; }
+    [lang="sa"] { font-family: "Noto Serif Devanagari", serif; }
+    .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: .4rem; }
+    .word-line [lang="sa"] { font-size: 1.7rem; line-height: 1.4; color: var(--room-accent, var(--verdigris)); }
+    .word-line em { font-size: 1.3rem; }
+    .words { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: .35rem 1.1rem; margin: 1.2rem 0 1.4rem; align-items: baseline; }
+    .words .w { display: contents; }
+    .w-dev [lang="sa"] { font-size: 1.3rem; color: var(--verdigris); }
+    .w-iast { font-style: italic; }
+    .w-iast em { font-style: italic; }
+    .w-gloss { color: var(--ink-soft); }
+    @media (max-width: 40rem) { .words { grid-template-columns: max-content minmax(0, 1fr); } .w-gloss { grid-column: 1 / -1; margin-bottom: .5rem; } }
+    .pathways { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .8rem; }
+    .pathway { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: 1rem; align-items: start; padding: 1.1rem 1.2rem; background: var(--paper); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+    .pathway__mark, .page-mark { display: flex; align-items: center; justify-content: center; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--dg-sage); background: var(--paper); }
+    .pathway__mark { width: 4.25rem; height: 4.25rem; }
+    .pathway__mark svg { width: 3rem; height: 3rem; }
+    .page-mark { width: 5rem; height: 5rem; margin: .3rem 0 .6rem; }
+    .page-mark svg { width: 3.6rem; height: 3.6rem; }
+    .room-emblem { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 6rem; height: 6rem; margin: .3rem 0 .6rem; border-radius: 50%; border: 3px solid var(--dg-sage); background: var(--paper); font-family: "Noto Serif Devanagari", serif; font-size: 1.15rem; line-height: 1; color: var(--ink); }
+    a.pathway:hover, a.pathway:focus-visible { box-shadow: var(--interactive-shadow); }
+    .pathway--later { opacity: .72; }
+    .pathway__num { font-family: var(--display); font-size: 1.2rem; color: var(--verdigris); line-height: 1.1; }
+    .pathway__body { display: grid; gap: .15rem; }
+    .pathway__title { font-family: var(--display); font-size: 1.45rem; font-weight: 600; line-height: 1.15; }
+    .pathway__sub { font-style: italic; color: var(--ink-soft); }
+    .pathway__desc { font-size: .96rem; }
+    .pathway__state { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-top: .2rem; }
+    .plate { margin: 2rem 0; padding: 1rem; background: var(--plate-background, var(--paper)); border: 1px solid var(--plate-border, var(--line)); }
+    .plate img, .plate svg.diagram { display: block; width: 100%; height: auto; }
+    .plate--wide { max-width: 72rem; margin-inline: auto; }
+    .wm-narrow { display: none; }
+    @media (max-width: 40rem) { .wm-wide { display: none; } .wm-narrow { display: block; } }
+    .plate figcaption { margin-top: .7rem; font-size: .9rem; color: var(--ink-soft); font-style: italic; }
+    .source-note { font-size: .9rem; color: var(--ink-soft); }
+    h3.sub { margin: 1.8rem 0 .5rem; font-family: var(--display); font-size: 1.25rem; font-weight: 600; letter-spacing: .02em; color: var(--verdigris); }
+    .reading-column > p.verse { margin: .4rem 0; padding-left: 1.1rem; border-left: 2px solid var(--line); }
+    .reading-column > p.verse--dev { font-family: "Noto Serif Devanagari", serif; font-size: 1.4rem; line-height: 1.8; color: var(--ink); }
+    .reading-column > p.verse--iast { font-style: italic; font-size: 1.08rem; line-height: 1.7; color: var(--ink-soft); margin-bottom: 1rem; }
+    .reading-column > p.mantra { font-family: var(--display); font-size: 1.55rem; line-height: 1.5; margin: .6rem 0 1.1rem; color: var(--ink); }
+    .literal { margin: -.3rem 0 1rem; font-size: .95rem; }
+    .entry { margin: 1rem 0; padding: .9rem 1.1rem; border-left: 2px solid var(--line); font-style: italic; color: var(--ink-soft); }
+    .entry p { margin: 0; }
+    .inquiries { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .97rem; }
+    .inquiries th { text-align: left; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); padding: .4rem .6rem; border-bottom: 1px solid var(--line); }
+    .inquiries td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .inquiries td:first-child { font-family: var(--display); font-size: 1.1rem; font-weight: 600; white-space: nowrap; color: var(--verdigris); }
+    @media (max-width: 40rem) { .inquiries td:first-child { white-space: normal; } }
+    .literal summary { cursor: pointer; color: var(--verdigris); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+    .literal p { margin: .5rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--line); color: var(--ink-soft); }
+    .reading-column > p.contemplation { padding: .9rem 1.1rem; background: var(--surface-wash, var(--paper)); border-left: 3px solid var(--verdigris); }
+    .sources { font-size: .9rem; overflow-wrap: anywhere; }
+    .draft-badge { position: fixed; left: 1rem; bottom: 1rem; z-index: 50; padding: .45rem .8rem; border-radius: 99px; background: var(--oxblood); color: #fff; font: 600 .72rem/1 var(--body); letter-spacing: .12em; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the page</a>
+
+  <header class="book-masthead">
+    <nav class="shell site-nav" aria-label="Primary navigation">
+      <div class="site-brand"><a class="wordmark" href="/">Ana Seahawk</a><a class="site-section" href="./">Āyurveda</a></div>
+      <div class="nav-context site-menu" id="primary-menu"><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/" aria-current="page">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu <span aria-hidden="true">☰</span></button><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__sun">✦</span>
+            <span class="theme-toggle__moon">☾</span>
+            <span class="theme-toggle__knob"></span>
+          </span>
+          <span class="visually-hidden theme-toggle__label">Switch to dark theme</span>
+        </button></nav>
+  </header>
+
+  <main id="main">
+    <header class="chapter-hero page-hero"><div class="shell"><div class="hero-copy">
+      <p class="eyebrow"><a href="./">Āyurveda</a> · Pathway V</p>
+      <span class="page-mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<circle cx="32.0" cy="23.0" r="13" fill="#a38c60" stroke="#a38c60" class="dg-f-gold dg-s-gold" stroke-width="1.8" fill-opacity="0.18"/>
+<circle cx="24.0" cy="37.0" r="13" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.8" fill-opacity="0.2"/>
+<circle cx="40.0" cy="37.0" r="13" fill="#b59a78" stroke="#b59a78" class="dg-f-tan dg-s-tan" stroke-width="1.8" fill-opacity="0.18"/>
+</svg>
+</span>
+      <h1>The Spoken Word</h1>
+      <p class="hero-deck">The alchemy of language and sound</p>
+    </div></div></header>
+    <section class="chapter-section">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">THE WORD</span></aside>
+        <div class="reading-column">
+          <p>A ring passes down through a family and travels with it from home to home. One day it is gone, taken with the bag that held it. For a long while the hand still reaches for it. Then the reaching softens. The memory changes shape, and what it leaves is lighter, and still belongs.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">अनित्य</span></span><span class="w-iast"><em>anitya</em></span><span class="w-gloss">impermanent, passing, not enduring</span></p></div>
+          <p><em>Through the art of release we can honour what once belonged to our lives without needing to preserve every trace of it.</em></p>
+          <p>See the music. Sing the song. Enter into the meaning.</p>
+          <p>Now <em>anitya</em> carries the ring, the reaching hand, the slow change of grief. It has stopped being a definition. When it is spoken, the whole of it returns.</p>
+          <p><b>The experience gives life to the word, and the word gives a language to the experience.</b></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="the-five-dimensions-of-language">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">FIVE DIMENSIONS</span></aside>
+        <div class="reading-column">
+          <h2>The five dimensions of language</h2>
+          <p>Five dimensions trace how a word comes to live in us. They are a contemporary arrangement, made for this work.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">रूप</span></span><span class="w-iast"><em>rūpa</em></span><span class="w-gloss">form</span></p></div>
+          <p>The written language, seen: its shape and expression, loved before its meaning is known, the way a page of music can be loved by someone who cannot read the notation.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">शब्द</span></span><span class="w-iast"><em>śabda</em></span><span class="w-gloss">sound</span></p></div>
+          <p>The word found through pronunciation, listening and recitation, until the written form lives in the voice.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">अर्थ</span></span><span class="w-iast"><em>artha</em></span><span class="w-gloss">meaning</span></p></div>
+          <p>What the word holds, in language and in thought.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">सम्बन्ध</span></span><span class="w-iast"><em>sambandha</em></span><span class="w-gloss">relationship</span></p></div>
+          <p>That understanding recognized in one's own life, where language meets memory, perception and experience.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">आचरण</span></span><span class="w-iast"><em>ācaraṇa</em></span><span class="w-gloss">conduct, practice; here, embodiment</span></p></div>
+          <p>Understanding given expression in attention, choices, conduct and ways of living.</p>
+          <p>A single sentence can change how an experience is perceived. The change reaches the feelings, the body, and what is done next.</p>
+          <p>The word is ancient. The experience is present. The understanding is continually renewed.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="seeing-relationships">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">RELATIONSHIPS</span></aside>
+        <div class="reading-column">
+          <h2>Seeing relationships</h2>
+          <p>The Sanskrit script lets us see the music before we sing it. A diagram lets us see relationships before we can put them into words. A drawing can be where understanding begins.</p>
+          <p>Where two circles overlap, a space appears that belongs to neither alone: the space of their relationship. Here three circles meet: what is seen, what is said, what is lived. Each makes perceptible what the others have not yet expressed. Where all three overlap stands <em>prajñā</em>.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">प्रज्ञा</span></span><span class="w-iast"><em>prajñā</em></span><span class="w-gloss">understanding, wisdom</span></p></div>
+          <figure class="plate"><a href="assets/visual-language-experience.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 630" role="img" aria-labelledby="vle-t vle-d">
+
+<title id="vle-t">Visual, language and experience</title><desc id="vle-d">Three overlapping circles: visual, perceiving relationships; language, articulating meaning; experience, living the inquiry. Where all three meet: प्रज्ञा prajñā, understanding, wisdom.</desc>
+<rect width="680" height="630" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="340.0" cy="216.0" r="200" fill="#a38c60" stroke="#a38c60" class="dg-f-gold dg-s-gold" stroke-width="2" fill-opacity="0.1"/>
+<circle cx="224.0" cy="416.0" r="200" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="2" fill-opacity="0.11"/>
+<circle cx="456.0" cy="416.0" r="200" fill="#b59a78" stroke="#b59a78" class="dg-f-tan dg-s-tan" stroke-width="2" fill-opacity="0.1"/>
+<text x="340.0" y="100.0" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#393d35" class="dg-f-ink">Visual</text>
+<text x="340.0" y="136.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#393d35" class="dg-f-ink">Perceiving relationships</text>
+<text x="146.0" y="440.0" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#393d35" class="dg-f-ink">Language</text>
+<text x="146.0" y="474.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">Articulating</text>
+<text x="146.0" y="500.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">meaning</text>
+<text x="534.0" y="440.0" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#393d35" class="dg-f-ink">Experience</text>
+<text x="534.0" y="474.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">Living</text>
+<text x="534.0" y="500.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">the inquiry</text>
+<text x="340.0" y="300.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="44" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रज्ञा</text>
+<text x="340.0" y="338.0" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-style="italic" fill="#393d35" class="dg-f-ink">prajñā</text>
+<text x="340.0" y="370.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#393d35" class="dg-f-ink">understanding</text>
+<text x="340.0" y="398.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">wisdom</text>
+</svg>
+</a><figcaption>What is seen, what is said and what is lived, meeting in <em>prajñā</em>, understanding.</figcaption></figure>
+          <p>Sometimes a diagram carries a relationship more directly than another paragraph. Sometimes a single word, spoken or silently held, is enough.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="the-body-is-a-resonance-chamber">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">RESONANCE</span></aside>
+        <div class="reading-column">
+          <h2>The body is a resonance chamber</h2>
+          <p>A choir sings in a care home. Among the singers is a daughter. Among the listeners is her father, whose memory is leaving him. As she goes, he is asking the staff when someone will come to take him home. She does not know whether he heard her sing.</p>
+          <p>He was in the room. A song reaches every body in the room, aware of it or not.</p>
+          <p>A sound enters a chamber and meets its qualities. The shape, the size, the materials and everything within it take part in what is heard. The sound does not exist apart from the space it moves through.</p>
+          <p>The body is such a chamber. It receives nourishment, sound, language, impressions, experiences and the presence of other living beings. What is received meets what is already there.</p>
+          <p>A word spoken at one moment may pass almost unnoticed. Met at another moment, the same word may awaken an entire landscape of understanding. The word has remained the same. Something within the chamber has changed.</p>
+          <p>Resonance is also literal. In speaking and humming, the vocal folds vibrate and the vocal tract shapes the sound. When the voice comes freely, the vibration spreads through the throat and face and down into the chest. Words spoken with presence can be felt under a hand laid on the breastbone.</p>
+          <p>Our own voice reaches us partly through the air and partly through the body itself. Before birth, all sound arrives this way. The child in the womb lives within the mother's resonance: her voice, carried through her own body, and the world outside, softened on its way in. We send resonance out, and we take it in.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">स्पर्श</span></span><span class="w-iast"><em>sparśa</em></span><span class="w-gloss">touch, contact</span></p></div>
+          <p>Sound can be met through touch as well as hearing, the way warmth is felt without being seen.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">नाद</span></span><span class="w-iast"><em>nāda</em></span><span class="w-gloss">sound, tone, resonance</span></p></div>
+          <p>A word rich in music and contemplation across Sanskrit traditions. Here it turns attention to the sounding itself.</p>
+          <h3 class="sub">Listening through the body</h3>
+          <p>Let a gentle hum arise on an ordinary out-breath. Rest a hand lightly on the throat, or on the upper chest. Listen to what is heard, and to what is felt. Let the hum end on its own, and stay with the quiet that follows. Then, with the hand still resting there, speak a word aloud. Nothing needs to be felt; the breath needs no lengthening, the tone no forcing.</p>
+          <p class="contemplation"><b>Contemplation:</b> What do I notice when I attend to the vibration, and not only the sound? Does it change when my hand moves, or when I speak instead of hum? What remains when the sound subsides?</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="the-conditions-of-resonance">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">CONDITIONS</span></aside>
+        <div class="reading-column">
+          <h2>The conditions of resonance</h2>
+          <p>The same word meets each person under different conditions.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">गुण</span></span><span class="w-iast"><em>guṇa</em></span><span class="w-gloss">quality</span></p></div>
+          <p>What qualities are present in the sound, in the surroundings, in the attention?</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">अग्नि</span></span><span class="w-iast"><em>agni</em></span><span class="w-gloss">fire, digestive transformation</span></p></div>
+          <p>In classical Āyurveda, <em>agni</em> is digestion and transformation. Here it asks how an experience is assimilated, and not only received.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">मात्रा</span></span><span class="w-iast"><em>mātrā</em></span><span class="w-gloss">measure</span></p></div>
+          <p>How much is enough? One word can be enough for contemplation, and repetition can stop there.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">देश</span></span><span class="w-iast"><em>deśa</em></span><span class="w-gloss">place</span></p><p class="w"><span class="w-dev"><span lang="sa">काल</span></span><span class="w-iast"><em>kāla</em></span><span class="w-gloss">time, season</span></p></div>
+          <p>Place and time belong to the encounter. A word spoken in a crowded room is met differently from the same word in quiet.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">युक्ति</span></span><span class="w-iast"><em>yukti</em></span><span class="w-gloss">reasoned understanding and application</span></p></div>
+          <p>Relationships are observed before conclusions are drawn. A change that follows an encounter has not yet shown its cause.</p>
+          <p>The chamber is a contemporary image. The attention to conditions is old, and Caraka gathers them into a single verse.</p>
+          <p class="verse verse--dev" lang="sa">मात्राकालक्रियाभूमिदेहदोषगुणान्तरम् ।<br>प्राप्य तत्तद्धि दृश्यन्ते ते ते भावास्तथा तथा ॥</p>
+          <p class="verse verse--iast"><em>mātrākālakriyābhūmi-</em><br><em>dehadoṣaguṇāntaram |</em><br><em>prāpya tattaddhi dṛśyante</em><br><em>te te bhāvās tathā tathā ||</em></p>
+          <p>Measure and hour, the way of making, the ground, the body, the doṣas, the qualities: as these differ, each thing shows itself, this way and that.</p>
+          <details class="literal"><summary>Close to the Sanskrit</summary><p>Meeting a difference in quantity, time, preparation, place, body, doṣa or quality, each thing is seen to be this way or that.</p></details>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 25.46 (passage 25).</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="the-silence-in-which-resonance-becomes-perceptible">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">SILENCE</span></aside>
+        <div class="reading-column">
+          <h2>The silence in which resonance becomes perceptible</h2>
+          <p>There are moments when something feels complete. A conversation, a creative work, a recitation, a long contemplation. Nothing further needs to be added. A fullness rests in the quiet that follows.</p>
+          <p>What finds its completeness in one relationship becomes the seed of another. Something has found its natural expression, for now, and life goes on unfolding. Listening includes what remains after a sound has subsided.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">मौन</span></span><span class="w-iast"><em>mauna</em></span><span class="w-gloss">silence, the keeping of silence; here also the space in which an experience's resonance can be perceived</span></p><p class="w"><span class="w-dev"><span lang="sa">प्रसन्नता</span></span><span class="w-iast"><em>prasannatā</em></span><span class="w-gloss">serenity, clarity</span></p><p class="w"><span class="w-dev"><span lang="sa">आत्मस्थ</span></span><span class="w-iast"><em>ātmastha</em></span><span class="w-gloss">established in the self</span></p><p class="w"><span class="w-dev"><span lang="sa">प्रशान्त</span></span><span class="w-iast"><em>praśānta</em></span><span class="w-gloss">deeply calmed, at peace</span></p><p class="w"><span class="w-dev"><span lang="sa">पूर्णता</span></span><span class="w-iast"><em>pūrṇatā</em></span><span class="w-gloss">fullness, completeness</span></p><p class="w"><span class="w-dev"><span lang="sa">एकत्व</span></span><span class="w-iast"><em>ekatva</em></span><span class="w-gloss">oneness, unity</span></p></div>
+          <p><em>Prasanna</em>, clear and serene, is the word Suśruta gives to the healthy person's self, senses and mind, in the verse that opens <em>The Cultivation of Understanding</em>. <em>Ātmastha</em>, established in the self, is close kin to <em>svastha</em>, health, standing in one's own. <em>Praśānta</em> belongs to Caraka's teaching on liberation, which reaches beyond the care of the body. <em>Ekatva</em>, from the wider vocabulary of Indian philosophy, opens the relationship between a single life and the whole.</p>
+          <p><b>There is a difference between bringing something to an end and allowing it to find its completeness.</b></p>
+          <p class="source-note"><em>Suśruta Saṃhitā, Sūtrasthāna 15.44 (passage 8). Caraka Saṃhitā, Śārīrasthāna 5.11; passages 12–13, 33–34.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="the-space-of-inquiry">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">INQUIRY</span></aside>
+        <div class="reading-column">
+          <h2>The space of inquiry</h2>
+          <p>A place of learning can stay open to what is not yet understood. Classical knowledge, contemporary evidence, experience, contemplation, uncertainty and reverence each bring something different. The mystery does not diminish through discernment.</p>
+          <p>One person arrives through compost, the arrangement of a dwelling, a plant, the rhythm of a season. Another through Sanskrit or alchemy. Another through Śivāmbu, the water of life. Another through the wish to understand an experience. The doorways differ, and so does the order of walking through them.</p>
+          <p>A practice can ring in one body for a lifetime and pass through another without a trace. The same note sounds differently in every chamber.</p>
+          <p>Some will find a passage that stays with them through the day. Some will return to a word and share it with someone else. Some will be stirred to write, or to speak aloud in an empty room. Others may never return. The encounter can still have a life beyond its moment.</p>
+          <p>A sound moves outward through a room. A ripple crosses water. No one can trace every relationship an idea travels through. A conversation carries a thought to someone who never met its source. An understanding shapes an ordinary gesture, a choice, the way one person listens to another. The value of an encounter does not depend on anyone knowing where it began.</p>
+          <figure class="plate"><a href="assets/ripple-of-an-encounter.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 660" role="img" aria-labelledby="re-t re-d">
+
+<title id="re-t">Ripple of an encounter</title><desc id="re-d">An encounter at the centre, with recognition, reflection, expression and conversation in widening circles, and the unfolding relationships beyond what can be traced.</desc>
+<rect width="660" height="660" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="330.0" cy="330.0" r="84" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="1"/>
+<circle cx="330.0" cy="330.0" r="150" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.8"/>
+<circle cx="330.0" cy="330.0" r="216" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.6"/>
+<circle cx="330.0" cy="330.0" r="276" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.42"/>
+<circle cx="330.0" cy="330.0" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="330.0" y="324.0" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#393d35" class="dg-f-ink">An</text>
+<text x="330.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="29" font-weight="600" fill="#393d35" class="dg-f-ink">encounter</text>
+<circle cx="330.0" cy="180.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="330.0" y="158.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Recognition</text>
+<circle cx="180.0" cy="330.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="180.0" y="308.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Reflection</text>
+<circle cx="480.0" cy="330.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="480.0" y="308.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Expression</text>
+<circle cx="330.0" cy="480.0" r="8" fill="#849575" class="dg-f-sage"/>
+<text x="330.0" y="458.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Conversation</text>
+<circle cx="486.0" cy="172.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="152.0" cy="462.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="110.0" cy="264.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="540.0" cy="382.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="528.0" cy="128.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<circle cx="86.0" cy="488.0" r="6" fill="#849575" class="dg-f-sage" opacity="0.75"/>
+<text x="330.0" y="38.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#393d35" class="dg-f-ink">The unfolding relationships</text>
+<text x="330.0" y="640.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Beyond what we can trace</text>
+</svg>
+</a><figcaption>An encounter, and the relationships that ripple out from it, beyond what can be traced.</figcaption></figure>
+          <p>We cannot determine what another person's experience will be. We can, however, attend to the quality of the space we create.</p>
+          <p>The freedom to discover one's own way belongs to the reader as much as to the writer. Given to oneself, it is given to others too, and lifts from them the weight of our expectations. Not everyone who comes needs to become a student, subscriber, donor or participant. The work can offer something freely, and each person chooses the depth of their engagement.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="the-mantra-of-resonance">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">MANTRA</span></aside>
+        <div class="reading-column">
+          <h2>The mantra of resonance</h2>
+          <p><em>An original contemplative composition, grown from six words of this pathway.</em></p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">शब्द</span></span><span class="w-iast"><em>śabda</em></span><span class="w-gloss">sound, the word</span></p><p class="w"><span class="w-dev"><span lang="sa">स्पर्श</span></span><span class="w-iast"><em>sparśa</em></span><span class="w-gloss">touch</span></p><p class="w"><span class="w-dev"><span lang="sa">आत्मस्थ</span></span><span class="w-iast"><em>ātmastha</em></span><span class="w-gloss">established in the self</span></p><p class="w"><span class="w-dev"><span lang="sa">प्रशान्त</span></span><span class="w-iast"><em>praśānta</em></span><span class="w-gloss">at peace</span></p><p class="w"><span class="w-dev"><span lang="sa">पूर्णता</span></span><span class="w-iast"><em>pūrṇatā</em></span><span class="w-gloss">fullness</span></p><p class="w"><span class="w-dev"><span lang="sa">मौन</span></span><span class="w-iast"><em>mauna</em></span><span class="w-gloss">silence</span></p></div>
+          <h3 class="sub">Mantra</h3>
+          <p class="mantra">May I become attentive<br>to what enters into my being,<br>to what awakens within me,<br>and to what quietly unfolds.</p>
+          <p class="mantra">May I receive with discernment,<br>contemplate with patience,<br>and listen without needing<br>to resolve every mystery.</p>
+          <p class="mantra">May I recognize the moment<br>when nothing further needs to be added.</p>
+          <p class="mantra">Established in the quiet of my being,<br>may I remain open<br>to the fullness of life.</p>
+          <p><em>Classical foundations: passages 8, 12–13, 25–26, 33–34.</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="the-continuation">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">ONWARD</span></aside>
+        <div class="reading-column">
+          <h2>The continuation</h2>
+          <p><em>The Cultivation of Understanding</em> shows how a recitation grows from a word, a classical verse and a lived experience. <em>The Art of Self-Observation</em> turns to the quality of the observer. The ways of living, still to come, follow language into the unfolding of a life.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section"><div class="reading-shell"><nav class="reading-path" aria-label="Continue reading"><a href="./">← Āyurveda</a><a href="./#pathways">The five pathways →</a></nav></div></section>
+  </main>
+  <footer class="shell site-footer"><div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div><p class="closing">What matters most is the path of Heart.</p><p>© Ana Seahawk</p></div></div><nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></nav></footer>
+  <script src="/theme-v1.js" defer></script>
+  <script src="/navigation-v2.js" defer></script>
+  <script src="/sky-v1.js?v=20261129a" defer></script>
+</body></html>

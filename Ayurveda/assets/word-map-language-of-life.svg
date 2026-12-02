@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1100" role="img" aria-labelledby="wm-t wm-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-core{fill:#3a3125}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-f-soft{fill:#c4b9aa}.dg-s-bg{stroke:#1b181d}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="wm-t">The Language of Life as a word map</title><desc id="wm-d">At the centre, āyus and ārogya, life and health, held within svastha, established in oneself. Around them, nine groups of words in the order of the chapter: Nature and alteration, prakṛti · vikṛti · svabhāva; The language of qualities, guṇa · sāmānya · viśeṣa; Movement, transformation, cohesion, doṣa · vāta · pitta · kapha; The transformation of nourishment, agni · āhāra · mātrā; Sustaining, releasing, vitality, dhātu · mala · ojas; Suitability in context, hita · ahita · sātmya · deśa · kāla; Qualities of mind, sattva · rajas · tamas; The faculties of understanding, prajñā · dhī · dhṛti · smṛti; Knowledge in practice, yukti · sattvāvajaya · samādhi.</desc>
+<rect width="1500" height="1100" fill="#faf8f1" class="dg-f-bg"/>
+<g transform="translate(200 0)">
+<circle cx="550.0" cy="550.0" r="335" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" stroke-dasharray="4 9"/>
+<path d="M550.0 550.0 L550.0 215.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L765.3 293.4" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L879.9 491.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L840.1 717.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L664.6 864.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L435.4 864.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L259.9 717.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L220.1 491.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L334.7 293.4" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<circle cx="550.0" cy="550.0" r="150" fill="#faf8f1" stroke="#a38c60" class="dg-f-bg dg-s-gold" stroke-width="2" stroke-dasharray="2 5"/>
+<circle cx="550.0" cy="550.0" r="108" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<text x="550.0" y="500.0" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">1</text>
+<text x="550.0" y="550.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="44" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round" xml:lang="sa">आयुस्</text>
+<text x="550.0" y="596.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">āyus · ārogya</text>
+<text x="550.0" y="620.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Life and health</text>
+<text x="550.0" y="428.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">2 · स्वस्थ svastha · sāmya · vaiṣamya</text>
+<text x="550.0" y="684.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Established in oneself</text>
+<circle cx="550.0" cy="215.0" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="550.0" y="187.0" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">3</text>
+<text x="550.0" y="233.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रकृति</text>
+<text x="550.0" y="109.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Nature and alteration</text>
+<text x="550.0" y="135.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">prakṛti · vikṛti · svabhāva</text>
+<circle cx="765.3" cy="293.4" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="765.3" y="265.4" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">4</text>
+<text x="765.3" y="311.4" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">गुण</text>
+<text x="843.3" y="289.4" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">The language of qualities</text>
+<text x="843.3" y="314.4" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">guṇa · sāmānya · viśeṣa</text>
+<circle cx="879.9" cy="491.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="879.9" y="463.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">5</text>
+<text x="879.9" y="509.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">दोष</text>
+<text x="957.9" y="487.8" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Movement, transformation, cohesion</text>
+<text x="957.9" y="512.8" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">doṣa · vāta · pitta · kapha</text>
+<circle cx="840.1" cy="717.5" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="840.1" y="689.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">6</text>
+<text x="840.1" y="735.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">अग्नि</text>
+<text x="918.1" y="713.5" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">The transformation of nourishment</text>
+<text x="918.1" y="738.5" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">agni · āhāra · mātrā</text>
+<circle cx="664.6" cy="864.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="664.6" y="836.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">7</text>
+<text x="664.6" y="882.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">धातु</text>
+<text x="634.6" y="958.8" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Sustaining, releasing, vitality</text>
+<text x="634.6" y="982.8" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">dhātu · mala · ojas</text>
+<circle cx="435.4" cy="864.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="435.4" y="836.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">8</text>
+<text x="435.4" y="882.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">सात्म्य</text>
+<text x="465.4" y="958.8" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Suitability in context</text>
+<text x="465.4" y="982.8" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">hita · ahita · sātmya · deśa · kāla</text>
+<circle cx="259.9" cy="717.5" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="259.9" y="689.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">9</text>
+<text x="259.9" y="735.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">सत्त्व</text>
+<text x="181.9" y="713.5" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Qualities of mind</text>
+<text x="181.9" y="738.5" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">sattva · rajas · tamas</text>
+<circle cx="220.1" cy="491.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="220.1" y="463.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">10</text>
+<text x="220.1" y="509.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रज्ञा</text>
+<text x="142.1" y="487.8" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">The faculties of understanding</text>
+<text x="142.1" y="512.8" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">prajñā · dhī · dhṛti · smṛti</text>
+<circle cx="334.7" cy="293.4" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="334.7" y="265.4" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">11</text>
+<text x="334.7" y="311.4" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">युक्ति</text>
+<text x="256.7" y="289.4" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Knowledge in practice</text>
+<text x="256.7" y="314.4" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">yukti · sattvāvajaya · samādhi</text>
+</g>
+</svg>

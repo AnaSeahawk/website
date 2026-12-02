@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="twr-t twr-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-core{fill:#3a3125}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-f-pale{fill:#242027}.dg-f-soft{fill:#c4b9aa}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="twr-t">Three ways of recitation</title><desc id="twr-d">Three nested circles. At the centre, शब्द śabda, the word: a doorway. Around it, श्लोक śloka, the verse, which gives the word its relationships. Around both, मन्त्र mantra, the composition, which carries them into the day.</desc>
+<rect width="600" height="600" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="300.0" cy="300.0" r="285" fill="#f4efe2" stroke="#a38c60" class="dg-f-pale dg-s-gold" stroke-width="2"/>
+<circle cx="300.0" cy="300.0" r="190" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="300.0" cy="300.0" r="95" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<text x="300.0" y="62.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="34" fill="#393d35" class="dg-f-ink" xml:lang="sa">मन्त्र</text>
+<text x="300.0" y="93.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">mantra</text>
+<text x="300.0" y="526.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="600" fill="#393d35" class="dg-f-ink">the composition</text>
+<text x="300.0" y="555.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#5d6156" class="dg-f-soft">into the day</text>
+<text x="300.0" y="160.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="34" fill="#393d35" class="dg-f-ink" xml:lang="sa">श्लोक</text>
+<text x="300.0" y="191.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">śloka</text>
+<text x="300.0" y="428.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="600" fill="#393d35" class="dg-f-ink">the verse</text>
+<text x="300.0" y="456.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#5d6156" class="dg-f-soft">its relationships</text>
+<text x="300.0" y="278.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">शब्द</text>
+<text x="300.0" y="308.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">śabda</text>
+<text x="300.0" y="336.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="600" fill="#393d35" class="dg-f-ink">the word</text>
+<text x="300.0" y="361.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#5d6156" class="dg-f-soft">a doorway</text>
+</svg>

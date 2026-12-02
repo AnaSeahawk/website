@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-core{fill:#3a3125}.dg-f-leaf{fill:#27302a}.dg-f-pale{fill:#242027}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+
+<circle cx="32.0" cy="32.0" r="25" fill="#f4efe2" stroke="#a38c60" class="dg-f-pale dg-s-gold" stroke-width="2"/>
+<circle cx="32.0" cy="32.0" r="16.5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="32.0" cy="32.0" r="8" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+</svg>

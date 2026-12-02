@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 530" role="img" aria-labelledby="ffh-t ffh-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-core{fill:#3a3125}.dg-f-core2{fill:#4a3d2b}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-f-sage{fill:#97b08f}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="ffh-t">The four feet of healing</title><desc id="ffh-d">Healing, चिकित्सित cikitsita, stands on four feet: भिषक् bhiṣak, the healer; द्रव्याणि dravyāṇi, the medicines; उपस्थाता upasthātā, the one who tends; रोगी rogī, the one who is ill. After Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.27.</desc>
+<rect width="600" height="530" fill="#faf8f1" class="dg-f-bg"/>
+<ellipse cx="300.0" cy="386.0" rx="290" ry="36" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.5" stroke-dasharray="4 5" fill-opacity="0.06"/>
+<path d="M300 122 L81 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L227 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L373 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L519 372" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<circle cx="300.0" cy="122.0" r="88" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
+<text x="300.0" y="108.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">चिकित्सित</text>
+<text x="300.0" y="138.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">cikitsita</text>
+<text x="300.0" y="166.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">healing</text>
+<circle cx="81.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="81.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">भिषक्</text>
+<text x="81.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">bhiṣak</text>
+<text x="81.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the healer</text>
+<circle cx="227.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="227.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">द्रव्याणि</text>
+<text x="227.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">dravyāṇi</text>
+<text x="227.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the medicines</text>
+<circle cx="373.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="373.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">उपस्थाता</text>
+<text x="373.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">upasthātā</text>
+<text x="373.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the one</text>
+<text x="373.0" y="489.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">who tends</text>
+<circle cx="519.0" cy="372.0" r="62" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="519.0" y="368.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="27" fill="#393d35" class="dg-f-ink" xml:lang="sa">रोगी</text>
+<text x="519.0" y="396.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">rogī</text>
+<text x="519.0" y="464.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">the one</text>
+<text x="519.0" y="489.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">who is ill</text>
+</svg>

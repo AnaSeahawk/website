@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 630" role="img" aria-labelledby="vle-t vle-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-gold{fill:#c9a96a}.dg-f-ink{fill:#efe6d6}.dg-f-sage{fill:#97b08f}.dg-f-tan{fill:#c9a882}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}.dg-s-tan{stroke:#c9a882}}]]></style>
+<title id="vle-t">Visual, language and experience</title><desc id="vle-d">Three overlapping circles: visual, perceiving relationships; language, articulating meaning; experience, living the inquiry. Where all three meet: प्रज्ञा prajñā, understanding, wisdom.</desc>
+<rect width="680" height="630" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="340.0" cy="216.0" r="200" fill="#a38c60" stroke="#a38c60" class="dg-f-gold dg-s-gold" stroke-width="2" fill-opacity="0.1"/>
+<circle cx="224.0" cy="416.0" r="200" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="2" fill-opacity="0.11"/>
+<circle cx="456.0" cy="416.0" r="200" fill="#b59a78" stroke="#b59a78" class="dg-f-tan dg-s-tan" stroke-width="2" fill-opacity="0.1"/>
+<text x="340.0" y="100.0" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#393d35" class="dg-f-ink">Visual</text>
+<text x="340.0" y="136.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#393d35" class="dg-f-ink">Perceiving relationships</text>
+<text x="146.0" y="440.0" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#393d35" class="dg-f-ink">Language</text>
+<text x="146.0" y="474.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">Articulating</text>
+<text x="146.0" y="500.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">meaning</text>
+<text x="534.0" y="440.0" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#393d35" class="dg-f-ink">Experience</text>
+<text x="534.0" y="474.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">Living</text>
+<text x="534.0" y="500.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">the inquiry</text>
+<text x="340.0" y="300.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="44" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रज्ञा</text>
+<text x="340.0" y="338.0" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-style="italic" fill="#393d35" class="dg-f-ink">prajñā</text>
+<text x="340.0" y="370.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#393d35" class="dg-f-ink">understanding</text>
+<text x="340.0" y="398.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">wisdom</text>
+</svg>

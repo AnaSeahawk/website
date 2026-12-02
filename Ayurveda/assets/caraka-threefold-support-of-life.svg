@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="tsl-t tsl-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-core{fill:#3a3125}.dg-f-core2{fill:#4a3d2b}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-f-sage{fill:#97b08f}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="tsl-t">The threefold support of life</title><desc id="tsl-d">Saṃyoga, conjunction, held up by three legs, as on a tripod: sattva, mind; ātmā, self; and śarīra, body. After Caraka Saṃhitā, Sūtrasthāna 1.46.</desc>
+<rect width="600" height="470" fill="#faf8f1" class="dg-f-bg"/>
+<ellipse cx="300.0" cy="362.0" rx="262" ry="50" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.5" stroke-dasharray="4 5" fill-opacity="0.06"/>
+<path d="M300 122 L104 318" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L300 384" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<path d="M300 122 L496 318" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="3"/>
+<circle cx="300.0" cy="122.0" r="88" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
+<text x="300.0" y="108.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="32" fill="#393d35" class="dg-f-ink" xml:lang="sa">संयोग</text>
+<text x="300.0" y="138.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">saṃyoga</text>
+<text x="300.0" y="166.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">conjunction</text>
+<circle cx="104.0" cy="318.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="104.0" y="306.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="28" fill="#393d35" class="dg-f-ink" xml:lang="sa">सत्त्व</text>
+<text x="104.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">sattva</text>
+<text x="104.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">mind</text>
+<circle cx="300.0" cy="384.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="300.0" y="372.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="28" fill="#393d35" class="dg-f-ink" xml:lang="sa">शरीर</text>
+<text x="300.0" y="398.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">śarīra</text>
+<text x="300.0" y="422.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">body</text>
+<circle cx="496.0" cy="318.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="496.0" y="306.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="28" fill="#393d35" class="dg-f-ink" xml:lang="sa">आत्मा</text>
+<text x="496.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#393d35" class="dg-f-ink">ātmā</text>
+<text x="496.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">self</text>
+</svg>

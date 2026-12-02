@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Language of Life: the Sanskrit words of Āyurveda in Devanagari, IAST and English, from āyus to samādhi.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eee9dd">
+  <title>The Language of Life · Āyurveda · Ana Seahawk</title>
+  <link rel="icon" href="/assets/ana-seahawk-emblem.jpg">
+  <script src="/theme-init-v1.js"></script>
+  <link rel="stylesheet" href="/theme-system-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/chapter-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
+  <link rel="stylesheet" href="/site-menu-v1.css">
+  <link rel="stylesheet" href="/navigation-v2.css">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261129a">
+  <link rel="stylesheet" href="/motion-v1.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500&display=swap">
+  <meta name="status" content="published"><meta name="visibility" content="public"><meta name="claim_tier" content="anumana">
+  <style>
+    :root { --dg-bg: #faf8f1; --dg-ink: #393d35; --dg-soft: #5d6156; --dg-gold: #a38c60; --dg-sage: #849575; --dg-tan: #b59a78; --dg-leaf: #e5eadc; --dg-core: #efe6d0; --dg-core2: #e0d2b6; --dg-pale: #f4efe2; }
+    :root[data-theme='dark'] { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-sage: #97b08f; --dg-tan: #c9a882; --dg-leaf: #27302a; --dg-core: #3a3125; --dg-core2: #4a3d2b; --dg-pale: #242027; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme]) { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-sage: #97b08f; --dg-tan: #c9a882; --dg-leaf: #27302a; --dg-core: #3a3125; --dg-core2: #4a3d2b; --dg-pale: #242027; } }
+    .diagram .dg-f-bg { fill: var(--dg-bg); } .diagram .dg-s-bg { stroke: var(--dg-bg); } .diagram .dg-f-ink { fill: var(--dg-ink); } .diagram .dg-s-ink { stroke: var(--dg-ink); } .diagram .dg-f-soft { fill: var(--dg-soft); } .diagram .dg-s-soft { stroke: var(--dg-soft); } .diagram .dg-f-gold { fill: var(--dg-gold); } .diagram .dg-s-gold { stroke: var(--dg-gold); } .diagram .dg-f-sage { fill: var(--dg-sage); } .diagram .dg-s-sage { stroke: var(--dg-sage); } .diagram .dg-f-tan { fill: var(--dg-tan); } .diagram .dg-s-tan { stroke: var(--dg-tan); } .diagram .dg-f-leaf { fill: var(--dg-leaf); } .diagram .dg-s-leaf { stroke: var(--dg-leaf); } .diagram .dg-f-core { fill: var(--dg-core); } .diagram .dg-s-core { stroke: var(--dg-core); } .diagram .dg-f-core2 { fill: var(--dg-core2); } .diagram .dg-s-core2 { stroke: var(--dg-core2); } .diagram .dg-f-pale { fill: var(--dg-pale); } .diagram .dg-s-pale { stroke: var(--dg-pale); }
+    .diagram rect.dg-f-bg { fill: none; }
+    [lang="sa"] { font-family: "Noto Serif Devanagari", serif; }
+    .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: .4rem; }
+    .word-line [lang="sa"] { font-size: 1.7rem; line-height: 1.4; color: var(--room-accent, var(--verdigris)); }
+    .word-line em { font-size: 1.3rem; }
+    .words { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: .35rem 1.1rem; margin: 1.2rem 0 1.4rem; align-items: baseline; }
+    .words .w { display: contents; }
+    .w-dev [lang="sa"] { font-size: 1.3rem; color: var(--verdigris); }
+    .w-iast { font-style: italic; }
+    .w-iast em { font-style: italic; }
+    .w-gloss { color: var(--ink-soft); }
+    @media (max-width: 40rem) { .words { grid-template-columns: max-content minmax(0, 1fr); } .w-gloss { grid-column: 1 / -1; margin-bottom: .5rem; } }
+    .pathways { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .8rem; }
+    .pathway { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: 1rem; align-items: start; padding: 1.1rem 1.2rem; background: var(--paper); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+    .pathway__mark, .page-mark { display: flex; align-items: center; justify-content: center; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--dg-sage); background: var(--paper); }
+    .pathway__mark { width: 4.25rem; height: 4.25rem; }
+    .pathway__mark svg { width: 3rem; height: 3rem; }
+    .page-mark { width: 5rem; height: 5rem; margin: .3rem 0 .6rem; }
+    .page-mark svg { width: 3.6rem; height: 3.6rem; }
+    .room-emblem { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 6rem; height: 6rem; margin: .3rem 0 .6rem; border-radius: 50%; border: 3px solid var(--dg-sage); background: var(--paper); font-family: "Noto Serif Devanagari", serif; font-size: 1.15rem; line-height: 1; color: var(--ink); }
+    a.pathway:hover, a.pathway:focus-visible { box-shadow: var(--interactive-shadow); }
+    .pathway--later { opacity: .72; }
+    .pathway__num { font-family: var(--display); font-size: 1.2rem; color: var(--verdigris); line-height: 1.1; }
+    .pathway__body { display: grid; gap: .15rem; }
+    .pathway__title { font-family: var(--display); font-size: 1.45rem; font-weight: 600; line-height: 1.15; }
+    .pathway__sub { font-style: italic; color: var(--ink-soft); }
+    .pathway__desc { font-size: .96rem; }
+    .pathway__state { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-top: .2rem; }
+    .plate { margin: 2rem 0; padding: 1rem; background: var(--plate-background, var(--paper)); border: 1px solid var(--plate-border, var(--line)); }
+    .plate img, .plate svg.diagram { display: block; width: 100%; height: auto; }
+    .plate--wide { max-width: 72rem; margin-inline: auto; }
+    .wm-narrow { display: none; }
+    @media (max-width: 40rem) { .wm-wide { display: none; } .wm-narrow { display: block; } }
+    .plate figcaption { margin-top: .7rem; font-size: .9rem; color: var(--ink-soft); font-style: italic; }
+    .source-note { font-size: .9rem; color: var(--ink-soft); }
+    h3.sub { margin: 1.8rem 0 .5rem; font-family: var(--display); font-size: 1.25rem; font-weight: 600; letter-spacing: .02em; color: var(--verdigris); }
+    .reading-column > p.verse { margin: .4rem 0; padding-left: 1.1rem; border-left: 2px solid var(--line); }
+    .reading-column > p.verse--dev { font-family: "Noto Serif Devanagari", serif; font-size: 1.4rem; line-height: 1.8; color: var(--ink); }
+    .reading-column > p.verse--iast { font-style: italic; font-size: 1.08rem; line-height: 1.7; color: var(--ink-soft); margin-bottom: 1rem; }
+    .reading-column > p.mantra { font-family: var(--display); font-size: 1.55rem; line-height: 1.5; margin: .6rem 0 1.1rem; color: var(--ink); }
+    .literal { margin: -.3rem 0 1rem; font-size: .95rem; }
+    .entry { margin: 1rem 0; padding: .9rem 1.1rem; border-left: 2px solid var(--line); font-style: italic; color: var(--ink-soft); }
+    .entry p { margin: 0; }
+    .inquiries { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .97rem; }
+    .inquiries th { text-align: left; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); padding: .4rem .6rem; border-bottom: 1px solid var(--line); }
+    .inquiries td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .inquiries td:first-child { font-family: var(--display); font-size: 1.1rem; font-weight: 600; white-space: nowrap; color: var(--verdigris); }
+    @media (max-width: 40rem) { .inquiries td:first-child { white-space: normal; } }
+    .literal summary { cursor: pointer; color: var(--verdigris); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+    .literal p { margin: .5rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--line); color: var(--ink-soft); }
+    .reading-column > p.contemplation { padding: .9rem 1.1rem; background: var(--surface-wash, var(--paper)); border-left: 3px solid var(--verdigris); }
+    .sources { font-size: .9rem; overflow-wrap: anywhere; }
+    .draft-badge { position: fixed; left: 1rem; bottom: 1rem; z-index: 50; padding: .45rem .8rem; border-radius: 99px; background: var(--oxblood); color: #fff; font: 600 .72rem/1 var(--body); letter-spacing: .12em; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the page</a>
+
+  <header class="book-masthead">
+    <nav class="shell site-nav" aria-label="Primary navigation">
+      <div class="site-brand"><a class="wordmark" href="/">Ana Seahawk</a><a class="site-section" href="./">Āyurveda</a></div>
+      <div class="nav-context site-menu" id="primary-menu"><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/" aria-current="page">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu <span aria-hidden="true">☰</span></button><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__sun">✦</span>
+            <span class="theme-toggle__moon">☾</span>
+            <span class="theme-toggle__knob"></span>
+          </span>
+          <span class="visually-hidden theme-toggle__label">Switch to dark theme</span>
+        </button></nav>
+  </header>
+
+  <main id="main">
+    <header class="chapter-hero page-hero"><div class="shell"><div class="hero-copy">
+      <p class="eyebrow"><a href="./">Āyurveda</a> · Pathway II</p>
+      <span class="page-mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<circle cx="32.0" cy="32.0" r="22" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" stroke-dasharray="2 3"/>
+<circle cx="32.0" cy="32.0" r="13" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.2" stroke-dasharray="1.5 2.5"/>
+<circle cx="32.0" cy="32.0" r="8" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<circle cx="32.0" cy="10.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="46.1" cy="15.1" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="53.7" cy="28.2" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="51.1" cy="43.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="39.5" cy="52.7" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="24.5" cy="52.7" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="12.9" cy="43.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="10.3" cy="28.2" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="17.9" cy="15.1" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+</svg>
+</span>
+      <h1>The Language of Life</h1>
+      <p class="hero-deck">Learning to perceive through Āyurveda</p>
+    </div></div></header>
+    <section class="chapter-section">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">WORDS</span></aside>
+        <div class="reading-column">
+          <p>A word can arrive for something long felt and never quite understood. The experience takes a shape. It can be recognised, returned to, and told apart from what lies beside it.</p>
+          <p>The Sanskrit of Āyurveda is such a language. It begins with life: with qualities, relationships, processes, and the conditions under which they change. To learn its words is to learn a way of attending, to ourselves and to the world around us.</p>
+          <p>The words here follow their relationships, each leading to the next. Each English meaning is a door into its word. The classical meanings belong to the Āyurvedic tradition; the reflections and questions beside them are contemporary, offered for contemplation.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section"><div class="shell"><figure class="plate plate--wide"><a class="wm-wide" href="assets/word-map-language-of-life.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1100" role="img" aria-labelledby="wm-t wm-d">
+
+<title id="wm-t">The Language of Life as a word map</title><desc id="wm-d">At the centre, āyus and ārogya, life and health, held within svastha, established in oneself. Around them, nine groups of words in the order of the chapter: Nature and alteration, prakṛti · vikṛti · svabhāva; The language of qualities, guṇa · sāmānya · viśeṣa; Movement, transformation, cohesion, doṣa · vāta · pitta · kapha; The transformation of nourishment, agni · āhāra · mātrā; Sustaining, releasing, vitality, dhātu · mala · ojas; Suitability in context, hita · ahita · sātmya · deśa · kāla; Qualities of mind, sattva · rajas · tamas; The faculties of understanding, prajñā · dhī · dhṛti · smṛti; Knowledge in practice, yukti · sattvāvajaya · samādhi.</desc>
+<rect width="1500" height="1100" fill="#faf8f1" class="dg-f-bg"/>
+<g transform="translate(200 0)">
+<circle cx="550.0" cy="550.0" r="335" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" stroke-dasharray="4 9"/>
+<path d="M550.0 550.0 L550.0 215.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L765.3 293.4" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L879.9 491.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L840.1 717.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L664.6 864.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L435.4 864.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L259.9 717.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L220.1 491.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M550.0 550.0 L334.7 293.4" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<circle cx="550.0" cy="550.0" r="150" fill="#faf8f1" stroke="#a38c60" class="dg-f-bg dg-s-gold" stroke-width="2" stroke-dasharray="2 5"/>
+<circle cx="550.0" cy="550.0" r="108" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<text x="550.0" y="500.0" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">1</text>
+<text x="550.0" y="550.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="44" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round" xml:lang="sa">आयुस्</text>
+<text x="550.0" y="596.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">āyus · ārogya</text>
+<text x="550.0" y="620.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Life and health</text>
+<text x="550.0" y="428.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">2 · स्वस्थ svastha · sāmya · vaiṣamya</text>
+<text x="550.0" y="684.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Established in oneself</text>
+<circle cx="550.0" cy="215.0" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="550.0" y="187.0" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">3</text>
+<text x="550.0" y="233.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रकृति</text>
+<text x="550.0" y="109.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Nature and alteration</text>
+<text x="550.0" y="135.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">prakṛti · vikṛti · svabhāva</text>
+<circle cx="765.3" cy="293.4" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="765.3" y="265.4" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">4</text>
+<text x="765.3" y="311.4" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">गुण</text>
+<text x="843.3" y="289.4" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">The language of qualities</text>
+<text x="843.3" y="314.4" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">guṇa · sāmānya · viśeṣa</text>
+<circle cx="879.9" cy="491.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="879.9" y="463.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">5</text>
+<text x="879.9" y="509.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">दोष</text>
+<text x="957.9" y="487.8" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Movement, transformation, cohesion</text>
+<text x="957.9" y="512.8" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">doṣa · vāta · pitta · kapha</text>
+<circle cx="840.1" cy="717.5" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="840.1" y="689.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">6</text>
+<text x="840.1" y="735.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">अग्नि</text>
+<text x="918.1" y="713.5" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">The transformation of nourishment</text>
+<text x="918.1" y="738.5" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">agni · āhāra · mātrā</text>
+<circle cx="664.6" cy="864.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="664.6" y="836.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">7</text>
+<text x="664.6" y="882.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">धातु</text>
+<text x="634.6" y="958.8" text-anchor="start" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Sustaining, releasing, vitality</text>
+<text x="634.6" y="982.8" text-anchor="start" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">dhātu · mala · ojas</text>
+<circle cx="435.4" cy="864.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="435.4" y="836.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">8</text>
+<text x="435.4" y="882.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">सात्म्य</text>
+<text x="465.4" y="958.8" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Suitability in context</text>
+<text x="465.4" y="982.8" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">hita · ahita · sātmya · deśa · kāla</text>
+<circle cx="259.9" cy="717.5" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="259.9" y="689.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">9</text>
+<text x="259.9" y="735.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">सत्त्व</text>
+<text x="181.9" y="713.5" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Qualities of mind</text>
+<text x="181.9" y="738.5" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">sattva · rajas · tamas</text>
+<circle cx="220.1" cy="491.8" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="220.1" y="463.8" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">10</text>
+<text x="220.1" y="509.8" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रज्ञा</text>
+<text x="142.1" y="487.8" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">The faculties of understanding</text>
+<text x="142.1" y="512.8" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">prajñā · dhī · dhṛti · smṛti</text>
+<circle cx="334.7" cy="293.4" r="64" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="334.7" y="265.4" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#5d6156" class="dg-f-soft">11</text>
+<text x="334.7" y="311.4" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">युक्ति</text>
+<text x="256.7" y="289.4" text-anchor="end" font-family="Georgia,serif" font-size="21" font-weight="600" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Knowledge in practice</text>
+<text x="256.7" y="314.4" text-anchor="end" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#5d6156" stroke="#faf8f1" class="dg-f-soft dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">yukti · sattvāvajaya · samādhi</text>
+</g>
+</svg>
+</a><a class="wm-narrow" href="assets/word-map-language-of-life-narrow.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" role="img" aria-labelledby="wmn-t wmn-d">
+
+<title id="wmn-t">The Language of Life as a word map</title><desc id="wmn-d">At the centre, group 1, आयुस् āyus, life, held within group 2, स्वस्थ svastha, standing in oneself. Around them, the nine other groups by their first word, in the chapter&#x27;s order: 3, प्रकृति prakṛti, nature; 4, गुण guṇa, quality; 5, दोष doṣa, disturbance; 6, अग्नि agni, fire; 7, धातु dhātu, constituent; 8, सात्म्य sātmya, suitability; 9, सत्त्व sattva, clarity; 10, प्रज्ञा prajñā, understanding; 11, युक्ति yukti, reasoning.</desc>
+<rect width="680" height="680" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="340.0" cy="340.0" r="245" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" stroke-dasharray="4 9"/>
+<path d="M340.0 190.0 L340.0 171.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M436.4 225.1 L448.6 210.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M487.7 314.0 L506.4 310.7" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M469.9 415.0 L486.4 424.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M391.3 481.0 L397.8 498.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M288.7 481.0 L282.2 498.8" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M210.1 415.0 L193.6 424.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M192.3 314.0 L173.6 310.7" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M243.6 225.1 L231.4 210.5" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<circle cx="340.0" cy="340.0" r="150" fill="#faf8f1" stroke="#a38c60" class="dg-f-bg dg-s-gold" stroke-width="2" stroke-dasharray="2 5"/>
+<circle cx="340.0" cy="340.0" r="100" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<text x="340.0" y="222.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#5d6156" class="dg-f-soft">2 · <tspan font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" xml:lang="sa">स्वस्थ</tspan> <tspan font-style="italic">svastha</tspan></text>
+<text x="340.0" y="466.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-style="italic" fill="#5d6156" class="dg-f-soft">standing in oneself</text>
+<text x="340.0" y="286.0" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="600" fill="#5d6156" class="dg-f-soft">1</text>
+<text x="340.0" y="334.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="36" fill="#393d35" class="dg-f-ink" xml:lang="sa">आयुस्</text>
+<text x="340.0" y="364.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#393d35" class="dg-f-ink">āyus</text>
+<text x="340.0" y="392.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">life</text>
+<circle cx="340.0" cy="95.0" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="340.0" y="51.0" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">3</text>
+<text x="340.0" y="85.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रकृति</text>
+<text x="340.0" y="111.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">prakṛti</text>
+<text x="340.0" y="136.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">nature</text>
+<circle cx="497.5" cy="152.3" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="497.5" y="108.3" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">4</text>
+<text x="497.5" y="142.3" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">गुण</text>
+<text x="497.5" y="168.3" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">guṇa</text>
+<text x="497.5" y="193.3" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">quality</text>
+<circle cx="581.3" cy="297.5" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="581.3" y="253.5" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">5</text>
+<text x="581.3" y="287.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">दोष</text>
+<text x="581.3" y="313.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">doṣa</text>
+<text x="581.3" y="338.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">disturbance</text>
+<circle cx="552.2" cy="462.5" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="552.2" y="418.5" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">6</text>
+<text x="552.2" y="452.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">अग्नि</text>
+<text x="552.2" y="478.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">agni</text>
+<text x="552.2" y="503.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">fire</text>
+<circle cx="423.8" cy="570.2" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="423.8" y="526.2" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">7</text>
+<text x="423.8" y="560.2" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">धातु</text>
+<text x="423.8" y="586.2" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">dhātu</text>
+<text x="423.8" y="611.2" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">constituent</text>
+<circle cx="256.2" cy="570.2" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="256.2" y="526.2" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">8</text>
+<text x="256.2" y="560.2" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">सात्म्य</text>
+<text x="256.2" y="586.2" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">sātmya</text>
+<text x="256.2" y="611.2" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">suitability</text>
+<circle cx="127.8" cy="462.5" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="127.8" y="418.5" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">9</text>
+<text x="127.8" y="452.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">सत्त्व</text>
+<text x="127.8" y="478.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">sattva</text>
+<text x="127.8" y="503.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">clarity</text>
+<circle cx="98.7" cy="297.5" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="98.7" y="253.5" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">10</text>
+<text x="98.7" y="287.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">प्रज्ञा</text>
+<text x="98.7" y="313.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">prajñā</text>
+<text x="98.7" y="338.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">understanding</text>
+<circle cx="182.5" cy="152.3" r="76" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="182.5" y="108.3" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="600" fill="#5d6156" class="dg-f-soft">11</text>
+<text x="182.5" y="142.3" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">युक्ति</text>
+<text x="182.5" y="168.3" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">yukti</text>
+<text x="182.5" y="193.3" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">reasoning</text>
+</svg>
+</a><figcaption>The words of this pathway, each group numbered to its section below.</figcaption></figure></div></section>
+    <section class="chapter-section" id="life-and-health">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">1</span></aside>
+        <div class="reading-column">
+          <h2>Life and health</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">आयुस्</span></span><span class="w-iast"><em>āyus</em></span><span class="w-gloss">life, lifespan, the continuity of living</span></p><p class="w"><span class="w-dev"><span lang="sa">वेद</span></span><span class="w-iast"><em>veda</em></span><span class="w-gloss">knowledge</span></p></div>
+          <p>Joined, the two sounds become <em>āyurveda</em>: the knowledge of life.</p>
+          <p>Caraka describes life as the meeting of body (<em>śarīra</em>), senses (<em>indriya</em>), mind (<em>sattva</em>) and self (<em>ātman</em>). Life, in this definition, is a relationship.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">आरोग्य</span></span><span class="w-iast"><em>ārogya</em></span><span class="w-gloss">health; freedom from <em>roga</em>, illness</span></p></div>
+          <p>Health is the ground on which the aims of a human life are pursued.</p>
+          <p>What makes a life worth sustaining? What allows us to take part in it? Such questions bring health into relationship with the fullness of living.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.15, 1.41–42, 1.46 · passages 1, 3–5</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="established-in-oneself">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">2</span></aside>
+        <div class="reading-column">
+          <h2>Established in oneself</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">स्वस्थ</span></span><span class="w-iast"><em>svastha</em></span><span class="w-gloss">healthy, well; standing in oneself, from <em>sva</em>, one's own, and <em>stha</em>, standing</span></p><p class="w"><span class="w-dev"><span lang="sa">साम्य</span></span><span class="w-iast"><em>sāmya</em></span><span class="w-gloss">evenness, equilibrium</span></p><p class="w"><span class="w-dev"><span lang="sa">वैषम्य</span></span><span class="w-iast"><em>vaiṣamya</em></span><span class="w-gloss">unevenness, imbalance</span></p></div>
+          <p>Suśruta's healthy person holds the doṣas, agni, the dhātus and elimination in balance, with self, senses and mind serene. Equilibrium here is the many parts of a life working well together. It moves as life moves.</p>
+          <p>The literal sense of <em>svastha</em> opens a question: what does it feel like to be at home in oneself?</p>
+          <p class="source-note"><em>Suśruta Saṃhitā, Sūtrasthāna 15.44 (numbering varies by edition); Caraka Saṃhitā, Sūtrasthāna 1.53; Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.20 · passages 7–9</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="nature-and-alteration">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">3</span></aside>
+        <div class="reading-column">
+          <h2>Nature and alteration</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">प्रकृति</span></span><span class="w-iast"><em>prakṛti</em></span><span class="w-gloss">nature, original formation, constitution; <em>pra</em> with √<em>kṛ</em>, to make</span></p><p class="w"><span class="w-dev"><span lang="sa">विकृति</span></span><span class="w-iast"><em>vikṛti</em></span><span class="w-gloss">alteration, a changed condition; <em>vi</em> with the same root</span></p><p class="w"><span class="w-dev"><span lang="sa">स्वभाव</span></span><span class="w-iast"><em>svabhāva</em></span><span class="w-gloss">inherent nature, one's own manner of being</span></p></div>
+          <p>In Āyurvedic practice, a person's constitution and their present disturbance are read apart. What is characteristic of someone and what is happening to them now may differ, and neither holds the whole of a person.</p>
+          <p>The distinction invites observation: what is familiar, what has changed, and what surrounds the change. It keeps open the inquiry that a fixed doṣa label would close.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Vimānasthāna 8, Sūtrasthāna 1.123, 25.46–47 · passages 25–26, 46</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="the-language-of-qualities">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">4</span></aside>
+        <div class="reading-column">
+          <h2>The language of qualities</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">गुण</span></span><span class="w-iast"><em>guṇa</em></span><span class="w-gloss">quality, attribute</span></p><p class="w"><span class="w-dev"><span lang="sa">सामान्य</span></span><span class="w-iast"><em>sāmānya</em></span><span class="w-gloss">likeness, what is held in common</span></p><p class="w"><span class="w-dev"><span lang="sa">विशेष</span></span><span class="w-iast"><em>viśeṣa</em></span><span class="w-gloss">distinction, particularity</span></p></div>
+          <p>Caraka teaches that like increases like, and difference diminishes. The principle lives in its application, in what a thing is and does.</p>
+          <p>Warm and cool, heavy and light, oily and dry, steady and moving: the qualities become a vocabulary for experience. The warmth of sunlight differs from the warmth of a meal. The quiet after a busy day differs from the quiet of early morning.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.44–45; Aṣṭāṅga Hṛdaya, Sūtrasthāna 1 · passage 6</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="movement-transformation-and-cohesion">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">5</span></aside>
+        <div class="reading-column">
+          <h2>Movement, transformation and cohesion</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">दोष</span></span><span class="w-iast"><em>doṣa</em></span><span class="w-gloss">fault, disturbance; from √<em>duṣ</em>, to spoil</span></p></div>
+          <p>In Āyurvedic medicine, <em>doṣa</em> names the three bodily principles whose balance sustains the body and whose disturbance is associated with illness.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">वात</span></span><span class="w-iast"><em>vāta</em> and <span lang="sa">वायु</span></span><span class="w-gloss"><em>vāyu</em> · wind; movement</span></p><p class="w"><span class="w-dev"><span lang="sa">पित्त</span></span><span class="w-iast"><em>pitta</em></span><span class="w-gloss">bile; heat and transformation</span></p><p class="w"><span class="w-dev"><span lang="sa">कफ</span></span><span class="w-iast"><em>kapha</em></span><span class="w-gloss">phlegm, also <em>śleṣman</em>; cohesion, lubrication, stability</span></p></div>
+          <p>Movement, transformation and cohesion are interpretive ways into these concepts, each wider than its English word. Caraka and Vāgbhaṭa name the first doṣa with <em>vāyu</em>, wind itself, and a Sanskrit word carries its layers. In their undisturbed state, the doṣas are the sustaining functions of a living body.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.57; Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.6, 11.1–3 · passages 9–11, with the note on vāyu</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="the-transformation-of-nourishment">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">6</span></aside>
+        <div class="reading-column">
+          <h2>The transformation of nourishment</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">अग्नि</span></span><span class="w-iast"><em>agni</em></span><span class="w-gloss">fire; in Āyurveda, the processes of digestion and transformation</span></p><p class="w"><span class="w-dev"><span lang="sa">आहार</span></span><span class="w-iast"><em>āhāra</em></span><span class="w-gloss">food, what is taken in</span></p><p class="w"><span class="w-dev"><span lang="sa">मात्रा</span></span><span class="w-iast"><em>mātrā</em></span><span class="w-gloss">measure, quantity</span></p></div>
+          <p>In the classical texts, food suits a person through its amount, its preparation and its timing, and through the digestive capacity of the one receiving it. Nourishment is a relationship between what is received and the capacity to transform it.</p>
+          <p>The image of fire asks how something is received, as well as what. Carrying the image to impressions and experiences is a contemporary extension of <em>agni</em>.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 5.3, 25.46–47; Aṣṭāṅga Hṛdaya, Sūtrasthāna 8.1–3 · passages 17–20, 25–26</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="sustaining-releasing-and-vitality">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">7</span></aside>
+        <div class="reading-column">
+          <h2>Sustaining, releasing and vitality</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">धातु</span></span><span class="w-iast"><em>dhātu</em></span><span class="w-gloss">constituent, supporting element; from √<em>dhā</em>, to place, to sustain</span></p></div>
+          <p>The seven dhātus are <em>rasa</em>, <em>rakta</em>, <em>māṃsa</em>, <em>medas</em>, <em>asthi</em>, <em>majjā</em> and <em>śukra</em>: traditionally nutritive fluid, blood, flesh, fat, bone, marrow and reproductive tissue, each wider than its modern anatomical name.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">मल</span></span><span class="w-iast"><em>mala</em></span><span class="w-gloss">what the body releases; waste, excretion</span></p><p class="w"><span class="w-dev"><span lang="sa">ओजस्</span></span><span class="w-iast"><em>ojas</em></span><span class="w-gloss">vigour, vital essence; the finest essence of the dhātus</span></p></div>
+          <p>Life receives and releases. What sustains the body and what it lets go belong to one ongoing transformation. The quiet work of sustaining life goes on beneath appearance and performance.</p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 11; Suśruta Saṃhitā, Sūtrasthāna 15 · passages 7–8, 19</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="suitability-in-context">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">8</span></aside>
+        <div class="reading-column">
+          <h2>Suitability in context</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">हित</span></span><span class="w-iast"><em>hita</em></span><span class="w-gloss">beneficial, wholesome</span></p><p class="w"><span class="w-dev"><span lang="sa">अहित</span></span><span class="w-iast"><em>ahita</em></span><span class="w-gloss">harmful, unwholesome</span></p><p class="w"><span class="w-dev"><span lang="sa">सात्म्य</span></span><span class="w-iast"><em>sātmya</em></span><span class="w-gloss">suitability; what has become one's own</span></p><p class="w"><span class="w-dev"><span lang="sa">देश</span></span><span class="w-iast"><em>deśa</em></span><span class="w-gloss">place, region, environment</span></p><p class="w"><span class="w-dev"><span lang="sa">काल</span></span><span class="w-iast"><em>kāla</em></span><span class="w-gloss">time, season, occasion</span></p></div>
+          <p>The classical physician weighs a substance with its quantity and preparation, and with the person, the place and the time. The familiar and the wholesome can differ, and the wholesome may need to arrive gradually.</p>
+          <p>The question shifts from whether something is good to when, where and for whom it is fitting.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.41, 1.123, 7.36–38, 25.46–47 · passages 3, 25–28, 46</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="qualities-of-mind">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">9</span></aside>
+        <div class="reading-column">
+          <h2>Qualities of mind</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">सत्त्व</span></span><span class="w-iast"><em>sattva</em></span><span class="w-gloss">being, clarity; in some medical passages, the mind itself</span></p><p class="w"><span class="w-dev"><span lang="sa">रजस्</span></span><span class="w-iast"><em>rajas</em></span><span class="w-gloss">activity, passion, agitation</span></p><p class="w"><span class="w-dev"><span lang="sa">तमस्</span></span><span class="w-iast"><em>tamas</em></span><span class="w-gloss">darkness, inertia, obscuration</span></p></div>
+          <p>Caraka names rajas and tamas as the doṣas of the mind, beside the three of the body. Sattva belongs to the triad of qualities and stands apart from them there. The vocabulary opens a second field of inquiry alongside the body.</p>
+          <p>The mind can be clear, restless or clouded. Each state can be met with compassionate attention.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.57–58 · passages 11–13</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="the-faculties-of-understanding">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">10</span></aside>
+        <div class="reading-column">
+          <h2>The faculties of understanding</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">प्रज्ञा</span></span><span class="w-iast"><em>prajñā</em></span><span class="w-gloss">understanding, discernment</span></p><p class="w"><span class="w-dev"><span lang="sa">धी</span></span><span class="w-iast"><em>dhī</em></span><span class="w-gloss">intelligence, the capacity to discriminate</span></p><p class="w"><span class="w-dev"><span lang="sa">धृति</span></span><span class="w-iast"><em>dhṛti</em></span><span class="w-gloss">steadiness, fortitude, the capacity to hold</span></p><p class="w"><span class="w-dev"><span lang="sa">स्मृति</span></span><span class="w-iast"><em>smṛti</em></span><span class="w-gloss">memory, recollection</span></p></div>
+          <p>Understanding asks for more than information. It asks us to tell what is fitting, to hold an intention, and to remember what we have learned when the moment to act arrives.</p>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">प्रज्ञापराध</span></span><span class="w-iast"><em>prajñāparādha</em></span><span class="w-gloss">an error of understanding</span></p></div>
+          <p>Caraka traces unwholesome action to a faltering of dhī, dhṛti and smṛti: one strand in a larger classical account of how illness arises.</p>
+          <p>Here mantra finds its place. Recitation keeps an insight within reach, so it can return to attention when familiar patterns begin to take over.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.99–102, 1.109; Sūtrasthāna 7.53 · passages 29–32, 35</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="knowledge-in-practice">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">11</span></aside>
+        <div class="reading-column">
+          <h2>Knowledge in practice</h2>
+          <div class="words"><p class="w"><span class="w-dev"><span lang="sa">युक्ति</span></span><span class="w-iast"><em>yukti</em></span><span class="w-gloss">reasoned application, the intelligent joining of factors; from √<em>yuj</em>, to join</span></p><p class="w"><span class="w-dev"><span lang="sa">सत्त्वावजय</span></span><span class="w-iast"><em>sattvāvajaya</em></span><span class="w-gloss">mastery of mind; for Caraka, the mind held back from unwholesome objects</span></p><p class="w"><span class="w-dev"><span lang="sa">समाधि</span></span><span class="w-iast"><em>samādhi</em></span><span class="w-gloss">concentration, collectedness, absorption</span></p></div>
+          <p>Caraka names three kinds of therapy: the reasoned, the spiritual, and mastery of mind. Mantra belongs to the spiritual, one part of a whole.</p>
+          <p>Yukti asks about relationships, conditions and consequences. Sattvāvajaya asks where attention is directed. Together they carry a teaching from what is received into what is practised.</p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.58, 11.25, 11.54 · passages 12, 33–34, 37, 49–50</em></p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section chapter-section--wash" id="from-words-to-understanding">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">TOGETHER</span></aside>
+        <div class="reading-column">
+          <h2>From words to understanding</h2>
+          <p>As the words become familiar, they begin to find one another. Life through <em>āyus</em>, health through <em>svastha</em>, qualities through <em>guṇa</em>, nourishment through <em>agni</em> and <em>mātrā</em>, discernment through <em>prajñā</em>. Then the questions of place and time, suitability and measure, steadiness and change.</p>
+          <p>There is no need to learn them all at once. A single word can accompany a day: spoken, remembered, and returned to whenever an experience calls it up. Over time the words become an inner vocabulary.</p>
+          <p>The next pathway carries them into English, in original contemplative mantras, bringing their meaning into the language in which many of us think and live.</p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section" id="sources">
+      <div class="chapter-layout">
+        <aside class="margin-note"><span class="note-number">SOURCES</span></aside>
+        <div class="reading-column">
+          <h2>Sources</h2>
+          <ul class="sources"><li>Caraka Saṃhitā, Sūtrasthāna 1: <a href="https://www.vedicsamhita.in/ayurveda/caraka/1/1?lang=en" rel="noopener">https://www.vedicsamhita.in/ayurveda/caraka/1/1?lang=en</a></li><li>Caraka Saṃhitā, Sūtrasthāna 11: <a href="https://www.carakasamhitaonline.com/index.php/Tistraishaniya_Adhyaya" rel="noopener">https://www.carakasamhitaonline.com/index.php/Tistraishaniya_Adhyaya</a></li><li>Caraka Saṃhitā, Śārīrasthāna 1: <a href="https://carakasamhitaonline.com/index.php?title=Katidhapurusha_Sharira" rel="noopener">https://carakasamhitaonline.com/index.php?title=Katidhapurusha_Sharira</a></li><li>Aṣṭāṅga Hṛdaya, Sūtrasthāna 11: <a href="https://www.vedicsamhita.in/ayurveda/ahrdaya/1/11?lang=en" rel="noopener">https://www.vedicsamhita.in/ayurveda/ahrdaya/1/11?lang=en</a></li><li>Companion collection: I · The Classical Foundations (the numbered passages cited throughout).</li></ul>
+        </div>
+      </div>
+    </section>
+    <section class="chapter-section"><div class="reading-shell"><nav class="reading-path" aria-label="Continue reading"><a href="./">← Āyurveda</a><a href="the-cultivation-of-understanding.html">The Cultivation of Understanding →</a></nav></div></section>
+  </main>
+  <footer class="shell site-footer"><div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div><p class="closing">What matters most is the path of Heart.</p><p>© Ana Seahawk</p></div></div><nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></nav></footer>
+  <script src="/theme-v1.js" defer></script>
+  <script src="/navigation-v2.js" defer></script>
+  <script src="/sky-v1.js?v=20261129a" defer></script>
+</body></html>
