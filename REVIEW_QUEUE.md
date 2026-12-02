@@ -13,7 +13,7 @@ For the operational meaning of `public`, `community`, and `private`, see
 
 ## Public Front Doors And Holds
 
-- `Ayurveda/` — Āyurveda, The Language of Life: the room and its five pathways, prepared for release on 2026-12-01 at Ana's request; it opens on her word. Fifth room on the Writing page, emblem आयुर्वेद; doorways from Home, About and Somatic Awareness. See `PUBLISH_BATCH_2026-12-01.md`.
+- `Ayurveda/` — Āyurveda, The Language of Life: the room and its five pathways, published 2026-12-01 with Ana's approval. Fifth room on the Writing page, emblem आयुर्वेद; doorways from Home, About and Somatic Awareness. See `PUBLISH_BATCH_2026-12-01.md`.
 
 - `The-Living-Year/phoenix/index.html` — Ana approved the illustrated reader preview for release on 2026-11-25. The live page includes the interactive wheel and the worked passage tables through August 2036. Ana approved the second reader revision on November 25, with the first-person example, recurrence plate, practice section and December entry. On 2026-12-01 Ana requested the cover used on this page, `assets/living-year/phoenix-cover-v1.webp`, and approved the illustrated Phoenix card below the opening paragraphs of The Living Year.
 

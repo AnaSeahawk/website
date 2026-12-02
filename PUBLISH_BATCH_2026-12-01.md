@@ -2,7 +2,7 @@
 
 ## Āyurveda — The Language of Life
 
-Prepared on 1 December at Ana's request ("I like it, prepare the release"), after she walked through the room on her laptop. It opens only on her word. When she gives it, record the date and her words here.
+Ana approved publishing on 1 December: "this can go public". She had walked through the room on her laptop and asked for the release to be prepared ("I like it, prepare the release"). On the choir story that opens The Spoken Word's section on resonance, a friend's experience told unnamed and with no place, she decided no one need see it first: "This choir story could be anyone's. It's completely ambiguous… I'm completely not worried about it."
 
 A new room: an introduction and five pathways, which can be entered in any order. Every classical verse and word is given in Devanagari, IAST and English, with a singing rendering and a translation close to the Sanskrit. The twenty original mantras stay in English under the word and verse they grow from.
 
