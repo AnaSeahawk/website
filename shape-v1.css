@@ -27,7 +27,14 @@
   font-variant-numeric: tabular-nums;
 }
 .sky-line b { color: var(--gold); font-weight: 600; }
-.sky-line .sky-glyphs { white-space: pre; }
+/* The Sun, the Moon and the lunation stay whole and wrap between one
+   another. Each part carries its dot in the 2em to its left; the first
+   part's dot, and the dot of any part that begins a wrapped row, falls
+   outside the clipped box. */
+.sky-line [data-sky-text] { overflow: hidden; }
+.sky-line .sky-glyphs { display: flex; flex-wrap: wrap; row-gap: 0.2rem; margin-left: -2em; }
+.sky-line .sky-part { white-space: pre; }
+.sky-line .sky-part::before { content: "·"; display: inline-block; width: 2em; letter-spacing: 0; text-align: center; }
 .sky-line .sky-g { font-family: "Segoe UI Symbol", "Noto Sans Symbols", "Noto Sans Symbols 2", "DejaVu Sans", "Apple Symbols", serif; font-size: 1.35em; font-weight: 400; letter-spacing: 0; line-height: 1; color: var(--gold); }
 .sky-line .sky-moon { width: 1.05em; height: 1.05em; vertical-align: -0.17em; color: var(--gold); }
 .sky-band { border-bottom: 1px solid var(--line); background: var(--surface-wash); }

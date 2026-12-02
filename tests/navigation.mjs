@@ -92,13 +92,13 @@ try {
  // Three visible subjects, with the practice introduction returning to its new parent.
  await page.goto(base+'/');
  await page.locator('.doors').getByRole('link',{name:/The Writing/}).click();await page.waitForURL('**/Writing/');
- await page.locator('main').getByRole('heading',{name:'Shivambu',exact:true}).getByRole('link').click();await page.waitForURL('**/Shivambu/');
+ await page.locator('main').getByRole('heading',{name:'Śivāmbu',exact:true}).getByRole('link').click();await page.waitForURL('**/Shivambu/');
  assert.equal(await page.locator('.skip-link').getAttribute('href'),'#main');
  await page.getByRole('link',{name:/Beginning with the Body/}).click();
  await page.waitForURL('**/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html');
  assert.equal(await page.locator('h1').textContent(),'Beginning with the Body’s Own Waters');
  assert.equal(await page.locator('.site-section').getAttribute('href'),'/Shivambu/');
- await page.getByRole('link',{name:'← Shivambu',exact:true}).click();await page.waitForURL('**/Shivambu/');
+ await page.getByRole('link',{name:'← Śivāmbu',exact:true}).click();await page.waitForURL('**/Shivambu/');
  await page.getByRole('link',{name:'First Waters'}).click();await page.waitForURL('**/The-Living-Year/shivambu-beginning/');
  for(const [label,url,fragment] of [[/Reading the Waters/,'**/The-Living-Year/#circles','circles'],[/The Living Waters/,'**/The-Living-Year/living-waters/',null],[/A conversation/,'**/conversations/#subjects','subjects']]){
   await page.goto(base+'/Shivambu/');await page.locator('main').getByRole('link',{name:label}).first().click();
@@ -112,7 +112,7 @@ try {
  assert.equal(await page.locator('.site-section').getAttribute('href'),'/Ways-of-Living/');
  await page.getByRole('link',{name:'← Ways of Living',exact:true}).click();await page.waitForURL('**/Ways-of-Living/');
  for(const [from,to] of redirects){await page.goto(base+from);await page.waitForURL('**'+to);}
- await page.goto(base+'/Writing/');await page.locator('main').getByRole('heading',{name:'Shivambu',exact:true}).getByRole('link').click();await page.waitForURL('**/Shivambu/');
+ await page.goto(base+'/Writing/');await page.locator('main').getByRole('heading',{name:'Śivāmbu',exact:true}).getByRole('link').click();await page.waitForURL('**/Shivambu/');
  const before=await page.locator('html').getAttribute('data-theme');await page.getByRole('button',{name:/Switch to .* theme/}).click();assert.notEqual(await page.locator('html').getAttribute('data-theme'),before);
  assert.deepEqual(failures,[]);
  const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const plain=await noJS.newPage();await plain.goto(base+'/');

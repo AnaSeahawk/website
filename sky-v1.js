@@ -57,16 +57,19 @@
     var box = el.querySelector('[data-sky-text]');
     var shown = span('sky-glyphs');
     shown.setAttribute('aria-hidden', 'true');
-    shown.appendChild(span('sky-g', '\u2609\uFE0E'));
-    shown.appendChild(document.createTextNode(' ' + deg(sun) + ' '));
-    shown.appendChild(span('sky-g', glyph(sun)));
-    shown.appendChild(document.createTextNode('  ·  '));
-    shown.appendChild(span('sky-g', '\u263D\uFE0E'));
-    shown.appendChild(document.createTextNode(' ' + deg(moon) + ' '));
-    shown.appendChild(span('sky-g', glyph(moon)));
-    shown.appendChild(document.createTextNode('  ·  '));
-    shown.appendChild(moonIcon(e));
-    shown.appendChild(document.createTextNode(' ' + lunDeg(e) + ' ' + p));
+    /* Three parts, the Sun, the Moon and the lunation, each kept whole, so
+       a narrow screen wraps the line between them. The dots that divide
+       them are drawn by shape-v1.css. */
+    function part() { var s = span('sky-part'); shown.appendChild(s); return s; }
+    var sunPart = part(), moonPart = part(), lunPart = part();
+    sunPart.appendChild(span('sky-g', '\u2609\uFE0E'));
+    sunPart.appendChild(document.createTextNode(' ' + deg(sun) + ' '));
+    sunPart.appendChild(span('sky-g', glyph(sun)));
+    moonPart.appendChild(span('sky-g', '\u263D\uFE0E'));
+    moonPart.appendChild(document.createTextNode(' ' + deg(moon) + ' '));
+    moonPart.appendChild(span('sky-g', glyph(moon)));
+    lunPart.appendChild(moonIcon(e));
+    lunPart.appendChild(document.createTextNode(' ' + lunDeg(e) + ' ' + p));
     box.textContent = '';
     box.appendChild(span('visually-hidden', words));
     box.appendChild(shown);
