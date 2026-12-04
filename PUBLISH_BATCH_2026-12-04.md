@@ -2,12 +2,12 @@
 
 ## Āyurveda — the doorway, and The Art of Making Space
 
-Status: prepared 4 December on the local branch `essays-release`, not pushed. Awaiting Ana's word to publish.
+Status: published 4 December. Ana approved after reading the doorway and walking through the preview: "The doorway reads well, go ahead and publish."
 
-Ana chose the essays' home on 4 December: "We use the Ayurveda doorway, and we're going to do a rebuild of ways of living later." Āyurveda's front page becomes a doorway with a short introduction and two works side by side. She chose Essay I's subtitle, "The architecture of possibility", the same day and said to start building.
+Ana chose the essays' home on 4 December: "We use the Ayurveda doorway, and we're going to do a rebuild of ways of living later." Āyurveda's front page becomes a doorway with a short introduction and two works side by side. She chose Essay I's subtitle, "The architecture of possibility", the same day and said to start building. After seeing the preview she asked for an index on each doorway card ("even if it's a visual, like a labeled visual"), approved two section headings (III "By degrees", IV "The disposition we bring"), and gave Essay IV a new subtitle, "The ecology of becoming".
 
 - Pages:
-  - `Ayurveda/index.html` is now the room's doorway: a three-sentence introduction and two cards, The Language of Life and The Art of Making Space. It is new text, from `in-development/ayurveda/drafts/00-doorway.md`.
+  - `Ayurveda/index.html` is now the room's doorway: a three-sentence introduction and two cards, The Language of Life and The Art of Making Space. Each card holds its work's index: Introduction, then the parts with their subtitles, the pathways with their marks and the essays with their numerals. It is new text, from `in-development/ayurveda/drafts/00-doorway.md`.
   - `Ayurveda/pathways.html` is a new address for the room's introduction and five pathways, published 1 December. Its text is unchanged; it is now titled The Language of Life, "An introduction and five pathways".
   - The five pathway pages keep their addresses. The closing path of each leads back to the five pathways, and The Spoken Word's leads on to the essays. Two lines now link the essays: Self-Observation's "the ways of living", and The Spoken Word's "The ways of living, in *The Art of Making Space*, follow language into the unfolding of a life", which replaces "still to come".
   - `Ayurveda/the-art-of-making-space/` holds the series' introduction (`index.html`), the seven essays, and six drawings in `assets/`. They are built from the-vessel, `in-development/making-space/` (`site/build.py --release`, run after the room's own release). The drafts stay the text of record.
