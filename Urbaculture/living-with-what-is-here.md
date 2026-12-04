@@ -9,9 +9,9 @@ visibility: public
 claim_tier: aptopadesha
 ---
 
-# Urbaculture
+# Living with What Is Here
 
-*Living with What Is Here*
+*Cultivating a habitat*
 
 ![Six hand-drawn plates: Culture is Cultivated, showing inherited and cultivated strands woven together; A Room for Living, a plant-filled room with natural fibres, a simple kitchen and open floor; Sun, Shade, and Moving Air, showing a woven screen, cross ventilation and a high vent; Materials in Motion, comparing a conventional grow–eat–flush–treat–discharge loop with a grow–eat–collect–compost–soil loop; Eco Enzyme, fruit peels, sugar and water fermenting over about three months; and The Vivarium, a shaded, vine-covered tropical patio.](/assets/urbaculture/urbaculture-plates-v1.jpg)
 

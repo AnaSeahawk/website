@@ -54,4 +54,4 @@ A clear patch of floor gives the room another kind of usefulness. A yoga mat off
 
 Furniture, storage, light, and belongings form the setting. The people who live there bring it to life.
 
-A [Place Reading](/Ways-of-Living/home-and-habitat/place-readings.html) brings this attention to a particular home or rental: how the rooms are used, what already works, and what changes could make daily life easier and more pleasurable. The work begins with the place and the people it is meant to hold.
+A [Place Reading](/Urbaculture/place-readings.html) brings this attention to a particular home or rental: how the rooms are used, what already works, and what changes could make daily life easier and more pleasurable. The work begins with the place and the people it is meant to hold.

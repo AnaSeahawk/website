@@ -3,7 +3,7 @@ exclude:
   - "sovereign-biophysics-distillation/**/*.md"
   - "Foundations/*.md"
   - "About/*.md"
-  - "Ways-of-Living/README.md"
+  - "Urbaculture/README.md"
   - "tests"
   # Drafts and working documents: kept in the repository, not served.
   - "Relationship/*.md"
@@ -12,7 +12,7 @@ exclude:
   - "The-Vessel/*.md"
   - "archive/*.md"
   - "The-Living-Year/*.md"
-  - "Ways-of-Living/home-and-habitat/*.md"
+  - "Urbaculture/*.md"
   - "tools"
   - "README.md"
   - "ARCHITECTURE.md"
