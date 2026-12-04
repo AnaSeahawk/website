@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="sob-t sob-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-ink{fill:#efe6d6}.dg-f-sage{fill:#97b08f}.dg-s-gold{stroke:#c9a96a}}]]></style>
+<title id="sob-t">Stages of becoming</title><desc id="sob-d">A winding path from encounter through practice, recognition, transformation and renewal, running on past the last of them. Beneath it: क्रम krama, gradual progression.</desc>
+<rect width="680" height="520" fill="#faf8f1" class="dg-f-bg"/>
+<path d="M70 292 C145.0 292 145.0 112 220 112 C280.0 112 280.0 292 340 292 C405.0 292 405.0 112 470 112 C537.0 112 537.0 292 604 292 H652" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<path d="M640 282 L652 292 L640 302" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<circle cx="70.0" cy="292.0" r="9" fill="#849575" class="dg-f-sage"/>
+<circle cx="220.0" cy="112.0" r="9" fill="#849575" class="dg-f-sage"/>
+<circle cx="340.0" cy="292.0" r="9" fill="#849575" class="dg-f-sage"/>
+<circle cx="470.0" cy="112.0" r="9" fill="#849575" class="dg-f-sage"/>
+<circle cx="604.0" cy="292.0" r="9" fill="#849575" class="dg-f-sage"/>
+<text x="70.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Encounter</text>
+<text x="220.0" y="86.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Practice</text>
+<text x="340.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Recognition</text>
+<text x="470.0" y="86.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Transformation</text>
+<text x="604.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#393d35" class="dg-f-ink">Renewal</text>
+<text x="340.0" y="418.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="40" fill="#393d35" class="dg-f-ink" xml:lang="sa">क्रम</text>
+<text x="340.0" y="456.0" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-style="italic" fill="#393d35" class="dg-f-ink">krama</text>
+<text x="340.0" y="488.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" class="dg-f-ink">gradual progression</text>
+</svg>

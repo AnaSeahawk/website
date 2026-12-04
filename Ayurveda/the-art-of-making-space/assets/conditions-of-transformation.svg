@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" role="img" aria-labelledby="cot-t cot-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-core{fill:#3a3125}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-f-soft{fill:#c4b9aa}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="cot-t">Conditions of transformation</title><desc id="cot-d">Conditions of transformation at the centre, with the essay&#x27;s eight words around it, clockwise from the top: गुण guṇa, quality; देश deśa, place; काल kāla, time; मात्रा mātrā, measure; अग्नि agni, fire; भाव bhāva, disposition; युक्ति yukti, coordination; क्रम krama, sequence.</desc>
+<rect width="680" height="680" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="340.0" cy="340.0" r="244" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" stroke-dasharray="4 9"/>
+<path d="M340.0 240.0 L340.0 166.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M410.7 269.3 L463.0 217.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M440.0 340.0 L514.0 340.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M410.7 410.7 L463.0 463.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M340.0 440.0 L340.0 514.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M269.3 410.7 L217.0 463.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M240.0 340.0 L166.0 340.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M269.3 269.3 L217.0 217.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<circle cx="340.0" cy="340.0" r="100" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<text x="340.0" y="332.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#393d35" class="dg-f-ink">Conditions of</text>
+<text x="340.0" y="364.0" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="600" fill="#393d35" class="dg-f-ink">transformation</text>
+<circle cx="340.0" cy="96.0" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="340.0" y="84.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">गुण</text>
+<text x="340.0" y="112.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">guṇa</text>
+<text x="340.0" y="136.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">quality</text>
+<circle cx="512.5" cy="167.5" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="512.5" y="155.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">देश</text>
+<text x="512.5" y="183.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">deśa</text>
+<text x="512.5" y="207.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">place</text>
+<circle cx="584.0" cy="340.0" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="584.0" y="328.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">काल</text>
+<text x="584.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">kāla</text>
+<text x="584.0" y="380.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">time</text>
+<circle cx="512.5" cy="512.5" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="512.5" y="500.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">मात्रा</text>
+<text x="512.5" y="528.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">mātrā</text>
+<text x="512.5" y="552.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">measure</text>
+<circle cx="340.0" cy="584.0" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="340.0" y="572.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">अग्नि</text>
+<text x="340.0" y="600.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">agni</text>
+<text x="340.0" y="624.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">fire</text>
+<circle cx="167.5" cy="512.5" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="167.5" y="500.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">भाव</text>
+<text x="167.5" y="528.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">bhāva</text>
+<text x="167.5" y="552.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">disposition</text>
+<circle cx="96.0" cy="340.0" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="96.0" y="328.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">युक्ति</text>
+<text x="96.0" y="356.0" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">yukti</text>
+<text x="96.0" y="380.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">coordination</text>
+<circle cx="167.5" cy="167.5" r="70" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="167.5" y="155.5" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="30" fill="#393d35" class="dg-f-ink" xml:lang="sa">क्रम</text>
+<text x="167.5" y="183.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#393d35" class="dg-f-ink">krama</text>
+<text x="167.5" y="207.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#5d6156" class="dg-f-soft">sequence</text>
+</svg>

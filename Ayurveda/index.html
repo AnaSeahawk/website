@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Āyurveda, the language of life: classical teachings in Sanskrit, IAST and English, for recitation, contemplation and practice.">
+  <meta name="description" content="Āyurveda, the knowledge of life, in two works: The Language of Life, its words and classical verses in Sanskrit, IAST and English, and The Art of Making Space, seven essays on ways of living.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#eee9dd">
   <title>Āyurveda · Ana Seahawk</title>
@@ -75,6 +75,15 @@
     .sources { font-size: .9rem; overflow-wrap: anywhere; }
     .draft-badge { position: fixed; left: 1rem; bottom: 1rem; z-index: 50; padding: .45rem .8rem; border-radius: 99px; background: var(--oxblood); color: #fff; font: 600 .72rem/1 var(--body); letter-spacing: .12em; text-transform: uppercase; }
   </style>
+<style>
+    .doors--two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: clamp(1.8rem, 4vw, 2.6rem); }
+    @media (max-width: 860px) { .doors--two { grid-template-columns: minmax(0, 1fr); } }
+    .door--language { --door-accent: #849575; }
+    .door--essays { --door-accent: var(--verdigris); }
+    :root[data-theme='dark'] .door--language { --door-accent: #97b08f; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme]) .door--language { --door-accent: #97b08f; } }
+    .doorway-intro { max-width: 40rem; font-size: 1.12rem; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the page</a>
@@ -99,145 +108,21 @@
       <p class="eyebrow"><a href="/Writing/">Writing</a> · a room</p>
       <p class="room-emblem" aria-hidden="true"><span lang="sa">आयुर्वेद</span></p>
       <h1>Āyurveda</h1>
-      <p class="hero-deck">The Language of Life</p>
+      <p class="hero-deck">The knowledge of life</p>
     </div></div></header>
 
     <section class="chapter-section">
-      <div class="shell room room--verdigris">
-        <div>
-          <p class="word-line"><span lang="sa">आयुर्वेद</span> <em lang="sa-Latn">āyurveda</em></p>
-          <p>A page of music can be beautiful before it can be read. Notes rest on their lines; Sanskrit letters hang from one. The eye takes in the shapes, and something in the body answers before the mind can name what it sees.</p>
-          <p><em>Āyurveda</em> is such a word. <em>Āyus</em>, life, joined with <em>veda</em>, knowledge: the knowledge of life. The name itself is music. Where <em>āyus</em> meets <em>veda</em>, the <em>s</em> turns to <em>r</em>: in Sanskrit, sounds change each other when they meet.</p>
+      <div class="shell">
+        <div class="doorway-intro">
+          <p>Two works live here, and they answer each other. In one, the words come first, and experience gives them life. In the other, experience comes first, and the words give it a language.</p>
         </div>
-        <a class="lamp" href="the-cultivation-of-understanding.html">
-          <span>Begin here</span>
-          <b>III · The Cultivation of Understanding</b>
-          <p>A word, a verse, a mantra: twelve recitations to carry into the day.</p>
-        </a>
-      </div>
-    </section>
-    <section class="chapter-section">
-      <div class="chapter-layout">
-        <aside class="margin-note"><span class="note-number">LANGUAGE</span></aside>
-        <div class="reading-column">
-          <p>Within this language lives an understanding of how body, mind, senses and consciousness belong with nourishment, time and the natural world. Health, in its words, is harmony: an equilibrium lived, lost and found again.</p>
-          <p>Each word opens a window onto the nature of life. Through them grows a vocabulary of qualities, relationships, rhythms, nourishment and transformation. As the language becomes familiar, we begin to perceive ourselves differently.</p>
-          <p>Understanding is only the first step. A teaching may be read, remembered, recited, contemplated, and at last embodied. A single encounter can stir something. A single sentence can change how an experience is perceived, and with it the feeling in the body and what comes next. There is an alchemy in the meeting of language, attention and consciousness.</p>
-          <p>Recitation is how this relationship is tended.</p>
-          <p class="word-line"><span lang="sa">शब्द</span> <em lang="sa-Latn">śabda</em> <span>sound, word</span></p>
-          <p>First, the beauty of the written form. Then the word brought into sound, through transliteration and pronunciation. Then its meaning, through translation. In contemplation, the meaning meets lived experience.</p>
-          <p>The experience gives life to the word, and the word gives a language to the experience.</p>
-          <p>Here the Sanskrit of the classical Āyurvedic texts is kept whole, and its meaning opened through translation, reflection and new contemplative compositions.</p>
-          <p>A Sanskrit word holds a field of meaning, and context decides which part of it speaks. <em>Agni</em> is fire, and digestion, and the transformation by which what is taken in becomes the body; no single English word holds all of it. So each classical verse is given in English twice. First comes a rendering to be read aloud, written to carry the feeling of the verse and nothing it does not say. Then, a tap away, a translation kept close to the Sanskrit. Together they give the verse more body than either could alone. The translations were made in conversation between Ana and Claude. Every passage names its source, and says which printed edition it has been checked against.</p>
+        <div class="doors doors--two" id="works">
+          <a class="door door--language" href="/Ayurveda/pathways.html"><span class="door__verb">Five pathways</span><h3>The Language of Life</h3><p>Sanskrit words and classical verses in script, sound and meaning, and the practices of attention they open.</p></a><a class="door door--essays" href="/Ayurveda/the-art-of-making-space/"><span class="door__verb">Seven essays</span><h3>The Art of Making Space</h3><p>Ways of living, from a table by a window to the people in a life, and back to the table.</p></a>
         </div>
       </div>
     </section>
-    <section class="chapter-section chapter-section--wash" id="pathways">
-      <div class="chapter-layout">
-        <aside class="margin-note"><span class="note-number">PATHWAYS</span></aside>
-        <div class="reading-column">
-          <p>Five pathways lead on from here, in no fixed order. A person may arrive through a word, a practical question, a classical passage, or an experience whose meaning has not yet found expression.</p>
-          <ol class="pathways"><li><a class="pathway" href="the-classical-foundations.html"><span class="pathway__mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
 
-
-<path d="M32.0 18.0 L14.0 44.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
-<path d="M32.0 18.0 L32.0 51.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
-<path d="M32.0 18.0 L50.0 44.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
-<circle cx="32.0" cy="16.0" r="9" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
-<circle cx="14.0" cy="44.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<circle cx="50.0" cy="44.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<circle cx="32.0" cy="51.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-</svg>
-</span><span class="pathway__body"><span class="pathway__num">I</span><span class="pathway__title">The Classical Foundations</span><span class="pathway__sub">Returning to the source.</span><span class="pathway__desc">The original passages, in Devanagari, IAST and English, each with its source.</span></span></a></li><li><a class="pathway" href="the-language-of-life.html"><span class="pathway__mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-
-
-<circle cx="32.0" cy="32.0" r="22" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" stroke-dasharray="2 3"/>
-<circle cx="32.0" cy="32.0" r="13" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.2" stroke-dasharray="1.5 2.5"/>
-<circle cx="32.0" cy="32.0" r="8" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
-<circle cx="32.0" cy="10.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="46.1" cy="15.1" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="53.7" cy="28.2" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="51.1" cy="43.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="39.5" cy="52.7" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="24.5" cy="52.7" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="12.9" cy="43.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="10.3" cy="28.2" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-<circle cx="17.9" cy="15.1" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
-</svg>
-</span><span class="pathway__body"><span class="pathway__num">II</span><span class="pathway__title">The Language of Life</span><span class="pathway__sub">Learning to perceive through Āyurveda.</span><span class="pathway__desc">The words themselves: their roots, their classical use, and the way each opens onto life.</span></span></a></li><li><a class="pathway" href="the-cultivation-of-understanding.html"><span class="pathway__mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-
-
-<circle cx="32.0" cy="32.0" r="25" fill="#f4efe2" stroke="#a38c60" class="dg-f-pale dg-s-gold" stroke-width="2"/>
-<circle cx="32.0" cy="32.0" r="16.5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<circle cx="32.0" cy="32.0" r="8" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
-</svg>
-</span><span class="pathway__body"><span class="pathway__num">III</span><span class="pathway__title">The Cultivation of Understanding</span><span class="pathway__sub">From knowledge to embodied practice.</span><span class="pathway__desc">Original mantras in English, each beneath the word and verse it grows from.</span></span></a></li><li><a class="pathway" href="the-art-of-self-observation.html"><span class="pathway__mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-
-
-<circle cx="32.0" cy="32.0" r="20" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" stroke-dasharray="2 3"/>
-<path d="M32.0 12.0 L32.0 52.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<path d="M12.0 32.0 L52.0 32.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<ellipse cx="32.0" cy="11.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
-<ellipse cx="53.0" cy="32.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
-<ellipse cx="32.0" cy="53.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
-<ellipse cx="11.0" cy="32.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
-<circle cx="32.0" cy="32.0" r="10" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
-</svg>
-</span><span class="pathway__body"><span class="pathway__num">IV</span><span class="pathway__title">The Art of Self-Observation</span><span class="pathway__sub">Living the teachings.</span><span class="pathway__desc">Knowledge becomes a practice of attention to the body, the senses, the mind, habits and the rhythms of life.</span></span></a></li><li><a class="pathway" href="the-spoken-word.html"><span class="pathway__mark"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-
-
-<circle cx="32.0" cy="23.0" r="13" fill="#a38c60" stroke="#a38c60" class="dg-f-gold dg-s-gold" stroke-width="1.8" fill-opacity="0.18"/>
-<circle cx="24.0" cy="37.0" r="13" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.8" fill-opacity="0.2"/>
-<circle cx="40.0" cy="37.0" r="13" fill="#b59a78" stroke="#b59a78" class="dg-f-tan dg-s-tan" stroke-width="1.8" fill-opacity="0.18"/>
-</svg>
-</span><span class="pathway__body"><span class="pathway__num">V</span><span class="pathway__title">The Spoken Word</span><span class="pathway__sub">The alchemy of language and sound.</span><span class="pathway__desc">Sound felt through the body, and the silence that follows it.</span></span></a></li></ol>
-        </div>
-      </div>
-    </section>
-    <section class="chapter-section">
-      <div class="chapter-layout">
-        <aside class="margin-note"><span class="note-number">THE FIELD</span></aside>
-        <div class="reading-column">
-          <figure class="plate"><a href="assets/living-field-of-inquiry.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="lf-t lf-d">
-
-<title id="lf-t">A living field of inquiry</title><desc id="lf-d">A living field of inquiry at the centre, with six paths around it: Āyurveda, language of life; Alchemy, transformation; The Circles, shared inquiry; Ways of Living, embodied practice; The Spoken Word, resonance; Practical Arts, everyday life.</desc>
-<rect width="700" height="700" fill="#faf8f1" class="dg-f-bg"/>
-<circle cx="350.0" cy="350.0" r="232" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" stroke-dasharray="4 9"/>
-<path d="M350.0 350.0 L350.0 118.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<path d="M350.0 350.0 L550.9 234.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<path d="M350.0 350.0 L550.9 466.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<path d="M350.0 350.0 L350.0 582.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<path d="M350.0 350.0 L149.1 466.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<path d="M350.0 350.0 L149.1 234.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
-<ellipse cx="350.0" cy="118.0" rx="114" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<text x="350.0" y="114.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Āyurveda</text>
-<text x="350.0" y="142.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Language of life</text>
-<ellipse cx="550.9" cy="234.0" rx="114" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<text x="550.9" y="230.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Alchemy</text>
-<text x="550.9" y="258.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Transformation</text>
-<ellipse cx="550.9" cy="466.0" rx="114" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<text x="550.9" y="462.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">The Circles</text>
-<text x="550.9" y="490.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Shared inquiry</text>
-<ellipse cx="350.0" cy="582.0" rx="114" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<text x="350.0" y="578.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Ways of Living</text>
-<text x="350.0" y="606.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Embodied practice</text>
-<ellipse cx="149.1" cy="466.0" rx="114" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<text x="149.1" y="462.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">The Spoken Word</text>
-<text x="149.1" y="490.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Resonance</text>
-<ellipse cx="149.1" cy="234.0" rx="114" ry="54" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
-<text x="149.1" y="230.0" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="600" fill="#393d35" class="dg-f-ink">Practical Arts</text>
-<text x="149.1" y="258.0" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#393d35" class="dg-f-ink">Everyday life</text>
-<circle cx="350.0" cy="350.0" r="114" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
-<text x="350.0" y="344.0" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="600" fill="#393d35" class="dg-f-ink">A living field</text>
-<text x="350.0" y="374.0" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#393d35" class="dg-f-ink">of inquiry</text>
-</svg>
-</a><figcaption>Āyurveda within the wider field.</figcaption></figure>
-          <p>The art of living is the art of discovering oneself, and of becoming available to what can only be discovered through relationship.</p>
-          <p>These pages create the conditions in which understanding can continue to come into being. The depth of an encounter opens a space where something within us becomes available to be recognised and understood, and where healing may unfold of its own accord. We cannot determine what that experience will be. We can, however, attend to the quality of the space we create.</p>
-        </div>
-      </div>
-    </section>
-    <section class="chapter-section"><div class="reading-shell"><nav class="reading-path" aria-label="Continue reading"><a href="/Writing/">← Writing</a><a href="the-cultivation-of-understanding.html">Begin here: The Cultivation of Understanding →</a></nav></div></section>
+    <section class="chapter-section"><div class="reading-shell"><nav class="reading-path" aria-label="Continue reading"><a href="/Writing/">← Writing</a></nav></div></section>
   </main>
   <footer class="shell site-footer"><div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div><p class="closing">What matters most is the path of Heart.</p><p>© Ana Seahawk</p></div></div><nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></nav></footer>
   <script src="/theme-v1.js" defer></script>

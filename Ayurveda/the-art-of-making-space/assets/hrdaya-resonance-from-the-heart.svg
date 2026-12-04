@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="hrd-t hrd-d">
+<style><![CDATA[@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400&display=swap");@media (prefers-color-scheme: dark){.dg-f-bg{fill:#1b181d}.dg-f-ink{fill:#efe6d6}.dg-f-leaf{fill:#27302a}.dg-s-bg{stroke:#1b181d}.dg-s-gold{stroke:#c9a96a}.dg-s-sage{stroke:#97b08f}}]]></style>
+<title id="hrd-t">Hṛdaya, resonance from the heart</title><desc id="hrd-d">हृदय hṛdaya, the heart, at the centre. Above it, widening: lived experience, recognition, resonance, beyond the known. Below it: understanding, new relationships, unfolding possibilities.</desc>
+<rect width="640" height="640" fill="#faf8f1" class="dg-f-bg"/>
+<circle cx="320.0" cy="320.0" r="70" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="1"/>
+<circle cx="320.0" cy="320.0" r="125" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.8"/>
+<circle cx="320.0" cy="320.0" r="180" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.62"/>
+<circle cx="320.0" cy="320.0" r="235" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.46"/>
+<circle cx="320.0" cy="320.0" r="290" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2" opacity="0.32"/>
+<circle cx="320.0" cy="320.0" r="66" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<text x="320.0" y="312.0" text-anchor="middle" font-family="'Noto Serif Devanagari','Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',serif" font-size="38" fill="#393d35" class="dg-f-ink" xml:lang="sa">हृदय</text>
+<text x="320.0" y="340.0" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-style="italic" fill="#393d35" class="dg-f-ink">hṛdaya</text>
+<text x="320.0" y="364.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#393d35" class="dg-f-ink">the heart</text>
+<text x="320.0" y="230.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Lived experience</text>
+<text x="320.0" y="175.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Recognition</text>
+<text x="320.0" y="120.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Resonance</text>
+<text x="320.0" y="65.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Beyond the known</text>
+<text x="320.0" y="424.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Understanding</text>
+<text x="320.0" y="479.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">New relationships</text>
+<text x="320.0" y="534.0" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#393d35" stroke="#faf8f1" class="dg-f-ink dg-s-bg" paint-order="stroke" stroke-width="5" stroke-linejoin="round">Unfolding possibilities</text>
+</svg>
