@@ -114,11 +114,12 @@ try {
  // Āyurveda: the doorway, its two works, and the essays read through all seven and back to the first.
  await page.goto(base+'/Writing/');await page.locator('#ayurveda').getByRole('link',{name:'Āyurveda',exact:true}).click();await page.waitForURL('**/Ayurveda/');
  assert.equal(await page.locator('.doors--two .door').count(),2);
- await page.locator('.doors--two').getByRole('link',{name:/The Language of Life/}).click();await page.waitForURL('**/Ayurveda/pathways.html');
+ assert.equal(await page.locator('.door--language .door-index a').count(),6);assert.equal(await page.locator('.door--essays .door-index a').count(),8);
+ await page.locator('.door--language h3 a').click();await page.waitForURL('**/Ayurveda/pathways.html');
  assert.equal(await page.locator('h1').textContent(),'The Language of Life');
  assert.equal(await page.locator('#pathways .pathway').count(),5);
  await page.getByRole('link',{name:'← Āyurveda',exact:true}).click();await page.waitForURL('**/Ayurveda/');
- await page.locator('.doors--two').getByRole('link',{name:/The Art of Making Space/}).click();await page.waitForURL('**/Ayurveda/the-art-of-making-space/');
+ await page.locator('.door--essays h3 a').click();await page.waitForURL('**/Ayurveda/the-art-of-making-space/');
  assert.equal(await page.locator('ol.pathways a.pathway').count(),7);
  await page.getByRole('link',{name:/Begin: I · The Art of Making Space/}).click();await page.waitForURL('**/the-art-of-making-space/the-art-of-making-space.html');
  for(let i=0;i<6;i++){const next=page.locator('nav.reading-path a').nth(1);const href=await next.getAttribute('href');await next.click();await page.waitForURL('**/the-art-of-making-space/'+href);}
@@ -126,6 +127,7 @@ try {
  await page.locator('nav.reading-path a').nth(1).click();await page.waitForURL('**/the-art-of-making-space/the-art-of-making-space.html');
  await page.getByRole('link',{name:'← The Art of Making Space',exact:true}).click();await page.waitForURL('**/Ayurveda/the-art-of-making-space/');
  await page.getByRole('link',{name:'← Āyurveda',exact:true}).click();await page.waitForURL('**/Ayurveda/');
+ await page.goto(base+'/Ayurveda/');await page.locator('.door--essays .door-index a').nth(5).click();await page.waitForURL('**/the-art-of-making-space/the-freedom-to-discover-ones-own-way.html');
  await page.goto(base+'/Ayurveda/the-spoken-word.html');await page.getByRole('link',{name:'The Art of Making Space →'}).click();await page.waitForURL('**/Ayurveda/the-art-of-making-space/');
  await page.goto(base+'/Ayurveda/the-classical-foundations.html');await page.getByRole('link',{name:'← The five pathways',exact:true}).click();await page.waitForURL('**/Ayurveda/pathways.html#pathways');
  for(const [from,to] of redirects){await page.goto(base+from);await page.waitForURL('**'+to);}

@@ -83,6 +83,18 @@
     :root[data-theme='dark'] .door--language { --door-accent: #97b08f; }
     @media (prefers-color-scheme: dark) { :root:not([data-theme]) .door--language { --door-accent: #97b08f; } }
     .doorway-intro { max-width: 40rem; font-size: 1.12rem; }
+    .door h3 a { color: inherit; text-decoration: none; }
+    .door h3 a:hover, .door h3 a:focus-visible { text-decoration: underline; text-decoration-color: var(--door-accent); text-underline-offset: .2em; }
+    .door-index { list-style: none; margin: .6rem 0 0; padding: 0; }
+    .door-index li { border-top: 1px solid var(--line); }
+    .door-index a { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: .85rem; align-items: center; padding: .55rem 0; color: var(--ink); text-decoration: none; }
+    .door-index a:hover .door-index__title, .door-index a:focus-visible .door-index__title { text-decoration: underline; text-decoration-color: var(--door-accent); text-underline-offset: .2em; }
+    .door-index__mark { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 1.5px solid var(--door-accent); background: var(--paper); font-family: var(--display); font-size: 1rem; font-weight: 600; color: var(--door-accent); }
+    .door-index__mark svg { width: 1.9rem; height: 1.9rem; }
+    .door-index__mark--open { border-style: dashed; }
+    .door-index__text { display: grid; }
+    .door-index__title { font-family: var(--display); font-size: 1.18rem; font-weight: 600; line-height: 1.2; }
+    .door-index__sub { font-size: .9rem; font-style: italic; color: var(--ink-soft); }
   </style>
 </head>
 <body>
@@ -117,7 +129,60 @@
           <p>Two works live here, and they answer each other. In one, the words come first, and experience gives them life. In the other, experience comes first, and the words give it a language.</p>
         </div>
         <div class="doors doors--two" id="works">
-          <a class="door door--language" href="/Ayurveda/pathways.html"><span class="door__verb">Five pathways</span><h3>The Language of Life</h3><p>Sanskrit words and classical verses in script, sound and meaning, and the practices of attention they open.</p></a><a class="door door--essays" href="/Ayurveda/the-art-of-making-space/"><span class="door__verb">Seven essays</span><h3>The Art of Making Space</h3><p>Ways of living, from a table by a window to the people in a life, and back to the table.</p></a>
+          <div class="door door--language"><span class="door__verb">Five pathways</span><h3><a href="/Ayurveda/pathways.html">The Language of Life</a></h3><p>Sanskrit words and classical verses in script, sound and meaning, and the practices of attention they open.</p><ol class="door-index"><li><a href="/Ayurveda/pathways.html"><span class="door-index__mark door-index__mark--open" aria-hidden="true"></span><span class="door-index__text"><span class="door-index__title">Introduction</span></span></a></li><li><a href="/Ayurveda/the-classical-foundations.html"><span class="door-index__mark" aria-hidden="true"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<path d="M32.0 18.0 L14.0 44.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<path d="M32.0 18.0 L32.0 51.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<path d="M32.0 18.0 L50.0 44.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="2.5"/>
+<circle cx="32.0" cy="16.0" r="9" fill="#e0d2b6" stroke="#a38c60" class="dg-f-core2 dg-s-gold" stroke-width="2"/>
+<circle cx="14.0" cy="44.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="50.0" cy="44.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="32.0" cy="51.0" r="6" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+</svg>
+</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">I · </span>The Classical Foundations</span><span class="door-index__sub">Returning to the source</span></span></a></li><li><a href="/Ayurveda/the-language-of-life.html"><span class="door-index__mark" aria-hidden="true"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<circle cx="32.0" cy="32.0" r="22" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" stroke-dasharray="2 3"/>
+<circle cx="32.0" cy="32.0" r="13" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.2" stroke-dasharray="1.5 2.5"/>
+<circle cx="32.0" cy="32.0" r="8" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+<circle cx="32.0" cy="10.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="46.1" cy="15.1" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="53.7" cy="28.2" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="51.1" cy="43.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="39.5" cy="52.7" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="24.5" cy="52.7" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="12.9" cy="43.0" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="10.3" cy="28.2" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+<circle cx="17.9" cy="15.1" r="4" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.5"/>
+</svg>
+</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">II · </span>The Language of Life</span><span class="door-index__sub">Learning to perceive through Āyurveda</span></span></a></li><li><a href="/Ayurveda/the-cultivation-of-understanding.html"><span class="door-index__mark" aria-hidden="true"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<circle cx="32.0" cy="32.0" r="25" fill="#f4efe2" stroke="#a38c60" class="dg-f-pale dg-s-gold" stroke-width="2"/>
+<circle cx="32.0" cy="32.0" r="16.5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="2"/>
+<circle cx="32.0" cy="32.0" r="8" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+</svg>
+</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">III · </span>The Cultivation of Understanding</span><span class="door-index__sub">From knowledge to embodied practice</span></span></a></li><li><a href="/Ayurveda/the-art-of-self-observation.html"><span class="door-index__mark" aria-hidden="true"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<circle cx="32.0" cy="32.0" r="20" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" stroke-dasharray="2 3"/>
+<path d="M32.0 12.0 L32.0 52.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<path d="M12.0 32.0 L52.0 32.0" fill="none" stroke="#a38c60" class="dg-s-gold" stroke-width="1.5" opacity="0.7"/>
+<ellipse cx="32.0" cy="11.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
+<ellipse cx="53.0" cy="32.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
+<ellipse cx="32.0" cy="53.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
+<ellipse cx="11.0" cy="32.0" rx="8" ry="5" fill="#e5eadc" stroke="#849575" class="dg-f-leaf dg-s-sage" stroke-width="1.8"/>
+<circle cx="32.0" cy="32.0" r="10" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold" stroke-width="2"/>
+</svg>
+</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">IV · </span>The Art of Self-Observation</span><span class="door-index__sub">Living the teachings</span></span></a></li><li><a href="/Ayurveda/the-spoken-word.html"><span class="door-index__mark" aria-hidden="true"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+
+
+<circle cx="32.0" cy="23.0" r="13" fill="#a38c60" stroke="#a38c60" class="dg-f-gold dg-s-gold" stroke-width="1.8" fill-opacity="0.18"/>
+<circle cx="24.0" cy="37.0" r="13" fill="#849575" stroke="#849575" class="dg-f-sage dg-s-sage" stroke-width="1.8" fill-opacity="0.2"/>
+<circle cx="40.0" cy="37.0" r="13" fill="#b59a78" stroke="#b59a78" class="dg-f-tan dg-s-tan" stroke-width="1.8" fill-opacity="0.18"/>
+</svg>
+</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">V · </span>The Spoken Word</span><span class="door-index__sub">The alchemy of language and sound</span></span></a></li></ol></div><div class="door door--essays"><span class="door__verb">Seven essays</span><h3><a href="/Ayurveda/the-art-of-making-space/">The Art of Making Space</a></h3><p>Ways of living, from a table by a window to the people in a life, and back to the table.</p><ol class="door-index"><li><a href="/Ayurveda/the-art-of-making-space/"><span class="door-index__mark door-index__mark--open" aria-hidden="true"></span><span class="door-index__text"><span class="door-index__title">Introduction</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/the-art-of-making-space.html"><span class="door-index__mark" aria-hidden="true">I</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">I · </span>The Art of Making Space</span><span class="door-index__sub">The architecture of possibility</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/from-habituation-to-nourishment.html"><span class="door-index__mark" aria-hidden="true">II</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">II · </span>From Habituation to Nourishment</span><span class="door-index__sub">Recognising what sustains life</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/the-art-of-release.html"><span class="door-index__mark" aria-hidden="true">III</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">III · </span>The Art of Release</span><span class="door-index__sub">The impermanence of things, experiences and memories</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/the-conditions-of-transformation.html"><span class="door-index__mark" aria-hidden="true">IV</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">IV · </span>The Conditions of Transformation</span><span class="door-index__sub">The art of cultivating possibility</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/the-freedom-to-discover-ones-own-way.html"><span class="door-index__mark" aria-hidden="true">V</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">V · </span>The Freedom to Discover One's Own Way</span><span class="door-index__sub">The art of allowing</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html"><span class="door-index__mark" aria-hidden="true">VI</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">VI · </span>The Art of Being in Relationship</span><span class="door-index__sub">The readiness to meet, and the readiness to let go</span></span></a></li><li><a href="/Ayurveda/the-art-of-making-space/life-as-an-artistic-expression.html"><span class="door-index__mark" aria-hidden="true">VII</span><span class="door-index__text"><span class="door-index__title"><span class="visually-hidden">VII · </span>Life as an Artistic Expression</span><span class="door-index__sub">What emerges between two</span></span></a></li></ol></div>
         </div>
       </div>
     </section>
