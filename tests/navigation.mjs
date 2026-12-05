@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 const {chromium}=await import(process.env.ANA_PLAYWRIGHT_MODULE || 'playwright');
 const base=process.env.ANA_TEST_BASE_URL || 'http://127.0.0.1:18770';
+const somaticPath='/Ways-of-Living/the-body-as-home/somatic-awareness.html';
 const tortoisePath='/sovereign-biophysics-distillation/00-orientation/the-tortoise-in-the-bowl.html';
 const tortoiseNotesPath=tortoisePath.replace('.html','-notes.html');
-const paths=['/','/Shivambu/','/About/','/Urbaculture/','/Urbaculture/home-as-a-relationship.html','/Urbaculture/living-with-what-is-here.html','/Urbaculture/a-room-for-living.html','/Urbaculture/place-readings.html','/Writing/','/Ayurveda/','/Ayurveda/the-classical-foundations.html','/Ayurveda/the-language-of-life.html','/Ayurveda/the-cultivation-of-understanding.html','/Ayurveda/the-art-of-self-observation.html','/Ayurveda/the-spoken-word.html','/Ayurveda/pathways.html','/Ayurveda/the-art-of-making-space/','/Ayurveda/the-art-of-making-space/the-art-of-making-space.html','/Ayurveda/the-art-of-making-space/from-habituation-to-nourishment.html','/Ayurveda/the-art-of-making-space/the-art-of-release.html','/Ayurveda/the-art-of-making-space/the-conditions-of-transformation.html','/Ayurveda/the-art-of-making-space/the-freedom-to-discover-ones-own-way.html','/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html','/Ayurveda/the-art-of-making-space/life-as-an-artistic-expression.html','/conversations/','/The-Living-Year/','/The-Living-Year/keeping-the-year/','/The-Living-Year/living-waters/','/The-Living-Year/shivambu-beginning/','/The-Living-Year/somatic-awareness/','/Foundations/freedom-is-love.html','/Ways-of-Living/the-body-as-home/somatic-awareness.html','/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html','/sovereign-biophysics-distillation/','/sovereign-biophysics-distillation/00-orientation/golden-lexicon.html','/sovereign-biophysics-distillation/00-orientation/how-to-read-this.html','/sovereign-biophysics-distillation/00-orientation/manifesto-clear-mirror.html','/sovereign-biophysics-distillation/00-orientation/shivambu.html','/sovereign-biophysics-distillation/00-orientation/the-first-water.html','/sovereign-biophysics-distillation/00-orientation/the-jar-held-to-the-light.html',tortoisePath,tortoiseNotesPath,'/sovereign-biophysics-distillation/00-orientation/women-of-alchemy.html','/sovereign-biophysics-distillation/30-analysis/analysis-reich-bion-blue-luminosity.html'];
+const paths=['/','/Shivambu/','/About/','/Urbaculture/','/Urbaculture/home-as-a-relationship.html','/Urbaculture/living-with-what-is-here.html','/Urbaculture/a-room-for-living.html','/Urbaculture/place-readings.html','/Writing/','/Ayurveda/','/Ayurveda/the-classical-foundations.html','/Ayurveda/the-language-of-life.html','/Ayurveda/the-cultivation-of-understanding.html','/Ayurveda/the-art-of-self-observation.html','/Ayurveda/the-spoken-word.html','/Ayurveda/pathways.html','/Ayurveda/the-art-of-making-space/','/Ayurveda/the-art-of-making-space/the-art-of-making-space.html','/Ayurveda/the-art-of-making-space/from-habituation-to-nourishment.html','/Ayurveda/the-art-of-making-space/the-art-of-release.html','/Ayurveda/the-art-of-making-space/the-conditions-of-transformation.html','/Ayurveda/the-art-of-making-space/the-freedom-to-discover-ones-own-way.html','/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html','/Ayurveda/the-art-of-making-space/life-as-an-artistic-expression.html','/conversations/','/The-Living-Year/','/The-Living-Year/keeping-the-year/','/The-Living-Year/living-waters/','/The-Living-Year/shivambu-beginning/','/The-Living-Year/somatic-awareness/','/Foundations/freedom-is-love.html',somaticPath,'/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html','/sovereign-biophysics-distillation/','/sovereign-biophysics-distillation/00-orientation/golden-lexicon.html','/sovereign-biophysics-distillation/00-orientation/how-to-read-this.html','/sovereign-biophysics-distillation/00-orientation/manifesto-clear-mirror.html','/sovereign-biophysics-distillation/00-orientation/shivambu.html','/sovereign-biophysics-distillation/00-orientation/the-first-water.html','/sovereign-biophysics-distillation/00-orientation/the-jar-held-to-the-light.html',tortoisePath,tortoiseNotesPath,'/sovereign-biophysics-distillation/00-orientation/women-of-alchemy.html','/sovereign-biophysics-distillation/30-analysis/analysis-reich-bion-blue-luminosity.html'];
 const menuLabels=['The Living Year','Writing','Conversations & Circles','About'];
 // Retired URLs are redirect stubs; each must land on its current page.
 const redirects=[['/Map/','/Writing/'],['/work-with-ana/','/conversations/'],['/work-with-ana/shivambu-beginning/','/The-Living-Year/shivambu-beginning/'],['/work-with-ana/somatic-awareness/','/The-Living-Year/somatic-awareness/'],['/Consultations/','/conversations/'],['/Ways-of-Living/','/Urbaculture/'],['/Ways-of-Living/#home-as-a-relationship','/Urbaculture/home-as-a-relationship.html'],['/Ways-of-Living/home-and-habitat/urbaculture.html','/Urbaculture/living-with-what-is-here.html'],['/Ways-of-Living/home-and-habitat/a-room-for-living.html','/Urbaculture/a-room-for-living.html'],['/Ways-of-Living/home-and-habitat/place-readings.html#hosts','/Urbaculture/place-readings.html#hosts']];
@@ -23,6 +24,41 @@ try {
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`horizontal overflow: ${width} ${theme} ${path}`);
    assert.equal(await page.locator('nav.site-nav a[href="/About/"]').count(),1,path);
    assert.equal(await page.locator('.preview-banner,link[href="/preview.css"],script[src="/preview.js"],meta[name="robots"][content*="noindex"]').count(),0);
+   if(path===somaticPath){
+    const article=page.locator('#somatic-awareness-study');
+    const touch=article.getByRole('button',{name:'Touch',exact:true});
+    const release=article.getByRole('button',{name:'Release',exact:true});
+    const atWall=article.locator('[data-wall-frame="touch"]');
+    const awayFromWall=article.locator('[data-wall-frame="release"]');
+    assert.equal(await release.getAttribute('aria-pressed'),'true');
+    assert.ok(await awayFromWall.isVisible());
+    await awayFromWall.evaluate(img=>img.decode());
+    await touch.click();
+    assert.equal(await touch.getAttribute('aria-pressed'),'true');
+    assert.ok(await atWall.isVisible());
+    await atWall.evaluate(img=>img.decode());
+    assert.ok(await awayFromWall.isHidden());
+    await release.click();
+    assert.ok(await awayFromWall.isVisible());
+    const hand=article.getByRole('button',{name:'Hand',exact:true});
+    await hand.click();
+    assert.equal(await hand.getAttribute('aria-pressed'),'true');
+    assert.equal(await article.locator('.waypoint.active').getAttribute('data-mark'),'hand');
+    assert.equal(await article.locator('output').textContent(),'The palm takes over from the forearm.');
+    const art=article.locator('.sequence img, .play-art img');
+    assert.equal(await art.count(),2);
+    for(const image of await art.all()){
+     await image.scrollIntoViewIfNeeded();
+     await image.evaluate(img=>img.decode());
+    }
+    const notes=article.locator('#somatic-reading-notes');
+    assert.equal(await notes.getAttribute('open'),null);
+    await article.getByRole('link',{name:'Reading note 4'}).click();
+    await page.waitForURL('**/somatic-awareness.html#somatic-note-measure');
+    assert.ok(await article.locator('#somatic-note-measure').isVisible());
+    assert.equal(await article.locator('section#attention, #the-edge, #the-space, #play, #habitat, #ayurveda, #care, #book').count(),8);
+    await page.evaluate(()=>scrollTo(0,0));
+   }
    if(path===tortoisePath){
     const cover=page.locator('.tortoise-hero .field-plate');
     const visibleArt=cover.locator(`.field-art--${theme} img`);
@@ -141,5 +177,5 @@ try {
  assert.deepEqual(failures,[]);
  const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const plain=await noJS.newPage();await plain.goto(base+'/');
  for(const name of menuLabels)assert.ok(await plain.locator('#primary-menu').getByRole('link',{name,exact:true}).isVisible(),`no-JS link ${name}`);
- console.log(`PASS: ${paths.length*3*2} page/viewport/theme combinations; menu/Escape; story/Foundation and essay return paths; Urbaculture room and its reading path; Āyurveda doorway and the seven essays; theme toggle; current intro, three doors and subscription form; redirect stubs; no-JS menu; local assets.`);
+ console.log(`PASS: ${paths.length*3*2} page/viewport/theme combinations; menu/Escape; story/Foundation and essay return paths; Urbaculture room and its reading path; Somatic Awareness figures, reading notes, and legacy anchors; Āyurveda doorway and the seven essays; theme toggle; current intro, three doors and subscription form; redirect stubs; no-JS menu; local assets.`);
 } finally {await browser.close();}

@@ -13,6 +13,8 @@ For the operational meaning of `public`, `community`, and `private`, see
 
 ## Public Front Doors And Holds
 
+- `Ways-of-Living/the-body-as-home/somatic-awareness.html` — revised essay published 2026-12-04 with Ana's approval. The three-part reading moves through contact, measure, and play, with illustrations, movement diagrams, and source notes. The article keeps its address and its links from Writing and The Living Year. See `PUBLISH_BATCH_2026-12-04-somatic-awareness.md`.
+
 - `Ayurveda/` (doorway) and `Ayurveda/the-art-of-making-space/` — the room's doorway and The Art of Making Space, an introduction and seven essays: published 2026-12-04 with Ana's approval. The room's introduction moves to `Ayurveda/pathways.html`. See `PUBLISH_BATCH_2026-12-04.md`.
 
 - `Ayurveda/` — Āyurveda, The Language of Life: the room and its five pathways, published 2026-12-01 with Ana's approval. Fifth room on the Writing page, emblem आयुर्वेद; doorways from Home, About and Somatic Awareness. See `PUBLISH_BATCH_2026-12-01.md`.
