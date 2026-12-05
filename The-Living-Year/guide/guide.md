@@ -145,6 +145,23 @@ A new Moon is 1º ♈︎ of the lunation. By the eight phases, 213º is a full M
 >
 > Dane Rudhyar, “Your Lunation Birthday,” *Horoscope*, 1949–50
 
+## The twelve signs of the lunation
+
+[[part: the-twelve-signs-of-the-lunation]]
+
+- **♈︎ Aries** · 1º–30º · the seed breaks open. The impulse of the New Moon, new and unformed.
+- **♉︎ Taurus** · 31º–60º · rooting. The impulse takes hold and gathers substance.
+- **♊︎ Gemini** · 61º–90º · reaching. The young form looks around, connects and finds words.
+- **♋︎ Cancer** · 91º–120º · the first quarter. A turn to act; the form is given a home and defended.
+- **♌︎ Leo** · 121º–150º · showing. The form steps forward and is seen.
+- **♍︎ Virgo** · 151º–180º · refining. The work is put in order before it is full.
+- **♎︎ Libra** · 181º–210º · the Full Moon. Sun and Moon face each other; the relationship is seen whole.
+- **♏︎ Scorpio** · 211º–240º · taking in. What came to light is absorbed and changes what holds it.
+- **♐︎ Sagittarius** · 241º–270º · carrying out. What has been learned is given further.
+- **♑︎ Capricorn** · 271º–300º · the last quarter. A turn to reorder; what endures is kept.
+- **♒︎ Aquarius** · 301º–330º · loosening. Old forms are let go, and the next is glimpsed.
+- **♓︎ Pisces** · 331º–360º · dissolving. What remains returns to the seed.
+
 ## The eight phases
 
 [[part: the-eight-phases]]
@@ -221,7 +238,7 @@ The pace is never quite even. The Sun travels fastest in early January, when it 
 
 21 December 2026. The Sun reaches 0°00′00″ Capricorn, its first instant in the sign: 1º ♑︎. The Moon stands at 29°00′01″ Taurus, one second into its last degree: 30º ♉︎. From the Sun on to the Moon is 149°00′01″, the 150th degree of the lunation: 150º, gibbous. [→ the eight phases](#the-eight-phases)
 
-**The same everywhere on the Earth.** At that instant it is 20:50 in London, 14:50 in Mexico City, and 07:50 the next morning in Sydney. Three clock times; one moment. The date line names the moment.
+**The same everywhere on the Earth.** At that instant the Sun's own time, solar time, is 20:51 in London, 14:15 in Mexico City, and 06:56 the next morning in Sydney. Three hours of the day; one moment. The date line names the moment.
 
 What it does not give is the local hour: whether the Sun is rising or at its highest in a given sky. That comes from where the lights stand on the horizon, the four points. [→ the day](#the-days-four-points) The zodiac says *when*, for everyone at once. The horizon says *what hour it is here*.
 
@@ -262,7 +279,7 @@ The Moon keeps the same four points, at its own hours. The moment a body reaches
 
 - **The daily turn, clockwise.** Once a day the whole sky turns above the still Earth, carrying the zodiac and the Sun and Moon with it. Each sign rises at the eastern horizon, crosses the meridian in the south and sets in the west. On the chart the turn runs clockwise, so the degree rising and the degree on the meridian move forward through the signs: the whole zodiac rises in a day, about a sign every two hours, some quicker, some slower.
 - **On through the signs, counter-clockwise.** Within that turn the Sun and the Moon move the other way, on through the signs in their order: the Sun about 1º a day, the Moon about 13º. On the chart this runs counter-clockwise. This forward motion is called direct; the Sun and the Moon are always direct. It is the motion the date line reads.
-- **Slowest of all, precession.** Precession is a different, much slower movement: the gates drift backward against the stars, about 1º in 72 years, once round in some 26,000. The signs here are counted from the gates themselves, so they keep their seasons.
+- **Slowest of all, precession.** Precession is a different, much slower movement. The zodiac is the reference: it is counted from the gates, so the signs keep their seasons. The fixed stars move forward through it, about 1º in 72 years, once round in some 26,000.
 - **The two together.** Moving against the turn, the Moon comes back to the horizon about fifty minutes later each day. The Sun comes back about four minutes later against the stars; the clock keeps time by the Sun, so the stars rise four minutes earlier each night, and through the year the whole night sky rounds the seasons.
 - **The four angles.** The Ascendant is the degree rising in the east; the Midheaven, the degree on the meridian toward the south; the Descendant, the degree setting in the west; the IC, the degree at midnight, out of sight, toward the north. In most charts they stand nearer or farther than a quarter apart, as the signs rise quicker or slower.
 

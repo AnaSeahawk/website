@@ -16,3 +16,5 @@ Render the page:
 The A5 edition is the page printed by the browser:
 
     node tools/soli-lunar-guide/print.cjs http://localhost:8765/The-Living-Year/guide/ guide.pdf
+
+Read anywhere before it goes live: `python3 tools/soli-lunar-guide/standalone.py out.html`, then publish out.html to the guide artifact.
