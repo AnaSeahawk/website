@@ -235,3 +235,15 @@ For reference
 ::: note
 Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º ♑︎ is the first degree of Capricorn, from 0°00′ to 0°59′. The year of the world, 5920, runs from the Sun's entry into Aries in 2026 to its entry in 2027. Times in CST; Pacific two hours earlier, Eastern one hour later, Spain seven hours later.
 :::
+
+::: evening
+[Take a seat]{.ev-kicker}
+
+**Monday 21 December 2026 · 14:30–16:30 CST** · by video
+
+Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
+
+[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
+
+[How a Witnessed Circle is held →](/conversations/#held){.ev-more}
+:::

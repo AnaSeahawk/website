@@ -155,6 +155,8 @@
 .cc-evening li{display:grid;grid-template-columns:6.5rem 6.2rem 1fr;align-items:center;column-gap:.6rem}
 .cc-evening li::before{height:1.1rem;margin:0;width:calc(var(--m) * .32rem)}
 .cc-evening span{font-size:.9rem}}
+.cc-call{margin:1.4rem 0 1.8rem;max-width:340px}
+.cc-style__eg{color:inherit;text-decoration:underline;text-decoration-color:var(--door-gather);text-underline-offset:.22em;margin-top:.3rem}
 @media (prefers-reduced-motion:reduce){.cc-card *,.cc-clock *,.cc-seat *{animation:none!important}.cc-card .speak-a,.cc-card .eq-a{opacity:1}}
 @media (max-width:760px){.cc-pair,.cc-facts{grid-template-columns:1fr}.cc-tiles{grid-template-columns:1fr}.cc-seasons{grid-template-columns:repeat(2,minmax(0,1fr))}.cc-group{grid-template-columns:1fr;justify-items:center;text-align:center}.cc-group .cc-h3{text-align:center}}
 </style>
@@ -198,6 +200,19 @@
         <p class="section-kicker">Book a conversation</p>
         <h2 id="book-title">Choose your time.</h2>
         <p class="booking-intro">Introductory prices. A sentence about the subject is plenty.</p>
+        <figure class="cc-card cc-call" data-live><svg viewBox="0 0 240 190" role="img" aria-label="A video call between Ana and you: each lights up in turn while speaking">
+            <defs><clipPath id="cc-pa"><rect x="14" y="30" width="102" height="112" rx="6"/></clipPath><clipPath id="cc-pb"><rect x="124" y="30" width="102" height="112" rx="6"/></clipPath></defs>
+            <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
+            <rect class="bar" x="4" y="4" width="232" height="18" rx="10"/><rect class="bar" x="4" y="14" width="232" height="8"/>
+            <circle class="dot" cx="16" cy="13" r="2.5"/><circle class="dot" cx="24" cy="13" r="2.5"/><circle class="dot" cx="32" cy="13" r="2.5"/>
+            <rect class="pane-a" x="14" y="30" width="102" height="112" rx="6"/><rect class="pane-b" x="124" y="30" width="102" height="112" rx="6"/>
+            <image href="/assets/conversations/ana-speaking.webp" x="8" y="34" width="114" height="114" clip-path="url(#cc-pa)"/>
+            <image href="/assets/conversations/listener.webp" x="118" y="34" width="114" height="114" clip-path="url(#cc-pb)"/>
+            <rect class="speak speak-a" x="14" y="30" width="102" height="112" rx="6"/><rect class="speak speak-b" x="124" y="30" width="102" height="112" rx="6"/>
+            <g class="tag"><rect x="19" y="128" width="34" height="10" rx="3"/><text x="23" y="135.6">Ana</text><g class="eq eq-a"><rect x="40" y="130" width="2" height="6" rx="1"/><rect x="44" y="130" width="2" height="6" rx="1"/><rect x="48" y="130" width="2" height="6" rx="1"/></g></g>
+            <g class="tag"><rect x="129" y="128" width="34" height="10" rx="3"/><text x="133" y="135.6">You</text><g class="eq eq-b"><rect x="150" y="130" width="2" height="6" rx="1"/><rect x="154" y="130" width="2" height="6" rx="1"/><rect x="158" y="130" width="2" height="6" rx="1"/></g></g>
+            <circle class="ctl" cx="98" cy="164" r="8"/><circle class="ctl" cx="120" cy="164" r="8"/><rect class="ox" x="134" y="158" width="20" height="12" rx="6"/>
+          </svg></figure>
         <div class="booking-grid" data-live>
           <a class="booking-card" href="https://cal.com/anaseahawk/20minutes" target="_blank" rel="noopener">
             <svg class="cc-clock" viewBox="0 0 56 56" aria-hidden="true"><circle class="face" cx="28" cy="28" r="22"/><circle class="fill" cx="28" cy="28" r="11" pathLength="100" style="--n:33.4"/></svg>
@@ -267,7 +282,8 @@
             <g transform="rotate(315 120 95)"><g class="cc-p" style="--i:7"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
           </svg></div>
           <figcaption><b>Open Circle</b>
-          <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span></figcaption>
+          <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span>
+          <a class="cc-style__eg" href="https://circle.mother-spirit.com">The Women’s Shivambu Circle is held this way, with Fiona and Megan of Mother Spirit. Booking now →</a></figcaption>
         </figure>
         <figure class="cc-style" id="witnessed-circle">
           <div class="cc-style__art wc"><svg class="wc-svg" viewBox="0 0 400 400" role="img" aria-label="A Witnessed Circle seen from above: around the subject at the centre, an inner ring of seven seats, six of them speaking seats and one left empty, the open seat; around that, an outer ring of listening seats."><circle class="wc-outer" cx="200" cy="200" r="172"/><circle class="wc-inner" cx="200" cy="200" r="108"/><circle class="wc-sun" cx="200" cy="200" r="30"/><circle class="wc-sunring" cx="200" cy="200" r="44"/><circle class="wc-speak" cx="200.0" cy="120.0" r="16"/><circle class="wc-open" cx="137.5" cy="150.1" r="16"/><circle class="wc-speak" cx="122.0" cy="217.8" r="16"/><circle class="wc-speak" cx="165.3" cy="272.1" r="16"/><circle class="wc-speak" cx="234.7" cy="272.1" r="16"/><circle class="wc-speak" cx="278.0" cy="217.8" r="16"/><circle class="wc-speak" cx="262.5" cy="150.1" r="16"/><circle class="wc-listen" cx="175.3" cy="60.2" r="11"/><circle class="wc-listen" cx="129.0" cy="77.0" r="11"/><circle class="wc-listen" cx="91.2" cy="108.7" r="11"/><circle class="wc-listen" cx="66.6" cy="151.4" r="11"/><circle class="wc-listen" cx="58.0" cy="200.0" r="11"/><circle class="wc-listen" cx="66.6" cy="248.6" r="11"/><circle class="wc-listen" cx="91.2" cy="291.3" r="11"/><circle class="wc-listen" cx="129.0" cy="323.0" r="11"/><circle class="wc-listen" cx="175.3" cy="339.8" r="11"/><circle class="wc-listen" cx="224.7" cy="339.8" r="11"/><circle class="wc-listen" cx="271.0" cy="323.0" r="11"/><circle class="wc-listen" cx="308.8" cy="291.3" r="11"/><circle class="wc-listen" cx="333.4" cy="248.6" r="11"/><circle class="wc-listen" cx="342.0" cy="200.0" r="11"/><circle class="wc-listen" cx="333.4" cy="151.4" r="11"/><circle class="wc-listen" cx="308.8" cy="108.7" r="11"/><circle class="wc-listen" cx="271.0" cy="77.0" r="11"/><circle class="wc-listen" cx="224.7" cy="60.2" r="11"/></svg></div>
