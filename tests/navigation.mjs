@@ -1,13 +1,13 @@
 import assert from 'node:assert/strict';
 const {chromium}=await import(process.env.ANA_PLAYWRIGHT_MODULE || 'playwright');
 const base=process.env.ANA_TEST_BASE_URL || 'http://127.0.0.1:18770';
-const somaticPath='/Ways-of-Living/the-body-as-home/somatic-awareness.html';
+const somaticPath='/Ayurveda/the-art-of-inhabiting/somatic-awareness.html';
 const tortoisePath='/sovereign-biophysics-distillation/00-orientation/the-tortoise-in-the-bowl.html';
 const tortoiseNotesPath=tortoisePath.replace('.html','-notes.html');
 const paths=['/','/Shivambu/','/About/','/Urbaculture/','/Urbaculture/home-as-a-relationship.html','/Urbaculture/living-with-what-is-here.html','/Urbaculture/a-room-for-living.html','/Urbaculture/place-readings.html','/Writing/','/Ayurveda/','/Ayurveda/the-classical-foundations.html','/Ayurveda/the-language-of-life.html','/Ayurveda/the-cultivation-of-understanding.html','/Ayurveda/the-art-of-self-observation.html','/Ayurveda/the-spoken-word.html','/Ayurveda/pathways.html','/Ayurveda/the-art-of-making-space/','/Ayurveda/the-art-of-making-space/the-art-of-making-space.html','/Ayurveda/the-art-of-making-space/from-habituation-to-nourishment.html','/Ayurveda/the-art-of-making-space/the-art-of-release.html','/Ayurveda/the-art-of-making-space/the-conditions-of-transformation.html','/Ayurveda/the-art-of-making-space/the-freedom-to-discover-ones-own-way.html','/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html','/Ayurveda/the-art-of-making-space/life-as-an-artistic-expression.html','/conversations/','/The-Living-Year/','/The-Living-Year/keeping-the-year/','/The-Living-Year/living-waters/','/The-Living-Year/shivambu-beginning/','/The-Living-Year/somatic-awareness/','/Foundations/freedom-is-love.html',somaticPath,'/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html','/sovereign-biophysics-distillation/','/sovereign-biophysics-distillation/00-orientation/golden-lexicon.html','/sovereign-biophysics-distillation/00-orientation/how-to-read-this.html','/sovereign-biophysics-distillation/00-orientation/manifesto-clear-mirror.html','/sovereign-biophysics-distillation/00-orientation/shivambu.html','/sovereign-biophysics-distillation/00-orientation/the-first-water.html','/sovereign-biophysics-distillation/00-orientation/the-jar-held-to-the-light.html',tortoisePath,tortoiseNotesPath,'/sovereign-biophysics-distillation/00-orientation/women-of-alchemy.html','/sovereign-biophysics-distillation/30-analysis/analysis-reich-bion-blue-luminosity.html'];
 const menuLabels=['The Living Year','Writing','Conversations & Circles','About'];
 // Retired URLs are redirect stubs; each must land on its current page.
-const redirects=[['/Map/','/Writing/'],['/work-with-ana/','/conversations/'],['/work-with-ana/shivambu-beginning/','/The-Living-Year/shivambu-beginning/'],['/work-with-ana/somatic-awareness/','/The-Living-Year/somatic-awareness/'],['/Consultations/','/conversations/'],['/Ways-of-Living/','/Urbaculture/'],['/Ways-of-Living/#home-as-a-relationship','/Urbaculture/home-as-a-relationship.html'],['/Ways-of-Living/home-and-habitat/urbaculture.html','/Urbaculture/living-with-what-is-here.html'],['/Ways-of-Living/home-and-habitat/a-room-for-living.html','/Urbaculture/a-room-for-living.html'],['/Ways-of-Living/home-and-habitat/place-readings.html#hosts','/Urbaculture/place-readings.html#hosts']];
+const redirects=[['/Map/','/Writing/'],['/work-with-ana/','/conversations/'],['/work-with-ana/shivambu-beginning/','/The-Living-Year/shivambu-beginning/'],['/work-with-ana/somatic-awareness/','/The-Living-Year/somatic-awareness/'],['/Consultations/','/conversations/'],['/Ways-of-Living/','/Urbaculture/'],['/Ways-of-Living/#home-as-a-relationship','/Urbaculture/home-as-a-relationship.html'],['/Ways-of-Living/home-and-habitat/urbaculture.html','/Urbaculture/living-with-what-is-here.html'],['/Ways-of-Living/home-and-habitat/a-room-for-living.html','/Urbaculture/a-room-for-living.html'],['/Ways-of-Living/home-and-habitat/place-readings.html#hosts','/Urbaculture/place-readings.html#hosts'],['/Ways-of-Living/the-body-as-home/somatic-awareness.html#play','/Ayurveda/the-art-of-inhabiting/somatic-awareness.html#play']];
 const browser=await chromium.launch({executablePath:process.env.ANA_TEST_CHROME || undefined,args:['--no-sandbox']});
 try {
  const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
@@ -149,12 +149,13 @@ try {
  for(const next of ['living-with-what-is-here.html','a-room-for-living.html','place-readings.html']){await page.locator('nav.reading-path a').nth(1).click();await page.waitForURL('**/Urbaculture/'+next);}
  assert.equal(await page.locator('h1').textContent(),'Place Readings');
  await page.locator('main .eyebrow').getByRole('link',{name:'Urbaculture',exact:true}).click();await page.waitForURL('**/Urbaculture/');
- await page.goto(base+'/Writing/');await page.locator('#urbaculture').getByRole('link',{name:'Somatic Awareness'}).click();
- assert.equal(await page.locator('.site-section').getAttribute('href'),'/Writing/');
- await page.getByRole('link',{name:'← The Writing',exact:true}).click();await page.waitForURL('**/Writing/#urbaculture');
- // Āyurveda: the doorway, its two works, and the essays read through all seven and back to the first.
+ // The Art of Inhabiting: Somatic Awareness, a third work under Āyurveda.
+ await page.goto(base+'/Ayurveda/');await page.locator('.door--inhabiting .door-index a').click();await page.waitForURL('**'+somaticPath);
+ assert.equal(await page.locator('.site-section').getAttribute('href'),'/Ayurveda/');
+ await page.getByRole('link',{name:'← Āyurveda',exact:true}).click();await page.waitForURL('**/Ayurveda/');
+ // Āyurveda: the doorway, its three works, and the essays read through all seven and back to the first.
  await page.goto(base+'/Writing/');await page.locator('#ayurveda').getByRole('link',{name:'Āyurveda',exact:true}).click();await page.waitForURL('**/Ayurveda/');
- assert.equal(await page.locator('.doors--two .door').count(),2);
+ assert.equal(await page.locator('.doors--works .door').count(),3);assert.equal(await page.locator('.door--inhabiting .door-index a').count(),1);
  assert.equal(await page.locator('.door--language .door-index a').count(),6);assert.equal(await page.locator('.door--essays .door-index a').count(),8);
  await page.locator('.door--language h3 a').click();await page.waitForURL('**/Ayurveda/pathways.html');
  assert.equal(await page.locator('h1').textContent(),'The Language of Life');
@@ -177,5 +178,5 @@ try {
  assert.deepEqual(failures,[]);
  const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const plain=await noJS.newPage();await plain.goto(base+'/');
  for(const name of menuLabels)assert.ok(await plain.locator('#primary-menu').getByRole('link',{name,exact:true}).isVisible(),`no-JS link ${name}`);
- console.log(`PASS: ${paths.length*3*2} page/viewport/theme combinations; menu/Escape; story/Foundation and essay return paths; Urbaculture room and its reading path; Somatic Awareness figures, reading notes, and legacy anchors; Āyurveda doorway and the seven essays; theme toggle; current intro, three doors and subscription form; redirect stubs; no-JS menu; local assets.`);
+ console.log(`PASS: ${paths.length*3*2} page/viewport/theme combinations; menu/Escape; story/Foundation and essay return paths; Urbaculture room and its reading path; Somatic Awareness under The Art of Inhabiting, its figures, reading notes, and legacy anchors; Āyurveda doorway and the seven essays; theme toggle; current intro, three doors and subscription form; redirect stubs; no-JS menu; local assets.`);
 } finally {await browser.close();}
