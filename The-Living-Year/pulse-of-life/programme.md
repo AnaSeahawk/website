@@ -18,7 +18,7 @@ One cycle is turning toward renewal. The other is approaching revelation.
 
 **Monday 21 December 2026 · 14:30–16:30 CST** · by video, hosted by Ana Seahawk
 
-With **Li Goldragon**, guest speaker. Li reads Āyurveda and yoga at their source, the *Caraka Saṃhitā* and the *Haṭha Yoga Pradīpikā* among them, and gathers that reading in [The Book of Sol](https://github.com/LiGoldragon/TheBookOfSol).
+With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying the language of the sky down into ordinary days, where it can be learned, spoken and lived: a guide for anyone setting out to read it.
 
 Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
 
@@ -213,10 +213,6 @@ An observation made alone takes on another dimension once it is spoken. Each per
 Gathering by the sky's rhythm adds something more. People begin to see one another through change. A question raised in one season finds its answer in another; an early observation grows meaning later. There is something quietly profound in being witnessed through an unfolding.
 
 The Soli Lunar Guide is the shared reference for this: the Sun's year and the Moon's month, the same for everyone, each person's own life read against them. The sky keeps moving between gatherings, and so do our lives.
-
-### Until the next Circle, worth watching
-
-[[part: table-watch]]
 
 ::: motto
 It is in the unfolding that the magic happens.
