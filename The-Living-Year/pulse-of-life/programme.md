@@ -24,7 +24,7 @@ With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying 
 
 Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
 
-[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
+[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
 
 [How a Witnessed Circle is held →](/conversations/#held){.ev-more}
 :::
@@ -247,7 +247,7 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 
 Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
 
-[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
+[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
 
 [How a Witnessed Circle is held →](/conversations/#held){.ev-more}
 :::
