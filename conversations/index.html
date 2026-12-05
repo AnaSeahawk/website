@@ -157,6 +157,14 @@
 .cc-evening span{font-size:.9rem}}
 .cc-call{margin:1.4rem 0 1.8rem;max-width:340px}
 .cc-style__eg{color:inherit;text-decoration:underline;text-decoration-color:var(--door-gather);text-underline-offset:.22em;margin-top:.3rem}
+.cc-poster{display:grid;grid-template-columns:minmax(0,46%) 1fr;gap:1rem;align-items:center;margin-top:.6rem;padding:.7rem;border:1px solid var(--line);border-top:3px solid var(--door-gather);border-radius:4px;background:var(--surface-wash,transparent);color:inherit;text-decoration:none}
+.cc-poster:hover,.cc-poster:focus-visible{box-shadow:var(--interactive-shadow)}
+.cc-poster img{display:block;width:100%;height:auto;border-radius:2px}
+.cc-poster>span{display:grid;gap:.4rem}
+.cc-poster b{font-family:var(--display);font-weight:600;font-size:1.35rem;line-height:1.15}
+.cc-poster>span>span{color:var(--ink-soft);font-size:.95rem;line-height:1.45}
+.cc-poster i{font-style:normal;font-weight:600;text-decoration:underline;text-decoration-color:var(--door-gather);text-underline-offset:.22em}
+@media (max-width:420px){.cc-poster{grid-template-columns:1fr}.cc-poster img{max-width:300px;justify-self:center}}
 @media (prefers-reduced-motion:reduce){.cc-card *,.cc-clock *,.cc-seat *{animation:none!important}.cc-card .speak-a,.cc-card .eq-a{opacity:1}}
 @media (max-width:760px){.cc-pair,.cc-facts{grid-template-columns:1fr}.cc-tiles{grid-template-columns:1fr}.cc-seasons{grid-template-columns:repeat(2,minmax(0,1fr))}.cc-group{grid-template-columns:1fr;justify-items:center;text-align:center}.cc-group .cc-h3{text-align:center}}
 </style>
@@ -282,8 +290,11 @@
             <g transform="rotate(315 120 95)"><g class="cc-p" style="--i:7"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
           </svg></div>
           <figcaption><b>Open Circle</b>
-          <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span>
-          <a class="cc-style__eg" href="https://circle.mother-spirit.com">The Women’s Shivambu Circle is held this way, with Fiona and Megan of Mother Spirit. Booking now →</a></figcaption>
+          <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span></figcaption>
+          <a class="cc-poster" href="https://circle.mother-spirit.com">
+            <img src="/sovereign-biophysics-distillation/assets/womens-shivambu-circle-hosts-v1.webp" width="1055" height="1319" loading="lazy" alt="Ana Seahawk, Megan Macdonald and Fiona Gardner together in sunlit woodland, their names beneath them">
+            <span><b>Women’s Shivambu Circle</b><span>Held as an Open Circle by Ana, with Fiona and Megan of Mother Spirit.</span><i>Booking now →</i></span>
+          </a>
         </figure>
         <figure class="cc-style" id="witnessed-circle">
           <div class="cc-style__art wc"><svg class="wc-svg" viewBox="0 0 400 400" role="img" aria-label="A Witnessed Circle seen from above: around the subject at the centre, an inner ring of seven seats, six of them speaking seats and one left empty, the open seat; around that, an outer ring of listening seats."><circle class="wc-outer" cx="200" cy="200" r="172"/><circle class="wc-inner" cx="200" cy="200" r="108"/><circle class="wc-sun" cx="200" cy="200" r="30"/><circle class="wc-sunring" cx="200" cy="200" r="44"/><circle class="wc-speak" cx="200.0" cy="120.0" r="16"/><circle class="wc-open" cx="137.5" cy="150.1" r="16"/><circle class="wc-speak" cx="122.0" cy="217.8" r="16"/><circle class="wc-speak" cx="165.3" cy="272.1" r="16"/><circle class="wc-speak" cx="234.7" cy="272.1" r="16"/><circle class="wc-speak" cx="278.0" cy="217.8" r="16"/><circle class="wc-speak" cx="262.5" cy="150.1" r="16"/><circle class="wc-listen" cx="175.3" cy="60.2" r="11"/><circle class="wc-listen" cx="129.0" cy="77.0" r="11"/><circle class="wc-listen" cx="91.2" cy="108.7" r="11"/><circle class="wc-listen" cx="66.6" cy="151.4" r="11"/><circle class="wc-listen" cx="58.0" cy="200.0" r="11"/><circle class="wc-listen" cx="66.6" cy="248.6" r="11"/><circle class="wc-listen" cx="91.2" cy="291.3" r="11"/><circle class="wc-listen" cx="129.0" cy="323.0" r="11"/><circle class="wc-listen" cx="175.3" cy="339.8" r="11"/><circle class="wc-listen" cx="224.7" cy="339.8" r="11"/><circle class="wc-listen" cx="271.0" cy="323.0" r="11"/><circle class="wc-listen" cx="308.8" cy="291.3" r="11"/><circle class="wc-listen" cx="333.4" cy="248.6" r="11"/><circle class="wc-listen" cx="342.0" cy="200.0" r="11"/><circle class="wc-listen" cx="333.4" cy="151.4" r="11"/><circle class="wc-listen" cx="308.8" cy="108.7" r="11"/><circle class="wc-listen" cx="271.0" cy="77.0" r="11"/><circle class="wc-listen" cx="224.7" cy="60.2" r="11"/></svg></div>
@@ -294,6 +305,10 @@
         <li><i class="wc-key wc-key--open"></i>the open seat</li>
         <li><i class="wc-key wc-key--listen"></i>listening seat</li>
       </ul>
+          <a class="cc-poster" href="/The-Living-Year/pulse-of-life/">
+            <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, under the title The Pulse of Life, hosted by Ana Seahawk with Li Goldragon">
+            <span><b>The Pulse of Life</b><span>Monday 21 December, at the winter gate. Hosted by Ana, with Li Goldragon.</span><i>The programme and seats →</i></span>
+          </a>
         </figure>
       </div>
 
@@ -323,15 +338,6 @@
 
       <h3 class="cc-h3" id="living-year-circles">The Living Year Circles</h3>
       <p class="cc-sub">Witnessed Circles, held by the Sun’s seasons. Each has its own page, with the programme of the evening and a booking button for each kind of seat. Dates, seats and contributions are listed at least a week ahead.</p>
-      <a class="cc-feature" href="/The-Living-Year/pulse-of-life/">
-        <img src="/assets/pulse-of-life/cover.webp" width="900" height="900" alt="Watercolour: a nearly full Moon above the low winter Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars">
-        <span class="cc-feature__text">
-          <span class="cc-feature__when">Monday 21 December · the winter gate</span>
-          <b>The Pulse of Life</b>
-          <span class="cc-feature__deck">Renewal and revelation: the Sun at the turn of its year, the Moon nearly full. With Li Goldragon, guest speaker.</span>
-          <span class="cc-feature__go">The programme and seats →</span>
-        </span>
-      </a>
       <p class="cc-note">In spring, <a href="/The-Living-Year/living-waters/">The Living Waters</a>. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
       <span id="living-waters"></span><span id="shivambu"></span><span id="soil-makers"></span><span id="eco-enzymes"></span><span id="the-body-as-home"></span><span id="shivambu-deeper-work"></span><span id="winter-shelf"></span><span id="year-gathered"></span><span id="as-above-so-below"></span><a class="cc-every" id="seasons" href="/The-Living-Year/#circles"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><span><b>Every Circle, season by season</b> · on The Living Year →</span></a>
 
