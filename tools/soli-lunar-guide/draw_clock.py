@@ -82,6 +82,7 @@ label = ("A clock face whose dial is the zodiac, its twelve signs coloured by se
 svg = f'<svg viewBox="0 0 320 320" role="img" aria-label="{label}">' + "".join(s) + "</svg>"
 cap = ('The clock at the winter gate, 21 December 2026. The short hand, the Sun, stands at 1º <span class="g">♑︎</span>, '
        'the top of the year; it moves one degree a day. The long hand, the Moon, stands at 30º <span class="g">♉︎</span>; '
-       'it moves about thirteen. The gold arc from the Sun on to the Moon is the lunation: <b>150º, gibbous</b>.')
+       'it moves about thirteen. The gold arc from the Sun on to the Moon is the lunation: <b>150º, gibbous</b>. '
+       'The hands turn counter-clockwise, the way the signs run on every chart.')
 OUT.write_text(f'<figure class="fig">\n        {svg}\n        <figcaption>{cap}</figcaption>\n      </figure>\n', encoding="utf-8")
 print(OUT)
