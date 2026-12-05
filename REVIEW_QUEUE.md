@@ -13,6 +13,8 @@ For the operational meaning of `public`, `community`, and `private`, see
 
 ## Public Front Doors And Holds
 
+- Sovereign Biophysics · Current State of the Work — June 2026. Published December 4 with Ana’s approval. Chapter XIII and Synthesis open the dated reading edition.
+
 - Sovereign Biophysics · Agni. Published December 4 with Ana’s approval. Chapter IX and Further orientation open the same reading edition.
 
 - `Ways-of-Living/the-body-as-home/somatic-awareness.html` — revised essay published 2026-12-04 with Ana's approval. The three-part reading moves through contact, measure, and play, with illustrations, movement diagrams, and source notes. The article keeps its address and its links from Writing and The Living Year. See `PUBLISH_BATCH_2026-12-04-somatic-awareness.md`.
