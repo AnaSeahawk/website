@@ -206,3 +206,6 @@
 .guide-part .fig svg { max-width: 38rem; margin-inline: auto; }
 .guide-text .t > table col { width: auto !important; }
 @media (min-width: 34.01rem) { .guide-text .t.stack > table { width: auto; min-width: 70%; } }
+.guide-part .fig .hand { stroke: var(--g-dark); stroke-linecap: round; }
+.guide-part .fig .hand.sun { stroke-width: 5; }
+.guide-part .fig .hand.moon { stroke-width: 2; }

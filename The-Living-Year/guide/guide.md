@@ -64,7 +64,7 @@ Around midday the figure stands upright along the meridian; at other hours it le
 
 1.  **Solar time.** Sunrise, noon and sunset for that place, looked up. Solar noon and clock noon are rarely the same moment.
 2.  **The quarter.** Spring, Summer, Autumn or Winter.
-3.  **Train time.** The calendar date, small, for meeting the world.
+3.  **The calendar.** The calendar date, small, for meeting the world, with the hour in solar time at the place.
 
 **Where the numbers come from.** [astro-charts.com/chart-of-moment](https://astro-charts.com/chart-of-moment/). Under When · Where, set the date, time and place. The Sun and Moon are listed under Now in the sky, in tropical degrees and minutes.
 
@@ -197,6 +197,8 @@ Each season opens with a cardinal sign at its gate, holds steady in a fixed sign
 
 The Sun and the Moon together are one clock with two hands: the Sun the slow hand, the Moon the fast. Each unit of their positions marks a span of time.
 
+[[part: one-clock-two-hands]]
+
 ### ☉︎ The Sun, the hand of the year
 
 The Sun goes once round the zodiac in a year, so its position says where the moment sits in the year.
@@ -266,7 +268,7 @@ Most charts give positions to the minute, so the Moon returns a birth time to wi
 
 **To read one backward.** Open the chart of the moment, set the birth date and place, and move the time until the Moon shows the chart's degree and minute. Two minutes on the clock move the Moon about one minute of arc. [→ where the numbers come from](#how-the-date-is-found)
 
-**The example, read backward.** That morning the Moon held 12°32′ ♊︎ for less than two minutes, from about 10:33 to 10:34. The time given is 10:34 am. [→ the example](#an-example-entry)
+**The example, read backward.** That morning the Moon held 12°32′ ♊︎ for less than two minutes, from about 10:33 to 10:34 by the clock. The time given is 10:34 am: 9:34 in the Sun’s time at that place, where solar noon came at 1:00 by the clock. [→ the example](#an-example-entry)
 
 ## The day's four points
 
