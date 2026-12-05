@@ -1,0 +1,11 @@
+.flow { height:auto !important; min-height:0 !important; overflow:visible !important; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+.flow .folio { margin-top:0.6rem !important; }
+.fig, table, .entry, .work, .steps li, .points li, .meanings li, p { break-inside:avoid; }
+[aria-label="An example entry"] > h3:nth-of-type(2),
+[aria-label="A worksheet"] > h3:nth-of-type(2),
+[aria-label="One clock, two hands"] > h3:nth-of-type(3),
+[aria-label="Finding the moment"] > h3:nth-of-type(3),
+[aria-label="Days worth an entry"] > h3:nth-of-type(2),
+[aria-label="The turning sky"] > .points { break-before:page; }
+[aria-label="The eight phases"] .fig svg { max-width:92mm; margin-inline:auto; }
+[aria-label^="The example, drawn: the phase"] { gap:0.55rem !important; }
