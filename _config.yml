@@ -12,6 +12,8 @@ exclude:
   - "The-Vessel/*.md"
   - "archive/*.md"
   - "The-Living-Year/*.md"
+  - "The-Living-Year/guide/*.md"
+  - "The-Living-Year/guide/parts"
   - "Urbaculture/*.md"
   - "tools"
   - "README.md"
