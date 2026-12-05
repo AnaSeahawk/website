@@ -209,3 +209,7 @@
 .guide-part .fig .hand { stroke: var(--g-dark); stroke-linecap: round; }
 .guide-part .fig .hand.sun { stroke-width: 5; }
 .guide-part .fig .hand.moon { stroke-width: 2; }
+
+/* the Moon's own light and shadow keep their colours in either theme */
+.guide-part .mn-d, .guide-text .mn-d { fill: #3d3428; }
+.guide-part .mn-l, .guide-text .mn-l { fill: #f6f0e2; }

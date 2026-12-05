@@ -14,6 +14,8 @@ exclude:
   - "The-Living-Year/*.md"
   - "The-Living-Year/guide/*.md"
   - "The-Living-Year/guide/parts"
+  - "The-Living-Year/pulse-of-life/*.md"
+  - "The-Living-Year/pulse-of-life/parts"
   - "Urbaculture/*.md"
   - "tools"
   - "README.md"

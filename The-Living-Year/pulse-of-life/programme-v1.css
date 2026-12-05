@@ -1,0 +1,78 @@
+/* The Pulse of Life programme on the site.
+   The page wears the site's own style; the guide's sheet draws the figures.
+   This sheet sets the programme's own voices: the date lines, the questions
+   put to the Circle, and its tables. */
+
+.programme-cover { width: min(22rem, 80vw); height: auto; display: block; margin: 0 auto; border-radius: 50%; }
+
+.programme-text .line { font-family: var(--display); font-style: italic; font-size: 1.3rem; text-align: center; color: var(--ink-soft); margin: 0 auto 1rem; max-width: 34ch; }
+.programme-text .line p { margin: 0; }
+.programme-text .first { font-family: var(--display); font-style: italic; font-size: clamp(1.5rem, 4vw, 1.9rem); text-align: center; color: var(--ink-soft); margin: 1rem 0 1.4rem; }
+.programme-text .first p { margin: 0; }
+.programme-text .lead p { font-family: var(--display); font-size: 1.3rem; line-height: 1.45; }
+.programme-text .ask, .programme-text .motto { font-family: var(--display); font-style: italic; font-size: 1.35rem; line-height: 1.35; color: var(--ink-soft); text-align: center; margin: 1.8rem auto; max-width: 36ch; }
+.programme-text .ask p, .programme-text .motto p { margin: 0; }
+.programme-text .ask::before, .programme-text .motto::before { content: "✦"; display: block; color: var(--gold); font-size: .8rem; font-style: normal; margin-bottom: .5rem; }
+.programme-text .note { font-size: .92rem; color: var(--ink-soft); }
+.programme-text .fine { font-size: .85rem; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: .7rem; margin-top: 1.2rem; }
+
+/* the small line above each part's heading: Act I, Overhead, In hand… */
+.programme-text .kicker { margin: 3rem 0 -.6rem; }
+.programme-text .kicker p { margin: 0; font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: .16em; color: var(--gold); font-size: 1rem; }
+
+/* a date line: the calendar above, the sky beneath */
+.programme-text .when { margin: 1.3rem 0; padding: .7rem .8rem; border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold); text-align: center; }
+.programme-text .when p { margin: 0; display: grid; gap: .2rem; justify-items: center; }
+.programme-text .when .cal { font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; font-size: .95rem; color: var(--ink-soft); }
+.programme-text .when .dl { font-family: var(--display); font-size: clamp(1.2rem, 4vw, 1.5rem); line-height: 1.25; }
+.programme-text .when .dl em { font-size: .8em; color: var(--ink-soft); margin: 0 .25em; }
+
+/* the analemma beside its words */
+.programme-text .pair { display: grid; grid-template-columns: 11rem 1fr; gap: 1.4rem; align-items: center; }
+.programme-text .pair > div:last-child > p:first-child { margin-top: 0; }
+@media (max-width: 34rem) { .programme-text .pair { grid-template-columns: 1fr; } .programme-text .pair .guide-part .fig svg { max-width: 12rem; } }
+
+.programme-text .p-photo { width: 100%; height: auto; display: block; border-radius: 2px; margin: 1.2rem 0; }
+.programme-text figure:has(> .p-photo) { margin: 0; }
+.programme-text figure:has(> .p-photo) figcaption { display: none; }
+
+/* the programme's tables */
+.programme-text .guide-part table { font-size: .9rem; }
+.programme-text .guide-part caption { font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em; color: var(--ink-soft); text-align: left; padding-bottom: .35rem; }
+.programme-text .guide-part td { padding: .45rem .6rem .45rem 0; vertical-align: top; }
+.programme-text .guide-part td.t { white-space: nowrap; color: var(--ink-soft); width: 3.4rem; }
+.programme-text .guide-part td.d { color: var(--ink-soft); white-space: nowrap; text-align: right; }
+.programme-text .guide-part td.cal { white-space: nowrap; color: var(--ink-soft); font-size: .85rem; }
+.programme-text .guide-part .dl { font-family: var(--display); font-size: 1.05rem; white-space: nowrap; }
+.programme-text .guide-part .nw { white-space: nowrap; }
+.programme-text .guide-part .what { display: block; color: var(--ink-soft); font-size: .84rem; }
+.programme-text .order tr.act td { background: color-mix(in srgb, var(--g-summer) 16%, var(--paper)); }
+.programme-text .order tr.iv td { background: transparent; }
+.programme-text .order td.skycol { font-size: .82rem; color: var(--ink-soft); width: 38%; }
+.programme-text .lun tr.here td { background: color-mix(in srgb, var(--g-winter) 18%, var(--paper)); }
+.programme-text .lun td:first-child { white-space: nowrap; }
+.programme-text .pos td.sym { width: 1.8rem; text-align: center; font-size: 1.05rem; }
+.programme-text .pos td:nth-child(2) { width: 7rem; color: var(--ink-soft); }
+.programme-text .lun, .programme-text .watch, .programme-text .sky { display: block; overflow-x: auto; }
+@media (max-width: 34rem) {
+  /* on a phone the long date lines drop below their row's words */
+  .programme-text .lun tr, .programme-text .watch tr, .programme-text .sky tr { display: grid; grid-template-columns: auto 1fr; column-gap: .8rem; border-top: 1px solid var(--line); padding: .4rem 0; }
+  .programme-text .lun td, .programme-text .watch td, .programme-text .sky td { border: 0; padding: .1rem 0; }
+  .programme-text .lun td:last-child, .programme-text .watch td:last-child, .programme-text .sky td:last-child { grid-column: 1 / -1; }
+  .programme-text .lun, .programme-text .watch, .programme-text .sky { overflow-x: visible; }
+  .programme-text .order td.skycol { display: none; }
+}
+
+@media print {
+  .programme-text h2 { break-before: page; }
+  .programme-text .kicker + h2 { break-before: avoid; }
+  .programme-text .kicker { break-before: page; break-after: avoid; }
+  .programme-text .when, .programme-text .ask, .programme-text .motto { break-inside: avoid; }
+}
+
+/* fixes after the first look on a phone */
+.programme-text .guide-part .fig.wide { overflow-x: auto; }
+.programme-text .guide-part .fig.wide svg { min-width: 40rem; max-width: none; }
+.programme-text .sky .line-dl { display: block; margin-top: .15rem; }
+.programme-text .lun tr.here { background: color-mix(in srgb, var(--g-winter) 18%, var(--paper)); }
+.programme-text .lun tr.here td { background: transparent; }
