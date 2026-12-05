@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Living Year, A Soli Lunar Guide: how to date any notebook by the Sun and the Moon. The whole guide, free to read, with the A5 edition by email.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eee9dd">
+  <title>A Soli Lunar Guide · The Living Year · Ana Seahawk</title>
+  <link rel="icon" href="/assets/ana-seahawk-emblem.jpg">
+  <script src="/theme-init-v1.js"></script>
+  <link rel="stylesheet" href="/theme-system-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/chapter-v1.css">
+  <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
+  <link rel="stylesheet" href="/site-menu-v1.css">
+  <link rel="stylesheet" href="/navigation-v2.css">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261201a">
+  <link rel="stylesheet" href="/The-Living-Year/circle-hero-v1.css">
+  <link rel="stylesheet" href="/motion-v1.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+SC:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap">
+  <style>
+/* Built by tools/soli-lunar-guide/build.py from the guide itself. Do not edit by hand. */
+.slg {
+  color-scheme: light;
+  --desk: #ded5c5;
+  --parchment: #f5f0e8;
+  --white: #faf8f4;
+  --faint: #f0ebe2;
+  --field: #e8dfd3;
+  --rule: #d4c9b8;
+  --gold: #c4a97d;
+  --ink: #7a6039;
+  --dark: #3d3428;
+  
+  --spring: #7f9a45; --summer: #d9a03a; --autumn: #c4612f; --winter: #7e5a8c;
+  --spring-m: #b9c88f; --summer-m: #e9c97c; --autumn-m: #dd9d7b; --winter-m: #b59dbf;
+  --spring-p: #e4e9d1; --summer-p: #f5e7c4; --autumn-p: #f1d6c7; --winter-p: #e4d9e8;
+  --display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --caps: "Cormorant SC", "Cormorant Garamond", Georgia, serif;
+  --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+}
+.slg {
+  background: var(--desk);
+  color: var(--dark);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  padding-block: 2rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.slg .wrap { max-width: 62rem; margin: 0 auto; display: grid; gap: 2rem; }
+.slg .note {
+  max-width: 44rem; margin: 0 auto; width: 100%;
+  border-left: 2px solid var(--ink); padding: 0.2rem 0 0.2rem 1rem; color: var(--dark);
+}
+.slg .note h1 { font-family: var(--display); font-weight: 500; font-size: 1.7rem; line-height: 1.15; margin: 0 0 0.4rem; text-wrap: balance; }
+.slg .note p { margin: 0.4rem 0 0; max-width: 62ch; }
+.slg .sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 1.5rem; }
+.slg .sheet {
+  background: var(--parchment);
+  border: 1px solid var(--rule);
+  box-shadow: 0 1px 0 var(--white) inset, 0 10px 24px -18px var(--dark);
+  padding: 2rem 1.7rem 1.4rem;
+  display: flex; flex-direction: column; gap: 0.9rem;
+  min-width: 0;
+}
+.slg .folio { margin-top: auto; padding-top: 0.8rem; text-align: center; font-family: var(--caps); letter-spacing: 0.14em; font-size: 0.8rem; color: var(--ink); }
+.slg .kicker { font-family: var(--caps); letter-spacing: 0.16em; font-size: 0.82rem; color: var(--ink); margin: 0; }
+.slg h2 { font-family: var(--display); font-weight: 500; font-size: 1.75rem; line-height: 1.1; margin: 0; text-wrap: balance; }
+.slg .hair { border: 0; border-top: 1px solid var(--gold); margin: 0.1rem 0; width: 3.5rem; }
+.slg p { margin: 0; }
+.slg .o { font-size: 0; }
+.slg .o::before {
+  content: "o"; font-family: var(--sans); font-style: normal; font-weight: 400;
+  font-size: 0.62rem; line-height: 1; display: inline-block; vertical-align: 0.42rem;
+  border-bottom: 1.5px solid currentColor; padding-bottom: 1px; margin-left: 1px;
+}
+.slg h2 .o::before { font-size: 0.9rem; vertical-align: 0.75rem; border-bottom-width: 2px; }
+.slg .f .val .o::before { vertical-align: 0.5rem; }
+.slg .g { font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Symbols", "Apple Symbols", "DejaVu Sans", serif; font-style: normal; }
+.slg .opening .first { font-style: italic; font-size: 1.55rem; line-height: 1.3; color: var(--ink); margin-bottom: 0.3rem; }
+.slg .meanings { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; font-size: 0.86rem; }
+.slg .meanings b { font-weight: 500; }
+.slg .meanings .alt { color: var(--ink); }
+.slg .meanings .mi { vertical-align: -0.25em; margin-right: 0.45rem; }
+.slg .points { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; font-size: 0.88rem; }
+.slg .points b { font-weight: 500; }
+.slg .mode { color: var(--ink); font-size: 0.8rem; white-space: nowrap; }
+.slg .cover { justify-content: center; text-align: center; align-items: center; gap: 1rem; min-height: 33rem; background: var(--white); }
+.slg .cover .title { font-family: var(--display); font-weight: 400; font-size: 3rem; line-height: 1.02; margin: 0; }
+.slg .cover .sub { font-family: var(--display); font-style: italic; color: var(--ink); font-size: 1.45rem; line-height: 1.2; }
+.slg .cover .line { font-family: var(--display); font-weight: 600; font-size: 1.15rem; max-width: 24ch; margin-top: 0.4rem; }
+.slg .cover .mark { width: 14rem; height: auto; margin-bottom: 0.4rem; }
+.slg .cover .byline { margin-top: auto; display: grid; gap: 0.15rem; font-family: var(--caps); letter-spacing: 0.16em; font-size: 0.82rem; color: var(--ink); }
+.slg .cover .byline a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--gold); }
+.slg .cover .byline a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.slg .opening { justify-content: center; gap: 1.1rem; }
+.slg .opening p { font-family: var(--display); font-size: 1.3rem; line-height: 1.5; }
+.slg .opening p:last-of-type { font-style: italic; }
+.slg .wave { width: 100%; height: auto; display: block; }
+.slg .wave .sp { fill: var(--spring-m); }
+.slg .wave .su { fill: var(--summer-m); }
+.slg .wave .au { fill: var(--autumn-m); }
+.slg .wave .wi { fill: var(--winter-m); }
+.slg .wave .curve { fill: none; stroke: var(--dark); stroke-width: 1.4; }
+.slg .wave .axis { stroke: var(--dark); stroke-width: 1; }
+.slg .wave .div { stroke: var(--parchment); stroke-width: 1; opacity: 0.7; }
+.slg .wave .guide { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 2 3; }
+.slg .wave .season { font-family: var(--display); font-style: italic; font-size: 19px; fill: var(--dark); }
+.slg .wave .gate { font-size: 10.5px; fill: var(--dark); }
+.slg .wave .gate.m { font-size: 10px; fill: var(--ink); letter-spacing: 0.04em; }
+.slg .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; counter-reset: s; }
+.slg .steps li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.5rem; counter-increment: s; }
+.slg .steps li::before { content: counter(s); font-family: var(--display); font-size: 1.25rem; line-height: 1.2; color: var(--ink); }
+.slg .steps b { font-weight: 500; }
+.slg .steps li > span { display: block; color: var(--dark); }
+.slg .see { font-family: var(--caps); letter-spacing: 0.1em; font-size: 0.78rem; color: var(--ink); white-space: nowrap; }
+.slg .aside { background: var(--faint); border: 1px solid var(--rule); padding: 0.7rem 0.85rem; font-size: 0.88rem; }
+.slg .entry { display: grid; gap: 0.55rem; }
+.slg .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 1rem; }
+.slg .row.three { grid-template-columns: repeat(3, 1fr); }
+.slg .row.one { grid-template-columns: 1fr; }
+.slg .f { display: grid; gap: 0.1rem; min-width: 0; }
+.slg .f label, .slg .f .lab { font-family: var(--caps); letter-spacing: 0.12em; font-size: 0.78rem; color: var(--ink); }
+.slg .f input, .slg .f .val {
+  font-family: var(--display); font-style: italic; font-size: 1.2rem; line-height: 1.3;
+  color: var(--dark); background: transparent; border: 0; border-bottom: 1px solid var(--ink);
+  border-radius: 0; padding: 0.1rem 0; width: 100%; min-width: 0; min-height: 1.9rem;
+}
+.slg .f input:focus-visible, .slg .lines textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.slg .f .val .mins { font-style: normal; font-size: 0.8em; color: var(--ink); margin-right: 0.1em; }
+.slg .f.small label, .slg .f.small .lab { font-size: 0.72rem; }
+.slg .f.small input, .slg .f.small .val { font-size: 1rem; min-height: 1.6rem; }
+.slg .lines textarea, .slg .lines .written {
+  width: 100%; border: 0; resize: vertical; min-height: 11.4rem;
+  font-family: var(--display); font-style: italic; font-size: 1.2rem; line-height: 1.9rem; color: var(--dark);
+  background: repeating-linear-gradient(to bottom, transparent 0, transparent calc(1.9rem - 1px), var(--rule) calc(1.9rem - 1px), var(--rule) 1.9rem);
+  padding: 0; display: block;
+}
+.slg .lines .written { min-height: 0; background: none; padding-block: 0.3rem; }
+.slg .work { font-size: 0.86rem; color: var(--dark); display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem 1.6rem; font-variant-numeric: tabular-nums; }
+.slg .work .blk { display: grid; gap: 0.12rem; align-content: start; }
+.slg .work .blk h3 { margin: 0 0 0.2rem; }
+.slg .work .ln2 { display: flex; justify-content: space-between; gap: 0.6rem; }
+.slg .work .ln2 span:last-child, .slg .work .ln2 b { text-align: right; }
+.slg .work .ln2.tot { border-top: 1px solid var(--ink); padding-top: 0.12rem; margin-top: 0.05rem; }
+.slg .work .ln2 span, .slg .work .ln2 b { white-space: nowrap; }
+.slg .work .blk h3 { white-space: nowrap; letter-spacing: 0.1em; font-size: 0.8rem; }
+.slg .work b { font-weight: 500; }
+.slg .fig { margin: 0; display: grid; gap: 0.45rem; }
+.slg .fig svg { width: 100%; height: auto; display: block; }
+.slg .fig text { font-family: var(--sans); fill: var(--dark); }
+.slg .fig .gl { font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Symbols", "Apple Symbols", "DejaVu Sans", serif; }
+.slg .fig .ln { stroke: var(--dark); fill: none; stroke-width: 1; }
+.slg .fig .soft { stroke: var(--rule); fill: none; stroke-width: 1; }
+.slg .fig .gold { stroke: var(--ink); fill: none; stroke-width: 2; }
+.slg .fig .cell { fill: var(--white); stroke: var(--dark); stroke-width: 1; }
+.slg .fig .on { fill: var(--field); stroke: var(--dark); stroke-width: 1; }
+.slg .fig .dot { fill: var(--dark); }
+.slg .fig .disc { fill: var(--white); stroke: var(--dark); stroke-width: 1.2; }
+.slg .fig .lab { font-family: var(--caps); letter-spacing: 0.08em; fill: var(--ink); }
+.slg .fig figcaption { font-size: 0.88rem; }
+.slg .fig figcaption b { font-weight: 500; }
+.slg table { border-collapse: collapse; width: 100%; font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.slg th { font-family: var(--caps); letter-spacing: 0.1em; font-weight: 500; color: var(--ink); text-align: left; font-size: 0.78rem; padding: 0 0.4rem 0.25rem 0; }
+.slg td { padding: 0.18rem 0.4rem 0.18rem 0; border-top: 1px solid var(--rule); }
+.slg .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.2rem; }
+.slg .phases { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem 0.4rem; text-align: center; font-size: 0.78rem; }
+.slg .phases svg { width: 2.1rem; height: 2.1rem; display: block; margin: 0 auto 0.2rem; }
+.slg .phases b { display: block; font-weight: 500; }
+.slg h3 { font-family: var(--caps); letter-spacing: 0.14em; font-weight: 500; font-size: 0.9rem; color: var(--ink); margin: 0.3rem 0 0; }
+.slg .eq { display: flex; align-items: flex-end; gap: 0.45rem; margin-top: -0.3rem; }
+.slg .eq .b { flex: 1; min-width: 0; min-height: 1.7rem; border-bottom: 1px solid var(--ink); }
+.slg .eq i { font-style: normal; font-size: 0.9rem; color: var(--ink); white-space: nowrap; padding-bottom: 0.1rem; }
+.slg .ws { gap: 0.75rem; }
+.slg .work .bl { flex: 1; min-width: 2.5rem; max-width: 6rem; border-bottom: 1px solid var(--rule); min-height: 1.6rem; }
+.slg .work .ln2.tot .bl { border-bottom-color: var(--ink); }
+.slg .f .val .g { font-size: 1em; }
+.slg .qt { margin: 0; padding: 0.2rem 0 0.2rem 0.9rem; border-left: 2px solid var(--gold); display: grid; gap: 0.5rem; font-family: var(--display); font-style: italic; font-size: 1.05rem; line-height: 1.4; }
+.slg .qt footer { font-family: var(--caps); font-style: normal; letter-spacing: 0.08em; font-size: 0.78rem; color: var(--ink); }
+.slg .qt footer i { font-family: var(--display); font-style: italic; letter-spacing: 0; }
+.slg .yr { font-size: 0.8rem; }
+.slg .yr td { padding-block: 0.12rem; }
+.slg .yr td:first-child, .slg .yr td:nth-child(2), .slg .yr td:last-child { white-space: nowrap; }
+.slg .dl { font-family: var(--display); font-size: 1.5rem; line-height: 1.2; text-align: center; }
+.slg td.sym { width: 2rem; text-align: center; font-size: 1rem; }
+.slg .fig .cell.s-sp, .slg .fig .tint.s-sp { fill: var(--spring-p); }
+.slg .fig .cell.s-su, .slg .fig .tint.s-su { fill: var(--summer-p); }
+.slg .fig .cell.s-au, .slg .fig .tint.s-au { fill: var(--autumn-p); }
+.slg .fig .cell.s-wi, .slg .fig .tint.s-wi { fill: var(--winter-p); }
+.slg .fig .cell.s-sp, .slg .fig .cell.s-su, .slg .fig .cell.s-au, .slg .fig .cell.s-wi { stroke: var(--dark); stroke-width: 1; }
+.slg .fig .here { fill: var(--autumn-m); stroke: var(--dark); stroke-width: 1.6; }
+.slg .fig .tint { stroke: none; }
+.slg tr.s-sp td { background: var(--spring-p); }
+.slg tr.s-su td { background: var(--summer-p); }
+.slg tr.s-au td { background: var(--autumn-p); }
+.slg tr.s-wi td { background: var(--winter-p); }
+.slg tr[class^="s-"] td:first-child { box-shadow: inset 3px 0 0 var(--sc); padding-left: 0.5rem; }
+.slg tr.s-sp { --sc: var(--spring); }
+.slg tr.s-su { --sc: var(--summer); }
+.slg tr.s-au { --sc: var(--autumn); }
+.slg tr.s-wi { --sc: var(--winter); }
+.slg .sw { display: inline-block; width: 0.62rem; height: 0.62rem; border-radius: 50%; margin-right: 0.45rem; vertical-align: -0.02rem; }
+.slg .sw.s-sp { background: var(--spring); }
+.slg .sw.s-su { background: var(--summer); }
+.slg .sw.s-au { background: var(--autumn); }
+.slg .sw.s-wi { background: var(--winter); }
+.slg .sheet { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slg .closing { justify-content: flex-start; }
+.slg .closing > p:first-of-type { margin-top: auto; }
+.slg .closing .byline { margin-top: auto; padding-top: 1.2rem; display: grid; gap: 0.4rem; justify-items: center; font-family: var(--caps); letter-spacing: 0.16em; font-size: 0.82rem; }
+.slg .closing .byline a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
+.slg .quarter { width: 100%; height: auto; display: block; }
+.slg .quarter .band { stroke: none; }
+.slg .quarter .b0 { fill: var(--spring-p); }
+.slg .quarter .b1 { fill: #edf0dd; }
+.slg .quarter .b2 { fill: var(--spring-p); }
+.slg .quarter .curve { fill: none; stroke: var(--spring); stroke-width: 2.4; stroke-linecap: round; }
+.slg .quarter .lvl { stroke: var(--ink); stroke-width: 0.8; stroke-dasharray: 2 3; opacity: 0.7; }
+.slg .quarter .ax { stroke: var(--dark); stroke-width: 1; }
+.slg .quarter .rise { stroke: var(--dark); stroke-width: 1.2; }
+.slg .quarter .gate { fill: var(--dark); stroke: var(--parchment); stroke-width: 1.5; }
+.slg .quarter text { font-family: var(--sans); fill: var(--dark); }
+.slg .quarter .cl { font-family: var(--display); font-size: 17px; font-weight: 600; }
+.slg .quarter .pd { font-size: 9.5px; fill: var(--ink); }
+.slg .quarter .dy { font-size: 10px; fill: var(--ink); }
+.slg .quarter .yl { font-size: 10px; fill: var(--ink); }
+.slg .quarter .gt { font-size: 10.5px; }
+.slg .quarter .gt.m { font-size: 10px; fill: var(--ink); letter-spacing: 0.04em; }
+@media print {
+.slg { background: #fff; padding: 0; }
+.slg .note { display: none; }
+.slg .wrap, .slg .sheets { display: block; max-width: none; }
+.slg .sheet { box-shadow: none; border: 0; break-after: page; min-height: 0; }
+}
+@media (max-width: 34rem) {
+.slg .work { grid-template-columns: 1fr; max-width: 18rem; }
+}
+@media (max-width: 26rem) {
+.slg .sheet { padding: 1.5rem 1.1rem 1.1rem; }
+.slg .row.three { grid-template-columns: 1fr 1fr; }
+.slg .cover { min-height: 24rem; }
+}
+
+/* on the site: the desk is a band across the page, and the sheets keep their parchment in either theme */
+.slg { padding-block: clamp(1.5rem, 4vw, 3rem); }
+.slg .sheet { scroll-margin-top: 1rem; }
+:root[data-theme='dark'] .slg { --desk: #2b2721; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .slg { --desk: #2b2721; } }
+.slg-hero-mark { width: min(15rem, 60vw); height: auto; display: block; margin: 0 auto; }
+.slg-toc { columns: 2 16rem; column-gap: 2rem; margin: 1rem 0 0; padding-left: 1.4rem; }
+.slg-toc li { margin: 0 0 .3rem; break-inside: avoid; }
+.slg-toc a { color: inherit; }
+.slg-pdf { display: grid; grid-template-columns: 90px 1fr; gap: 1.2rem; align-items: start; }
+.slg-pdf img { width: 90px; height: auto; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,.12); transform: rotate(-2deg); }
+.slg-form { margin-top: 1.1rem; }
+.slg-form .formkit-form { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important; background: transparent !important; border: 0 !important; }
+.slg-form .formkit-fields { display: grid !important; grid-template-columns: 1fr 1fr auto !important; gap: .55rem !important; margin: 0 !important; }
+.slg-form .formkit-field { margin: 0 !important; }
+.slg-form .formkit-input { width: 100% !important; min-height: 48px !important; margin: 0 !important; padding: .7rem .9rem !important; color: var(--ink) !important; background: transparent !important; border: 1px solid var(--line) !important; border-radius: 0 !important; box-shadow: none !important; font: inherit !important; }
+.slg-form .formkit-input:focus { outline: 2px solid var(--gold) !important; outline-offset: 2px !important; }
+.slg-form .formkit-submit { min-height: 48px !important; margin: 0 !important; padding: .65rem 1.2rem !important; color: #2b2721 !important; background: var(--gold-bright, #c4a97d) !important; border: 0 !important; border-radius: 0 !important; font-family: var(--display) !important; font-size: 1rem !important; font-weight: 600 !important; cursor: pointer !important; }
+.slg-form .formkit-spinner, .slg-form .formkit-guarantee, .slg-form .formkit-powered-by-convertkit-container { display: none !important; }
+.slg-form .formkit-alert { margin: 0 0 .75rem !important; padding: 0 !important; list-style: none !important; font-size: .85rem !important; }
+@media (max-width: 34rem) { .slg .cols { grid-template-columns: 1fr; } }
+@media (max-width: 40rem) { .slg-form .formkit-fields { grid-template-columns: 1fr !important; } .slg-pdf { grid-template-columns: 70px 1fr; } .slg-pdf img { width: 70px; } }
+@media print { .book-masthead, .chapter-hero, .slg-intro, .slg-after, .site-footer, .skip-link { display: none !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the guide</a>
+
+  <header class="book-masthead">
+    <nav class="shell site-nav" aria-label="Primary navigation">
+      <div class="site-brand"><a class="wordmark" href="/">Ana Seahawk</a></div>
+      <div class="nav-context site-menu" id="primary-menu"><a href="/The-Living-Year/" aria-current="page">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu <span aria-hidden="true">☰</span></button><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__sun">✦</span>
+            <span class="theme-toggle__moon">☾</span>
+            <span class="theme-toggle__knob"></span>
+          </span>
+          <span class="visually-hidden theme-toggle__label">Switch to dark theme</span>
+        </button></nav>
+  </header>
+
+  <main id="main">
+    <header class="chapter-hero page-hero">
+      <div class="shell circle-hero">
+        <div class="hero-copy">
+          <p class="sky-line page-sky" data-sky hidden><b>Today</b> <span data-sky-text></span></p>
+          <p class="eyebrow"><a href="/The-Living-Year/">The Living Year</a> · The guide</p>
+          <h1><span class="editorial-line">A Soli Lunar</span><span class="editorial-line">Guide</span></h1>
+          <p class="hero-deck"><span class="editorial-line">Any notebook, dated by the Sun and the Moon.</span></p>
+        </div>
+        <figure class="work-photo">
+          <img class="slg-hero-mark" src="/assets/living-year-roundel-360.webp" srcset="/assets/living-year-roundel-360.webp 351w, /assets/living-year-roundel.webp 703w" sizes="15rem" width="351" height="360" alt="">
+        </figure>
+      </div>
+    </header>
+
+    <section class="chapter-section slg-intro">
+      <div class="reading-shell">
+        <p>A short guide to dating any notebook by the sky: where the Sun stands in its year, the phase of the Moon, and the place on Earth where the page was written. The whole guide is here, page by page, to read and return to.</p>
+        <p>The A5 edition, to print and keep beside the notebook, comes by email: <a href="#receive">receive it below</a>.</p>
+        <nav aria-label="The pages of the guide">
+          <ol class="slg-toc">
+          <li><a href="#the-year-drawn-as-a-wave">The year drawn as a wave</a></li>
+          <li><a href="#one-quarter-closer">One quarter, closer</a></li>
+          <li><a href="#the-figure-of-eight">The figure of eight</a></li>
+          <li><a href="#how-the-date-is-found">How the date is found</a></li>
+          <li><a href="#the-year-and-the-date-line">The year and the date line</a></li>
+          <li><a href="#an-example-entry">An example entry</a></li>
+          <li><a href="#the-example-drawn">The example, drawn: the degree and the place in the year</a></li>
+          <li><a href="#the-example-drawn-2">The example, drawn: the phase of the Moon</a></li>
+          <li><a href="#the-eight-phases">The eight phases</a></li>
+          <li><a href="#the-keys">The keys</a></li>
+          <li><a href="#one-clock-two-hands">One clock, two hands</a></li>
+          <li><a href="#finding-the-moment">Finding the moment</a></li>
+          <li><a href="#the-day-s-four-points">The day&#x27;s four points</a></li>
+          <li><a href="#the-turning-sky">The turning sky</a></li>
+          <li><a href="#days-worth-an-entry">Days worth an entry</a></li>
+          <li><a href="#a-worksheet">A worksheet</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <div class="slg">
+      <div class="wrap">
+        <div class="sheets">
+    <!-- cover -->
+    <section id="cover" class="sheet cover" aria-label="Cover">
+      <img class="mark" src="/assets/living-year/guide-cover-roundel.webp" width="640" height="638" width="640" height="638" alt="A golden eight-pointed star, the Sun, cradled by a silver crescent Moon, within a roundel of the four seasons: green spring, golden summer, rust autumn, violet winter">
+      <p class="title">The Living Year</p>
+      <span class="sub">A Soli Lunar Guide</span>
+      <p class="line">The sky is our timekeeper.</p>
+      <div class="byline"><a href="/">AnaSeahawk.com</a></div>
+    </section>
+
+    <!-- opening page -->
+    <section id="opening" class="sheet opening" aria-label="Opening">
+      <p class="first">Time, a living rhythm we take part in.</p>
+      <p>The movements of the Sun and Moon provide the recurring cycles from which calendars derive their measurements. The calendar is a human system for organizing those cycles.</p>
+      <p>Calendars may change, but the celestial cycles continue.</p>
+      <p>By recording the positions of the Sun and Moon, together with the year and place of observation, we preserve a reference through which a conventional calendar date can be recovered.</p>
+      <p>The Living Year offers a timeless way of keeping a journal — one that records our moments within the enduring rhythms of the sky.</p>
+    </section>
+
+    <!-- the year as a wave -->
+    <section id="the-year-drawn-as-a-wave" class="sheet" aria-label="The year drawn as a wave">
+      <p class="kicker">Page one · The year, drawn</p>
+      <h3>The tropical solar year</h3>
+      <figure class="fig">
+<svg class="wave" viewBox="0 0 420 316" role="img" aria-label="The tropical solar year drawn as a wave, 0 to 360 degrees of solar longitude. Spring and summer lie above the axis, climbing to the Cancer gate at 90 degrees and returning to Libra at 180. Autumn and winter lie below, reaching lowest at the Capricorn gate at 270 and returning to Aries at 360.">
+<polygon class="sp" points="20.0,165 20.0,165.0 23.2,159.7 26.3,154.3 29.5,149.0 32.7,143.7 35.8,138.5 39.0,133.4 42.2,128.3 45.3,123.3 48.5,118.4 51.7,113.6 54.8,109.0 58.0,104.4 61.2,100.1 64.3,95.9 67.5,91.8 70.7,88.0 73.8,84.3 77.0,80.9 80.2,77.7 83.3,74.7 86.5,72.0 89.7,69.5 92.8,67.3 96.0,65.4 99.2,63.8 102.3,62.4 105.5,61.4 108.7,60.6 111.8,60.2 115.0,60.0 115.0,165"/>
+<polygon class="su" points="115.0,165 115.0,60.0 118.2,60.2 121.3,60.6 124.5,61.4 127.7,62.4 130.8,63.8 134.0,65.4 137.2,67.3 140.3,69.5 143.5,72.0 146.7,74.7 149.8,77.7 153.0,80.9 156.2,84.3 159.3,88.0 162.5,91.8 165.7,95.9 168.8,100.1 172.0,104.4 175.2,109.0 178.3,113.6 181.5,118.4 184.7,123.3 187.8,128.3 191.0,133.4 194.2,138.5 197.3,143.7 200.5,149.0 203.7,154.3 206.8,159.7 210.0,165.0 210.0,165"/>
+<polygon class="au" points="210.0,165 210.0,165.0 213.2,170.3 216.3,175.7 219.5,181.0 222.7,186.3 225.8,191.5 229.0,196.6 232.2,201.7 235.3,206.7 238.5,211.6 241.7,216.4 244.8,221.0 248.0,225.6 251.2,229.9 254.3,234.1 257.5,238.2 260.7,242.0 263.8,245.7 267.0,249.1 270.2,252.3 273.3,255.3 276.5,258.0 279.7,260.5 282.8,262.7 286.0,264.6 289.2,266.2 292.3,267.6 295.5,268.6 298.7,269.4 301.8,269.8 305.0,270.0 305.0,165"/>
+<polygon class="wi" points="305.0,165 305.0,270.0 308.2,269.8 311.3,269.4 314.5,268.6 317.7,267.6 320.8,266.2 324.0,264.6 327.2,262.7 330.3,260.5 333.5,258.0 336.7,255.3 339.8,252.3 343.0,249.1 346.2,245.7 349.3,242.0 352.5,238.2 355.7,234.1 358.8,229.9 362.0,225.6 365.2,221.0 368.3,216.4 371.5,211.6 374.7,206.7 377.8,201.7 381.0,196.6 384.2,191.5 387.3,186.3 390.5,181.0 393.7,175.7 396.8,170.3 400.0,165.0 400.0,165"/>
+<line class="div" x1="51.7" y1="165" x2="51.7" y2="113.6"/>
+<line class="div" x1="83.3" y1="165" x2="83.3" y2="74.7"/>
+<line class="div" x1="146.7" y1="165" x2="146.7" y2="74.7"/>
+<line class="div" x1="178.3" y1="165" x2="178.3" y2="113.6"/>
+<line class="div" x1="241.7" y1="165" x2="241.7" y2="216.4"/>
+<line class="div" x1="273.3" y1="165" x2="273.3" y2="255.3"/>
+<line class="div" x1="336.7" y1="165" x2="336.7" y2="255.3"/>
+<line class="div" x1="368.3" y1="165" x2="368.3" y2="216.4"/>
+<polyline class="curve" points="20.0,165.0 23.2,159.7 26.3,154.3 29.5,149.0 32.7,143.7 35.8,138.5 39.0,133.4 42.2,128.3 45.3,123.3 48.5,118.4 51.7,113.6 54.8,109.0 58.0,104.4 61.2,100.1 64.3,95.9 67.5,91.8 70.7,88.0 73.8,84.3 77.0,80.9 80.2,77.7 83.3,74.7 86.5,72.0 89.7,69.5 92.8,67.3 96.0,65.4 99.2,63.8 102.3,62.4 105.5,61.4 108.7,60.6 111.8,60.2 115.0,60.0 118.2,60.2 121.3,60.6 124.5,61.4 127.7,62.4 130.8,63.8 134.0,65.4 137.2,67.3 140.3,69.5 143.5,72.0 146.7,74.7 149.8,77.7 153.0,80.9 156.2,84.3 159.3,88.0 162.5,91.8 165.7,95.9 168.8,100.1 172.0,104.4 175.2,109.0 178.3,113.6 181.5,118.4 184.7,123.3 187.8,128.3 191.0,133.4 194.2,138.5 197.3,143.7 200.5,149.0 203.7,154.3 206.8,159.7 210.0,165.0 213.2,170.3 216.3,175.7 219.5,181.0 222.7,186.3 225.8,191.5 229.0,196.6 232.2,201.7 235.3,206.7 238.5,211.6 241.7,216.4 244.8,221.0 248.0,225.6 251.2,229.9 254.3,234.1 257.5,238.2 260.7,242.0 263.8,245.7 267.0,249.1 270.2,252.3 273.3,255.3 276.5,258.0 279.7,260.5 282.8,262.7 286.0,264.6 289.2,266.2 292.3,267.6 295.5,268.6 298.7,269.4 301.8,269.8 305.0,270.0 308.2,269.8 311.3,269.4 314.5,268.6 317.7,267.6 320.8,266.2 324.0,264.6 327.2,262.7 330.3,260.5 333.5,258.0 336.7,255.3 339.8,252.3 343.0,249.1 346.2,245.7 349.3,242.0 352.5,238.2 355.7,234.1 358.8,229.9 362.0,225.6 365.2,221.0 368.3,216.4 371.5,211.6 374.7,206.7 377.8,201.7 381.0,196.6 384.2,191.5 387.3,186.3 390.5,181.0 393.7,175.7 396.8,170.3 400.0,165.0"/>
+<line class="axis" x1="20" y1="165" x2="400" y2="165"/>
+<line class="axis" x1="20.0" y1="161" x2="20.0" y2="169"/>
+<line class="axis" x1="51.7" y1="161" x2="51.7" y2="169"/>
+<line class="axis" x1="83.3" y1="161" x2="83.3" y2="169"/>
+<line class="axis" x1="115.0" y1="161" x2="115.0" y2="169"/>
+<line class="axis" x1="146.7" y1="161" x2="146.7" y2="169"/>
+<line class="axis" x1="178.3" y1="161" x2="178.3" y2="169"/>
+<line class="axis" x1="210.0" y1="161" x2="210.0" y2="169"/>
+<line class="axis" x1="241.7" y1="161" x2="241.7" y2="169"/>
+<line class="axis" x1="273.3" y1="161" x2="273.3" y2="169"/>
+<line class="axis" x1="305.0" y1="161" x2="305.0" y2="169"/>
+<line class="axis" x1="336.7" y1="161" x2="336.7" y2="169"/>
+<line class="axis" x1="368.3" y1="161" x2="368.3" y2="169"/>
+<line class="axis" x1="400.0" y1="161" x2="400.0" y2="169"/>
+<text class="gl" x="35.8" y="159" font-size="15" text-anchor="middle" fill="#3d3428">♈︎</text>
+<text class="gl" x="67.5" y="159" font-size="15" text-anchor="middle" fill="#3d3428">♉︎</text>
+<text class="gl" x="99.2" y="159" font-size="15" text-anchor="middle" fill="#3d3428">♊︎</text>
+<text class="gl" x="130.8" y="159" font-size="15" text-anchor="middle" fill="#3d3428">♋︎</text>
+<text class="gl" x="162.5" y="159" font-size="15" text-anchor="middle" fill="#3d3428">♌︎</text>
+<text class="gl" x="194.2" y="159" font-size="15" text-anchor="middle" fill="#3d3428">♍︎</text>
+<text class="gl" x="225.8" y="182" font-size="15" text-anchor="middle" fill="#3d3428">♎︎</text>
+<text class="gl" x="257.5" y="182" font-size="15" text-anchor="middle" fill="#3d3428">♏︎</text>
+<text class="gl" x="289.2" y="182" font-size="15" text-anchor="middle" fill="#3d3428">♐︎</text>
+<text class="gl" x="320.8" y="182" font-size="15" text-anchor="middle" fill="#3d3428">♑︎</text>
+<text class="gl" x="352.5" y="182" font-size="15" text-anchor="middle" fill="#3d3428">♒︎</text>
+<text class="gl" x="384.2" y="182" font-size="15" text-anchor="middle" fill="#3d3428">♓︎</text>
+<text class="season" x="83.3" y="123" text-anchor="middle">Spring</text>
+<text class="season" x="146.7" y="123" text-anchor="middle">Summer</text>
+<text class="season" x="273.3" y="217" text-anchor="middle">Autumn</text>
+<text class="season" x="336.7" y="217" text-anchor="middle">Winter</text>
+<line class="guide" x1="115.0" y1="60.0" x2="115.0" y2="165"/>
+<line class="guide" x1="305.0" y1="165" x2="305.0" y2="270.0"/>
+<circle cx="20.0" cy="165.0" r="4" fill="#3d3428" stroke="#f5f0e8" stroke-width="1.5"/>
+<circle cx="115.0" cy="60.0" r="4" fill="#3d3428" stroke="#f5f0e8" stroke-width="1.5"/>
+<circle cx="210.0" cy="165.0" r="4" fill="#3d3428" stroke="#f5f0e8" stroke-width="1.5"/>
+<circle cx="305.0" cy="270.0" r="4" fill="#3d3428" stroke="#f5f0e8" stroke-width="1.5"/>
+<circle cx="400.0" cy="165.0" r="4" fill="#3d3428" stroke="#f5f0e8" stroke-width="1.5"/>
+<text class="gate" x="20.0" y="195" text-anchor="start">Sun enters Aries</text><text class="gate m" x="20.0" y="209" text-anchor="start">0° · 1º <tspan class="gl">♈︎</tspan></text>
+<text class="gate" x="115.0" y="38" text-anchor="middle">Sun enters Cancer</text><text class="gate m" x="115.0" y="52" text-anchor="middle">90° · 1º <tspan class="gl">♋︎</tspan></text>
+<text class="gate" x="210.0" y="195" text-anchor="end">Sun enters Libra</text><text class="gate m" x="210.0" y="209" text-anchor="end">180° · 1º <tspan class="gl">♎︎</tspan></text>
+<text class="gate" x="305.0" y="288.0" text-anchor="middle">Sun enters Capricorn</text><text class="gate m" x="305.0" y="302.0" text-anchor="middle">270° · 1º <tspan class="gl">♑︎</tspan></text>
+<text class="gate" x="400.0" y="133" text-anchor="end">Aries again</text><text class="gate m" x="400.0" y="147" text-anchor="end">360° · 1º <tspan class="gl">♈︎</tspan></text>
+</svg>
+        <figcaption>The wave is the Sun's height north and south of the celestial equator: highest at the Cancer gate, crossing at Libra, lowest at the Capricorn gate, and crossing again at Aries. The Sun's path meets the celestial equator at an angle of about 23½°, and riding that path the Sun goes north of the equator and back south of it through the year. The seasons are named as they come north of the equator; south of it they come the other way round, spring at the Libra gate, while the gates and the degrees stay the same. Measured longitude (°) counts from the Aries gate. The journal's ordinal degrees (º) count the spaces, so 0° is the start of 1º <span class="g">♈︎</span>.</figcaption>
+      </figure>
+      <div class="aside"><b style="font-weight:500">Two linked cycles.</b> The tropical solar year lasts about 365.24 days. The New Moon–to–New Moon cycle lasts about 29.53 days, which gives about 12.37 lunations in a solar year. Their starting points do not meet in a fixed arrangement. Both cycles recur while the relationship between them keeps changing, a continuing dance.</div>
+      <p class="folio">1</p>
+    </section>
+
+    <!-- one quarter, closer -->
+    <section id="one-quarter-closer" class="sheet" aria-label="One quarter, closer">
+      <p class="kicker">Page two · One quarter, closer</p>
+      <h3>The Sun's climb through spring</h3>
+      <figure class="fig">
+<svg class="quarter" viewBox="0 0 420 300" role="img" aria-label="The spring quarter drawn to scale in days. The Sun climbs 11.5 degrees north of the celestial equator through Aries, 8.7 through Taurus and 3.3 through Gemini, levelling off at the Cancer gate.">
+<rect class="band b0" x="46.0" y="40" width="114.9" height="196"/>
+<text class="gl" x="103.5" y="32" font-size="15" text-anchor="middle">♈︎</text>
+<text class="dy" x="103.5" y="252" text-anchor="middle">30½ days</text>
+<rect class="band b1" x="160.9" y="40" width="116.8" height="196"/>
+<text class="gl" x="219.3" y="32" font-size="15" text-anchor="middle">♉︎</text>
+<text class="dy" x="219.3" y="252" text-anchor="middle">31 days</text>
+<rect class="band b2" x="277.8" y="40" width="118.2" height="196"/>
+<text class="gl" x="336.9" y="32" font-size="15" text-anchor="middle">♊︎</text>
+<text class="dy" x="336.9" y="252" text-anchor="middle">31⅓ days</text>
+<line class="lvl" x1="46" y1="140.1" x2="396" y2="140.1"/>
+<line class="lvl" x1="46" y1="67.5" x2="396" y2="67.5"/>
+<line class="lvl" x1="46" y1="40.0" x2="396" y2="40.0"/>
+<line class="rise" x1="153.9" y1="236.0" x2="153.9" y2="140.1"/>
+<line class="rise" x1="150.9" y1="140.1" x2="156.9" y2="140.1"/>
+<text class="cl" x="147.9" y="192.0" text-anchor="end">+11.5°</text>
+<text class="pd" x="147.9" y="204.0" text-anchor="end">0.38° a day</text>
+<line class="rise" x1="270.8" y1="140.1" x2="270.8" y2="67.5"/>
+<line class="rise" x1="267.8" y1="67.5" x2="273.8" y2="67.5"/>
+<text class="cl" x="264.8" y="107.8" text-anchor="end">+8.7°</text>
+<text class="pd" x="264.8" y="119.8" text-anchor="end">0.28° a day</text>
+<line class="rise" x1="389.0" y1="67.5" x2="389.0" y2="40.0"/>
+<line class="rise" x1="386.0" y1="40.0" x2="392.0" y2="40.0"/>
+<text class="cl" x="383.0" y="108.9" text-anchor="end">+3.3°</text>
+<text class="pd" x="383.0" y="120.9" text-anchor="end">0.10° a day</text>
+<path class="curve" d="M46.0 236.0 L49.8 232.7 L53.5 229.4 L57.3 226.1 L61.1 222.8 L64.9 219.5 L68.6 216.2 L72.4 213.0 L76.2 209.7 L80.0 206.4 L83.7 203.2 L87.5 199.9 L91.3 196.7 L95.1 193.5 L98.8 190.3 L102.6 187.1 L106.4 183.9 L110.2 180.8 L113.9 177.6 L117.7 174.5 L121.5 171.4 L125.3 168.3 L129.0 165.2 L132.8 162.1 L136.6 159.1 L140.3 156.1 L144.1 153.1 L147.9 150.1 L151.7 147.2 L155.4 144.3 L159.2 141.4 L163.0 138.5 L166.8 135.7 L170.5 132.9 L174.3 130.1 L178.1 127.3 L181.9 124.6 L185.6 121.9 L189.4 119.2 L193.2 116.6 L197.0 114.0 L200.7 111.4 L204.5 108.9 L208.3 106.4 L212.1 103.9 L215.8 101.5 L219.6 99.1 L223.4 96.8 L227.2 94.4 L230.9 92.2 L234.7 89.9 L238.5 87.7 L242.2 85.6 L246.0 83.5 L249.8 81.4 L253.6 79.4 L257.3 77.4 L261.1 75.5 L264.9 73.6 L268.7 71.8 L272.4 70.0 L276.2 68.2 L280.0 66.5 L283.8 64.9 L287.5 63.3 L291.3 61.7 L295.1 60.2 L298.9 58.7 L302.6 57.3 L306.4 56.0 L310.2 54.7 L314.0 53.4 L317.7 52.3 L321.5 51.1 L325.3 50.0 L329.0 49.0 L332.8 48.0 L336.6 47.1 L340.4 46.2 L344.1 45.4 L347.9 44.7 L351.7 44.0 L355.5 43.3 L359.2 42.7 L363.0 42.2 L366.8 41.7 L370.6 41.3 L374.3 41.0 L378.1 40.7 L381.9 40.4 L385.7 40.2 L389.4 40.1 L393.2 40.0 L396.0 40.0"/>
+<line class="ax" x1="46" y1="236" x2="396" y2="236"/><line class="ax" x1="46" y1="236" x2="46" y2="40"/>
+<text class="yl" x="41" y="239.5" text-anchor="end">0°</text>
+<text class="yl" x="41" y="143.6" text-anchor="end">11.5°</text>
+<text class="yl" x="41" y="71.0" text-anchor="end">20.1°</text>
+<text class="yl" x="41" y="43.5" text-anchor="end">23.4°</text>
+<circle class="gate" cx="46" cy="236" r="3.5"/><circle class="gate" cx="396" cy="40.0" r="3.5"/>
+<text class="gt" x="46" y="270" text-anchor="start">Sun enters Aries · 20 March</text>
+<text class="gt" x="396" y="270" text-anchor="end">Sun enters Cancer · 21 June</text>
+<text class="gt m" x="221.0" y="288" text-anchor="middle">92¾ days · drawn to scale</text>
+</svg>
+        <figcaption>The first quarter of the wave, drawn to scale in days. At the Aries gate the Sun rises quickly north of the celestial equator: 11½ degrees through Aries. Through Taurus it climbs 8¾ degrees, through Gemini only 3¼. Near the Cancer gate it seems to stand still, and the word solstice says so: the Sun standing.</figcaption>
+      </figure>
+      <div class="aside">Every quarter takes the same three steps. Summer comes down 3¼, 8¾, 11½ to the Libra gate. Autumn goes on down 11½, 8¾, 3¼ to the Capricorn gate. Winter climbs 3¼, 8¾, 11½ back to Aries. This height is the Sun's declination.</div>
+      <p style="font-size:0.86rem">The days differ a little too. The Sun moves a little faster through the signs near the Capricorn gate and a little slower near the Cancer gate, so spring holds about 93 days, summer 94, autumn 90 and winter 89.</p>
+      <p class="folio">2</p>
+    </section>
+
+    <!-- how -->
+
+    <!-- the figure of eight -->
+    <section id="the-figure-of-eight" class="sheet" aria-label="The figure of eight">
+      <p class="kicker">Page three · The year, seen in the sky</p>
+      <h3>The figure of eight</h3>
+      <figure class="fig">
+        <svg style="max-width:15rem;margin:0 auto" viewBox="0 0 360 520" role="img" aria-labelledby="ky-an-t" xmlns="http://www.w3.org/2000/svg">
+<title id="ky-an-t">The analemma of 2027: the Sun at the same clock hour through the year traces a tall figure of eight, highest at the summer gate, lowest at the winter gate, crossing the spring and autumn gates on either side.</title>
+<line x1="180" y1="38" x2="180" y2="482" stroke="#3d3428" stroke-opacity=".25" stroke-dasharray="2 5"/>
+<polyline points="165.3,456.1 163.3,455.4 161.3,454.6 159.4,453.7 157.5,452.8 155.6,451.8 153.7,450.7 151.9,449.6 150.1,448.4 148.3,447.2 146.6,445.9 145.0,444.5 143.3,443.1 141.8,441.6 140.2,440.1 138.8,438.5 137.3,436.8 136.0,435.1 134.6,433.3 133.4,431.5 132.1,429.6 131.0,427.7 129.9,425.7 128.8,423.7 127.8,421.6 126.9,419.5 126.0,417.3 125.1,415.1 124.4,412.8 123.7,410.5 123.0,408.1 122.4,405.7 121.8,403.3 121.3,400.8 120.9,398.2 120.5,395.7 120.2,393.0 119.9,390.4 119.7,387.7 119.6,385.0 119.5,382.2 119.5,379.4 119.5,376.6 119.5,373.8 119.7,370.9 119.9,368.0 120.1,365.0 120.4,362.0 120.7,359.0 121.1,356.0 121.5,353.0 122.0,349.9 122.5,346.8 123.1,343.7 123.7,340.5 124.4,337.4 125.1,334.2 125.8,331.0 126.6,327.8 127.4,324.5 128.2,321.3 129.1,318.0 130.0,314.7 130.9,311.4 131.9,308.1 132.9,304.8 133.9,301.5 134.9,298.2 136.0,294.8 137.1,291.5 138.2,288.1 139.4,284.8 140.6,281.4 141.7,278.0 142.9,274.7 144.2,271.3 145.4,267.9 146.6,264.6 147.9,261.2 149.2,257.8" fill="none" stroke="#7e5a8c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.2,257.8 150.4,254.4 151.7,251.1 153.0,247.7 154.3,244.4 155.6,241.0 156.9,237.7 158.2,234.3 159.5,231.0 160.7,227.7 162.0,224.4 163.3,221.1 164.5,217.8 165.8,214.5 167.0,211.3 168.2,208.0 169.5,204.8 170.7,201.6 171.8,198.4 173.0,195.2 174.1,192.0 175.3,188.9 176.4,185.8 177.5,182.7 178.5,179.6 179.6,176.5 180.6,173.5 181.6,170.5 182.6,167.5 183.5,164.5 184.4,161.6 185.3,158.7 186.2,155.8 187.0,153.0 187.8,150.1 188.5,147.3 189.2,144.6 189.9,141.8 190.6,139.1 191.2,136.5 191.7,133.9 192.3,131.3 192.8,128.7 193.2,126.2 193.6,123.7 194.0,121.2 194.3,118.8 194.6,116.4 194.9,114.1 195.1,111.8 195.2,109.6 195.4,107.4 195.5,105.2 195.5,103.1 195.5,101.0 195.5,99.0 195.4,97.0 195.3,95.0 195.2,93.1 195.0,91.3 194.8,89.5 194.5,87.7 194.2,86.0 193.9,84.4 193.5,82.8 193.1,81.2 192.7,79.7 192.2,78.3 191.7,76.9 191.1,75.5 190.6,74.3 189.9,73.0 189.3,71.8 188.6,70.7 187.9,69.6 187.2,68.6 186.5,67.7 185.7,66.8 184.9,65.9 184.1,65.1 183.2,64.4 182.4,63.7 181.5,63.1 180.7,62.5 179.8,62.0 178.9,61.6 178.0,61.2 177.1,60.9 176.2,60.6 175.2,60.4 174.3,60.2 173.4,60.1 172.5,60.1 171.5,60.1" fill="none" stroke="#7f9a45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="171.5,60.1 170.6,60.2 169.7,60.4 168.8,60.6 167.9,60.8 167.0,61.1 166.1,61.5 165.3,61.9 164.4,62.4 163.6,63.0 162.7,63.6 161.9,64.2 161.2,65.0 160.4,65.7 159.7,66.6 159.0,67.5 158.3,68.4 157.6,69.4 157.0,70.5 156.4,71.6 155.9,72.7 155.4,74.0 154.9,75.2 154.4,76.5 154.0,77.9 153.7,79.3 153.3,80.8 153.0,82.3 152.8,83.9 152.5,85.5 152.4,87.2 152.2,88.9 152.1,90.7 152.1,92.5 152.1,94.4 152.1,96.3 152.1,98.3 152.3,100.3 152.4,102.3 152.6,104.4 152.8,106.5 153.1,108.7 153.4,110.9 153.8,113.2 154.2,115.4 154.6,117.8 155.1,120.1 155.7,122.5 156.3,125.0 156.9,127.5 157.5,130.0 158.3,132.5 159.0,135.1 159.8,137.7 160.6,140.4 161.5,143.0 162.4,145.8 163.3,148.5 164.3,151.3 165.3,154.1 166.3,156.9 167.4,159.7 168.5,162.6 169.6,165.5 170.8,168.5 172.0,171.4 173.2,174.4 174.5,177.4 175.7,180.4 177.0,183.5 178.3,186.5 179.7,189.6 181.0,192.7 182.4,195.8 183.8,199.0 185.2,202.1 186.6,205.3 188.1,208.5 189.6,211.7 191.0,214.9 192.5,218.1 194.0,221.4 195.5,224.6 197.0,227.9 198.6,231.1 200.1,234.4 201.6,237.7 203.2,241.0 204.7,244.3 206.2,247.6 207.7,250.9 209.2,254.2 210.8,257.5 212.3,260.8" fill="none" stroke="#d9a03a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="212.3,260.8 213.8,264.1 215.2,267.5 216.7,270.8 218.2,274.1 219.6,277.4 221.0,280.7 222.4,284.1 223.8,287.4 225.2,290.7 226.5,294.0 227.8,297.3 229.1,300.6 230.4,303.8 231.6,307.1 232.9,310.4 234.0,313.6 235.2,316.8 236.3,320.1 237.4,323.3 238.5,326.5 239.5,329.6 240.5,332.8 241.4,335.9 242.3,339.1 243.2,342.2 244.0,345.3 244.7,348.3 245.5,351.4 246.1,354.4 246.8,357.4 247.3,360.4 247.9,363.3 248.3,366.2 248.7,369.1 249.1,372.0 249.4,374.9 249.7,377.7 249.9,380.4 250.0,383.2 250.1,385.9 250.1,388.6 250.1,391.2 250.0,393.8 249.9,396.4 249.7,398.9 249.4,401.4 249.1,403.9 248.7,406.3 248.3,408.7 247.8,411.0 247.2,413.3 246.6,415.5 245.9,417.7 245.2,419.9 244.4,422.0 243.6,424.0 242.6,426.0 241.7,428.0 240.6,429.9 239.5,431.7 238.4,433.5 237.2,435.3 235.9,437.0 234.6,438.6 233.2,440.2 231.8,441.7 230.3,443.2 228.8,444.6 227.2,446.0 225.6,447.3 224.0,448.5 222.3,449.7 220.5,450.8 218.7,451.8 216.9,452.8 215.1,453.8 213.2,454.6 211.3,455.4 209.4,456.1 207.4,456.8 205.4,457.4 203.4,458.0 201.4,458.4 199.3,458.8 197.2,459.2 195.2,459.5 193.1,459.7 190.9,459.8 188.8,459.9 186.7,459.9" fill="none" stroke="#c4612f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="186.7,459.9 184.6,459.8 182.5,459.7 180.3,459.5 178.2,459.2 176.1,458.9 174.0,458.5 171.9,458.1 169.9,457.5 167.8,456.9 165.3,456.1" fill="none" stroke="#7e5a8c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="147.9" cy="261.2" r="6" fill="#7f9a45" stroke="#f5f0e8" stroke-width="2"/>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="123.9" y="259.2" text-anchor="end" font-size="16" fill="#7f9a45" font-style="italic" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Spring</text>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="123.9" y="275.2" text-anchor="end" font-size="12" fill="#3d3428" fill-opacity=".75" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">20 March</text>
+<circle cx="172.5" cy="60.1" r="6" fill="#d9a03a" stroke="#f5f0e8" stroke-width="2"/>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="172.5" y="30.1" text-anchor="middle" font-size="16" fill="#d9a03a" font-style="italic" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Summer</text>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="172.5" y="45.1" text-anchor="middle" font-size="12" fill="#3d3428" fill-opacity=".75" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">21 June</text>
+<circle cx="212.3" cy="260.8" r="6" fill="#c4612f" stroke="#f5f0e8" stroke-width="2"/>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="236.3" y="258.8" text-anchor="start" font-size="16" fill="#c4612f" font-style="italic" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Autumn</text>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="236.3" y="274.8" text-anchor="start" font-size="12" fill="#3d3428" fill-opacity=".75" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">23 September</text>
+<circle cx="186.7" cy="459.9" r="6" fill="#7e5a8c" stroke="#f5f0e8" stroke-width="2"/>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="186.7" y="485.9" text-anchor="middle" font-size="16" fill="#7e5a8c" font-style="italic" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Winter</text>
+<text font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" x="186.7" y="500.9" text-anchor="middle" font-size="12" fill="#3d3428" fill-opacity=".75" stroke="#f5f0e8" stroke-width="5" stroke-linejoin="round" paint-order="stroke">22 December</text>
+</svg>
+        <figcaption>The analemma, drawn from the Sun's positions in 2027, in the colours of its seasons. The figure repeats every year.</figcaption>
+      </figure>
+      <p style="font-size:0.9rem">Mark the Sun from the same place at the same clock hour through a whole year, and it draws a tall figure of eight.</p>
+      <ol class="steps">
+        <li><span><b>The height comes from the angle.</b> It is the wave of page one, seen in the sky: highest at the summer gate, lowest at the winter gate.</span></li>
+        <li><span><b>The width comes from the clock.</b> The Sun keeps uneven time against the clock, arriving at its noon place up to about sixteen minutes early or late through the year. At a fixed clock hour it drifts east or west, and the line opens into loops.</span></li>
+        <li><span><b>One loop is larger.</b> The Sun is nearest the Earth in early January and moves fastest through the zodiac then, so the winter loop is wide and the summer loop small.</span></li>
+      </ol>
+      <p style="font-size:0.86rem">Around midday the figure stands upright along the meridian; at other hours it leans, and near sunrise and sunset it lies over on its side. South of the equator it is the same figure seen facing north, so it appears the other way up: the wide December loop high in the summer sky.</p>
+      <p class="folio">3</p>
+    </section>
+
+    <section id="how-the-date-is-found" class="sheet" aria-label="How the date is found">
+      <p class="kicker">Page four</p>
+      <h2>How the date is found</h2>
+      <hr class="hair">
+      <h3>The date</h3>
+      <ol class="steps">
+        <li><span><b>The Sun.</b> Its sign and degree. The year begins at 1º <span class="g">♈︎</span>. The Sun moves about one degree a day and stands in each degree once a year, so its degree names the day.</span></li>
+        <li><span><b>The Moon.</b> Its sign and degree, then its phase. The Moon moves about thirteen degrees a day, one degree in about two hours, so its degree settles the day and holds the hour. The phase follows from the Sun and Moon together. <span class="see">→ degrees, minutes and seconds, page eleven</span></span></li>
+        <li><span><b>The year.</b> Anno Mundi, the common year, or both. It names which passage of the Sun through that degree is meant. <span class="see">→ the year of the world, page five</span></span></li>
+        <li><span><b>The place.</b> Latitude and longitude. Written once, and again after a move. The sky gives one moment for the whole Earth; the place turns it into a local day and hour.</span></li>
+      </ol>
+      <h3>With the day</h3>
+      <ol class="steps" style="counter-reset:s 4">
+        <li><span><b>Solar time.</b> Sunrise, noon and sunset for that place, looked up. Solar noon and clock noon are rarely the same moment.</span></li>
+        <li><span><b>The quarter.</b> Spring, Summer, Autumn or Winter.</span></li>
+        <li><span><b>Train time.</b> The calendar date, small, for meeting the world.</span></li>
+      </ol>
+      <p style="font-size:0.88rem"><b style="font-weight:500">Where the numbers come from.</b> <a href="https://astro-charts.com/chart-of-moment/" style="color:inherit">astro-charts.com/chart-of-moment</a>. Under When · Where, set the date, time and place. The Sun and Moon are listed under Now in the sky, in tropical degrees and minutes.</p>
+      <p style="font-size:0.88rem"><b style="font-weight:500">The place and solar time.</b> <a href="https://gml.noaa.gov/grad/solcalc/" style="color:inherit">gml.noaa.gov/grad/solcalc</a>, the NOAA Solar Calculator. Choose the place on the map and set the date: it gives the latitude and longitude, with sunrise, solar noon and sunset.</p>
+      <p class="folio">4</p>
+    </section>
+
+    <!-- keys, continued -->
+    <section id="the-year-and-the-date-line" class="sheet" aria-label="The year and the date line">
+      <p class="kicker">Page five · The year and the date line</p>
+      <h3>The year of the world</h3>
+      <p style="font-size:0.86rem">Anno Mundi, the year of the world, begins when the Sun enters Aries and runs the full circle back to Aries.</p>
+      <table><tbody>
+        <tr><td>Sun entered Aries to 31 December</td><td>common year + 3894</td></tr>
+        <tr><td>1 January until the Sun enters Aries</td><td>common year + 3893</td></tr>
+        <tr><td>Before the common era</td><td>3895 − the year BCE</td></tr>
+      </tbody></table>
+      <p style="font-size:0.86rem">1974 is 5868. 2026 is 5920.</p>
+      <h3>The date line</h3>
+      <p style="font-size:0.9rem">At the head of each entry, one line: the year, the Sun, the Moon.</p>
+      <p class="dl"><span style="white-space:nowrap">5921 ·</span> <span style="white-space:nowrap"><span class="g">☉︎</span> 1º <span class="g">♈︎</span> –</span> <span style="white-space:nowrap"><span class="g">☽︎</span> 9º <span class="g">♍︎</span></span></p>
+      <p style="font-size:0.9rem">The year of the world 5921; the Sun in the 1st degree of Aries; the Moon in the 9th degree of Virgo. The opening of the coming year, when the Sun enters Aries: 20 March 2027, 20:24 UT.</p>
+      <table><tbody>
+        <tr><td class="sym"><span class="g">☉︎</span></td><td>The Sun</td></tr>
+        <tr><td class="sym"><span class="g">☽︎</span></td><td>The Moon</td></tr>
+        <tr><td class="sym">º</td><td>The ordinal sign: a journal degree, counted first to thirtieth. 1º is read “first”.</td></tr>
+        <tr><td class="sym">°</td><td>The degree sign: a chart degree, measured from zero</td></tr>
+        <tr><td class="sym">′</td><td>The prime: a minute, one sixtieth of a degree</td></tr>
+        <tr><td class="sym">″</td><td>The double prime: a second, one sixtieth of a minute</td></tr>
+      </tbody></table>
+      <p class="folio">5</p>
+    </section>
+
+    <!-- example -->
+    <section id="an-example-entry" class="sheet" aria-label="An example entry">
+      <p class="kicker">Page six · An example · A birth</p>
+      <h3>The entry</h3>
+      <div class="entry">
+        <div class="row one"><div class="f"><span class="lab">The date</span><span class="val"><span style="white-space:nowrap">5868 ·</span> <span style="white-space:nowrap"><span class="g">☉︎</span> 10º <span class="g">♏︎</span> –</span> <span style="white-space:nowrap"><span class="g">☽︎</span> 13º <span class="g">♊︎</span></span></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Sun · chart</span><span class="val">9°52′ <span class="g">♏︎</span></span></div><div class="f small"><span class="lab">Sun · journal</span><span class="val">10º <span class="g">♏︎</span></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Moon · chart</span><span class="val">12°32′ <span class="g">♊︎</span></span></div><div class="f small"><span class="lab">Moon · journal</span><span class="val">13º <span class="g">♊︎</span></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Moon–Sun arc</span><span class="val">212°40′</span></div><div class="f small"><span class="lab">Phase</span><span class="val">213º · full</span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Year</span><span class="val">5868 · 1974</span></div><div class="f small"><span class="lab">Quarter</span><span class="val">Autumn</span></div></div>
+        <div class="row one"><div class="f small"><span class="lab">Place</span><span class="val">52°27′ N · 109°10′ W</span></div></div>
+        <div class="row three"><div class="f small"><span class="lab">Sunrise</span><span class="val">8:14</span></div><div class="f small"><span class="lab">Solar noon</span><span class="val">1:00</span></div><div class="f small"><span class="lab">Sunset</span><span class="val">5:46</span></div></div>
+        <div class="row one"><div class="f small"><span class="lab">Train time</span><span class="val">2 November · 10:34 am</span></div></div>
+        <div class="row one"><div class="f small"><span class="lab">Notes</span><span class="val">Solar noon came at 1:00, an hour after the clock’s noon.</span></div></div>
+      </div>
+
+      <h3>The working</h3>
+      <div class="work"><div class="blk"><h3>Sun in the year</h3><div class="ln2"><span><span class="g">♎︎</span> ends at</span><span>210º</span></div><div class="ln2"><span>+ 10 into <span class="g">♏︎</span></span><span>+ 10</span></div><div class="ln2 tot"><span></span><b>220º <span class="g">♏︎</span></b></div></div><div class="blk"><h3>Moon in the year</h3><div class="ln2"><span><span class="g">♉︎</span> ends at</span><span>60º</span></div><div class="ln2"><span>+ 13 into <span class="g">♊︎</span></span><span>+ 13</span></div><div class="ln2 tot"><span></span><b>73º <span class="g">♊︎</span></b></div></div><div class="blk"><h3>Moon − Sun</h3><div class="ln2"><span>73 − 220</span><span>−147</span></div><div class="ln2"><span>−147 + 360</span><span>213</span></div><div class="ln2 tot"><span>full Moon</span><b>213º</b></div></div><div class="blk"><h3>Round the circle</h3><div class="ln2"><span>10º <span class="g">♏︎</span> to 10º <span class="g">♊︎</span></span><span>7 signs</span></div><div class="ln2"><span>7 × 30</span><span>210</span></div><div class="ln2"><span>+ 3 to 13º</span><span>+ 3</span></div><div class="ln2 tot"><span></span><b>213º</b></div></div><div class="blk"><h3>Measured arc</h3><div class="ln2"><span>72°32′ − 219°52′</span><span>−147°20′</span></div><div class="ln2"><span>−147°20′ + 360°</span><span>212°40′</span></div><div class="ln2 tot"><span>213th degree</span><b>213º</b></div></div></div>
+      <p class="folio">6</p>
+    </section>
+
+    <!-- drawn 1 -->
+    <section id="the-example-drawn" class="sheet" aria-label="The example, drawn: the degree and the place in the year">
+      <p class="kicker">Page seven · The example, drawn</p>
+      <h3>From the chart to the journal</h3>
+      <figure class="fig">
+        <svg viewBox="0 0 320 96" role="img" aria-label="A ruler of Scorpio. The chart's 9 degrees 52 minutes falls inside the tenth degree.">
+          <rect class="cell" x="20" y="30" width="56" height="30"/><rect class="cell" x="76" y="30" width="56" height="30"/>
+          <rect class="on" x="132" y="30" width="56" height="30"/>
+          <rect class="cell" x="188" y="30" width="56" height="30"/><rect class="cell" x="244" y="30" width="56" height="30"/>
+          <g font-size="11" text-anchor="middle">
+            <text x="48" y="49">8th</text><text x="104" y="49">9th</text><text x="160" y="49" font-weight="500">10th</text><text x="216" y="49">11th</text><text x="272" y="49">12th</text>
+          </g>
+          <g font-size="10" text-anchor="middle" class="lab">
+            <text class="lab" x="20" y="76">7°</text><text class="lab" x="76" y="76">8°</text><text class="lab" x="132" y="76">9°</text><text class="lab" x="188" y="76">10°</text><text class="lab" x="244" y="76">11°</text><text class="lab" x="300" y="76">12°</text>
+          </g>
+          <g class="ln"><line x1="141.3" y1="55" x2="141.3" y2="60"/><line x1="150.7" y1="55" x2="150.7" y2="60"/><line x1="160" y1="53" x2="160" y2="60"/><line x1="169.3" y1="55" x2="169.3" y2="60"/><line x1="178.7" y1="55" x2="178.7" y2="60"/></g>
+          <line class="gold" x1="180.5" y1="14" x2="180.5" y2="60"/>
+          <circle class="dot" cx="180.5" cy="14" r="3"/>
+          <text x="174" y="17" font-size="11" text-anchor="end">Sun 9°52′</text>
+          <text x="20" y="92" font-size="9.5" class="lab">the chart measures the lines · the journal counts the spaces</text>
+        </svg>
+        <figcaption>Each degree holds 60 minutes, marked here every ten. The chart's 9°52′ <span class="g">♏︎</span> lies 52 minutes past the 9° line, inside the tenth space. The journal names the space: <b>10º <span class="g">♏︎</span></b>.</figcaption>
+      </figure>
+      <div class="aside"><b style="font-weight:500">From a chart to the journal.</b> Charts and almanacs measure from zero, in degrees and minutes: 9°52′ <span class="g">♏︎</span>. A degree (°) holds 60 minutes (′), so 52′ is most of the way to the next degree. The journal counts the way a calendar does, first, second, third. Leave the minutes and add one: 9°52′ is in the 10th degree, written 10º <span class="g">♏︎</span>. A chart's 0° is the journal's 1º.</div>
+      <h3>The place in the year</h3>
+      <figure class="fig">
+        <svg viewBox="0 0 320 104" role="img" aria-label="The year as a strip of twelve signs. Libra ends at 210 degrees and ten more reaches 220.">
+          <g id="strip"></g>
+          <path class="ln" d="M12 22 V14 H186.6 V22"/>
+          <text x="99" y="10" font-size="10.5" text-anchor="middle">seven signs · 210º</text>
+          <line class="gold" x1="195" y1="26" x2="195" y2="62"/>
+          <circle class="dot" cx="195" cy="66" r="3"/>
+          <text x="195" y="82" font-size="11" text-anchor="middle" font-weight="500">220º <tspan class="g">♏︎</tspan></text>
+          <text x="204" y="10" font-size="10.5">and 10 more</text>
+          <text class="lab" x="12" y="98" font-size="9.5">1º</text>
+          <text class="lab" x="308" y="98" font-size="9.5" text-anchor="end">360º</text>
+        </svg>
+        <figcaption>Seven signs lie before <span class="g">♏︎</span>, and <span class="g">♎︎</span> ends at 210º. Ten more is the <b>220th degree</b> of the year.</figcaption>
+      </figure>
+      <p class="folio">7</p>
+    </section>
+
+    <!-- drawn 2 -->
+    <section id="the-example-drawn-2" class="sheet" aria-label="The example, drawn: the phase of the Moon">
+      <p class="kicker">Page eight · The example, drawn</p>
+      <h3>From the Sun on to the Moon</h3>
+      <figure class="fig">
+        <svg id="wheel" viewBox="0 0 320 320" role="img" aria-label="Two zodiacs, one inside the other. The outer is the zodiac, the ecliptic, the Sun's own path, with the Sun at the 10th of Scorpio and the Moon at the 13th of Gemini. The inner is the same zodiac with Aries begun at the New Moon, where the Sun stands. The Moon falls three degrees into the inner Scorpio: 213 degrees from the Sun."></svg>
+        <figcaption>The outer ring is the zodiac: the ecliptic, the Sun's own path, counted from the Aries gate. On it, the Sun at 10º <span class="g">♏︎</span>, the Moon at 13º <span class="g">♊︎</span>. Dane Rudhyar called the cycle between them soli-lunar: not the Moon alone, but its relationship to the Sun, seen from the Earth. He began to read it as “a framework as significant as the zodiac,” and divided it into eight phases. The inner ring carries that beginning further: the same twelve signs, begun at the New Moon, where every lunation starts. The Sun marks its 1º <span class="g">♈︎</span>. Counting on from there, the Moon stands three degrees into the inner Scorpio: <b>3º <span class="g">♏︎</span> of the lunation</b>, the 213th degree from the New Moon.</figcaption>
+      </figure>
+      <div class="aside">The same by numbers: Moon 73º, Sun 220º. 73 − 220 = −147. −147 + 360 = 213º.</div>
+      <p style="font-size:0.9rem">A new Moon is 1º <span class="g">♈︎</span> of the lunation. By the eight phases, 213º is a full Moon. <span class="see">→ the eight phases, page nine</span></p>
+      <blockquote class="qt">
+        <p>“The Moon has no phases, really. It is the light of the Moon which varies and has phases; it varies because it is the expression of the relationship between the Sun and Moon.”</p>
+        <p>The lunation cycle “reveals the ‘rhythm’ of all ‘natural’ life processes, in our body and personality as well as in the outer world of living beings on earth.”</p>
+        <footer>Dane Rudhyar, “Your Lunation Birthday,” <i>Horoscope</i>, 1949–50</footer>
+      </blockquote>
+      <p class="folio">8</p>
+    </section>
+
+
+    <!-- the eight phases, a circle -->
+    <section id="the-eight-phases" class="sheet" aria-label="The eight phases">
+      <p class="kicker">Page nine · The lunation</p>
+      <h3>The eight phases</h3>
+      <figure class="fig">
+        <svg viewBox="-40 0 400 320" role="img" aria-label="The eight phases of the lunation drawn as a circle. The New Moon at the left, at 360 and 0 degrees; the light waxes through the upper half, the first quarter at the top at 90 degrees, to the Full Moon at the right at 180 degrees; it wanes through the lower half, the last quarter at the bottom at 270 degrees, returning to the New Moon. Each 45-degree slice holds one phase, its Moon drawn as it looks."><defs><marker id="ph-ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="context-stroke"/></marker></defs><path d="M64 160 A96 96 0 0 1 256 160 Z" fill="#f5e7c4"/><path d="M64 160 A96 96 0 0 0 256 160 Z" fill="#e4d9e8"/><circle cx="160" cy="160" r="96" fill="none" stroke="#3d3428" stroke-width="1.2"/><line x1="160.0" y1="160.0" x2="54.0" y2="160.0" stroke="#3d3428" stroke-width="1.2"/><line x1="160.0" y1="160.0" x2="85.0" y2="85.0" stroke="#3d3428" stroke-width="0.7"/><line x1="160.0" y1="160.0" x2="160.0" y2="54.0" stroke="#3d3428" stroke-width="1.2"/><line x1="160.0" y1="160.0" x2="235.0" y2="85.0" stroke="#3d3428" stroke-width="0.7"/><line x1="160.0" y1="160.0" x2="266.0" y2="160.0" stroke="#3d3428" stroke-width="1.2"/><line x1="160.0" y1="160.0" x2="235.0" y2="235.0" stroke="#3d3428" stroke-width="0.7"/><line x1="160.0" y1="160.0" x2="160.0" y2="266.0" stroke="#3d3428" stroke-width="1.2"/><line x1="160.0" y1="160.0" x2="85.0" y2="235.0" stroke="#3d3428" stroke-width="0.7"/><text x="50.0" y="164.0" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">360°</text><text x="160.0" y="46.0" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">90°</text><text x="270.0" y="164.0" text-anchor="start" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">180°</text><text x="160.0" y="282.0" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">270°</text><text x="82.2" y="80.2" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">45°</text><text x="237.8" y="80.2" text-anchor="start" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">135°</text><text x="237.8" y="245.8" text-anchor="start" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">225°</text><text x="82.2" y="245.8" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">315°</text><circle cx="101.5" cy="135.8" r="12" fill="#3d3428"/><path d="M101.5 123.8 A12 12 0 0 1 101.5 147.8 A11.09 12 0 0 0 101.5 123.8 Z" fill="#faf8f4"/><circle cx="101.5" cy="135.8" r="12" fill="none" stroke="#3d3428"/><circle cx="135.8" cy="101.5" r="12" fill="#3d3428"/><path d="M135.8 89.5 A12 12 0 0 1 135.8 113.5 A4.59 12 0 0 0 135.8 89.5 Z" fill="#faf8f4"/><circle cx="135.8" cy="101.5" r="12" fill="none" stroke="#3d3428"/><circle cx="184.2" cy="101.5" r="12" fill="#3d3428"/><path d="M184.2 89.5 A12 12 0 0 1 184.2 113.5 A4.59 12 0 0 1 184.2 89.5 Z" fill="#faf8f4"/><circle cx="184.2" cy="101.5" r="12" fill="none" stroke="#3d3428"/><circle cx="218.5" cy="135.8" r="12" fill="#3d3428"/><path d="M218.5 123.8 A12 12 0 0 1 218.5 147.8 A11.09 12 0 0 1 218.5 123.8 Z" fill="#faf8f4"/><circle cx="218.5" cy="135.8" r="12" fill="none" stroke="#3d3428"/><circle cx="218.5" cy="184.2" r="12" fill="#3d3428"/><path d="M218.5 172.2 A12 12 0 0 0 218.5 196.2 A11.09 12 0 0 0 218.5 172.2 Z" fill="#faf8f4"/><circle cx="218.5" cy="184.2" r="12" fill="none" stroke="#3d3428"/><circle cx="184.2" cy="218.5" r="12" fill="#3d3428"/><path d="M184.2 206.5 A12 12 0 0 0 184.2 230.5 A4.59 12 0 0 0 184.2 206.5 Z" fill="#faf8f4"/><circle cx="184.2" cy="218.5" r="12" fill="none" stroke="#3d3428"/><circle cx="135.8" cy="218.5" r="12" fill="#3d3428"/><path d="M135.8 206.5 A12 12 0 0 0 135.8 230.5 A4.59 12 0 0 1 135.8 206.5 Z" fill="#faf8f4"/><circle cx="135.8" cy="218.5" r="12" fill="none" stroke="#3d3428"/><circle cx="101.5" cy="184.2" r="12" fill="#3d3428"/><path d="M101.5 172.2 A12 12 0 0 0 101.5 196.2 A11.09 12 0 0 1 101.5 172.2 Z" fill="#faf8f4"/><circle cx="101.5" cy="184.2" r="12" fill="none" stroke="#3d3428"/><path d="M137.5 147.0 A26 26 0 0 1 182.5 147.0" fill="none" stroke="#c4612f" stroke-width="1.6" marker-end="url(#ph-ar)"/><text x="160" y="134.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-style="italic" font-size="13" fill="#c4612f">waxing</text><path d="M182.5 173.0 A26 26 0 0 1 137.5 173.0" fill="none" stroke="#7e5a8c" stroke-width="1.6" marker-end="url(#ph-ar)"/><text x="160" y="194.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-style="italic" font-size="13" fill="#7e5a8c">waning</text><text x="50.0" y="150.0" text-anchor="end" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="600" fill="#3d3428">New Moon</text><text x="270.0" y="150.0" text-anchor="start" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="600" fill="#3d3428">Full Moon</text></svg>
+        <figcaption>The lunation as a circle, measured from the Sun on to the Moon. The New Moon stands on the left; the light waxes through the upper half to the Full Moon on the right, and wanes through the lower half, returning to the New Moon. Each slice is 45º. The circle reads a relationship, so it turns the way the light grows; on a chart the Moon travels the other way, counter-clockwise through the signs.</figcaption>
+      </figure>
+      <ul class="meanings">
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 1 10 19 A9.00 9 0 0 0 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>New</b> · 1º–45º · the seed. A new impulse, felt before it is seen.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 1 10 19 A6.36 9 0 0 0 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>Crescent</b> · 46º–90º · emergence. The impulse pushes out past what came before.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 1 10 19 A0.00 9 0 0 0 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>First quarter</b> · 91º–135º · action. Form is built; a turn of growth.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 1 10 19 A6.36 9 0 0 1 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>Gibbous</b> · 136º–180º · ripening. Refining, readying, nearly in view.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 0 10 19 A9.00 9 0 0 0 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>Full</b> · 181º–225º · illumination. What was begun shows its meaning.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 0 10 19 A6.36 9 0 0 0 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>Disseminating</b> <span class="alt">(waning gibbous)</span> · 226º–270º · sharing. What has been seen is given out.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 0 10 19 A0.00 9 0 0 0 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>Last quarter</b> · 271º–315º · reorientation. Old forms are let go; the mind turns.</li>
+        <li><svg class="mi" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3d3428"/><path d="M10 1 A9 9 0 0 0 10 19 A6.36 9 0 0 1 10 1 Z" fill="#faf8f4"/><circle cx="10" cy="10" r="9" fill="none" stroke="#3d3428" stroke-width="0.8"/></svg><b>Balsamic</b> <span class="alt">(waning crescent)</span> · 316º–360º · distillation. What remains becomes the seed of the next.</li>
+      </ul>
+      <p class="folio">9</p>
+    </section>
+
+    <!-- keys -->
+    <section id="the-keys" class="sheet" aria-label="The keys">
+      <p class="kicker">Page ten · The keys</p>
+      <h3>The signs</h3>
+      <div class="cols">
+        <table><tbody>
+          <tr class="s-sp"><td><span class="g">♈︎</span> Aries</td><td>1º–30º</td><td class="mode">cardinal fire</td></tr>
+          <tr class="s-sp"><td><span class="g">♉︎</span> Taurus</td><td>31º–60º</td><td class="mode">fixed earth</td></tr>
+          <tr class="s-sp"><td><span class="g">♊︎</span> Gemini</td><td>61º–90º</td><td class="mode">mutable air</td></tr>
+          <tr class="s-su"><td><span class="g">♋︎</span> Cancer</td><td>91º–120º</td><td class="mode">cardinal water</td></tr>
+          <tr class="s-su"><td><span class="g">♌︎</span> Leo</td><td>121º–150º</td><td class="mode">fixed fire</td></tr>
+          <tr class="s-su"><td><span class="g">♍︎</span> Virgo</td><td>151º–180º</td><td class="mode">mutable earth</td></tr>
+        </tbody></table>
+        <table><tbody>
+          <tr class="s-au"><td><span class="g">♎︎</span> Libra</td><td>181º–210º</td><td class="mode">cardinal air</td></tr>
+          <tr class="s-au"><td><span class="g">♏︎</span> Scorpio</td><td>211º–240º</td><td class="mode">fixed water</td></tr>
+          <tr class="s-au"><td><span class="g">♐︎</span> Sagittarius</td><td>241º–270º</td><td class="mode">mutable fire</td></tr>
+          <tr class="s-wi"><td><span class="g">♑︎</span> Capricorn</td><td>271º–300º</td><td class="mode">cardinal earth</td></tr>
+          <tr class="s-wi"><td><span class="g">♒︎</span> Aquarius</td><td>301º–330º</td><td class="mode">fixed air</td></tr>
+          <tr class="s-wi"><td><span class="g">♓︎</span> Pisces</td><td>331º–360º</td><td class="mode">mutable water</td></tr>
+        </tbody></table>
+      </div>
+      <p style="font-size:0.86rem">One sign is 30º, and the twelve make 360º. To place a day in the whole year, take where the sign before it ends and add the degree: 10º <span class="g">♏︎</span> is 210 and 10, the 220th degree. Moon minus Sun gives the phase. Below zero, add 360. Or count the signs around the circle from the Sun on to the Moon, 30º for each.</p>
+      <p style="font-size:0.86rem">Each season opens with a cardinal sign at its gate, holds steady in a fixed sign, and turns toward the next in a mutable one. The four elements, fire, earth, air and water, go round the year three times.</p>
+      <h3>The four quarters</h3>
+      <table><tbody>
+        <tr><td><span class="sw s-sp" aria-hidden="true"></span>Spring</td><td>1º–90º</td><td>albedo</td></tr>
+        <tr><td><span class="sw s-su" aria-hidden="true"></span>Summer</td><td>91º–180º</td><td>citrinitas</td></tr>
+        <tr><td><span class="sw s-au" aria-hidden="true"></span>Autumn</td><td>181º–270º</td><td>rubedo</td></tr>
+        <tr><td><span class="sw s-wi" aria-hidden="true"></span>Winter</td><td>271º–360º</td><td>nigredo</td></tr>
+      </tbody></table>
+      <p class="folio">10</p>
+    </section>
+
+
+    <!-- the finer date line: one clock, two hands -->
+    <section id="one-clock-two-hands" class="sheet" aria-label="One clock, two hands">
+      <p class="kicker">Page eleven · The date line, finer</p>
+      <h3>One clock, two hands</h3>
+      <p style="font-size:0.9rem">The Sun and the Moon together are one clock with two hands: the Sun the slow hand, the Moon the fast. Each unit of their positions marks a span of time.</p>
+      <h3><span class="g">☉︎</span> The Sun, the hand of the year</h3>
+      <p style="font-size:0.86rem">The Sun goes once round the zodiac in a year, so its position says where the moment sits in the year.</p>
+      <ol class="steps">
+        <li><span><b>Its sign</b> gives the month and the season: which part of the wave, how long the light, whether the days lengthen or shorten.</span></li>
+        <li><span><b>Its degree</b> gives the day. The Sun moves about one degree a day, so each degree is one day of the year. 1º <span class="g">♑︎</span> is the first day of winter, whatever the calendar calls it.</span></li>
+        <li><span><b>Its minute</b> gives about 24 minutes of that day. Sixty minutes make the degree, and sixty times 24 minutes make the day.</span></li>
+        <li><span><b>Its second</b> gives about 24 seconds.</span></li>
+      </ol>
+      <p style="font-size:0.86rem">Read to the second, the Sun alone is a whole clock: the day, the part of the day, the half-minute. A slow one, its finer marks hard to see by eye.</p>
+      <h3><span class="g">☽︎</span> The Moon, the hand of the month and of the hours</h3>
+      <p style="font-size:0.86rem">The Moon goes round the same zodiac in about 27⅓ days, some thirteen times faster than the Sun. Its position says where the moment sits in the month, and divides each day far more finely.</p>
+      <ol class="steps">
+        <li><span><b>Its sign</b> gives about two and a quarter days.</span></li>
+        <li><span><b>Its degree</b> gives about two hours. The Moon crosses 12 to 13 degrees each day, so its degrees divide the day much as the old double hours did.</span></li>
+        <li><span><b>Its minute</b> gives about two minutes.</span></li>
+        <li><span><b>Its second</b> gives about two seconds.</span></li>
+      </ol>
+      <table><thead><tr><th></th><th><span class="g">☉︎</span> The Sun</th><th><span class="g">☽︎</span> The Moon</th></tr></thead><tbody>
+        <tr><td>a sign · 30°</td><td>a month</td><td>about 2¼ days</td></tr>
+        <tr><td>a degree · 1°</td><td>a day</td><td>about 2 hours</td></tr>
+        <tr><td>a minute · 1′</td><td>about 24 minutes</td><td>about 2 minutes</td></tr>
+        <tr><td>a second · 1″</td><td>about 24 seconds</td><td>about 2 seconds</td></tr>
+      </tbody></table>
+      <p style="font-size:0.8rem;color:var(--ink)">The pace is never quite even. The Sun travels fastest in early January, when it stands nearest the Earth, and slowest in early July; the Moon swings between about 12 and 15 degrees a day. The figures are the middle of each.</p>
+      <p class="folio">11</p>
+    </section>
+
+    <!-- the finer date line: finding the moment -->
+    <section id="finding-the-moment" class="sheet" aria-label="Finding the moment">
+      <p class="kicker">Page twelve · The date line, finer</p>
+      <h3>What they give together</h3>
+      <ol class="steps">
+        <li><span><b>The Sun says which day; the Moon says when within it.</b> One Sun degree lasts a day, and in that day the Moon crosses about a dozen of its own: each one a stretch of two hours inside the Sun’s day.</span></li>
+        <li><span><b>The distance between them is the lunation.</b> The Moon less the Sun gives the phase. Neither hand gives it alone; it is their relationship. <span class="see">→ the eight phases, page nine</span></span></li>
+        <li><span><b>The year of the world settles which round it is.</b> The same Sun degree comes back every year. The same Sun degree with the same Moon degree comes back together only about every nineteen years. The year at the head of the date line names which return this is.</span></li>
+      </ol>
+      <h3>At the winter gate</h3>
+      <p class="dl"><span style="white-space:nowrap">5920 ·</span> <span style="white-space:nowrap"><span class="g">☉︎</span> 1º <span class="g">♑︎</span> –</span> <span style="white-space:nowrap"><span class="g">☽︎</span> 30º <span class="g">♉︎</span></span></p>
+      <p style="font-size:0.86rem">21 December 2026. The Sun reaches 0°00′00″ Capricorn, its first instant in the sign: 1º <span class="g">♑︎</span>. The Moon stands at 29°00′01″ Taurus, one second into its last degree: 30º <span class="g">♉︎</span>. From the Sun on to the Moon is 149°00′01″, the 150th degree of the lunation: 150º, gibbous. <span class="see">→ the eight phases, page nine</span></p>
+      <p style="font-size:0.86rem"><b>The same everywhere on the Earth.</b> At that instant it is 20:50 in London, 14:50 in Mexico City, and 07:50 the next morning in Sydney. Three clock times; one moment. The date line names the moment.</p>
+      <p style="font-size:0.86rem">What it does not give is the local hour: whether the Sun is rising or at its highest in a given sky. That comes from where the lights stand on the horizon, the four points. <span class="see">→ the day, page thirteen</span> The zodiac says <i>when</i>, for everyone at once. The horizon says <i>what hour it is here</i>.</p>
+      <p style="font-size:0.9rem"><i>Clock time is a local agreement about the moment. The Sun and the Moon are the moment itself.</i></p>
+      <h3>Reading a chart backward</h3>
+      <p style="font-size:0.86rem">The clock runs both ways. Given the year, and the Sun and the Moon to the minute or the second, as a birth chart gives them, the moment can be found again: the Sun’s degree finds the day, the Moon finds the time within it.</p>
+      <table><tbody>
+        <tr><td>the Moon to the minute</td><td>the moment to within about 2 minutes</td></tr>
+        <tr><td>the Moon to the second</td><td>the moment to within about 2 seconds</td></tr>
+        <tr><td>the Sun alone, to the minute</td><td>the moment to within about 24 minutes</td></tr>
+      </tbody></table>
+      <p style="font-size:0.86rem">Most charts give positions to the minute, so the Moon returns a birth time to within about two minutes. The answer comes in Universal Time; the birthplace and its clock that day, time zone and summer time, turn it back into the hour on the certificate. A chart returns only the time it was cast from: a rounded birth time comes back rounded.</p>
+      <p style="font-size:0.86rem"><b>To read one backward.</b> Open the chart of the moment, set the birth date and place, and move the time until the Moon shows the chart's degree and minute. Two minutes on the clock move the Moon about one minute of arc. <span class="see">→ where the numbers come from, page four</span></p>
+      <p style="font-size:0.86rem"><b>The example, read backward.</b> That morning the Moon held 12°32′ <span class="g">♊︎</span> for less than two minutes, from about 10:33 to 10:34. The time given is 10:34 am. <span class="see">→ the example, page six</span></p>
+      <p class="folio">12</p>
+    </section>
+
+    <!-- worksheet, for print -->
+
+    <!-- the day's four points -->
+    <section id="the-day-s-four-points" class="sheet" aria-label="The day's four points">
+      <p class="kicker">Page thirteen · The day</p>
+      <h3>The day's four points</h3>
+      <figure class="fig">
+        <svg viewBox="0 0 400 300" role="img" aria-label="The day's four points. A circle split by the horizon and the meridian. On the left, the eastern horizon: sunrise, the Ascendant. At the top: solar noon, the Sun at its highest, the Midheaven. On the right, the western horizon: sunset, the Descendant. At the bottom, out of sight: solar midnight, the Sun at its lowest, the IC. Each day the Sun travels from rising, to highest, to setting, to lowest."><defs><marker id="fp-ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7a6039"/></marker></defs><path d="M90 150 A110 110 0 0 1 310 150 Z" fill="#f5e7c4"/><path d="M90 150 A110 110 0 0 0 310 150 Z" fill="#e4d9e8"/><circle cx="200" cy="150" r="110" fill="none" stroke="#3d3428" stroke-width="1.2"/><line x1="80" y1="150" x2="320" y2="150" stroke="#3d3428" stroke-width="1.6"/><line x1="200" y1="34" x2="200" y2="266" stroke="#3d3428" stroke-width="0.9" stroke-dasharray="3 3"/><path d="M109.8 117.2 A96 96 0 0 1 167.2 59.8" fill="none" stroke="#7a6039" stroke-width="1" marker-end="url(#fp-ar)"/><path d="M232.8 59.8 A96 96 0 0 1 290.2 117.2" fill="none" stroke="#7a6039" stroke-width="1" marker-end="url(#fp-ar)"/><path d="M290.2 182.8 A96 96 0 0 1 232.8 240.2" fill="none" stroke="#7a6039" stroke-width="1" marker-end="url(#fp-ar)"/><path d="M167.2 240.2 A96 96 0 0 1 109.8 182.8" fill="none" stroke="#7a6039" stroke-width="1" marker-end="url(#fp-ar)"/><circle cx="90" cy="150" r="8" fill="#d9a03a" stroke="#3d3428" stroke-width="1"/><circle cx="90" cy="150" r="1.8" fill="#3d3428"/><circle cx="200" cy="40" r="8" fill="#d9a03a" stroke="#3d3428" stroke-width="1"/><circle cx="200" cy="40" r="1.8" fill="#3d3428"/><circle cx="310" cy="150" r="8" fill="#d9a03a" stroke="#3d3428" stroke-width="1"/><circle cx="310" cy="150" r="1.8" fill="#3d3428"/><circle cx="200" cy="260" r="8" fill="#faf8f4" stroke="#3d3428" stroke-width="1" stroke-dasharray="2 2"/><text x="200" y="12" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="15" font-weight="600" fill="#3d3428">Solar noon</text><text x="200" y="25" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">at its highest · the Midheaven</text><text x="200" y="284" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="15" font-weight="600" fill="#3d3428">Solar midnight</text><text x="200" y="297" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">at its lowest · the IC</text><text x="76" y="128" text-anchor="end" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="15" font-weight="600" fill="#3d3428">Sunrise</text><text x="76" y="141" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">east</text><text x="76" y="172" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">the Ascendant</text><text x="324" y="128" text-anchor="start" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="15" font-weight="600" fill="#3d3428">Sunset</text><text x="324" y="141" text-anchor="start" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">west</text><text x="324" y="172" text-anchor="start" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">the Descendant</text><text x="304" y="163" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="8.5" letter-spacing="0.8" fill="#7a6039">HORIZON</text></svg>
+        <figcaption>Each day the Sun and the Moon travel the sky above the Earth, passing the same four points: rising in the east, highest toward the south, setting in the west, and at midnight its lowest, out of sight.</figcaption>
+      </figure>
+      <ul class="points">
+        <li><b>Sunrise</b> · the Sun on the eastern horizon. Astrology calls this point the <i>Ascendant</i>.</li>
+        <li><b>Solar noon</b> · the Sun at its highest, on the meridian. The <i>Midheaven</i>.</li>
+        <li><b>Sunset</b> · the Sun on the western horizon. The <i>Descendant</i>.</li>
+        <li><b>Solar midnight</b> · the Sun at its lowest, out of sight. The <i>IC</i>, from the Latin for the bottom of the sky.</li>
+      </ul>
+      <p style="font-size:0.86rem">The Moon keeps the same four points, at its own hours. The moment a body reaches one is a crossing; a Circle's programme lists the crossings of its afternoon. Sunrise, solar noon and sunset are the three times the worksheet asks for. <span class="see">→ the turning sky, page fourteen</span></p>
+      <p class="folio">13</p>
+    </section>
+
+    <!-- the turning sky -->
+    <section id="the-turning-sky" class="sheet" aria-label="The turning sky">
+      <p class="kicker">Page fourteen · The turning sky</p>
+      <h3>Two motions</h3>
+      <figure class="fig">
+        <svg viewBox="0 0 480 450" role="img" aria-label="A chart wheel drawn as the sky seen facing south: east and the Ascendant on the left, south and the Midheaven at the top, west and the Descendant on the right, north and the IC below. The upper half is above the horizon, the lower half out of sight. The ring of signs runs counter-clockwise from the Ascendant. Brown arrows outside the ring run clockwise: once a day the whole sky turns, so the signs rise in the east, cross the south and set in the west. Rust arrows inside run counter-clockwise: the Sun and the Moon move on through the signs, the Sun about one degree a day, the Moon about thirteen. Drawn for solar noon on the day of the winter gate: the Sun at 1º Capricorn on the Midheaven, 1º Aries rising, the Moon in the last degree of Taurus below the eastern horizon."><defs><marker id="ts-d" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7a6039"/></marker><marker id="ts-o" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#c4612f"/></marker></defs><path d="M137.04 222 A102.96000000000001 102.96000000000001 0 0 1 342.96000000000004 222 Z" fill="#f5e7c4"/><path d="M137.04 222 A102.96000000000001 102.96000000000001 0 0 0 342.96000000000004 222 Z" fill="#e4d9e8"/><circle cx="240" cy="222" r="132" fill="#faf8f4" fill-opacity="0" stroke="#3d3428" stroke-width="1.1"/><circle cx="240" cy="222" r="102.96000000000001" fill="none" stroke="#3d3428" stroke-width="1.1"/><line x1="137.0" y1="222.0" x2="108.0" y2="222.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="126.5" y="257.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♈︎</text><line x1="150.8" y1="273.5" x2="125.7" y2="288.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="156.9" y="309.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♉︎</text><line x1="188.5" y1="311.2" x2="174.0" y2="336.3" stroke="#d4c9b8" stroke-width="0.8"/><text x="209.6" y="340.2" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♊︎</text><line x1="240.0" y1="325.0" x2="240.0" y2="354.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="270.4" y="340.2" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♋︎</text><line x1="291.5" y1="311.2" x2="306.0" y2="336.3" stroke="#d4c9b8" stroke-width="0.8"/><text x="323.1" y="309.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♌︎</text><line x1="329.2" y1="273.5" x2="354.3" y2="288.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="353.5" y="257.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♍︎</text><line x1="343.0" y1="222.0" x2="372.0" y2="222.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="353.5" y="196.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♎︎</text><line x1="329.2" y1="170.5" x2="354.3" y2="156.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="323.1" y="143.6" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♏︎</text><line x1="291.5" y1="132.8" x2="306.0" y2="107.7" stroke="#d4c9b8" stroke-width="0.8"/><text x="270.4" y="113.2" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♐︎</text><line x1="240.0" y1="119.0" x2="240.0" y2="90.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="209.6" y="113.2" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♑︎</text><line x1="188.5" y1="132.8" x2="174.0" y2="107.7" stroke="#d4c9b8" stroke-width="0.8"/><text x="156.9" y="143.6" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♒︎</text><line x1="150.8" y1="170.5" x2="125.7" y2="156.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="126.5" y="196.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="400" fill="#3d3428">♓︎</text><line x1="100" y1="222" x2="380" y2="222" stroke="#3d3428" stroke-width="1.7"/><line x1="240" y1="84" x2="240" y2="360" stroke="#3d3428" stroke-width="0.8" stroke-dasharray="3 3"/><circle cx="239.2" cy="132.0" r="8" fill="#d9a03a" stroke="#3d3428" stroke-width="0.9"/><circle cx="239.2" cy="132.0" r="1.8" fill="#3d3428"/><circle cx="193.7" cy="299.1" r="7.5" fill="#faf8f4" stroke="#3d3428" stroke-width="0.9"/><path d="M193.7 291.6 A7.5 7.5 0 0 1 193.7 306.6 A3.2 7.5 0 0 0 193.7 291.6 Z" fill="#3d3428" fill-opacity="0.55"/><path d="M100.9 171.4 A148 148 0 0 1 184.6 84.8" fill="none" stroke="#7a6039" stroke-width="1.4" marker-end="url(#ts-d)"/><path d="M295.4 84.8 A148 148 0 0 1 379.1 171.4" fill="none" stroke="#7a6039" stroke-width="1.4" marker-end="url(#ts-d)"/><path d="M379.1 272.6 A148 148 0 0 1 295.4 359.2" fill="none" stroke="#7a6039" stroke-width="1.4" marker-end="url(#ts-d)"/><path d="M184.6 359.2 A148 148 0 0 1 100.9 272.6" fill="none" stroke="#7a6039" stroke-width="1.4" marker-end="url(#ts-d)"/><path d="M231.7 149.5 A72.96000000000001 72.96000000000001 0 0 0 198.7 161.9" fill="none" stroke="#c4612f" stroke-width="1.5" marker-end="url(#ts-o)"/><path d="M211.5 289.2 A72.96000000000001 72.96000000000001 0 0 0 251.4 294.1" fill="none" stroke="#c4612f" stroke-width="1.5" marker-end="url(#ts-o)"/><text x="240" y="50" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="16" font-weight="600" fill="#3d3428">South</text><text x="240" y="63" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">the Midheaven, on the meridian</text><text x="240" y="390" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="16" font-weight="600" fill="#3d3428">North</text><text x="240" y="403" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">the IC, at midnight, out of sight</text><text x="82" y="214" text-anchor="end" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="16" font-weight="600" fill="#3d3428">East</text><text x="82" y="227" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">the Ascendant</text><text x="398" y="214" text-anchor="start" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="16" font-weight="600" fill="#3d3428">West</text><text x="398" y="227" text-anchor="start" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">the Descendant</text><text x="336.96000000000004" y="235" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="8.5" letter-spacing="0.8" fill="#7a6039">HORIZON</text><text x="474" y="360" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039">⟳ the daily turn, clockwise</text><text x="474" y="373" text-anchor="end" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#c4612f">⟲ the Sun and Moon on through the signs</text></svg>
+        <figcaption>A chart is the sky seen from the Earth, facing south: east on the left, west on the right, south at the top, north below. The horizon parts what is in sight from what is out of sight. Drawn for solar noon at the winter gate: the Sun at 1º <span class="g">♑︎</span> on the Midheaven, 1º <span class="g">♈︎</span> rising, the Moon below the eastern horizon.</figcaption>
+      </figure>
+      <ul class="points">
+        <li><b>The daily turn, clockwise.</b> Once a day the whole sky turns above the still Earth, carrying the zodiac and the Sun and Moon with it. Each sign rises at the eastern horizon, crosses the meridian in the south and sets in the west. On the chart the turn runs clockwise, so the degree rising and the degree on the meridian move forward through the signs: the whole zodiac rises in a day, about a sign every two hours, some quicker, some slower.</li>
+        <li><b>On through the signs, counter-clockwise.</b> Within that turn the Sun and the Moon move the other way, on through the signs in their order: the Sun about 1º a day, the Moon about 13º. On the chart this runs counter-clockwise. This forward motion is called direct; the Sun and the Moon are always direct. It is the motion the date line reads.</li>
+        <li><b>Slowest of all, precession.</b> Precession is a different, much slower movement: the gates drift backward against the stars, about 1º in 72 years, once round in some 26,000. The signs here are counted from the gates themselves, so they keep their seasons.</li>
+        <li><b>The two together.</b> Moving against the turn, the Moon comes back to the horizon about fifty minutes later each day. The Sun comes back about four minutes later against the stars; the clock keeps time by the Sun, so the stars rise four minutes earlier each night, and through the year the whole night sky rounds the seasons.</li>
+        <li><b>The four angles.</b> The Ascendant is the degree rising in the east; the Midheaven, the degree on the meridian toward the south; the Descendant, the degree setting in the west; the IC, the degree at midnight, out of sight, toward the north. In most charts they stand nearer or farther than a quarter apart, as the signs rise quicker or slower.</li>
+      </ul>
+      <figure class="fig">
+        <svg viewBox="0 0 480 150" role="img" aria-label="One day at the winter gate, in four small wheels. The frame stays still and the zodiac turns clockwise, carrying the Sun with it. At sunrise the Sun is on the Ascendant and Capricorn is rising. At solar noon the Sun is on the Midheaven and Aries is rising. At sunset the Sun is on the Descendant and Cancer is rising. At solar midnight the Sun is at the IC, out of sight, and Libra is rising."><path d="M26.880000000000003 58 A33.12 33.12 0 0 1 93.12 58 Z" fill="#f5e7c4"/><path d="M26.880000000000003 58 A33.12 33.12 0 0 0 93.12 58 Z" fill="#e4d9e8"/><circle cx="60" cy="58" r="46" fill="#faf8f4" fill-opacity="0" stroke="#3d3428" stroke-width="0.8"/><circle cx="60" cy="58" r="33.12" fill="none" stroke="#3d3428" stroke-width="0.8"/><line x1="60.0" y1="91.1" x2="60.0" y2="104.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="70.2" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♈︎</text><line x1="76.6" y1="86.7" x2="83.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="88.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♉︎</text><line x1="88.7" y1="74.6" x2="99.8" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="98.2" y="71.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♊︎</text><line x1="93.1" y1="58.0" x2="106.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="98.2" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♋︎</text><line x1="88.7" y1="41.4" x2="99.8" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="88.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♌︎</text><line x1="76.6" y1="29.3" x2="83.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="70.2" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♍︎</text><line x1="60.0" y1="24.9" x2="60.0" y2="12.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="49.8" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♎︎</text><line x1="43.4" y1="29.3" x2="37.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="32.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♏︎</text><line x1="31.3" y1="41.4" x2="20.2" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="21.8" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♐︎</text><line x1="26.9" y1="58.0" x2="14.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="21.8" y="71.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="10" font-weight="600" fill="#c4612f">♑︎</text><line x1="31.3" y1="74.6" x2="20.2" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="32.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♒︎</text><line x1="43.4" y1="86.7" x2="37.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="49.8" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♓︎</text><line x1="10" y1="58" x2="110" y2="58" stroke="#3d3428" stroke-width="1.2"/><line x1="60" y1="9" x2="60" y2="107" stroke="#3d3428" stroke-width="0.8" stroke-dasharray="3 3"/><circle cx="33.9" cy="58.2" r="4.5" fill="#d9a03a" stroke="#3d3428" stroke-width="0.9"/><circle cx="33.9" cy="58.2" r="1.0" fill="#3d3428"/><text x="60" y="124" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="600" fill="#3d3428">Sunrise</text><text x="60" y="137" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039"><tspan font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="11" fill="#c4612f">♑︎</tspan> rising</text><text x="120" y="62" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#7a6039">→</text><path d="M146.88 58 A33.12 33.12 0 0 1 213.12 58 Z" fill="#f5e7c4"/><path d="M146.88 58 A33.12 33.12 0 0 0 213.12 58 Z" fill="#e4d9e8"/><circle cx="180" cy="58" r="46" fill="#faf8f4" fill-opacity="0" stroke="#3d3428" stroke-width="0.8"/><circle cx="180" cy="58" r="33.12" fill="none" stroke="#3d3428" stroke-width="0.8"/><line x1="146.9" y1="58.0" x2="134.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="141.8" y="71.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="10" font-weight="600" fill="#c4612f">♈︎</text><line x1="151.3" y1="74.6" x2="140.2" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="152.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♉︎</text><line x1="163.4" y1="86.7" x2="157.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="169.8" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♊︎</text><line x1="180.0" y1="91.1" x2="180.0" y2="104.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="190.2" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♋︎</text><line x1="196.6" y1="86.7" x2="203.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="208.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♌︎</text><line x1="208.7" y1="74.6" x2="219.8" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="218.2" y="71.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♍︎</text><line x1="213.1" y1="58.0" x2="226.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="218.2" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♎︎</text><line x1="208.7" y1="41.4" x2="219.8" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="208.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♏︎</text><line x1="196.6" y1="29.3" x2="203.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="190.2" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♐︎</text><line x1="180.0" y1="24.9" x2="180.0" y2="12.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="169.8" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♑︎</text><line x1="163.4" y1="29.3" x2="157.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="152.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♒︎</text><line x1="151.3" y1="41.4" x2="140.2" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="141.8" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♓︎</text><line x1="130" y1="58" x2="230" y2="58" stroke="#3d3428" stroke-width="1.2"/><line x1="180" y1="9" x2="180" y2="107" stroke="#3d3428" stroke-width="0.8" stroke-dasharray="3 3"/><circle cx="179.8" cy="31.9" r="4.5" fill="#d9a03a" stroke="#3d3428" stroke-width="0.9"/><circle cx="179.8" cy="31.9" r="1.0" fill="#3d3428"/><text x="180" y="124" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="600" fill="#3d3428">Solar noon</text><text x="180" y="137" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039"><tspan font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="11" fill="#c4612f">♈︎</tspan> rising</text><text x="240" y="62" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#7a6039">→</text><path d="M266.88 58 A33.12 33.12 0 0 1 333.12 58 Z" fill="#f5e7c4"/><path d="M266.88 58 A33.12 33.12 0 0 0 333.12 58 Z" fill="#e4d9e8"/><circle cx="300" cy="58" r="46" fill="#faf8f4" fill-opacity="0" stroke="#3d3428" stroke-width="0.8"/><circle cx="300" cy="58" r="33.12" fill="none" stroke="#3d3428" stroke-width="0.8"/><line x1="300.0" y1="24.9" x2="300.0" y2="12.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="289.8" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♈︎</text><line x1="283.4" y1="29.3" x2="277.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="272.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♉︎</text><line x1="271.3" y1="41.4" x2="260.2" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="261.8" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♊︎</text><line x1="266.9" y1="58.0" x2="254.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="261.8" y="71.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="10" font-weight="600" fill="#c4612f">♋︎</text><line x1="271.3" y1="74.6" x2="260.2" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="272.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♌︎</text><line x1="283.4" y1="86.7" x2="277.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="289.8" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♍︎</text><line x1="300.0" y1="91.1" x2="300.0" y2="104.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="310.2" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♎︎</text><line x1="316.6" y1="86.7" x2="323.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="328.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♏︎</text><line x1="328.7" y1="74.6" x2="339.8" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="338.2" y="71.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♐︎</text><line x1="333.1" y1="58.0" x2="346.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="338.2" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♑︎</text><line x1="328.7" y1="41.4" x2="339.8" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="328.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♒︎</text><line x1="316.6" y1="29.3" x2="323.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="310.2" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♓︎</text><line x1="250" y1="58" x2="350" y2="58" stroke="#3d3428" stroke-width="1.2"/><line x1="300" y1="9" x2="300" y2="107" stroke="#3d3428" stroke-width="0.8" stroke-dasharray="3 3"/><circle cx="326.1" cy="57.8" r="4.5" fill="#d9a03a" stroke="#3d3428" stroke-width="0.9"/><circle cx="326.1" cy="57.8" r="1.0" fill="#3d3428"/><text x="300" y="124" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="600" fill="#3d3428">Sunset</text><text x="300" y="137" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039"><tspan font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="11" fill="#c4612f">♋︎</tspan> rising</text><text x="360" y="62" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#7a6039">→</text><path d="M386.88 58 A33.12 33.12 0 0 1 453.12 58 Z" fill="#f5e7c4"/><path d="M386.88 58 A33.12 33.12 0 0 0 453.12 58 Z" fill="#e4d9e8"/><circle cx="420" cy="58" r="46" fill="#faf8f4" fill-opacity="0" stroke="#3d3428" stroke-width="0.8"/><circle cx="420" cy="58" r="33.12" fill="none" stroke="#3d3428" stroke-width="0.8"/><line x1="453.1" y1="58.0" x2="466.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="458.2" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♈︎</text><line x1="448.7" y1="41.4" x2="459.8" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="448.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♉︎</text><line x1="436.6" y1="29.3" x2="443.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="430.2" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♊︎</text><line x1="420.0" y1="24.9" x2="420.0" y2="12.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="409.8" y="22.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♋︎</text><line x1="403.4" y1="29.3" x2="397.0" y2="18.2" stroke="#d4c9b8" stroke-width="0.8"/><text x="392.0" y="33.1" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♌︎</text><line x1="391.3" y1="41.4" x2="380.2" y2="35.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="381.8" y="50.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♍︎</text><line x1="386.9" y1="58.0" x2="374.0" y2="58.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="381.8" y="71.8" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="10" font-weight="600" fill="#c4612f">♎︎</text><line x1="391.3" y1="74.6" x2="380.2" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="392.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♏︎</text><line x1="403.4" y1="86.7" x2="397.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="409.8" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♐︎</text><line x1="420.0" y1="91.1" x2="420.0" y2="104.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="430.2" y="99.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♑︎</text><line x1="436.6" y1="86.7" x2="443.0" y2="97.8" stroke="#d4c9b8" stroke-width="0.8"/><text x="448.0" y="89.0" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♒︎</text><line x1="448.7" y1="74.6" x2="459.8" y2="81.0" stroke="#d4c9b8" stroke-width="0.8"/><text x="458.2" y="71.3" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="8.5" font-weight="400" fill="#3d3428">♓︎</text><line x1="370" y1="58" x2="470" y2="58" stroke="#3d3428" stroke-width="1.2"/><line x1="420" y1="9" x2="420" y2="107" stroke="#3d3428" stroke-width="0.8" stroke-dasharray="3 3"/><circle cx="420.2" cy="84.1" r="4.5" fill="#d9a03a" stroke="#3d3428" stroke-width="0.9"/><circle cx="420.2" cy="84.1" r="1.0" fill="#3d3428"/><text x="420" y="124" text-anchor="middle" font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="13" font-weight="600" fill="#3d3428">Solar midnight</text><text x="420" y="137" text-anchor="middle" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#7a6039"><tspan font-family="Cormorant Garamond, Iowan Old Style, Georgia, serif" font-size="11" fill="#c4612f">♎︎</tspan> rising</text></svg>
+        <figcaption>One day at the winter gate. The frame stays; the zodiac turns, carrying the Sun from the Ascendant to the Midheaven, the Descendant and the IC. The rising sign moves forward a quarter of the circle between each. At noon and midnight on this day the picture holds at every latitude.</figcaption>
+      </figure>
+      <p style="font-size:0.86rem">South of the equator a chart is drawn the same way, east on the left; there the Midheaven stands toward the north and the IC toward the south.</p>
+      <p class="folio">14</p>
+    </section>
+
+
+    <!-- days worth an entry -->
+    <section id="days-worth-an-entry" class="sheet" aria-label="Days worth an entry">
+      <p class="kicker">Page fifteen · The turns of the year</p>
+      <h2>Days worth an entry</h2>
+      <hr class="hair">
+      <p style="font-size:0.9rem">Any day can be written. A few stand at the turns of the year, and keep the journal in step with the sky.</p>
+      <ol class="steps">
+        <li><span><b>The four gates.</b> The Sun enters Aries, Cancer, Libra and Capricorn: the turns of the wave, and the first day of each quarter.</span></li>
+        <li><span><b>The new Moon.</b> Sun and Moon in the same degree, 1º <span class="g">♈︎</span> of the lunation. Each lunation begins here.</span></li>
+        <li><span><b>The solar return.</b> Each year the Sun returns to the exact longitude it held at birth, to the degree and minute. That solar return is a personal new year, and a good day for an entry.</span></li>
+      </ol>
+      <h3>Winter · 5920</h3>
+      <table class="yr"><thead><tr><th>Train time</th><th>UT</th><th></th><th>Sun</th></tr></thead><tbody>
+          <tr><td>9 Dec 2026</td><td>00:51</td><td>New Moon</td><td>17º <span class="g">♐︎</span></td></tr>
+          <tr><td>21 Dec</td><td>20:50</td><td><span class="sw s-wi" aria-hidden="true"></span>The Sun enters Capricorn</td><td>1º <span class="g">♑︎</span></td></tr>
+          <tr><td>7 Jan 2027</td><td>20:24</td><td>New Moon</td><td>18º <span class="g">♑︎</span></td></tr>
+          <tr><td>6 Feb</td><td>15:56</td><td>New Moon</td><td>18º <span class="g">♒︎</span></td></tr>
+          <tr><td>8 Mar</td><td>09:29</td><td>New Moon</td><td>18º <span class="g">♓︎</span></td></tr>
+      </tbody></table>
+      <h3>5921</h3>
+      <table class="yr"><thead><tr><th>Train time</th><th>UT</th><th></th><th>Sun</th></tr></thead><tbody>
+          <tr><td>20 Mar 2027</td><td>20:24</td><td><span class="sw s-sp" aria-hidden="true"></span>The Sun enters Aries · 5921 begins</td><td>1º <span class="g">♈︎</span></td></tr>
+          <tr><td>6 Apr</td><td>23:51</td><td>New Moon</td><td>17º <span class="g">♈︎</span></td></tr>
+          <tr><td>6 May</td><td>10:58</td><td>New Moon</td><td>16º <span class="g">♉︎</span></td></tr>
+          <tr><td>4 Jun</td><td>19:40</td><td>New Moon</td><td>14º <span class="g">♊︎</span></td></tr>
+          <tr><td>21 Jun</td><td>14:10</td><td><span class="sw s-su" aria-hidden="true"></span>The Sun enters Cancer</td><td>1º <span class="g">♋︎</span></td></tr>
+          <tr><td>4 Jul</td><td>03:02</td><td>New Moon</td><td>12º <span class="g">♋︎</span></td></tr>
+          <tr><td>2 Aug</td><td>10:05</td><td>New Moon · a total eclipse of the Sun</td><td>10º <span class="g">♌︎</span></td></tr>
+          <tr><td>31 Aug</td><td>17:41</td><td>New Moon</td><td>9º <span class="g">♍︎</span></td></tr>
+          <tr><td>23 Sep</td><td>06:01</td><td><span class="sw s-au" aria-hidden="true"></span>The Sun enters Libra</td><td>1º <span class="g">♎︎</span></td></tr>
+          <tr><td>30 Sep</td><td>02:36</td><td>New Moon</td><td>7º <span class="g">♎︎</span></td></tr>
+          <tr><td>29 Oct</td><td>13:36</td><td>New Moon</td><td>6º <span class="g">♏︎</span></td></tr>
+          <tr><td>28 Nov</td><td>03:24</td><td>New Moon</td><td>6º <span class="g">♐︎</span></td></tr>
+          <tr><td>22 Dec</td><td>02:42</td><td><span class="sw s-wi" aria-hidden="true"></span>The Sun enters Capricorn</td><td>1º <span class="g">♑︎</span></td></tr>
+          <tr><td>27 Dec</td><td>20:12</td><td>New Moon</td><td>6º <span class="g">♑︎</span></td></tr>
+          <tr><td>26 Jan 2028</td><td>15:12</td><td>New Moon · an annular eclipse of the Sun</td><td>7º <span class="g">♒︎</span></td></tr>
+          <tr><td>25 Feb</td><td>10:37</td><td>New Moon</td><td>7º <span class="g">♓︎</span></td></tr>
+          <tr><td>20 Mar</td><td>02:17</td><td><span class="sw s-sp" aria-hidden="true"></span>The Sun enters Aries · 5922 begins</td><td>1º <span class="g">♈︎</span></td></tr>
+      </tbody></table>
+      <p style="font-size:0.8rem;color:var(--ink)">Times in Universal Time.</p>
+      <p class="folio">15</p>
+    </section>
+
+    <section id="a-worksheet" class="sheet ws" aria-label="A worksheet">
+      <p class="kicker">Page sixteen · Working</p>
+      <h3>The entry</h3>
+      <div class="entry">
+        <div class="row one"><div class="f"><span class="lab">The date</span><span class="val" style="min-height:2.6rem"></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Sun · chart</span><span class="val"></span></div><div class="f small"><span class="lab">Sun · journal</span><span class="val"></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Moon · chart</span><span class="val"></span></div><div class="f small"><span class="lab">Moon · journal</span><span class="val"></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Moon–Sun arc</span><span class="val"></span></div><div class="f small"><span class="lab">Phase</span><span class="val"></span></div></div>
+        <div class="row"><div class="f small"><span class="lab">Year</span><span class="val"></span></div><div class="f small"><span class="lab">Quarter</span><span class="val"></span></div></div>
+        <div class="row one"><div class="f small"><span class="lab">Place</span><span class="val"></span></div></div>
+        <div class="row three"><div class="f small"><span class="lab">Sunrise</span><span class="val"></span></div><div class="f small"><span class="lab">Solar noon</span><span class="val"></span></div><div class="f small"><span class="lab">Sunset</span><span class="val"></span></div></div>
+        <div class="row one"><div class="f small"><span class="lab">Train time</span><span class="val"></span></div></div>
+        <div class="row one"><div class="f small"><span class="lab">Notes</span><span class="val" style="min-height:2.6rem"></span></div></div>
+      </div>
+
+      <h3>The working</h3>
+      <div class="work"><div class="blk"><h3>Sun in the year</h3><div class="ln2"><span>sign before ends at</span><span class="bl"></span></div><div class="ln2"><span>+ degrees into the sign</span><span class="bl"></span></div><div class="ln2 tot"><span></span><span class="bl"></span></div></div><div class="blk"><h3>Moon in the year</h3><div class="ln2"><span>sign before ends at</span><span class="bl"></span></div><div class="ln2"><span>+ degrees into the sign</span><span class="bl"></span></div><div class="ln2 tot"><span></span><span class="bl"></span></div></div><div class="blk"><h3>Moon − Sun</h3><div class="ln2"><span>Moon − Sun</span><span class="bl"></span></div><div class="ln2"><span>+ 360 if below zero</span><span class="bl"></span></div><div class="ln2 tot"><span>phase</span><span class="bl"></span></div></div><div class="blk"><h3>Round the circle</h3><div class="ln2"><span>Sun to Moon, whole signs</span><span class="bl"></span></div><div class="ln2"><span>× 30</span><span class="bl"></span></div><div class="ln2"><span>+ degrees left over</span><span class="bl"></span></div><div class="ln2 tot"><span></span><span class="bl"></span></div></div><div class="blk"><h3>Measured arc</h3><div class="ln2"><span>Moon − Sun, to the minute</span><span class="bl"></span></div><div class="ln2"><span>+ 360° if below zero</span><span class="bl"></span></div><div class="ln2 tot"><span>degree of the lunation</span><span class="bl"></span></div></div></div>
+      <p class="folio">16</p>
+    </section>
+
+    <!-- closing -->
+    <section id="closing" class="sheet opening closing" aria-label="Closing">
+      <p>A dated page is a small observation: the Sun in its degree, the Moon in its phase, a place on the Earth. Kept through a year, the pages trace the wave.</p>
+      <p>The Living Year is a gathering place for exploring the rhythms of the Sun and Moon, the living arts, and the relationships that unfold through conversation, observation and practice.</p>
+      <p>There is no first day to wait for. The year is already turning, and it is entered wherever it is met: the Sun in whatever degree it holds, the Moon in whatever phase. A guide arrives when it arrives, and that is the moment. The first entry is the beginning.</p>
+      <p>The Living Year continues at anaseahawk.com, in the Circles of each season.</p>
+      <p>At each new Moon, a short letter follows this guide, with what the lunation brings.</p>
+      <p>The sky is our timekeeper.</p>
+      <div class="byline"><a href="/The-Living-Year/">AnaSeahawk.com/The-Living-Year</a><a href="/">AnaSeahawk.com</a></div>
+    </section>
+  </div>
+      </div>
+    </div>
+
+    <section class="chapter-section slg-after" id="receive">
+      <div class="reading-shell">
+        <div class="slg-pdf"><img src="/assets/keeping-the-year/guide-cover-240.webp" width="240" height="340" loading="lazy" alt="The cover of A Soli Lunar Guide"><div>
+          <h2>The guide to keep</h2>
+          <p>Leave an email, and the A5 edition arrives at the new moon of 9 December, ready to print and keep. One click in the first email confirms the address. A short letter follows at each new moon, with word of new Circles and writing. Unsubscribe at any time.</p>
+          <div class="slg-form">
+            <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
+            <form action="https://app.kit.com/forms/10224590/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10224590" data-uid="78f97b8f73" data-format="inline" data-version="5" min-width="400 500 600 700 800">
+              <div data-style="clean">
+                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
+                <div data-element="fields" class="seva-fields formkit-fields">
+                  <div class="formkit-field">
+                    <label class="visually-hidden" for="field-email">Email address</label>
+                    <input id="field-email" class="formkit-input" name="email_address" placeholder="your email" type="email" required="">
+                  </div>
+                  <div class="formkit-field">
+                    <label class="visually-hidden" for="field-name">First name</label>
+                    <input id="field-name" class="formkit-input" name="fields[first_name]" placeholder="first name" type="text">
+                  </div>
+                  <button data-element="submit" class="formkit-submit" type="submit">
+                    <span class="formkit-spinner" aria-hidden="true"><span></span><span></span><span></span></span>
+                    <span>Receive the guide</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="chapter-section slg-after">
+      <div class="reading-shell">
+        <nav class="threshold" aria-label="Where next">
+          <a class="t-gather" href="/The-Living-Year/keeping-the-year/"><span>Gather</span><b>Keeping the Year, the Circle →</b></a>
+          <a class="t-gather" href="/The-Living-Year/"><span>The year</span><b>The Living Year →</b></a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div>
+      <p class="closing">What matters most is the path of Heart.</p>
+      <p>© Ana Seahawk</p>
+    </div></div>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/About/">About</a></nav>
+  </footer>
+  <script>
+(function () {
+  // cover ticks: 12 long, 360/10 short
+  var g = document.getElementById('ticks'), ns = 'http://www.w3.org/2000/svg';
+  for (var i = 0; g && i < 72; i++) {
+    var a = i * 5 * Math.PI / 180, long = i % 6 === 0;
+    var r1 = long ? 66 : 82, r2 = 88, l = document.createElementNS(ns, 'line');
+    l.setAttribute('x1', 100 + r1 * Math.cos(a)); l.setAttribute('y1', 100 - r1 * Math.sin(a));
+    l.setAttribute('x2', 100 + r2 * Math.cos(a)); l.setAttribute('y2', 100 - r2 * Math.sin(a));
+    g.appendChild(l);
+  }
+  // moon phases: lit side on the right while waxing
+  var names = [['New','1º–45º'],['Crescent','46º–90º'],['First quarter','91º–135º'],['Gibbous','136º–180º'],['Full','181º–225º'],['Disseminating','226º–270º'],['Last quarter','271º–315º'],['Balsamic','316º–360º']];
+  var mids = [8, 68, 112, 150, 188, 232, 292, 338], box = document.getElementById('phases');
+  if (box) names.forEach(function (n, i) {
+    var ph = mids[i] * Math.PI / 180, R = 16, k = Math.cos(ph);       // k: 1 new, -1 full
+    var waxing = mids[i] < 180, rx = Math.abs(k) * R;
+    // lit region: half disc on the lit side, plus or minus the terminator ellipse
+    var s1 = waxing ? 1 : 0, s2 = (k > 0) === waxing ? 0 : 1;
+    var d = 'M20 4 A16 16 0 0 ' + s1 + ' 20 36 A' + rx.toFixed(2) + ' 16 0 0 ' + s2 + ' 20 4 Z';
+    var el = document.createElement('div');
+    el.innerHTML = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="#3d3428"/><path d="' + d + '" fill="#faf8f4"/><circle cx="20" cy="20" r="16" fill="none" stroke="#3d3428" stroke-width="1"/></svg><b>' + n[0] + '</b>' + n[1];
+    box.appendChild(el);
+  });
+  // year strip: twelve signs, 1º to 360º
+  var SIGNS = ['\u2648','\u2649','\u264A','\u264B','\u264C','\u264D','\u264E','\u264F','\u2650','\u2651','\u2652','\u2653'];
+  function el(name, attrs, text) {
+    var e = document.createElementNS(ns, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  var SEASON = ['s-sp', 's-su', 's-au', 's-wi'];   // colour always means season, and only season
+  var strip = document.getElementById('strip'), W = 296 / 12;
+  SIGNS.forEach(function (gl, i) {
+    strip.appendChild(el('rect', { 'class': (i === 7 ? 'here ' : 'cell ') + SEASON[Math.floor(i / 3)], x: 12 + i * W, y: 26, width: W, height: 36 }));
+    strip.appendChild(el('text', { 'class': 'gl', x: 12 + i * W + W / 2, y: 49, 'font-size': 13, 'text-anchor': 'middle' }, gl + '\uFE0E'));
+  });
+  // wheel: Aries begins at the left and the signs run counter-clockwise, as on a chart
+  var wheel = document.getElementById('wheel'), C = 160;
+  function pt(lon, r) { var a = (180 + lon) * Math.PI / 180; return [C + r * Math.cos(a), C - r * Math.sin(a)]; }
+  // the outer ring alone is the Sun's year, so it alone carries the seasons
+  for (var si = 0; si < 12; si++) wheel.appendChild(el('path', { 'class': 'tint ' + SEASON[Math.floor(si / 3)], d: sector(si * 30, si * 30 + 30, 120, 150) }));
+  wheel.appendChild(el('circle', { 'class': 'ln', cx: C, cy: C, r: 150 }));
+  wheel.appendChild(el('circle', { 'class': 'ln', cx: C, cy: C, r: 120 }));
+  SIGNS.forEach(function (gl, i) {
+    var a = pt(i * 30, 120), b = pt(i * 30, 150), m = pt(i * 30 + 15, 135);
+    wheel.appendChild(el('line', { 'class': 'ln', x1: a[0], y1: a[1], x2: b[0], y2: b[1] }));
+    wheel.appendChild(el('text', { 'class': 'gl', x: m[0], y: m[1] + 5, 'font-size': 15, 'text-anchor': 'middle' }, gl + '\uFE0E'));
+  });
+  var SUN = 219.87, MOON = 72.55, ARC = 212.68, RI = 76, RO = 102, RM = 111;
+  function sector(a0, a1, r0, r1) {
+    var p = [], t, q;
+    for (t = a0; t <= a1 + 0.01; t += 2) { q = pt(t, r1); p.push(q[0].toFixed(1) + ' ' + q[1].toFixed(1)); }
+    for (t = a1; t >= a0 - 0.01; t -= 2) { q = pt(t, r0); p.push(q[0].toFixed(1) + ' ' + q[1].toFixed(1)); }
+    return 'M' + p.join('L') + 'Z';
+  }
+  // inner zodiac: the same twelve signs, begun again at the Sun
+  wheel.appendChild(el('path', { 'class': 'on', d: sector(SUN + 210, SUN + 240, RI, RO) }));
+  wheel.appendChild(el('circle', { 'class': 'ln', cx: C, cy: C, r: RI }));
+  wheel.appendChild(el('circle', { 'class': 'ln', cx: C, cy: C, r: RO }));
+  SIGNS.forEach(function (gl, i) {
+    var a = pt(SUN + i * 30, RI), b = pt(SUN + i * 30, RO), m = pt(SUN + i * 30 + 15, (RI + RO) / 2);
+    wheel.appendChild(el('line', { 'class': 'ln', x1: a[0], y1: a[1], x2: b[0], y2: b[1] }));
+    wheel.appendChild(el('text', { 'class': 'gl', x: m[0], y: m[1] + 4.5, 'font-size': 13, 'text-anchor': 'middle' }, gl + '\uFE0E'));
+  });
+  // the walk from the Sun on to the Moon, in the gap between the two zodiacs
+  var d = '';
+  for (var t = 0; t <= ARC; t += 2) { var q = pt(SUN + t, RM); d += (t ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1); }
+  var end = pt(MOON, RM); d += 'L' + end[0].toFixed(1) + ' ' + end[1].toFixed(1);
+  wheel.appendChild(el('path', { 'class': 'gold', d: d }));
+  var sp = pt(SUN, RM), s0 = pt(SUN, RI), s2 = pt(SUN, 120), m0 = pt(MOON, RI), m2 = pt(MOON, 120);
+  wheel.appendChild(el('line', { 'class': 'gold', x1: s0[0], y1: s0[1], x2: s2[0], y2: s2[1] }));
+  wheel.appendChild(el('line', { 'class': 'ln', x1: m0[0], y1: m0[1], x2: m2[0], y2: m2[1] }));
+  wheel.appendChild(el('circle', { 'class': 'disc', cx: sp[0], cy: sp[1], r: 7 }));
+  wheel.appendChild(el('circle', { 'class': 'dot', cx: sp[0], cy: sp[1], r: 1.8 }));
+  wheel.appendChild(el('circle', { 'class': 'disc', cx: end[0], cy: end[1], r: 7 }));
+  wheel.appendChild(el('text', { 'class': 'lab', x: C, y: C - 30, 'font-size': 10, 'text-anchor': 'middle' }, 'SUN TO MOON'));
+  wheel.appendChild(el('text', { x: C, y: C - 6, 'font-size': 22, 'text-anchor': 'middle', 'font-weight': 500 }, '213\u00ba'));
+  wheel.appendChild(el('text', { x: C, y: C + 14, 'font-size': 12, 'text-anchor': 'middle' }, 'seven signs and 3'));
+  var ct = el('text', { x: C, y: C + 36, 'font-size': 15, 'text-anchor': 'middle', 'font-weight': 500 }, '3\u00ba ');
+  var cg = el('tspan', { 'class': 'gl' }, '\u264F\uFE0E'); ct.appendChild(cg);
+  wheel.appendChild(ct);
+
+  // set every ordinal mark in the sans face
+  var w = document.createTreeWalker(document.querySelector('.wrap'), NodeFilter.SHOW_TEXT), nodes = [], n;
+  while ((n = w.nextNode())) if (n.nodeValue.indexOf('\u00ba') > -1) nodes.push(n);
+  nodes.forEach(function (t) {
+    if (t.parentNode.closest && t.parentNode.closest('svg')) {
+      // inside a drawing: a raised, underlined o, then drop back to the baseline
+      var bits = t.nodeValue.split('\u00ba'), fr = document.createDocumentFragment();
+      bits.forEach(function (b, i) {
+        if (b || i === 0) {
+          var ts = document.createElementNS(ns, 'tspan'); ts.textContent = b;
+          if (i > 0) ts.setAttribute('dy', '0.28em');
+          fr.appendChild(ts);
+        }
+        if (i < bits.length - 1) {
+          var o = document.createElementNS(ns, 'tspan'); o.textContent = 'o';
+          o.setAttribute('dy', '-0.45em'); o.setAttribute('font-size', '0.62em'); o.setAttribute('text-decoration', 'underline');
+          fr.appendChild(o);
+        }
+      });
+      t.parentNode.replaceChild(fr, t);
+      return;
+    }
+    var parts = t.nodeValue.split('\u00ba'), frag = document.createDocumentFragment();
+    parts.forEach(function (p, i) {
+      frag.appendChild(document.createTextNode(p));
+      if (i < parts.length - 1) { var sp = document.createElement('span'); sp.className = 'o'; sp.textContent = '\u00ba'; frag.appendChild(sp); }
+    });
+    t.parentNode.replaceChild(frag, t);
+  });
+  // remember what is typed, per viewer
+  var fields = document.querySelectorAll('input[id], textarea[id]');
+  fields.forEach(function (f) {
+    try { var v = localStorage.getItem('fn-' + f.id); if (v !== null) f.value = v; } catch (e) {}
+    f.addEventListener('input', function () { try { localStorage.setItem('fn-' + f.id, f.value); } catch (e) {} });
+  });
+})();
+</script>
+  <script src="/theme-v1.js" defer></script>
+  <script src="/navigation-v2.js" defer></script>
+  <script src="/sky-v1.js?v=20261201a" defer></script>
+</body>
+</html>
