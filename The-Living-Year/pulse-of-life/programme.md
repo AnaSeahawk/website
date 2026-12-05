@@ -16,6 +16,8 @@ One cycle is turning toward renewal. The other is approaching revelation.
 ::: evening
 [This evening]{.ev-kicker}
 
+<img class="ev-photo" src="/assets/pulse-of-life/hosts-photo.webp" width="900" height="600" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, a gold heartbeat line in the sky above them">
+
 **Monday 21 December 2026 · 14:30–16:30 CST** · by video, hosted by Ana Seahawk
 
 With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying the language of the sky down into ordinary days, where it can be learned, spoken and lived: a guide for anyone setting out to read it.
@@ -238,6 +240,8 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 
 ::: evening
 [Take a seat]{.ev-kicker}
+
+<img class="ev-photo" src="/assets/pulse-of-life/hosts-photo.webp" width="900" height="600" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, a gold heartbeat line in the sky above them">
 
 **Monday 21 December 2026 · 14:30–16:30 CST** · by video
 

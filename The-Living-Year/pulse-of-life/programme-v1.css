@@ -87,3 +87,4 @@
 .programme-text .evening .ev-book:hover, .programme-text .evening .ev-book:focus-visible { box-shadow: var(--interactive-shadow); }
 .programme-text .evening .ev-more { font-weight: 600; }
 @media print { .programme-text .evening .ev-book { display: none; } }
+.programme-text .evening .ev-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; margin: 0 0 .9rem; }
