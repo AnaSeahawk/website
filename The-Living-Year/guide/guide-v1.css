@@ -56,6 +56,27 @@
 .guide-contents { columns: 2 15rem; column-gap: 2rem; padding-left: 1.4rem; }
 .guide-contents li { break-inside: avoid; margin-bottom: 0.3rem; }
 
+/* the plain tables written in the Markdown */
+.guide-text .t > table { border-collapse: collapse; width: 100%; margin: 1.4rem 0; font-size: 0.92rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.guide-text .t > table th { font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.1em; font-weight: 500; font-size: 0.85rem; color: var(--ink-soft); text-align: left; padding: 0 1rem 0.35rem 0; border-bottom: 1px solid var(--ink-soft); }
+.guide-text .t > table td { padding: 0.5rem 1rem 0.5rem 0; border-top: 1px solid var(--line); vertical-align: baseline; }
+.guide-text .t > table tr:first-child td { border-top: 0; }
+.guide-text .t > table thead + tbody tr:first-child td { border-top: 0; }
+.guide-text .t > table td:first-child { color: var(--ink-soft); }
+.guide-text .t > table td:last-child, .guide-text .t > table th:last-child { padding-right: 0; }
+@media (max-width: 34rem) {
+  .guide-text .t > table { font-size: 0.88rem; }
+  /* two columns: each row becomes the label over its value */
+  .guide-text .t.stack > table thead { display: none; }
+  .guide-text .t.stack > table, .guide-text .t.stack > table tbody, .guide-text .t.stack > table tr, .guide-text .t.stack > table td { display: block; width: auto; }
+  .guide-text .t.stack > table tr { padding: 0.55rem 0; border-top: 1px solid var(--line); }
+  .guide-text .t.stack > table tr:first-child { border-top: 0; }
+  .guide-text .t.stack > table td { border: 0; padding: 0; }
+  .guide-text .t.stack > table td:first-child { font-size: 0.82rem; }
+  .guide-text .t.glyphs > table td:first-child { width: 2rem; }
+}
+.guide-text .t.glyphs > table td:first-child { width: 2.2rem; text-align: center; color: var(--ink); font-size: 1.05rem; }
+
 /* the guide's own rules for its drawings, tables and forms */
 .guide-part .wave { width: 100%; height: auto; display: block; }
 .guide-part .wave .sp { fill: var(--g-spring-m); }
@@ -175,6 +196,7 @@
   .book-masthead, .site-footer, .skip-link, .guide-after, .page-sky, .theme-toggle, .guide-contents-nav { display: none !important; }
   html, body, main, .chapter-section, .chapter-hero { background: #fff !important; box-shadow: none !important; }
   .guide-text h2 { break-before: page; }
+  .guide-text .t > table { font-size: 9.5pt; }
   .guide-part, .guide-text li, .guide-text table, .guide-text .aside, .guide-text blockquote { break-inside: avoid; }
   .guide-text h2, .guide-text h3 { break-after: avoid; }
 }
@@ -182,3 +204,5 @@
 /* captions read as the site's own text */
 .guide-part .fig figcaption { font-size: 1rem; line-height: inherit; margin-top: 0.6rem; }
 .guide-part .fig svg { max-width: 38rem; margin-inline: auto; }
+.guide-text .t > table col { width: auto !important; }
+@media (min-width: 34.01rem) { .guide-text .t.stack > table { width: auto; min-width: 70%; } }

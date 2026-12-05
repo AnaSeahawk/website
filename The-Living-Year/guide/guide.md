@@ -76,11 +76,13 @@ Around midday the figure stands upright along the meridian; at other hours it le
 
 Anno Mundi, the year of the world, begins when the Sun enters Aries and runs the full circle back to Aries.
 
-  -------------------------------------- ---------------------
-  Sun entered Aries to 31 December       common year + 3894
-  1 January until the Sun enters Aries   common year + 3893
-  Before the common era                  3895 − the year BCE
-  -------------------------------------- ---------------------
+::: {.t .stack}
+| | |
+|:--|:--|
+| Sun entered Aries to 31 December | common year + 3894 |
+| 1 January until the Sun enters Aries | common year + 3893 |
+| Before the common era | 3895 − the year BCE |
+:::
 
 1974 is 5868. 2026 is 5920.
 
@@ -94,14 +96,16 @@ At the head of each entry, one line: the year, the Sun, the Moon.
 
 The year of the world 5921; the Sun in the 1st degree of Aries; the Moon in the 9th degree of Virgo. The opening of the coming year, when the Sun enters Aries: 20 March 2027, 20:24 UT.
 
-  --- -------------------------------------------------------------------------------------
-  ☉︎   The Sun
-  ☽︎   The Moon
-  º   The ordinal sign: a journal degree, counted first to thirtieth. 1º is read “first”.
-  °   The degree sign: a chart degree, measured from zero
-  ′   The prime: a minute, one sixtieth of a degree
-  ″   The double prime: a second, one sixtieth of a minute
-  --- -------------------------------------------------------------------------------------
+::: {.t .glyphs}
+| | |
+|:-:|:--|
+| ☉︎ | The Sun |
+| ☽︎ | The Moon |
+| º | The ordinal sign: a journal degree, counted first to thirtieth. 1º is read “first”. |
+| ° | The degree sign: a chart degree, measured from zero |
+| ′ | The prime: a minute, one sixtieth of a degree |
+| ″ | The double prime: a second, one sixtieth of a minute |
+:::
 
 ## An example entry
 
@@ -213,12 +217,14 @@ The Moon goes round the same zodiac in about 27⅓ days, some thirteen times fas
 3.  **Its minute** gives about two minutes.
 4.  **Its second** gives about two seconds.
 
-                  ☉︎ The Sun          ☽︎ The Moon
-  --------------- ------------------ -----------------
-  a sign · 30°    a month            about 2¼ days
-  a degree · 1°   a day              about 2 hours
-  a minute · 1′   about 24 minutes   about 2 minutes
-  a second · 1″   about 24 seconds   about 2 seconds
+::: {.t}
+| | ☉︎ The Sun | ☽︎ The Moon |
+|:--|:--|:--|
+| a sign · 30° | a month | about 2¼ days |
+| a degree · 1° | a day | about 2 hours |
+| a minute · 1′ | about 24 minutes | about 2 minutes |
+| a second · 1″ | about 24 seconds | about 2 seconds |
+:::
 
 The pace is never quite even. The Sun travels fastest in early January, when it stands nearest the Earth, and slowest in early July; the Moon swings between about 12 and 15 degrees a day. The figures are the middle of each.
 
@@ -248,11 +254,13 @@ What it does not give is the local hour: whether the Sun is rising or at its hig
 
 The clock runs both ways. Given the year, and the Sun and the Moon to the minute or the second, as a birth chart gives them, the moment can be found again: the Sun’s degree finds the day, the Moon finds the time within it.
 
-  ------------------------------ ---------------------------------------
-  the Moon to the minute         the moment to within about 2 minutes
-  the Moon to the second         the moment to within about 2 seconds
-  the Sun alone, to the minute   the moment to within about 24 minutes
-  ------------------------------ ---------------------------------------
+::: {.t .stack}
+| Given | The moment, to within |
+|:--|:--|
+| the Moon to the minute | about 2 minutes |
+| the Moon to the second | about 2 seconds |
+| the Sun alone, to the minute | about 24 minutes |
+:::
 
 Most charts give positions to the minute, so the Moon returns a birth time to within about two minutes. The answer comes in Universal Time; the birthplace and its clock that day, time zone and summer time, turn it back into the hour on the certificate. A chart returns only the time it was cast from: a rounded birth time comes back rounded.
 
