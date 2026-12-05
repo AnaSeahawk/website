@@ -118,6 +118,43 @@
 .cc-held dt{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.2;margin-bottom:.3rem}
 .cc-held dd{margin:0;color:var(--ink-soft);line-height:1.5}
 @media (max-width:760px){.cc-held{grid-template-columns:1fr}}
+
+.cc-styles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,3vw,2.4rem);margin:1rem 0 0}
+.cc-style{margin:0;display:grid;gap:.8rem;align-content:start}
+.cc-style__art{display:block;aspect-ratio:240/190;max-width:100%}
+.cc-style__art svg{display:block;width:100%;height:100%}
+.cc-style.cc-card{display:grid}
+.cc-style figcaption{display:grid;gap:.3rem}
+.cc-style figcaption b{font-family:var(--display);font-weight:500;font-size:1.7rem;line-height:1.1;color:var(--door-gather)}
+.cc-style figcaption span{color:var(--ink-soft)}
+.wc{box-sizing:border-box;background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:.5rem}
+.wc{--seat-speak:#b85a2c;--seat-listen:var(--door-talk)}
+:root[data-theme='dark'] .wc,:root[data-theme='dark'] .wc-legend{--seat-speak:#d98a5f}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .wc,:root:not([data-theme]) .wc-legend{--seat-speak:#d98a5f}}
+.wc-legend{--seat-speak:#b85a2c;--seat-listen:var(--door-talk)}
+.wc-outer{fill:var(--seat-listen);opacity:.12}.wc-inner{fill:var(--seat-speak);opacity:.14}
+.wc-sun{fill:var(--gold-bright);opacity:.85}.wc-sunring{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:2 5;opacity:.7}
+.wc-speak{fill:var(--seat-speak)}.wc-listen{fill:var(--seat-listen)}
+.wc-open{fill:var(--paper);stroke:var(--seat-speak);stroke-width:2;stroke-dasharray:4 3.5}
+.wc-legend{list-style:none;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.5rem 1.4rem;margin:0;padding:0;color:var(--ink-soft);font-size:.92rem}
+.wc-legend li{display:flex;align-items:center;gap:.45rem}
+.wc-key{display:inline-block;width:1rem;height:1rem;border-radius:50%}
+.wc-key--speak{background:var(--seat-speak)}.wc-key--listen{background:var(--seat-listen)}
+.wc-key--open{border:2px dashed var(--seat-speak)}
+.cc-evening{list-style:none;display:flex;gap:3px;margin:0 auto;padding:0;max-width:52rem}
+.cc-evening li{flex:var(--m) 1 0;min-width:0;display:grid;gap:.15rem;align-content:start}
+.cc-evening li::before{content:"";display:block;height:1.4rem;border-radius:3px;margin-bottom:.35rem}
+.cc-evening .ev-act::before{background:var(--gold)}
+.cc-evening .ev-int::before{background:var(--verdigris)}
+.cc-evening .ev-end::before{background:var(--gold);opacity:.4}
+.cc-evening b{font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.1}
+.cc-evening span{font-size:.78rem;color:var(--ink-soft);line-height:1.2}
+@media (max-width:760px){
+.cc-styles{grid-template-columns:1fr}
+.cc-evening{flex-direction:column;gap:.35rem;max-width:22rem}
+.cc-evening li{display:grid;grid-template-columns:6.5rem 6.2rem 1fr;align-items:center;column-gap:.6rem}
+.cc-evening li::before{height:1.1rem;margin:0;width:calc(var(--m) * .32rem)}
+.cc-evening span{font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){.cc-card *,.cc-clock *,.cc-seat *{animation:none!important}.cc-card .speak-a,.cc-card .eq-a{opacity:1}}
 @media (max-width:760px){.cc-pair,.cc-facts{grid-template-columns:1fr}.cc-tiles{grid-template-columns:1fr}.cc-seasons{grid-template-columns:repeat(2,minmax(0,1fr))}.cc-group{grid-template-columns:1fr;justify-items:center;text-align:center}.cc-group .cc-h3{text-align:center}}
 </style>
@@ -146,7 +183,7 @@
           <p class="sky-line page-sky" data-sky hidden><b>Today</b> <span data-sky-text></span></p>
           <p class="eyebrow">By video, wherever you are</p>
           <h1><span class="editorial-line">Conversations &amp;</span><span class="editorial-line">Circles</span></h1>
-          <p class="hero-deck"><span class="editorial-line">One to one,</span><span class="editorial-line">or gathered around one subject.</span></p>
+          <p class="hero-deck"><span class="editorial-line">One to one,</span><span class="editorial-line">or gathered in a Circle.</span></p>
         </div>
         <figure class="work-photo">
           <img src="/assets/ana-on-a-call-light.jpg" alt="Ana on a sunny terrace by the sea, laughing during a video call, her laptop and camera set up on a low table and a folding chair, a woven rug on the wall behind her" width="1800" height="1063">
@@ -154,63 +191,7 @@
       </div>
     </header>
 
-    <section class="chapter-section cc-pair-section"><div class="cc-shell">
-      <div class="cc-pair">
-        <a class="cc-card" href="#conversations" data-live>
-          <span class="cc-cap"><b>Conversations</b><span>One to one, by video. 20, 60 or 90 minutes. Bookable now.</span><i>↓</i></span>
-          <svg viewBox="0 0 240 190" role="img" aria-label="A video call between Ana and you: each lights up in turn while speaking">
-            <defs><clipPath id="cc-pa"><rect x="14" y="30" width="102" height="112" rx="6"/></clipPath><clipPath id="cc-pb"><rect x="124" y="30" width="102" height="112" rx="6"/></clipPath></defs>
-            <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
-            <rect class="bar" x="4" y="4" width="232" height="18" rx="10"/><rect class="bar" x="4" y="14" width="232" height="8"/>
-            <circle class="dot" cx="16" cy="13" r="2.5"/><circle class="dot" cx="24" cy="13" r="2.5"/><circle class="dot" cx="32" cy="13" r="2.5"/>
-            <rect class="pane-a" x="14" y="30" width="102" height="112" rx="6"/><rect class="pane-b" x="124" y="30" width="102" height="112" rx="6"/>
-            <image href="/assets/conversations/ana-speaking.webp" x="8" y="34" width="114" height="114" clip-path="url(#cc-pa)"/>
-            <image href="/assets/conversations/listener.webp" x="118" y="34" width="114" height="114" clip-path="url(#cc-pb)"/>
-            <rect class="speak speak-a" x="14" y="30" width="102" height="112" rx="6"/><rect class="speak speak-b" x="124" y="30" width="102" height="112" rx="6"/>
-            <g class="tag"><rect x="19" y="128" width="34" height="10" rx="3"/><text x="23" y="135.6">Ana</text><g class="eq eq-a"><rect x="40" y="130" width="2" height="6" rx="1"/><rect x="44" y="130" width="2" height="6" rx="1"/><rect x="48" y="130" width="2" height="6" rx="1"/></g></g>
-            <g class="tag"><rect x="129" y="128" width="34" height="10" rx="3"/><text x="133" y="135.6">You</text><g class="eq eq-b"><rect x="150" y="130" width="2" height="6" rx="1"/><rect x="154" y="130" width="2" height="6" rx="1"/><rect x="158" y="130" width="2" height="6" rx="1"/></g></g>
-            <circle class="ctl" cx="98" cy="164" r="8"/><circle class="ctl" cx="120" cy="164" r="8"/><rect class="ox" x="134" y="158" width="20" height="12" rx="6"/>
-          </svg>
-        </a>
-        <a class="cc-card cc-card--circle" href="#circles" data-live>
-          <span class="cc-cap"><b>Circles</b><span>Gathered around one subject, by the Sun’s seasons. The first: 21 December, at the winter gate.</span><i>↓</i></span>
-          <svg viewBox="0 0 240 190" role="img" aria-label="A Circle seen from above: eight people on cushions around a sun on a woven rug, each lighting up in turn as they speak">
-            <defs><radialGradient id="cc-glow"><stop offset="0" stop-color="#fff4c8" stop-opacity=".95"/><stop offset=".45" stop-color="#f2c45a" stop-opacity=".55"/><stop offset="1" stop-color="#f2c45a" stop-opacity="0"/></radialGradient></defs>
-            <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
-            <image href="/assets/conversations/circle-from-above.webp" x="32" y="7" width="176" height="176"/>
-            <circle class="cc-sunglow" cx="120" cy="95" r="26" fill="url(#cc-glow)"/>
-            <g transform="rotate(0 120 95)"><g class="cc-p" style="--i:0"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(45 120 95)"><g class="cc-p" style="--i:1"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(90 120 95)"><g class="cc-p" style="--i:2"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(135 120 95)"><g class="cc-p" style="--i:3"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(180 120 95)"><g class="cc-p" style="--i:4"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(225 120 95)"><g class="cc-p" style="--i:5"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(270 120 95)"><g class="cc-p" style="--i:6"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(315 120 95)"><g class="cc-p" style="--i:7"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-          </svg>
-        </a>
-      </div>
-    </div></section>
 
-    <section class="chapter-section" id="conversations"><div class="cc-shell" id="subjects">
-      <p class="cc-kicker">Conversations · one to one</p>
-      <h2 class="cc-lead">Time alone together, around one question.</h2>
-      <ul class="cc-tiles" id="one-to-one">
-        <li id="place-readings"><span id="biophilia"></span>
-          <img class="cc-tile-pic" src="/assets/website-own/place-readings-tile.webp" width="197" height="200" loading="lazy" alt="">
-          <b>Place Readings</b><span>A home read for light, air, plants and life. Photos and a walk through on camera are enough.</span>
-          <small><a href="/Urbaculture/place-readings.html">About →</a> · <a href="/Urbaculture/place-readings.html#hosts">For Airbnb hosts →</a></small></li>
-        <li id="website">
-          <img class="cc-tile-pic" src="/assets/website-own/built-together-tile.webp" width="236" height="200" loading="lazy" alt="">
-          <b>A Website of One’s Own</b><span>Begun together, owned outright, easy to keep tending. Starts with a free 15-minute call.</span>
-          <small><a href="/conversations/a-website-of-ones-own.html">How it goes →</a></small></li>
-        <li id="nomadic-living">
-          <img class="cc-tile-pic" src="/assets/website-own/nomadic-living-tile.webp" width="111" height="200" loading="lazy" alt="">
-          <b>Nomadic Living</b><span>Fifteen years on the move. Home is here, in the body, wherever it happens to be.</span>
-          <small><a href="/About/#the-travelling">Her story →</a> · <a href="/Urbaculture/home-as-a-relationship.html">Home as a relationship →</a></small></li>
-      </ul>
-      <p class="cc-note">Or any question of your own, about a practice, a home or a way of living.</p>
-    </div></section>
 
     <section class="booking-section" id="book" aria-labelledby="book-title">
       <div class="shell">
@@ -244,47 +225,88 @@
       </div>
     </section>
 
-    <section class="chapter-section" id="circles"><div class="cc-shell">
-      <p class="cc-kicker">Circles · gathered by season</p>
-      <h2 class="cc-lead">One subject, many voices.</h2>
-      <p class="cc-sub">Held through <a href="/The-Living-Year/">The Living Year</a>, by video. Every voice counts.</p>
+    <section class="chapter-section" id="conversations"><div class="cc-shell" id="subjects">
+      <p class="cc-kicker">Conversations · one to one</p>
+      <h2 class="cc-lead">Time alone together, around one question.</h2>
+      <ul class="cc-tiles" id="one-to-one">
+        <li id="place-readings"><span id="biophilia"></span>
+          <img class="cc-tile-pic" src="/assets/website-own/place-readings-tile.webp" width="197" height="200" loading="lazy" alt="">
+          <b>Place Readings</b><span>A home read for light, air, plants and life. Photos and a walk through on camera are enough.</span>
+          <small><a href="/Urbaculture/place-readings.html">About →</a> · <a href="/Urbaculture/place-readings.html#hosts">For Airbnb hosts →</a></small></li>
+        <li id="website">
+          <img class="cc-tile-pic" src="/assets/website-own/built-together-tile.webp" width="236" height="200" loading="lazy" alt="">
+          <b>A Website of One’s Own</b><span>Begun together, owned outright, easy to keep tending. Starts with a free 15-minute call.</span>
+          <small><a href="/conversations/a-website-of-ones-own.html">How it goes →</a></small></li>
+        <li id="nomadic-living">
+          <img class="cc-tile-pic" src="/assets/website-own/nomadic-living-tile.webp" width="111" height="200" loading="lazy" alt="">
+          <b>Nomadic Living</b><span>Fifteen years on the move. Home is here, in the body, wherever it happens to be.</span>
+          <small><a href="/About/#the-travelling">Her story →</a> · <a href="/Urbaculture/home-as-a-relationship.html">Home as a relationship →</a></small></li>
+      </ul>
+      <p class="cc-note">Or any question of your own, about a practice, a home or a way of living.</p>
+    </div></section>
 
-      <div class="cc-facts">
-        <figure>
-          <svg viewBox="0 0 240 64" role="img" aria-label="Two hours: an Overture, three acts of presenting, each followed by an interval of open conversation, and a Curtain">
-            <rect class="seg1 hol" x="4.0" y="14" width="18.2" height="20" rx="3"/><rect class="seg1" x="24.2" y="14" width="21.8" height="20" rx="3"/><rect class="seg2" x="48.0" y="14" width="40.0" height="20" rx="3"/><rect class="seg1" x="89.9" y="14" width="21.8" height="20" rx="3"/><rect class="seg2" x="113.7" y="14" width="40.0" height="20" rx="3"/><rect class="seg1" x="155.7" y="14" width="21.8" height="20" rx="3"/><rect class="seg2" x="179.5" y="14" width="36.3" height="20" rx="3"/><rect class="seg1 hol" x="217.8" y="14" width="18.2" height="20" rx="3"/>
-            <text x="8" y="54">acts · in pictures</text><text x="236" y="54" text-anchor="end">intervals · open talk</text>
-          </svg>
-          <figcaption>Two hours</figcaption>
+    <section class="chapter-section" id="circles"><div class="cc-shell">
+      <p class="cc-kicker">Circles · by video</p>
+      <h2 class="cc-lead">One subject, many voices.</h2>
+      <p class="cc-sub">Every voice counts. A Circle is held in one of two ways.</p>
+
+      <div class="cc-styles">
+        <figure class="cc-style" id="open-circle">
+          <div class="cc-card cc-card--circle cc-style__art" data-live><svg viewBox="0 0 240 190" role="img" aria-label="A Circle seen from above: eight people on cushions around a sun on a woven rug, each lighting up in turn as they speak">
+            <defs><radialGradient id="cc-glow"><stop offset="0" stop-color="#fff4c8" stop-opacity=".95"/><stop offset=".45" stop-color="#f2c45a" stop-opacity=".55"/><stop offset="1" stop-color="#f2c45a" stop-opacity="0"/></radialGradient></defs>
+            <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
+            <image href="/assets/conversations/circle-from-above.webp" x="32" y="7" width="176" height="176"/>
+            <circle class="cc-sunglow" cx="120" cy="95" r="26" fill="url(#cc-glow)"/>
+            <g transform="rotate(0 120 95)"><g class="cc-p" style="--i:0"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(45 120 95)"><g class="cc-p" style="--i:1"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(90 120 95)"><g class="cc-p" style="--i:2"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(135 120 95)"><g class="cc-p" style="--i:3"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(180 120 95)"><g class="cc-p" style="--i:4"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(225 120 95)"><g class="cc-p" style="--i:5"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(270 120 95)"><g class="cc-p" style="--i:6"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+            <g transform="rotate(315 120 95)"><g class="cc-p" style="--i:7"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
+          </svg></div>
+          <figcaption><b>Open Circle</b>
+          <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span></figcaption>
         </figure>
-        <figure class="cc-seats" data-live>
-          <div class="cc-seat-pair">
-            <span class="cc-seat cc-seat--speak"><span class="cc-seat__art"><img src="/assets/conversations/speaking-seat.webp" width="400" height="400" loading="lazy" alt="A speaking seat: someone on a floor cushion at their laptop and microphone, leaning in mid-sentence"><svg class="cc-seat__waves" viewBox="0 0 30 40" aria-hidden="true"><path d="M4 14a8 8 0 0 1 0 12M11 9a15 15 0 0 1 0 22M18 4a22 22 0 0 1 0 32"/></svg></span><span class="cc-seat__name">speaking seat</span></span>
-            <span class="cc-seat cc-seat--listen"><span class="cc-seat__art"><img src="/assets/conversations/listening-seat.webp" width="400" height="400" loading="lazy" alt="A listening seat: someone wrapped in a shawl on a meditation cushion, tea in hand and a hand on the heart, listening"><span class="cc-seat__glow" aria-hidden="true"></span></span><span class="cc-seat__name">listening seat</span></span>
-          </div>
-          <figcaption>Two kinds of seats; listening costs less</figcaption>
+        <figure class="cc-style" id="witnessed-circle">
+          <div class="cc-style__art wc"><svg class="wc-svg" viewBox="0 0 400 400" role="img" aria-label="A Witnessed Circle seen from above: around the subject at the centre, an inner ring of seven seats, six of them speaking seats and one left empty, the open seat; around that, an outer ring of listening seats."><circle class="wc-outer" cx="200" cy="200" r="172"/><circle class="wc-inner" cx="200" cy="200" r="108"/><circle class="wc-sun" cx="200" cy="200" r="30"/><circle class="wc-sunring" cx="200" cy="200" r="44"/><circle class="wc-speak" cx="200.0" cy="120.0" r="16"/><circle class="wc-open" cx="137.5" cy="150.1" r="16"/><circle class="wc-speak" cx="122.0" cy="217.8" r="16"/><circle class="wc-speak" cx="165.3" cy="272.1" r="16"/><circle class="wc-speak" cx="234.7" cy="272.1" r="16"/><circle class="wc-speak" cx="278.0" cy="217.8" r="16"/><circle class="wc-speak" cx="262.5" cy="150.1" r="16"/><circle class="wc-listen" cx="175.3" cy="60.2" r="11"/><circle class="wc-listen" cx="129.0" cy="77.0" r="11"/><circle class="wc-listen" cx="91.2" cy="108.7" r="11"/><circle class="wc-listen" cx="66.6" cy="151.4" r="11"/><circle class="wc-listen" cx="58.0" cy="200.0" r="11"/><circle class="wc-listen" cx="66.6" cy="248.6" r="11"/><circle class="wc-listen" cx="91.2" cy="291.3" r="11"/><circle class="wc-listen" cx="129.0" cy="323.0" r="11"/><circle class="wc-listen" cx="175.3" cy="339.8" r="11"/><circle class="wc-listen" cx="224.7" cy="339.8" r="11"/><circle class="wc-listen" cx="271.0" cy="323.0" r="11"/><circle class="wc-listen" cx="308.8" cy="291.3" r="11"/><circle class="wc-listen" cx="333.4" cy="248.6" r="11"/><circle class="wc-listen" cx="342.0" cy="200.0" r="11"/><circle class="wc-listen" cx="333.4" cy="151.4" r="11"/><circle class="wc-listen" cx="308.8" cy="108.7" r="11"/><circle class="wc-listen" cx="271.0" cy="77.0" r="11"/><circle class="wc-listen" cx="224.7" cy="60.2" r="11"/></svg></div>
+          <figcaption><b>Witnessed Circle</b>
+          <span>Two rings. An inner ring of speaking seats around the subject, with one seat left open; the listening seats around them, witnessing. Suited to a larger gathering. The Living Year Circles are held this way.</span></figcaption>
+          <ul class="wc-legend" aria-label="The seats of a Witnessed Circle">
+        <li><i class="wc-key wc-key--speak"></i>speaking seat · six in all</li>
+        <li><i class="wc-key wc-key--open"></i>the open seat</li>
+        <li><i class="wc-key wc-key--listen"></i>listening seat</li>
+      </ul>
         </figure>
       </div>
-      <p class="cc-note">Each Circle’s date, seats and contributions are listed at least a week ahead.</p>
 
-      <h3 class="cc-h3" id="held">How a Circle is held</h3>
+      <h3 class="cc-h3" id="held">How a Witnessed Circle is held</h3>
+      <ol class="cc-evening" aria-label="The shape of an evening, about two hours">
+        <li class="ev-end" style="--m:10"><b>Overture</b><span>welcome</span></li>
+        <li class="ev-act" style="--m:12"><b>Act I</b><span>presenting</span></li>
+        <li class="ev-int" style="--m:20"><b>Interval I</b><span>conversation</span></li>
+        <li class="ev-act" style="--m:12"><b>Act II</b><span>presenting</span></li>
+        <li class="ev-int" style="--m:20"><b>Interval II</b><span>conversation</span></li>
+        <li class="ev-act" style="--m:12"><b>Act III</b><span>presenting</span></li>
+        <li class="ev-int" style="--m:20"><b>Interval III</b><span>conversation</span></li>
+        <li class="ev-end" style="--m:10"><b>Curtain</b><span>closing</span></li>
+      </ol>
+      <p class="cc-note">About two hours. Each act is a little presenting, in pictures. In each interval the floor opens to conversation.</p>
+
       <dl class="cc-held">
-        <div><dt>Two rings</dt>
-        <dd>The speaking seats form the inner ring, close to the subject. The listening seats form the outer ring around them, present the whole evening and part of the Circle all the same.</dd></div>
         <div><dt>Six speaking seats</dt>
         <dd>Six in all, the host’s among them. Each guest speaker holds one too, and the rest are open to book; each Circle’s page gives the number open that evening. The opening round belongs to the speaking seats: a turn each to arrive and be introduced, or to pass.</dd></div>
         <div><dt>The open seat</dt>
-        <dd>A seventh seat in the inner ring stays empty. A listener who raises a hand may be invited into it, one at a time and as time allows, to speak briefly and return to the outer ring. Then the seat stands empty again. It is never booked. Questions are welcome in the chat as well, beginning with QUESTION so the host sees them.</dd></div>
+        <dd>A listener who raises a hand may be invited into the empty seat, one at a time and as time allows, to speak briefly and return to the outer ring. Then the seat stands empty again. It is never booked. Questions are welcome in the chat as well, beginning with QUESTION so the host sees them.</dd></div>
         <div><dt>Contributions</dt>
         <dd>A speaking seat is held with a contribution of US$10, a listening seat with US$5.</dd></div>
-        <div><dt>The shape of an evening</dt>
-        <dd>Two hours. An Overture opens it: a welcome, and how the evening runs. Then the acts, a little presenting in pictures, each followed by an interval when the floor opens to conversation. The Curtain closes it, with what to watch in the sky until the next Circle.</dd></div>
         <div><dt>The recording</dt>
         <dd>The whole evening is recorded, so the acts and intervals flow without stopping. Only Ana’s own presenting is kept, for short public clips. Every other voice and face is cut and deleted: never kept, never watched back, never shared. Everyone can speak freely.</dd></div>
-        <div><dt>Booking</dt>
-        <dd>Each Circle has its own page: the programme of the evening, and a booking button for each kind of seat. A seat comes with the link to the room.</dd></div>
       </dl>
 
+      <h3 class="cc-h3" id="living-year-circles">The Living Year Circles</h3>
+      <p class="cc-sub">Witnessed Circles, held by the Sun’s seasons. Each has its own page, with the programme of the evening and a booking button for each kind of seat. Dates, seats and contributions are listed at least a week ahead.</p>
       <a class="cc-feature" href="/The-Living-Year/pulse-of-life/">
         <img src="/assets/pulse-of-life/cover.webp" width="900" height="900" alt="Watercolour: a nearly full Moon above the low winter Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars">
         <span class="cc-feature__text">
@@ -295,14 +317,12 @@
         </span>
       </a>
       <p class="cc-note">In spring, <a href="/The-Living-Year/living-waters/">The Living Waters</a>. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
-
-      <h3 class="cc-h3">The Circles in the seasons</h3>
       <span id="living-waters"></span><span id="shivambu"></span><span id="soil-makers"></span><span id="eco-enzymes"></span><span id="the-body-as-home"></span><span id="shivambu-deeper-work"></span><span id="winter-shelf"></span><span id="year-gathered"></span><span id="as-above-so-below"></span><a class="cc-every" id="seasons" href="/The-Living-Year/#circles"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><span><b>Every Circle, season by season</b> · on The Living Year →</span></a>
 
       <div class="cc-group" id="groups">
         <img src="/assets/conversations/group-circle.webp" width="480" height="240" loading="lazy" alt="Four friends on a sofa and floor cushions, gathered around a laptop on a low table, joining a Circle together">
         <div><h3 class="cc-h3">A Circle for your group</h3>
-        <p>For a community, friends or an organisation, on any subject. Shaped and priced together, and in person when a host invites. A free 15-minute call to plan it, by email.</p>
+        <p>For a community, friends or an organisation, on any subject. A small group gathers as an Open Circle, a larger one as a Witnessed Circle. Shaped and priced together, and in person when a host invites. A free 15-minute call to plan it, by email.</p>
         <a class="booking-card__cta js-write" data-u="anaseahawk" data-d="gmail.com" data-s="A Circle for our group" hidden>Write to Ana&nbsp; ↗</a>
         <noscript><p>Write to anaseahawk (at) gmail (dot) com.</p></noscript></div>
       </div>

@@ -24,7 +24,7 @@ Four speaking seats open, each held with a contribution of US$10. Listening seat
 
 [Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
 
-[How a Circle is held →](/conversations/#held){.ev-more}
+[How a Witnessed Circle is held →](/conversations/#held){.ev-more}
 :::
 
 [[contents]]
@@ -192,7 +192,7 @@ The programme
 
 [[part: the-two-rings]]
 
-Six speaking seats in the inner ring, Ana's and Li's among them, and the open seat beside them; the listening seats all around. [How a Circle is held →](/conversations/#held)
+Six speaking seats in the inner ring, Ana's and Li's among them, and the open seat beside them; the listening seats all around. [How a Witnessed Circle is held →](/conversations/#held)
 
 [[part: table-order]]
 
