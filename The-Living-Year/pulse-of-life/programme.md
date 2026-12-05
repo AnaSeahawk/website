@@ -13,6 +13,20 @@ One cycle is turning toward renewal. The other is approaching revelation.
 [A Circle · Monday 21 December 2026 · 14:30–16:30 CST]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
 :::
 
+::: evening
+[This evening]{.ev-kicker}
+
+**Monday 21 December 2026 · 14:30–16:30 CST** · by video, hosted by Ana Seahawk
+
+With **Li Goldragon**, guest speaker. Li reads Āyurveda and yoga at their source, the *Caraka Saṃhitā* and the *Haṭha Yoga Pradīpikā* among them, and gathers that reading in [The Book of Sol](https://github.com/LiGoldragon/TheBookOfSol).
+
+Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
+
+[Speaking seat · US$10](#book-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
+
+[How a Circle is held →](/conversations/#held){.ev-more}
+:::
+
 [[contents]]
 
 ## An invitation to inhabit time
@@ -178,9 +192,7 @@ The programme
 
 [[part: the-two-rings]]
 
-**Two kinds of seat.** Six **speaking seats** sit in the Circle, close to the centre, each with a voice in the gathering. Around them, the **listening seats** form the outer ring: present, taking it all in, part of the Circle all the same.
-
-**The open seat.** In each interval, one seat in the Circle stands empty. Any listener may raise a hand, take the seat, speak, and return to the outer ring.
+Six speaking seats in the inner ring, Ana's and Li's among them, and the open seat beside them; the listening seats all around. [How a Circle is held →](/conversations/#held)
 
 [[part: table-order]]
 
@@ -188,10 +200,6 @@ A little presenting, then the floor opens, then back to the slides. Between the 
 
 ::: note
 *Times are a working order; they settle once the slides are made, keeping the winter gate inside Act I.*
-:::
-
-::: fine
-\* The whole evening is recorded, so the acts and intervals flow without stopping. Only Ana's own presenting is kept, for short public clips. Every other voice and face is cut and deleted: never kept, never watched back, never shared. Everyone can speak freely.
 :::
 
 ::: kicker

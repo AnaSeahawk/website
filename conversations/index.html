@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conversations and Circles with Ana Seahawk, by video: conversations one to one from 20 minutes, and Circles through The Living Year, beginning in spring with The Living Waters.">
+  <meta name="description" content="Conversations and Circles with Ana Seahawk, by video: conversations one to one from 20 minutes, and Circles through The Living Year, the first at the winter gate on 21 December 2026.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#eee9dd">
   <title>Conversations &amp; Circles · Ana Seahawk</title>
@@ -113,6 +113,11 @@
 .cc-group{display:grid;grid-template-columns:180px 1fr;gap:1.6rem;align-items:center;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line)}
 .cc-group img{display:block;width:180px;height:auto}
 .cc-group .cc-h3{text-align:left;margin:0 0 .4rem}.cc-group p{margin:0 0 .6rem;color:var(--ink-soft)}
+.cc-held{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem 2.2rem;max-width:52rem;margin:0 auto 2.4rem}
+.cc-held>div{border-top:1px solid var(--line);padding-top:.8rem}
+.cc-held dt{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.2;margin-bottom:.3rem}
+.cc-held dd{margin:0;color:var(--ink-soft);line-height:1.5}
+@media (max-width:760px){.cc-held{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.cc-card *,.cc-clock *,.cc-seat *{animation:none!important}.cc-card .speak-a,.cc-card .eq-a{opacity:1}}
 @media (max-width:760px){.cc-pair,.cc-facts{grid-template-columns:1fr}.cc-tiles{grid-template-columns:1fr}.cc-seasons{grid-template-columns:repeat(2,minmax(0,1fr))}.cc-group{grid-template-columns:1fr;justify-items:center;text-align:center}.cc-group .cc-h3{text-align:center}}
 </style>
@@ -168,7 +173,7 @@
           </svg>
         </a>
         <a class="cc-card cc-card--circle" href="#circles" data-live>
-          <span class="cc-cap"><b>Circles</b><span>Gathered around one subject, by the Sun’s seasons. The first opens in spring 2027.</span><i>↓</i></span>
+          <span class="cc-cap"><b>Circles</b><span>Gathered around one subject, by the Sun’s seasons. The first: 21 December, at the winter gate.</span><i>↓</i></span>
           <svg viewBox="0 0 240 190" role="img" aria-label="A Circle seen from above: eight people on cushions around a sun on a woven rug, each lighting up in turn as they speak">
             <defs><radialGradient id="cc-glow"><stop offset="0" stop-color="#fff4c8" stop-opacity=".95"/><stop offset=".45" stop-color="#f2c45a" stop-opacity=".55"/><stop offset="1" stop-color="#f2c45a" stop-opacity="0"/></radialGradient></defs>
             <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
@@ -246,9 +251,9 @@
 
       <div class="cc-facts">
         <figure>
-          <svg viewBox="0 0 240 64" role="img" aria-label="Two hours: 90 minutes on the subject, then 30 minutes of open conversation">
-            <rect class="seg1" x="4" y="14" width="174" height="20" rx="4"/><rect class="seg2" x="182" y="14" width="54" height="20" rx="4"/>
-            <text x="8" y="54">90 min · the subject</text><text x="236" y="54" text-anchor="end">30 · open talk</text>
+          <svg viewBox="0 0 240 64" role="img" aria-label="Two hours: an Overture, three acts of presenting, each followed by an interval of open conversation, and a Curtain">
+            <rect class="seg1 hol" x="4.0" y="14" width="18.2" height="20" rx="3"/><rect class="seg1" x="24.2" y="14" width="21.8" height="20" rx="3"/><rect class="seg2" x="48.0" y="14" width="40.0" height="20" rx="3"/><rect class="seg1" x="89.9" y="14" width="21.8" height="20" rx="3"/><rect class="seg2" x="113.7" y="14" width="40.0" height="20" rx="3"/><rect class="seg1" x="155.7" y="14" width="21.8" height="20" rx="3"/><rect class="seg2" x="179.5" y="14" width="36.3" height="20" rx="3"/><rect class="seg1 hol" x="217.8" y="14" width="18.2" height="20" rx="3"/>
+            <text x="8" y="54">acts · in pictures</text><text x="236" y="54" text-anchor="end">intervals · open talk</text>
           </svg>
           <figcaption>Two hours</figcaption>
         </figure>
@@ -260,18 +265,36 @@
           <figcaption>Two kinds of seats; listening costs less</figcaption>
         </figure>
       </div>
-      <p class="cc-note">Each Circle’s date, seats and costs are listed at least a week ahead.</p>
+      <p class="cc-note">Each Circle’s date, seats and contributions are listed at least a week ahead.</p>
 
-      <a class="cc-feature" href="/The-Living-Year/living-waters/">
-        <img src="/assets/living-waters/three-waters-flasks.webp" width="700" height="792" alt="Three glass flasks joined by a still: a golden one under the Sun, a clear one under the Moon, and a dark mineral one beneath Saturn">
+      <h3 class="cc-h3" id="held">How a Circle is held</h3>
+      <dl class="cc-held">
+        <div><dt>Two rings</dt>
+        <dd>The speaking seats form the inner ring, close to the subject. The listening seats form the outer ring around them, present the whole evening and part of the Circle all the same.</dd></div>
+        <div><dt>Six speaking seats</dt>
+        <dd>Six in all, the host’s among them. Each guest speaker holds one too, and the rest are open to book; each Circle’s page gives the number open that evening. The opening round belongs to the speaking seats: a turn each to arrive and be introduced, or to pass.</dd></div>
+        <div><dt>The open seat</dt>
+        <dd>A seventh seat in the inner ring stays empty. A listener who raises a hand may be invited into it, one at a time and as time allows, to speak briefly and return to the outer ring. Then the seat stands empty again. It is never booked. Questions are welcome in the chat as well, beginning with QUESTION so the host sees them.</dd></div>
+        <div><dt>Contributions</dt>
+        <dd>A speaking seat is held with a contribution of US$10, a listening seat with US$5.</dd></div>
+        <div><dt>The shape of an evening</dt>
+        <dd>Two hours. An Overture opens it: a welcome, and how the evening runs. Then the acts, a little presenting in pictures, each followed by an interval when the floor opens to conversation. The Curtain closes it, with what to watch in the sky until the next Circle.</dd></div>
+        <div><dt>The recording</dt>
+        <dd>The whole evening is recorded, so the acts and intervals flow without stopping. Only Ana’s own presenting is kept, for short public clips. Every other voice and face is cut and deleted: never kept, never watched back, never shared. Everyone can speak freely.</dd></div>
+        <div><dt>Booking</dt>
+        <dd>Each Circle has its own page: the programme of the evening, and a booking button for each kind of seat. A seat comes with the link to the room.</dd></div>
+      </dl>
+
+      <a class="cc-feature" href="/The-Living-Year/pulse-of-life/">
+        <img src="/assets/pulse-of-life/cover.webp" width="900" height="900" alt="Watercolour: a nearly full Moon above the low winter Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars">
         <span class="cc-feature__text">
-          <span class="cc-feature__when">Spring 2027 · the year’s first lunation</span>
-          <b>The Living Waters</b>
-          <span class="cc-feature__deck">Distillation and the alchemical roots, told in pictures.</span>
-          <span class="cc-feature__go">The Circle →</span>
+          <span class="cc-feature__when">Monday 21 December · the winter gate</span>
+          <b>The Pulse of Life</b>
+          <span class="cc-feature__deck">Renewal and revelation: the Sun at the turn of its year, the Moon nearly full. With Li Goldragon, guest speaker.</span>
+          <span class="cc-feature__go">The programme and seats →</span>
         </span>
       </a>
-      <p class="cc-note">Before spring: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
+      <p class="cc-note">In spring, <a href="/The-Living-Year/living-waters/">The Living Waters</a>. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
 
       <h3 class="cc-h3">The Circles in the seasons</h3>
       <span id="living-waters"></span><span id="shivambu"></span><span id="soil-makers"></span><span id="eco-enzymes"></span><span id="the-body-as-home"></span><span id="shivambu-deeper-work"></span><span id="winter-shelf"></span><span id="year-gathered"></span><span id="as-above-so-below"></span><a class="cc-every" id="seasons" href="/The-Living-Year/#circles"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><span><b>Every Circle, season by season</b> · on The Living Year →</span></a>

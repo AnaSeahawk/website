@@ -76,3 +76,14 @@
 .programme-text .sky .line-dl { display: block; margin-top: .15rem; }
 .programme-text .lun tr.here { background: color-mix(in srgb, var(--g-winter) 18%, var(--paper)); }
 .programme-text .lun tr.here td { background: transparent; }
+
+/* This evening: the booking box near the top */
+.programme-text .evening { margin: 1.6rem 0 2rem; padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--line); border-top: 4px solid var(--door-gather, var(--gold)); border-radius: 3px; background: var(--surface-wash, transparent); }
+.programme-text .evening p { margin: 0 0 .7rem; }
+.programme-text .evening p:last-child { margin-bottom: 0; }
+.programme-text .evening .ev-kicker { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--door-gather, var(--gold)); }
+.programme-text .evening .ev-book { display: inline-block; margin: .2rem .5rem .2rem 0; padding: .55rem 1rem; border-radius: 999px; background: var(--oxblood, #7a2e2a); color: #fff; font-weight: 600; text-decoration: none; }
+.programme-text .evening .ev-book--listen { background: var(--door-talk, #5a3d6b); }
+.programme-text .evening .ev-book:hover, .programme-text .evening .ev-book:focus-visible { box-shadow: var(--interactive-shadow); }
+.programme-text .evening .ev-more { font-weight: 600; }
+@media print { .programme-text .evening .ev-book { display: none; } }
