@@ -22,7 +22,7 @@ With **Li Goldragon**, guest speaker. Li reads Āyurveda and yoga at their sourc
 
 Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
 
-[Speaking seat · US$10](#book-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
+[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](#book-listening){.ev-book .ev-book--listen}
 
 [How a Circle is held →](/conversations/#held){.ev-more}
 :::
