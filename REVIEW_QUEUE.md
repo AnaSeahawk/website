@@ -13,6 +13,8 @@ For the operational meaning of `public`, `community`, and `private`, see
 
 ## Public Front Doors And Holds
 
+- Sovereign Biophysics · Agni. Published December 4 with Ana’s approval. Chapter IX and Further orientation open the same reading edition.
+
 - `Ways-of-Living/the-body-as-home/somatic-awareness.html` — revised essay published 2026-12-04 with Ana's approval. The three-part reading moves through contact, measure, and play, with illustrations, movement diagrams, and source notes. The article keeps its address and its links from Writing and The Living Year. See `PUBLISH_BATCH_2026-12-04-somatic-awareness.md`.
 
 - `Ayurveda/` (doorway) and `Ayurveda/the-art-of-making-space/` — the room's doorway and The Art of Making Space, an introduction and seven essays: published 2026-12-04 with Ana's approval. The room's introduction moves to `Ayurveda/pathways.html`. See `PUBLISH_BATCH_2026-12-04.md`.
