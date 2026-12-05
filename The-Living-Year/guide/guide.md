@@ -238,7 +238,7 @@ The pace is never quite even. The Sun travels fastest in early January, when it 
 
 21 December 2026. The Sun reaches 0°00′00″ Capricorn, its first instant in the sign: 1º ♑︎. The Moon stands at 29°00′01″ Taurus, one second into its last degree: 30º ♉︎. From the Sun on to the Moon is 149°00′01″, the 150th degree of the lunation: 150º, gibbous. [→ the eight phases](#the-eight-phases)
 
-**The same everywhere on the Earth.** At that instant it is 20:50 in London, 14:50 in Mexico City, and 07:50 the next morning in Sydney. Three clock times; one moment. The date line names the moment.
+**The same everywhere on the Earth.** At that instant the Sun's own time, solar time, is 20:51 in London, 14:15 in Mexico City, and 06:56 the next morning in Sydney. Three hours of the day; one moment. The date line names the moment.
 
 What it does not give is the local hour: whether the Sun is rising or at its highest in a given sky. That comes from where the lights stand on the horizon, the four points. [→ the day](#the-days-four-points) The zodiac says *when*, for everyone at once. The horizon says *what hour it is here*.
 
