@@ -24,6 +24,12 @@ try {
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`horizontal overflow: ${width} ${theme} ${path}`);
    assert.equal(await page.locator('nav.site-nav a[href="/About/"]').count(),1,path);
    assert.equal(await page.locator('.preview-banner,link[href="/preview.css"],script[src="/preview.js"],meta[name="robots"][content*="noindex"]').count(),0);
+   if(path==='/Ayurveda/' || path==='/The-Living-Year/somatic-awareness/'){
+    const illustration=page.locator(path==='/Ayurveda/' ? '.door--inhabiting img' : '.circle-scene');
+    await illustration.scrollIntoViewIfNeeded();
+    await illustration.evaluate(img=>img.decode());
+    assert.ok(await illustration.isVisible());
+   }
    if(path===somaticPath){
     const article=page.locator('#somatic-awareness-study');
     const touch=article.getByRole('button',{name:'Touch',exact:true});
