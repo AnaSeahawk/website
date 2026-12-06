@@ -402,3 +402,25 @@ a.door:focus-visible {
 /* Ways of Living: the opening essay */
 .story-prose .verse { margin: 1.6em 0 1.8em; padding-left: 1.2em; border-left: 2px solid var(--line, currentColor); font-style: italic; }
 .story-prose .verse p { margin: 0; }
+
+/* Action buttons, as on mother-spirit.com (skill: action-buttons).
+   Details goes to a gathering's own page first: outlined, a soft tint inside.
+   Register goes straight to booking: filled. Works on an <a>, or on a span
+   inside a card that is itself the link. */
+:is(a, span, i).btn-details, :is(a, span, i).btn-register {
+  display: block; width: 100%; box-sizing: border-box; text-align: center;
+  border-radius: 999px; padding: .65rem 1.1rem; margin-top: .35rem;
+  font-style: normal; font-weight: 600; line-height: 1.3; text-decoration: none;
+  transition: background-color .2s ease, color .2s ease;
+}
+:is(a, span, i).btn-details {
+  color: color-mix(in srgb, var(--gold) 70%, var(--ink));
+  border: 1.5px solid var(--gold);
+  background: color-mix(in srgb, var(--gold) 8%, transparent);
+}
+a.btn-details:hover, a.btn-details:focus-visible,
+a:hover > * > .btn-details, a:focus-visible > * > .btn-details,
+a:hover > .btn-details, a:focus-visible > .btn-details { background: var(--gold); color: var(--on-gold); }
+:is(a, span, i).btn-register { color: #fff; background: var(--oxblood); border: 1.5px solid var(--oxblood); }
+a.btn-register:hover, a:hover > .btn-register { filter: brightness(1.1); }
+@media (prefers-reduced-motion: reduce) { .btn-details, .btn-register { transition: none; } }
