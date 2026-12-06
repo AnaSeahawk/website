@@ -52,6 +52,8 @@ A room can hold the things that matter and still leave space for life to unfold.
 
 A clear patch of floor gives the room another kind of usefulness. A yoga mat offers one familiar measure; I like about a foot of open floor around it when the room allows. That space can hold stretching, sitting, play, or dancing. It can also simply remain open.
 
+[The room takes part](/Ayurveda/the-art-of-inhabiting/somatic-awareness.html#habitat) · *Somatic Awareness*
+
 Furniture, storage, light, and belongings form the setting. The people who live there bring it to life.
 
 A [Place Reading](/Urbaculture/place-readings.html) brings this attention to a particular home or rental: how the rooms are used, what already works, and what changes could make daily life easier and more pleasurable. The work begins with the place and the people it is meant to hold.

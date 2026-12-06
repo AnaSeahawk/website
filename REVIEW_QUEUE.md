@@ -13,6 +13,7 @@ For the operational meaning of `public`, `community`, and `private`, see
 
 ## Public Front Doors And Holds
 
+- Ana approved the Summer invitation, the illustrated essay card in *Edges and Play* and the reading link from *A Room for Living* on December 6. [Release record](PUBLISH_BATCH_2026-12-06-circle-reading-paths.md)
 - *Edges and Play* and the illustrated *Art of Inhabiting* card. Ana approved the opening revision and both illustrations for the website on December 6. [Release record](PUBLISH_BATCH_2026-12-06-edges-and-play.md)
 - Sovereign Biophysics · Current State of the Work — June 2026. Published December 4 with Ana’s approval. Chapter XIII and Synthesis open the dated reading edition.
 

@@ -20,6 +20,13 @@
   <style>
     .circle-intro { display: grid; align-items: center; gap: 1.5rem; }
     .circle-scene { display: block; width: 100%; max-width: 38rem; height: auto; justify-self: center; }
+    .workshop-own--read { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; position: relative; }
+    .workshop-own--read img { width: min(100%, 10rem); height: auto; }
+    .workshop-own--read > div { flex: 1 1 14rem; }
+    .workshop-own--read .booking-card__cta::after { content: ""; position: absolute; inset: 0; }
+    @media (max-width: 30rem) {
+      .workshop-own--read { justify-content: center; text-align: center; }
+    }
     @media (min-width: 52rem) {
       .circle-intro { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
     }
@@ -69,11 +76,11 @@
           <h3 class="workshop-group">What we’ll explore</h3>
           <ul class="offer-list">
             <li><span class="mark" aria-hidden="true">∿</span><div><b>Attention from within</b><p>Notice sensation, support, and breath, and explore how attention changes a familiar movement.</p></div></li>
-            <li><span class="mark" aria-hidden="true">∿</span><div><b>Boundary exploration: getting to know the edge</b><p>Investigate range, direction, and balance, with room to pause, adjust, and follow your curiosity.</p></div></li>
+            <li><span class="mark" aria-hidden="true">∿</span><div><b>Getting to know an edge</b><p>Investigate range, direction, and balance, with room to pause, adjust, and follow your curiosity.</p></div></li>
             <li><span class="mark" aria-hidden="true">∿</span><div><b>Making room for play</b><p>Bring imagination into movement and discover how an ordinary task can become playful.</p></div></li>
             <li><span class="mark" aria-hidden="true">∿</span><div><b>The body in its habitat</b><p>Explore how furniture, workspaces, and daily activities shape our movement—and what our bodies tell us about those arrangements.</p></div></li>
             <li><span class="mark" aria-hidden="true">∿</span><div><b>An Āyurvedic lens</b><p>Consider appropriate effort, personal capacity, and the relationship between activity and well-being.</p></div></li>
-            <li><span class="mark" aria-hidden="true">∿</span><div><b>Everyday integration</b><p>Create a small personal exploration to carry into daily life.</p></div></li>
+            <li><span class="mark" aria-hidden="true">∿</span><div><b>What follows us into the day</b><p>A movement discovered together might turn up tomorrow in the way a hand reaches for a cup.</p></div></li>
           </ul>
 
           <h3 class="workshop-group">Taking part</h3>
@@ -94,10 +101,13 @@
             <noscript><p>For a group, write to anaseahawk (at) gmail (dot) com.</p></noscript>
           </div>
 
-          <div class="workshop-own workshop-own--read">
-            <h3 class="workshop-group">The writing behind it</h3>
-            <p>The essay behind this Circle.</p>
-            <a class="booking-card__cta" href="/Ayurveda/the-art-of-inhabiting/somatic-awareness.html">Read “Somatic Awareness”&nbsp; →</a>
+          <div class="workshop-own workshop-own--read" id="the-writing-behind-it">
+            <img src="/assets/somatic-awareness/floor-cloth-v1.webp" width="800" height="800" loading="lazy" alt="A hand draws a cloth across the floor, tracing an arc of amber light.">
+            <div>
+              <h3 class="workshop-group">The writing behind it</h3>
+              <p>The essay behind this Circle.</p>
+              <a class="booking-card__cta" href="/Ayurveda/the-art-of-inhabiting/somatic-awareness.html">Read “Somatic Awareness”&nbsp; →</a>
+            </div>
           </div>
         </div>
       </div>

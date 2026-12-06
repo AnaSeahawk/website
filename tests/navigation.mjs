@@ -25,10 +25,13 @@ try {
    assert.equal(await page.locator('nav.site-nav a[href="/About/"]').count(),1,path);
    assert.equal(await page.locator('.preview-banner,link[href="/preview.css"],script[src="/preview.js"],meta[name="robots"][content*="noindex"]').count(),0);
    if(path==='/Ayurveda/' || path==='/The-Living-Year/somatic-awareness/'){
-    const illustration=page.locator(path==='/Ayurveda/' ? '.door--inhabiting img' : '.circle-scene');
-    await illustration.scrollIntoViewIfNeeded();
-    await illustration.evaluate(img=>img.decode());
-    assert.ok(await illustration.isVisible());
+    const selectors=path==='/Ayurveda/' ? ['.door--inhabiting img'] : ['.circle-scene','.workshop-own--read img'];
+    for(const selector of selectors){
+     const illustration=page.locator(selector);
+     await illustration.scrollIntoViewIfNeeded();
+     await illustration.evaluate(img=>img.decode());
+     assert.ok(await illustration.isVisible());
+    }
    }
    if(path===somaticPath){
     const article=page.locator('#somatic-awareness-study');
@@ -159,6 +162,15 @@ try {
  assert.equal(await page.locator('h1').textContent(),'Place Readings');
  await page.locator('main .eyebrow').getByRole('link',{name:'Urbaculture',exact:true}).click();await page.waitForURL('**/Urbaculture/');
  // The Art of Inhabiting: Somatic Awareness, a third work under Āyurveda.
+ await page.goto(base+'/The-Living-Year/somatic-awareness/');
+ const cloth=await page.locator('.workshop-own--read img').getAttribute('src');
+ await page.getByRole('link',{name:/Read “Somatic Awareness”/}).click();
+ await page.waitForURL('**'+somaticPath);
+ assert.equal(await page.locator('#play img').getAttribute('src'),cloth);
+ await page.goto(base+'/Urbaculture/a-room-for-living.html');
+ await page.getByRole('link',{name:'The room takes part'}).click();
+ await page.waitForURL('**'+somaticPath+'#habitat');
+ assert.equal(await page.locator(':target h2').textContent(),'The room takes part');
  await page.goto(base+'/Ayurveda/');await page.locator('.door--inhabiting .door-index a').click();await page.waitForURL('**'+somaticPath);
  assert.equal(await page.locator('.site-section').getAttribute('href'),'/Ayurveda/');
  await page.getByRole('link',{name:'← Āyurveda',exact:true}).click();await page.waitForURL('**/Ayurveda/');
