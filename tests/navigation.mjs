@@ -125,9 +125,12 @@ try {
  await page.locator('.intro-copy').getByRole('link',{name:/The life behind the work/}).click();await page.waitForURL('**/About/');
  await page.locator('#foundations').getByRole('link',{name:/Freedom Is Love/}).click();await page.waitForURL('**/Foundations/freedom-is-love.html');
  await page.getByRole('link',{name:'← About · Foundations',exact:true}).click();await page.waitForURL('**/About/#foundations');
- // Three visible subjects, with the practice introduction returning to its new parent.
+ // The Writing room order and the return path from the Śivāmbu introduction.
  await page.goto(base+'/');
  await page.locator('.doors').getByRole('link',{name:/The Writing/}).click();await page.waitForURL('**/Writing/');
+ assert.deepEqual(await page.locator('.rooms .room h2').allTextContents(),[
+  'Sovereign Biophysics','Śivāmbu','Āyurveda','Urbaculture','The Life Behind the Work',
+ ]);
  await page.locator('main').getByRole('heading',{name:'Śivāmbu',exact:true}).getByRole('link').click();await page.waitForURL('**/Shivambu/');
  assert.equal(await page.locator('.skip-link').getAttribute('href'),'#main');
  await page.getByRole('link',{name:/Beginning with the Body/}).click();
