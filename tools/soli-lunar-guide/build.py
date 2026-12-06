@@ -133,7 +133,7 @@ page = f"""<!doctype html>
     <section class="chapter-section guide-after" id="receive">
       <div class="reading-shell">
         <h2>The guide to keep</h2>
-        <p>Leave an email, and at the new moon of 9 December the guide arrives as a PDF to print and keep, with a link back to this page. One click in the first email confirms the address. A short letter follows at each new moon, with word of new Circles and writing. Unsubscribe at any time.</p>
+        <p>Leave an email, and the guide arrives as a welcome: one click in the first email confirms the address and opens the A5 edition, a PDF to print and keep, with a link back to this page. A letter follows at each new moon, with word of new Circles and writing, and between new moons a short note whenever a Circle or call is set at short notice. Unsubscribe at any time.</p>
         <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
         <form action="https://app.kit.com/forms/10224590/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10224590" data-uid="78f97b8f73" data-format="inline" data-version="5" min-width="400 500 600 700 800">
           <div data-style="clean">
