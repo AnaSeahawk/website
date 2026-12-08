@@ -380,6 +380,9 @@ a.door:focus-visible {
 .shivambu-painting { width: clamp(15rem, 30vw, 26rem); height: auto; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
 .about-portrait { width: clamp(16rem, 38vw, 30rem); height: auto; border-radius: 3px; }
 .waters-bowl { width: clamp(14rem, 28vw, 24rem); height: auto; }
+.first-waters-art { width: clamp(18rem, 40vw, 34rem); height: auto; }
+.workshop-own--thumb { position: relative; }
+.workshop-own--thumb .circle-thumb { position: absolute; right: 1.2rem; top: 50%; transform: translateY(-50%); width: 150px; height: auto; }
 @media (max-width: 40rem) {
   .hero-with-mark { grid-template-columns: minmax(0, 1fr); }
   .ly-roundel { order: -1; width: 8.5rem; }
@@ -387,6 +390,8 @@ a.door:focus-visible {
   .shivambu-painting { order: -1; width: min(100%, 22rem); justify-self: center; }
   .about-portrait { width: 100%; }
   .waters-bowl { order: -1; width: min(90%, 20rem); justify-self: center; }
+  .first-waters-art { order: -1; width: 100%; }
+  .workshop-own--thumb .circle-thumb { width: 108px; right: .5rem; }
 }
 
 /* About: photographs set within the story */
