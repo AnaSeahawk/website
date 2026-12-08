@@ -16,7 +16,19 @@
   <link rel="stylesheet" href="/site-menu-v1.css">
   <link rel="stylesheet" href="/navigation-v2.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500&display=swap">
-  <style>[lang="sa"] { font-family: "Noto Serif Devanagari", serif; }</style>
+  <style>[lang="sa"] { font-family: "Noto Serif Devanagari", serif; }
+    :root { --dg-bg: #faf8f1; --dg-ink: #393d35; --dg-soft: #5d6156; --dg-gold: #a38c60; --dg-tan: #b59a78; --dg-core: #efe6d0; --dg-pale: #f4efe2; }
+    :root[data-theme='dark'] { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-tan: #c9a882; --dg-core: #3a3125; --dg-pale: #242027; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme]) { --dg-bg: #1b181d; --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-tan: #c9a882; --dg-core: #3a3125; --dg-pale: #242027; } }
+    .diagram .dg-f-ink { fill: var(--dg-ink); } .diagram .dg-f-soft { fill: var(--dg-soft); } .diagram .dg-f-gold { fill: var(--dg-gold); } .diagram .dg-s-gold { stroke: var(--dg-gold); } .diagram .dg-f-tan { fill: var(--dg-tan); } .diagram .dg-s-tan { stroke: var(--dg-tan); } .diagram .dg-f-core { fill: var(--dg-core); } .diagram .dg-f-pale { fill: var(--dg-pale); }
+    .plate { margin: 2rem 0; padding: 1rem; background: var(--paper); border: 1px solid var(--line); }
+    .plate svg.diagram { display: block; width: 100%; max-width: 26rem; height: auto; margin-inline: auto; }
+    .plate figcaption { margin-top: .7rem; font-size: .9rem; color: var(--ink-soft); font-style: italic; text-align: center; }
+    .verse { margin: 1.6rem 0; padding-left: 1.2rem; border-left: 2px solid var(--gold); }
+    .verse cite { display: block; font-style: normal; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: .5rem; }
+    .verse .pali { font-style: italic; margin: 0 0 .4rem; }
+    .verse .eng { margin: 0; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#chapter">Skip to the chapter</a>
@@ -42,12 +54,6 @@
           <p class="eyebrow"><a href="/sovereign-biophysics-distillation/#chapters">Sovereign Biophysics</a> · Chapter VII</p>
           <h1><span class="editorial-line">Śivāmbu</span></h1>
           <p class="hero-deck"><span class="editorial-line">The beginning</span><span class="editorial-line">is the name.</span></p>
-          <dl class="chapter-meta">
-            <div><dt>Form</dt><dd>Orientation</dd></div>
-            <div><dt>Register</dt><dd>Personal account</dd></div>
-            <div><dt>Reading</dt><dd>7 minutes</dd></div>
-            <div><dt>State</dt><dd>Published</dd></div>
-          </dl>
         </div>
 
         <figure class="field-plate shivambu-plate">
@@ -70,14 +76,37 @@
         <div class="reading-column">
           <p class="section-kicker">Language shapes what is possible</p>
           <h2>A New Name for a New Relationship</h2>
-          <p class="shivambu-lead">The familiar word for this substance rarely arrives alone.</p>
-          <p>It carries clinical distance, cultural disgust, and a conclusion made before the question can open. Language shapes the relationship that becomes possible.</p>
-          <p class="single-word">Other names hold other doors.</p>
-          <p><em>Śivāmbu</em> (<span lang="sa">शिवाम्बु</span>), familiar in English as Shivambu, joins <em>śiva</em> — auspicious, beneficent, also the name of Śiva — with <em>ambu</em>, water. It is commonly received as the water of Śiva. The name appears in the <em>Śivāmbu Kalpa Vidhi</em> preserved within the <em>Ḍāmara Tantra</em>, where the practice is presented as a dialogue between Śiva and Pārvatī.</p>
-          <p><em>Amarolī</em> is the yogic name for the practice. It carries the Sanskrit root <em>amara</em>: deathless or immortal. The word belongs to a language of return, continuity, and transformation.</p>
-          <p><em>Pūtimutta</em> is the Pali term commonly translated as fermented urine. The Buddhist monastic code preserves <em>pūtimuttabhesajja</em> — fermented urine medicine — among the supports permitted to an ordained practitioner. The record matters because it places the substance inside an established discipline rather than outside respectable life.</p>
-          <p>Other phrases gather around the same field: the golden fountain, living waters, <em>eau d'or</em>. Alchemical terms such as <em>aqua vitae</em> and <em>mumia</em> belong to related histories of vital water and bodily substance, though they are not simple synonyms for Śivāmbu.</p>
-          <p class="emphasis-passage"><strong>I use <em>Śivāmbu</em> because the name leaves the relationship open.</strong></p>
+          <p class="shivambu-lead">Names hold doors.</p>
+          <p><em>Śivāmbu</em> (<span lang="sa">शिवाम्बु</span>) joins <em>śiva</em>, auspicious, also the name of Śiva, with <em>ambu</em>, water: the water of Śiva. The name comes from the <em>Śivāmbu Kalpa Vidhi</em> of the <em>Ḍāmara Tantra</em>, where the practice is taught in a dialogue between Śiva and Pārvatī.</p>
+          <p><em>Amarolī</em> is its name in yoga, from <em>amara</em>, deathless.</p>
+          <p><em>Pūtimutta</em> is the Pali word: fermented urine. The Buddhist monastic code names it among the four supports given at every ordination, and the Buddha’s discourses count it among four small things, easy to find and blameless.</p>
+          <blockquote class="verse">
+            <cite><em>Vinaya Piṭaka</em>, Mahāvagga 1.30.4</cite>
+            <p class="pali" lang="pi">Pūtimuttabhesajjaṁ nissāya pabbajjā, tattha te yāvajīvaṁ ussāho karaṇīyo.</p>
+            <p class="eng">“One gone forth is supported by medicine of fermented urine. You should persevere with this for life.”</p>
+          </blockquote>
+          <blockquote class="verse">
+            <cite><em>Aṅguttara Nikāya</em> 4.27, <em>Contentment</em></cite>
+            <p class="pali" lang="pi">Pūtimuttaṁ, bhikkhave, bhesajjānaṁ appañca sulabhañca, tañca anavajjaṁ.</p>
+            <p class="eng">“Among medicines, mendicants, rancid urine is a trifle, easy to find and blameless.”</p>
+          </blockquote>
+          <p>The practice stands inside one of the oldest living disciplines, named at the threshold of a monastic life.</p>
+          <p>Other names gather around the same water: the golden fountain, living waters, <em>eau d’or</em>. The alchemists’ <em>aqua vitae</em> and <em>mumia</em> belong to neighbouring histories of vital water.</p>
+          <figure class="plate"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-labelledby="nd-t nd-d">
+<title id="nd-t">Names hold doors</title><desc id="nd-d">One water at the centre, with four names around it like doors: Śivāmbu, Sanskrit, the water of Śiva; Amarolī, from yoga, the deathless; Pūtimutta, Pali, fermented urine; and living waters, in English, also the golden fountain.</desc>
+<g class="dg-s-gold" stroke="#a38c60" stroke-width="1.5" stroke-dasharray="3 5" fill="none"><path d="M100 170 L170 232"/><path d="M300 170 L230 232"/><path d="M100 350 L170 288"/><path d="M300 350 L230 288"/></g>
+<g class="dg-f-pale dg-s-gold" fill="#f4efe2" stroke="#a38c60" stroke-width="2">
+<path d="M12 170 V62 A88 52 0 0 1 188 62 V170 Z"/><path d="M212 170 V62 A88 52 0 0 1 388 62 V170 Z"/>
+<path d="M12 508 V400 A88 52 0 0 1 188 400 V508 Z"/><path d="M212 508 V400 A88 52 0 0 1 388 400 V508 Z"/></g>
+<circle cx="200" cy="260" r="62" fill="#efe6d0" stroke="#a38c60" stroke-width="2" class="dg-f-core dg-s-gold"/>
+<g font-family="Georgia,serif" text-anchor="middle" class="dg-f-ink" fill="#393d35">
+<text x="200" y="256" font-size="21">one</text><text x="200" y="282" font-size="21">water</text>
+<text x="100" y="92" font-size="25" font-style="italic">Śivāmbu</text><text x="100" y="122" font-size="16" class="dg-f-soft" fill="#5d6156">Sanskrit</text><text x="100" y="148" font-size="17">the water of Śiva</text>
+<text x="300" y="92" font-size="25" font-style="italic">Amarolī</text><text x="300" y="122" font-size="16" class="dg-f-soft" fill="#5d6156">yoga</text><text x="300" y="148" font-size="17">the deathless</text>
+<text x="100" y="430" font-size="25" font-style="italic">Pūtimutta</text><text x="100" y="460" font-size="16" class="dg-f-soft" fill="#5d6156">Pali</text><text x="100" y="486" font-size="17">fermented urine</text>
+<text x="300" y="430" font-size="25" font-style="italic">living waters</text><text x="300" y="460" font-size="16" class="dg-f-soft" fill="#5d6156">English</text><text x="300" y="486" font-size="17">the golden fountain</text>
+</g></svg><figcaption>One water, four doors.</figcaption></figure>
+          <p class="emphasis-passage"><strong>Śivāmbu leaves the relationship open.</strong></p>
           <p><em>Living waters</em> travels gently in conversation. Each name changes what can be heard.</p>
         </div>
       </div>
@@ -87,14 +116,34 @@
       <div class="chapter-layout">
         <aside class="shivambu-aside" aria-hidden="true"><span class="shivambu-number">II</span><span class="shivambu-sigil">≋</span></aside>
         <div class="reading-column">
-          <p class="section-kicker">Formation, not meaning</p>
+          <p class="section-kicker">From blood to water</p>
           <h2>What Is in the Jar</h2>
-          <p>Urine begins with the filtration of blood. In the nephron, water and small solutes pass from the glomerular capillaries into a plasma ultrafiltrate. The renal tubules then alter that filtrate extensively: most water and many useful substances are reabsorbed into circulation, while other substances are secreted into the tubule. The remaining fluid becomes urine.</p>
-          <p>This is more precise than calling the fluid blood, or treating it as an untouched image of blood. It is a material shaped through filtration, reabsorption, secretion, and concentration.</p>
-          <p>Its composition still carries information. Pregnancy tests work because human chorionic gonadotropin can be detected in urine. Medicines and their metabolites may also be excreted there. Hydration, food, medication, time of day, and the body's present condition can all change what appears in a sample.</p>
-          <p class="emphasis-passage"><strong>The physiological description establishes formation, not meaning.</strong> Meaning enters through relationship and observation.</p>
-          <p>In my own record, the jar became a way of meeting change that the body had already processed. Colour, clarity, scent, and concentration varied from day to day. I learned to read those differences as part of one body's continuing record, without making them diagnostic signs or universal instructions.</p>
-          <p>Within an Āyurvedic frame, I understand that variation through qualities such as <em>agni</em>, <em>doṣa</em>, and <em>ojas</em>. This is an interpretive language I bring to the practice. It sits beside the anatomy without pretending to be the same kind of account.</p>
+          <p>Urine begins as blood. In the kidney’s nephrons, water and small solutes are filtered out of the blood. Most of the water and many useful substances return to it, and others are added. What remains is urine.</p>
+          <figure class="plate"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-labelledby="jd-t jd-d">
+<title id="jd-t">From blood to the jar</title><desc id="jd-d">Blood is filtered in the kidney's nephrons into a filtrate of water and small solutes. Most of the water and many useful substances return to the blood, and others are added. What remains is urine, which reaches the jar carrying traces of water, food, hormones and medicines.</desc>
+<defs><marker id="jd-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" class="dg-f-gold" fill="#a38c60"/></marker></defs>
+<g class="dg-s-gold" stroke="#a38c60" stroke-width="2" fill="none">
+<path d="M150 92 V146" marker-end="url(#jd-a)"/><path d="M150 222 V276" marker-end="url(#jd-a)"/><path d="M150 352 V406" marker-end="url(#jd-a)"/>
+<path d="M262 186 C304 186 304 56 262 56" marker-end="url(#jd-a)"/></g>
+<g stroke-width="2"><rect x="40" y="20" width="220" height="72" rx="36" fill="#b59a78" fill-opacity=".28" stroke="#b59a78" class="dg-f-tan dg-s-tan"/>
+<rect x="40" y="150" width="220" height="72" rx="10" fill="#f4efe2" stroke="#a38c60" class="dg-f-pale dg-s-gold"/>
+<rect x="40" y="280" width="220" height="72" rx="10" fill="#f4efe2" stroke="#a38c60" class="dg-f-pale dg-s-gold"/>
+<path d="M95 412 H205 V424 C232 440 240 470 238 500 C236 530 222 548 200 548 H100 C78 548 64 530 62 500 C60 470 68 440 95 424 Z" fill="#efe6d0" stroke="#a38c60" class="dg-f-core dg-s-gold"/></g>
+<g font-family="Georgia,serif" text-anchor="middle" class="dg-f-ink" fill="#393d35">
+<text x="150" y="64" font-size="24">Blood</text>
+<text x="150" y="182" font-size="22">Filtrate</text><text x="150" y="206" font-size="15" class="dg-f-soft" fill="#5d6156">water and small solutes</text>
+<text x="150" y="312" font-size="22">Urine</text><text x="150" y="336" font-size="15" class="dg-f-soft" fill="#5d6156">what remains</text>
+<text x="150" y="476" font-size="22">The jar</text><text x="150" y="500" font-size="15" class="dg-f-soft" fill="#5d6156">one day’s record</text>
+</g>
+<g font-family="Georgia,serif" font-size="15" font-style="italic" class="dg-f-soft" fill="#5d6156">
+<text x="160" y="116">filtered</text><text x="160" y="134">in the nephron</text>
+<text x="160" y="255">others added</text>
+<text x="160" y="385">water, food, hormones,</text><text x="160" y="403">medicines leave traces</text>
+<text x="352" y="104" text-anchor="middle">most water</text><text x="352" y="122" text-anchor="middle">and useful</text><text x="352" y="140" text-anchor="middle">substances</text><text x="352" y="158" text-anchor="middle">return</text>
+</g></svg><figcaption>Filtered, returned, added: what reaches the jar.</figcaption></figure>
+          <p>It carries information. A pregnancy test reads human chorionic gonadotropin in it. Medicines and their traces pass through it. Water, food, sleep, the hour, the cycle and the season all change it.</p>
+          <p>The jar becomes a way of meeting change the body has already processed. Colour, clarity, scent and concentration shift from day to day. Read over time, the differences form one body’s continuing record, each sample inside the life that made it.</p>
+          <p>Āyurveda gives that variation a language: <a href="agni.html"><em>agni</em></a>, <em>doṣa</em>, <em>ojas</em>. It sits beside the anatomy as a second way of seeing.</p>
         </div>
       </div>
     </section>
@@ -105,11 +154,9 @@
         <div class="reading-column">
           <p class="section-kicker">How one lineage held it</p>
           <h2>The Traditional Beginning</h2>
-          <p>The translation of the <em>Ḍāmara Tantra</em> held in this archive gives a specific beginning. Verses 6 and 7 describe the early-morning, intermediate stream. Verse 10 describes receiving it willingly and cheerfully. These are the instructions of the historical text, not medical guidance from this archive.</p>
-          <p>What stayed with me was the quality of the encounter. The practice was not framed as an act of punishment or disgust overcome by force.</p>
+          <p>The <em>Ḍāmara Tantra</em> gives a beginning. The practitioner rises early, when three quarters of the night has passed, and faces the east. The first and last of the stream are let go; the middle is kept. Then, in the text’s words, it is drunk “quite willingly and cheerfully.”</p>
           <p class="single-word">It asked for willingness.</p>
-          <p>My own beginning belonged to that threshold. A vessel, a quiet morning, a deliberate turning toward something my culture had taught me to reject. The first act was relational before it was technical.</p>
-          <p>This is why I keep the traditional description in the record. It shows how one lineage held the beginning. It does not establish a rule for another person's body.</p>
+          <p>My own beginning came on an April afternoon in Luang Prabang, two days after the new moon. <a href="/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html">The story is told in <em>Beginning with the Body’s Own Waters</em>&nbsp;→</a></p>
         </div>
       </div>
     </section>
@@ -118,62 +165,37 @@
       <div class="chapter-layout">
         <aside class="shivambu-aside" aria-hidden="true"><span class="shivambu-number">IV</span><span class="shivambu-sigil">✦</span></aside>
         <div class="reading-column">
-          <p class="section-kicker">No timetable</p>
+          <p class="section-kicker">Each in its own time</p>
           <h2>Many Ways of Arriving</h2>
-          <p>The practitioner accounts around me do not form a single progression. Some relationships began with contact on the skin. Some began with a taste. Some moved directly into an internal practice. Others remained at the threshold for months or years.</p>
-          <p>My own understanding grew through continuity. Familiarity changed the encounter. What had first carried the force of a cultural taboo became an ordinary part of daily attention.</p>
-          <p class="emphasis-passage"><strong>There is no timetable in this archive.</strong> The point is not how far or how quickly a practice develops. The point is that each beginning belongs to the person living it.</p>
+          <p>Practitioners arrive by many roads. Some begin on the skin, some with a taste, some go straight to an inner practice. Some stay at the threshold for months or years.</p>
+          <p>With time, the practice settles into daily attention.</p>
+          <p class="emphasis-passage"><strong>Each beginning belongs to the person living it.</strong></p>
         </div>
       </div>
     </section>
 
-    <aside class="register-note" aria-label="Reading register">
-      <div class="reading-shell">
-        <span class="register-note__mark" aria-hidden="true">◯</span>
-        <div>
-          <p class="eyebrow">Reading register</p>
-          <p>Personal account · traditional sources cited · health-adjacent material · not medical guidance</p>
-        </div>
-      </div>
-    </aside>
-
-    <section class="chapter-section shivambu-movement" id="the-social-reality">
+    <section class="chapter-section shivambu-movement" id="a-private-practice">
       <div class="chapter-layout">
         <aside class="shivambu-aside" aria-hidden="true"><span class="shivambu-number">V</span><span class="shivambu-sigil">◈</span></aside>
         <div class="reading-column">
-          <p class="section-kicker">Privacy is not always shame</p>
-          <h2>The Social Reality</h2>
-          <p>Many practitioners carry Śivāmbu privately. Some have not spoken about it with family or partners. The silence is not always shame. Sometimes it is the boundary that allows a new relationship to form before it has to survive another person's reaction.</p>
-          <p class="emphasis-passage"><strong>A private practice can be whole.</strong> Many intimate acts of attention are never made public and lose nothing by remaining unwitnessed.</p>
-          <p>This is one reason the names matter. <em>Śivāmbu</em>, <em>living waters</em>, and <em>the golden fountain</em> create room for conversation without forcing disclosure before trust exists.</p>
-          <p>Practitioner communities create another kind of room: spaces where experience can be spoken before the premise itself has to be defended. Their value lies in the quality of witness, not in replacing personal discernment.</p>
-          <p><a href="https://mother-spirit.com">Mother Spirit</a> is the public threshold for the currently tended community spaces. The details of those spaces can change; the threshold remains.</p>
+          <p class="section-kicker">Held close</p>
+          <h2>A Private Practice</h2>
+          <p>Many carry Śivāmbu privately, some without telling family or partners. Privacy can be the boundary that lets a new relationship form in its own time.</p>
+          <p class="emphasis-passage"><strong>A private practice can be whole.</strong> Many intimate acts of attention are never made public and lose nothing for it.</p>
+          <p>Gentle names make room for conversation when trust is there. Practitioner communities make another kind of room, where experience can be spoken freely. <a href="https://mother-spirit.com">Mother Spirit</a> holds those spaces now.</p>
         </div>
       </div>
     </section>
 
-    <section class="chapter-section shivambu-movement shivambu-movement--wash" id="what-varies">
+    <section class="chapter-section shivambu-movement shivambu-movement--wash" id="where-this-leads">
       <div class="chapter-layout">
-        <aside class="shivambu-aside" aria-hidden="true"><span class="shivambu-number">VI</span><span class="shivambu-sigil">☽</span></aside>
+        <aside class="shivambu-aside" aria-hidden="true"><span class="shivambu-number">VI</span><span class="shivambu-sigil">∴</span></aside>
         <div class="reading-column">
-          <p class="section-kicker">Variation as record</p>
-          <h2>What Varies</h2>
-          <p>The character of the fluid changes with hydration, food, medication, time of day, sleep, illness, hormonal cycles, exertion, and season. In my record, no sample stands outside the life that produced it.</p>
-          <p>Over time, variation became part of the observation. Colour, clarity, scent, taste, and the response of the skin belonged to the record of that day. They were not errors to eliminate, nor conclusions about health.</p>
-          <p>Practitioners around me live with different diets and different conditions. No single diet defines the practice. The shared element is simply the return to a relationship with the body's own fluid, sustained in whatever form each person has chosen.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="chapter-section shivambu-movement" id="where-this-leads">
-      <div class="chapter-layout">
-        <aside class="shivambu-aside" aria-hidden="true"><span class="shivambu-number">VII</span><span class="shivambu-sigil">∴</span></aside>
-        <div class="reading-column">
-          <p class="section-kicker">Not a required destination</p>
+          <p class="section-kicker">Further in</p>
           <h2>Where This Leads</h2>
-          <p>Amarolī may remain a simple daily practice. Many practitioners never distil, never adopt the dietary conditions documented elsewhere in this archive, and never enter its more technical work. Their practice is not incomplete.</p>
-          <p>The wider archive records other forms: aged material, topical preparations, household uses, and the histories gathered around them. Those belong in the Amarolī Protocols, where their operational and historical claims can be reviewed separately.</p>
-          <p>Distillation became a deeper layer of my own work. It separated the fluid into fractions and made visible qualities that had previously remained together. That direction grew from practice and curiosity. It is part of this record, not a required destination.</p>
+          <p>Amarolī may remain a simple daily practice, complete as it is.</p>
+          <p><a href="/sovereign-biophysics-distillation/#archive">The wider archive</a> records other forms: aged waters, preparations for the skin, household uses and the histories gathered around them.</p>
+          <p>Distillation became a deeper layer of this work. <a href="../10-method/at-the-still.html">At the still</a>, the waters separate into fractions and show qualities that had been held together.</p>
           <blockquote class="shivambu-closing">
             <p><span class="editorial-line">The relationship begins</span><span class="editorial-line">before the method.</span></p>
           </blockquote>
@@ -183,13 +205,13 @@
 
     <section class="chapter-section chapter-section--closing shivambu-colophon">
       <div class="reading-shell">
-        <p class="source-note"><em>Personal observation and community record. This chapter describes one practitioner's relationship and the traditional sources that informed it. It is not medical guidance or a protocol.</em></p>
 
         <details class="source-notes">
           <summary>Source notes</summary>
           <ul>
-            <li><strong><em>Ḍāmara Tantra</em>, <em>Śivāmbu Kalpa Vidhi</em>.</strong> Verses 6 and 7 give the early-morning, intermediate stream: <em>“Such a trained man gets up in the early morning when three quarters of the night has passed, stands facing the east and passes urine”</em> and <em>“The first and concluding flow of the urine is to be left out, and the intermediate flow of urine is to be collected. This is the best method.”</em> Verse 10 gives the manner of receiving: <em>“Afterwards one should drink one's own urine quite willingly and cheerfully.”</em> Checked against the translation held in the archive bibliography. The dating and textual history of the <em>Ḍāmara Tantra</em> are not settled, and this archive does not claim to settle them; the verses are cited as what one lineage recorded, not as a dated document.</li>
-            <li><strong><em>Vinaya Piṭaka</em>, <em>Mahāvagga</em> I.30.4.</strong> <em>Pūtimuttabhesajja</em> — rendered as medicine consisting of putrid urine — is the fourth of the four <em>nissāya</em>, the resources declared to a monk at ordination: <em>“Medicine consisting of putrid urine is a trifling thing, easily obtained and blameless.”</em> The Bhesajjakkhandhaka, <em>Mahāvagga</em> VI (“On Medicaments”), is a separate provision concerning cow's urine in a decoction for jaundice (VI.14.7); the two are related but should not be merged.</li>
+            <li><strong><em>Ḍāmara Tantra</em>, <em>Śivāmbu Kalpa Vidhi</em>.</strong> Verses 6 and 7 give the early-morning, intermediate stream: <em>“Such a trained man gets up in the early morning when three quarters of the night has passed, stands facing the east and passes urine”</em> and <em>“The first and concluding flow of the urine is to be left out, and the intermediate flow of urine is to be collected. This is the best method.”</em> Verse 10 gives the manner of receiving: <em>“Afterwards one should drink one's own urine quite willingly and cheerfully.”</em> Checked against the translation held in the archive bibliography. The dating and textual history of the <em>Ḍāmara Tantra</em> remain open.</li>
+            <li><strong><em>Vinaya Piṭaka</em>, <em>Mahāvagga</em> 1.30.4.</strong> <em>Pūtimuttabhesajja</em> is the fourth of the four <em>nissaya</em>, the supports declared at ordination. Pali from the Mahāsaṅgīti edition; English by Bhikkhu Brahmali (SuttaCentral, pli-tv-kd1:30.4.11). The Bhesajjakkhandhaka, <em>Mahāvagga</em> VI, separately allows cow’s urine in a decoction for jaundice (VI.14.7).</li>
+            <li><strong><em>Aṅguttara Nikāya</em> 4.27, <em>Santuṭṭhi Sutta</em>.</strong> The four trifles, easy to find and blameless: rag-robes, almsfood, the root of a tree, and fermented urine as medicine. Pali from the Mahāsaṅgīti edition; English after Bhikkhu Sujato (SuttaCentral, an4.27:1.6).</li>
             <li>National Institute of Diabetes and Digestive and Kidney Diseases, “Your Kidneys &amp; How They Work,” for filtration, tubular reabsorption, secretion, and urine formation.</li>
           </ul>
         </details>
@@ -199,7 +221,7 @@
           <span class="boundary-glyph" aria-hidden="true">◉</span>
           <div>
             <p class="boundary-title">The threshold of the archive</p>
-            <p>One practitioner's record, written from inside the work. Not medical guidance. <a href="how-to-read-this.html">How to read this archive&nbsp; →</a></p>
+            <p>One practitioner's record, written from inside the work. <a href="how-to-read-this.html">How to read this archive&nbsp; →</a></p>
           </div>
         </aside>
       </div>
