@@ -379,12 +379,14 @@ a.door:focus-visible {
 .writing-painting, .wol-painting { width: clamp(18rem, 42vw, 34rem); height: auto; }
 .shivambu-painting { width: clamp(15rem, 30vw, 26rem); height: auto; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
 .about-portrait { width: clamp(16rem, 38vw, 30rem); height: auto; border-radius: 3px; }
+.waters-bowl { width: clamp(14rem, 28vw, 24rem); height: auto; }
 @media (max-width: 40rem) {
   .hero-with-mark { grid-template-columns: minmax(0, 1fr); }
   .ly-roundel { order: -1; width: 8.5rem; }
   .writing-painting, .wol-painting { order: -1; width: 100%; }
   .shivambu-painting { order: -1; width: min(100%, 22rem); justify-self: center; }
   .about-portrait { width: 100%; }
+  .waters-bowl { order: -1; width: min(90%, 20rem); justify-self: center; }
 }
 
 /* About: photographs set within the story */
