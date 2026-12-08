@@ -5,9 +5,13 @@ moon:
 moon-phase:
 type: foundation
 visibility: public
-status: published
+status: folded
+folded_into: the-jar-held-to-the-light.md
+folded_on: 2026-12-08
 claim_tier: aptopadesha
 ---
+
+*Folded on 8 December 2026 into [The Jar Held to the Light](the-jar-held-to-the-light.md), section III, The Clear Mirror. The text below is the vow as first written on the morning of 22 February 2026.*
 
 # The Living Archive: Manifesto of the Clear Mirror *(Shen-Ming)*
 

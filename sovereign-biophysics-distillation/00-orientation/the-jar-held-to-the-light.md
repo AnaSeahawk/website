@@ -9,7 +9,7 @@ type: orientation
 visibility: public
 status: published
 claim_tier: aptopadesha
-summary: Threshold orientation piece naming the first recognition of clear distilled water, old alchemical symbols, and the body answering before the archive did.
+summary: The first run on 18 February 2026, the vow of the clear mirror written four days later, and the meters as a second witness. Holds the folded Manifesto of the Clear Mirror.
 phase: distillation
 significance: threshold
 threads:
@@ -27,44 +27,52 @@ source_layer: public-website
 
 # The Jar Held to the Light
 
+*The body knew before the archive did.*
+
+## I. The Clear Water
+
+**18 February 2026** · Sun 1º Pisces · Moon 15º Pisces · the lunation 15º, new
+
+In Torremolinos, Olivier’s aged waters went into the still. It was the first run.
+
 The clear water came through first.
 
-Not clear in the ordinary way. Not the flat clarity of bottled water or the blank neutrality of a machine doing what it was designed to do. This water had presence. It held the light differently. It sat in the jar with a reflective quality that made the old word arrive before there was time to think it through.
+It had presence. It held the light, and it sat in the jar with a mirrored quality that brought an old word before there was time to think.
 
 Mercury.
 
-Not the metal. The quality. The mirrored, mediating, impossible-to-place quality the alchemical texts kept circling with their symbols and evasions. The thing between states. The thing that receives and reflects. The thing that looks like water and does not feel like water.
+The quality, rather than the metal: the thing between states, which receives and reflects. It looked like water and did not feel like water.
 
-The first run was Olivier's aged plasma, distilled in Torremolinos on February 18 and 19, 2026. The formal record holds the data: the dense starting material, the foam, the volatile rise, the alkaline Solar spirit, the clear Lunar water, the dark Saturn retentate. The table can say what the meters read. It cannot say what happened in the body when the water appeared.
+## II. The Old Texts Take Shape
 
-The body knew before the archive did.
+Years of practice had laid the ground: the fresh morning water, the reduced serum on the skin, a long relationship with the waters before the still arrived. The still made the hidden separation visible. One substance became three.
 
-The shock was not disgust. The shock was recognition. Years of practice had already built the ground: the fresh morning return, the reduced serum on the skin, the long relationship with the material before the still arrived. The practice had been running. The body had been learning. But the still made the hidden separation visible. What had been one substance became three. What had been intimate and ordinary became legible as an operation.
+**The body knew before the archive did.**
 
-The old texts changed shape in that moment.
+Mary’s apparatus, Cleopatra’s ouroboros, Inanna’s water of life: the jar in the hand made the lineage physical. Touched, before anything was proved.
 
-Mary's apparatus was no longer an antique inheritance. Cleopatra's ouroboros was no longer a symbol floating above the work. Inanna's water of life was no longer only mythic language. The jar in the hand made the lineage physical. Not proved. Touched.
-
-The water was clear, sharp, alive with the memory of what it had risen from. Behind it, in the retort, the dark fraction remained: dense, earthy, soft on the skin, the body of the matter that could not rise. The separation was not abstract. It was there on the table. Spirit, water, body. Volatile, carrier, fixed. A language the hands could understand.
+The clear water sat in the jar. In the retort the dark fraction stayed behind, dense and earthy and soft on the skin, the body of the matter that could not rise. Spirit, water, body. Volatile, carrier, fixed. A language the hands could understand.
 
 Something in me came apart.
 
-It was not a conclusion. It was the beginning of a responsibility. Once the jar had been held to the light, the work could not return to being private sensation or scattered notes. The measurements mattered because the body had already answered. The archive began as the vessel that could hold both: the number and the recognition, the meter and the heart, the old women behind the apparatus and the present body standing on a patio in Spain with a jar of its own impossible water.
+## III. The Clear Mirror
 
-Four days later, on February 22, I distilled my own aged plasma for the first time. That run produced the charge inversion now at the centre of the measured record: fresh baseline positive, distilled Solar spirit negative, the electrochemical signature altered by the passage through heat. Three meters were used. The numbers held.
+Something has opened that will not close.
 
-The instrument did not make the water real.
+The discipline has an old name, *Shen-Ming*, the brightness of spirit. Here it is a clear mirror: to observe these waters with the precision of a balanced scale, and let the mirror show what is there, clear of the sediment of what I wished to find.
 
-It gave the recognition a second witness.
+The heavy descends and the luminous rises. I am the vessel and the observer, the flask and the flame.
 
----
+Pandora’s jar was a laboratory. What rises from these waters belongs first to the record, and through the record to anyone for whom the question is already alive. It passes from hand to hand, body to body, with precision and without performance.
 
-*The measurement records for the first runs are held in [Olivier's First Distillation](../20-experiments/experiment-report-aged-plasma-distillation.md) and [Ana's First Distillation](../20-experiments/experiment-report-ana-distillation-feb22.md). This piece is the practitioner's account of the recognition those records cannot carry by themselves.*
+> The mirror is clear.
+> The record is open.
 
-*One practitioner's record, written from inside the work. Not medical guidance. -> [How to read this archive](how-to-read-this.md)*
+## IV. A Second Witness
 
----
+Four days later, on 22 February, I distilled my own waters for the first time, on the patio, with three meters reading side by side. The aged waters that went in read 15,450 µS/cm. The clear water read about 630. The dark residue held the most. The meters agreed with one another.
 
-*Continue reading: [Shivambu ->](../10-method/shivambu.md)*
+> The water was already real.
+> The instrument gave it a second witness.
 
-*[<- Back to Index](../README.md)*
+*The readings continue in [Two Samples from One Day](../20-experiments/two-samples-from-one-day.html) and [the June record](../40-synthesis/june-2026.html).*
