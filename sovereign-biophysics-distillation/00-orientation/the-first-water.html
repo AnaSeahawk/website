@@ -15,6 +15,15 @@
   <link rel="stylesheet" href="../first-water-chapter-v1.css">
   <link rel="stylesheet" href="/site-menu-v1.css">
   <link rel="stylesheet" href="/navigation-v2.css">
+  <style>
+    :root { --dg-ink: #393d35; --dg-soft: #5d6156; --dg-gold: #a38c60; --dg-core: #efe6d0; --dg-pale: #f4efe2; }
+    :root[data-theme='dark'] { --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-core: #3a3125; --dg-pale: #242027; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme]) { --dg-ink: #efe6d6; --dg-soft: #c4b9aa; --dg-gold: #c9a96a; --dg-core: #3a3125; --dg-pale: #242027; } }
+    .diagram .dg-f-ink { fill: var(--dg-ink); } .diagram .dg-f-soft { fill: var(--dg-soft); } .diagram .dg-f-gold { fill: var(--dg-gold); } .diagram .dg-s-gold { stroke: var(--dg-gold); } .diagram .dg-f-core { fill: var(--dg-core); } .diagram .dg-f-pale { fill: var(--dg-pale); }
+    .plate { margin: 2rem 0; padding: 1rem; background: var(--paper); border: 1px solid var(--line); }
+    .plate svg.diagram { display: block; width: 100%; max-width: 26rem; height: auto; margin-inline: auto; }
+    .plate figcaption { margin-top: .7rem; font-size: .9rem; color: var(--ink-soft); font-style: italic; text-align: center; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#chapter">Skip to the chapter</a>
@@ -56,13 +65,11 @@
       </div>
     </header>
 
-    <nav class="movement-map" aria-label="Five movements in this chapter">
+    <nav class="movement-map" aria-label="Three movements in this chapter">
       <div class="shell movement-map__grid">
         <a href="#first-water"><span>I</span>First Water</a>
-        <a href="#inversion"><span>II</span>The Inversion</a>
-        <a href="#lingam-yoni"><span>III</span>Liṅgam &amp; Yoni</a>
-        <a href="#block"><span>IV</span>The Block</a>
-        <a href="#memory"><span>V</span>Memory</a>
+        <a href="#lingam-yoni"><span>II</span>Liṅgam &amp; Yoni</a>
+        <a href="#memory"><span>III</span>First Matter</a>
       </div>
     </nav>
 
@@ -75,47 +82,38 @@
         <div class="reading-column">
           <p class="section-kicker">The first vessel</p>
           <h2>Every Human Being Began in Their Own Water</h2>
-          <p class="water-lead">Not metaphorically.</p>
-          <p>At approximately sixteen weeks of gestation, the fetal kidneys begin producing urine, which enters the amniotic fluid. The fetus swallows the fluid, absorbs it, urinates back into it, swallows again. By full term, fetal urine has become the largest source of amniotic fluid, alongside fluid from the developing lungs and other exchange pathways — carrying growth factors, immunological signals, hormonal information, everything the developing body is learning to make. For months, in the most formative period of any human life, the body runs a closed loop: refining, cycling, sustaining itself on what it produces.</p>
-          <p>The <em>circulatio</em> is not a practice the body learns. It is the practice the body already ran, before it had language, before it had thought, before it had any category with which to classify what it was doing. The first environment every human being inhabits is a distillation of their own making.</p>
-          <p>And then the word arrives. And the practice becomes unthinkable.</p>
+          <p class="water-lead">Before birth, the body drinks its own water.</p>
+          <p>In the first trimester the child’s kidneys begin to make urine, and it passes into the amniotic fluid. The child swallows the fluid and breathes it, absorbs it, and returns it as urine again. From about sixteen weeks, the child’s own urine is the main source of the waters, and by birth it is the largest part of them, joined by fluid from the growing lungs.</p>
+          <figure class="plate"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="fw-t fw-d">
+<title id="fw-t">The first loop</title><desc id="fw-d">A circle of four steps before birth: the child's kidneys make urine; it becomes the amniotic fluid; the child swallows and breathes the fluid; it is absorbed into the child's blood and returns to the kidneys. At the centre: the child's own water.</desc>
+<defs><marker id="fw-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" class="dg-f-gold" fill="#a38c60"/></marker></defs>
+<circle cx="200" cy="200" r="128" fill="none" stroke="#a38c60" stroke-width="1.5" stroke-dasharray="4 6" class="dg-s-gold"/>
+<g class="dg-s-gold" stroke="#a38c60" stroke-width="2" fill="none"><path d="M297.6 283.4 L289.1 291.9" marker-end="url(#fw-a)"/><path d="M116.6 297.6 L108.1 289.1" marker-end="url(#fw-a)"/><path d="M102.4 116.6 L110.9 108.1" marker-end="url(#fw-a)"/><path d="M283.4 102.4 L291.9 110.9" marker-end="url(#fw-a)"/></g>
+<circle cx="200" cy="200" r="58" fill="#efe6d0" class="dg-f-core"/>
+<g font-family="Georgia,serif">
+<text x="200" y="194" font-size="18" text-anchor="middle" class="dg-f-ink" fill="#393d35">the child’s</text><text x="200" y="218" font-size="18" text-anchor="middle" class="dg-f-ink" fill="#393d35">own water</text>
+<rect x="130" y="40" width="140" height="64" rx="12" fill="#f4efe2" stroke="#a38c60" stroke-width="2" class="dg-f-pale dg-s-gold"/><text x="200" y="68" font-size="20" text-anchor="middle" class="dg-f-ink" fill="#393d35">Kidneys</text><text x="200" y="90" font-size="15" text-anchor="middle" font-style="italic" class="dg-f-soft" fill="#5d6156">make urine</text><rect x="258" y="168" width="140" height="64" rx="12" fill="#f4efe2" stroke="#a38c60" stroke-width="2" class="dg-f-pale dg-s-gold"/><text x="328" y="196" font-size="20" text-anchor="middle" class="dg-f-ink" fill="#393d35">The waters</text><text x="328" y="218" font-size="15" text-anchor="middle" font-style="italic" class="dg-f-soft" fill="#5d6156">amniotic fluid</text><rect x="130" y="296" width="140" height="64" rx="12" fill="#f4efe2" stroke="#a38c60" stroke-width="2" class="dg-f-pale dg-s-gold"/><text x="200" y="324" font-size="20" text-anchor="middle" class="dg-f-ink" fill="#393d35">Swallowed</text><text x="200" y="346" font-size="15" text-anchor="middle" font-style="italic" class="dg-f-soft" fill="#5d6156">and breathed</text><rect x="2" y="168" width="140" height="64" rx="12" fill="#f4efe2" stroke="#a38c60" stroke-width="2" class="dg-f-pale dg-s-gold"/><text x="72" y="196" font-size="20" text-anchor="middle" class="dg-f-ink" fill="#393d35">Absorbed</text><text x="72" y="218" font-size="15" text-anchor="middle" font-style="italic" class="dg-f-soft" fill="#5d6156">into the blood</text>
+</g></svg><figcaption>The first loop: made, swallowed, absorbed, made again.</figcaption></figure>
+          <p>For months, through the most formative season of a life, the body runs a closed loop, making and cycling and sustaining itself on what it produces. The alchemists named such a return <em>circulatio</em>. The body ran it before it had a word for anything.</p>
         </div>
       </div>
     </section>
 
-    <section class="chapter-section water-movement water-movement--wash" id="inversion">
-      <div class="chapter-layout">
-        <aside class="water-aside" aria-hidden="true">
-          <span class="water-number">II</span>
-          <span class="water-sigil water-sigil--turn">⇆</span>
-        </aside>
-        <div class="reading-column">
-          <p class="section-kicker">What is welcomed · what is refused</p>
-          <h2>The Inversion</h2>
-          <p>Something specific happens in the contemporary wellness culture that is worth examining directly.</p>
-          <p>People will receive Kambo — the secretion scraped from the skin of the <em>Phyllomedusa bicolor</em> frog, a genuine toxin that causes vomiting, tachycardia, and a full-body purge — and name this a healing ordeal. They will micro-dose snake venom, bee venom, scorpion venom. They will drink Ayahuasca, eat Datura, sit with mushrooms, receive rapé blown into the nasal passage, undergo ice baths, fire walks, vision quests. Every one of these substances is external: harvested from another creature's body, collected from a plant, bought, sourced, administered. The willingness to receive all of this — the full openness to the foreign — coexists, in the same people, with a complete psychological block around the one substance that comes from their own body.</p>
-          <p>The substance that requires nothing from outside. That cannot be bought. That cannot be administered by anyone else. The substance of absolute biological sovereignty — blocked in a way that genuine toxins from other species are not.</p>
-          <p>This is not accidental. The disgust response that was installed around the body's own refined water is doing precisely what it was installed to do: it prevents the question from forming. Not <em>is this safe?</em> or <em>is this useful?</em> — those questions could be answered. What the installation prevents is the prior question: <em>what is this?</em></p>
-          <p>The person who will ingest frog toxin without hesitation will not ask what their own body produces. The category was established before the question could arise. And the category is the only thing standing between them and the oldest practice the body knows.</p>
-        </div>
-      </div>
-    </section>
 
     <section class="chapter-section water-movement" id="lingam-yoni">
       <div class="chapter-layout">
         <aside class="water-aside" aria-hidden="true">
-          <span class="water-number">III</span>
+          <span class="water-number">II</span>
           <span class="water-sigil water-sigil--union">◐</span>
         </aside>
         <div class="reading-column">
           <p class="section-kicker">The generative threshold</p>
           <h2>The Liṅgam and the Yoni</h2>
-          <p>The body itself does not separate what culture has separated.</p>
-          <p>The traditions that understood the body's sacred architecture named its generative organs accordingly. The <strong>liṅgam</strong> — Sanskrit: <em>sign</em>, <em>mark</em>, <em>symbol</em> — the male generative organ as understood in Shaivite and Tantric tradition: the instrument of Śiva's creative force, the generative divine made manifest, worshipped in temple culture as the column of consciousness from which life arises. The <strong>yoni</strong> — Sanskrit: <em>source</em>, <em>origin</em>, <em>womb</em> — the female generative organ as the primordial matrix, the seat of Śakti, the sacred ground into which creation descends and from which it emerges. These are not euphemisms or poetic substitutions. They are the accurate names for what these organs are in their full reality — names that situate them within a cosmology rather than reducing them to function.</p>
-          <p>In men, the liṅgam carries both semen and urine. The seed of life and the body's refined water emerge from the same passage. No anatomical distinction. No biological wall between the generative and the refined. The same channel, the same opening — carrying what culture has placed at opposite ends of the hierarchy of value. The beginning of a life and the body's daily alchemy share the same passage. The distinction is cultural. The anatomy does not know it.</p>
-          <p>And this is the precise point at which the inversion becomes impossible to hold coherently. The liṅgam — whose water culture has named waste — enters the yoni of a woman, the primordial source, the sacred seat of Śakti, and this is named holy. The instrument of creation is welcomed into the seat of creation, and what it carries on the way is called contamination. The culture holds both simultaneously, names one sacred and one waste, and does not examine the incoherence — because the categories were installed before examination was possible. The liṅgam does not become sacred when it crosses that threshold. It was always sacred. What it carries was always the body's refined water.</p>
-          <p>In women the anatomy differs, but the deeper connection is closer still. The amniotic fluid that surrounds the developing child contains the mother's biological signature, and then, as the fetus develops its own kidney function, it becomes the child's own water returned and cycling. The womb — the yoni as living vessel — is a distillery. The child develops inside a medium that is increasingly its own making. And when birth comes, the breaking of the waters — that phrase already holds the knowledge — releases the accumulated refined water into the world. The first waters. The child's own.</p>
-          <p>Menstrual blood sits in the same suppression. The medium that was preparing to nourish a life, dismissed by the same word, the same gesture of turning away. What was being made available — the blood-rich lining, the most prepared biological environment the body can produce — named as waste alongside the fluid that would have sustained what grew there. Both ends of the cycle treated as the same thing: discharge. Disposal.</p>
+          <p>The traditions that held the body as sacred named its generative organs as sacred.</p>
+          <p>The <strong>liṅgam</strong>, Sanskrit for <em>sign</em> or <em>mark</em>, is the male organ as Śaiva and Tantric traditions know it: the creative force of Śiva, worshipped in the temple as the column of consciousness from which life arises. The <strong>yoni</strong>, Sanskrit for <em>source</em>, <em>origin</em> and <em>womb</em>, is the female organ as the first matrix, the seat of Śakti, the ground into which creation descends and from which it is born. These names set the body inside a cosmos.</p>
+          <p>Through the liṅgam, the seed of life and the body’s water travel the same passage. The beginning of a life and the body’s daily alchemy share one door.</p>
+          <p>In the yoni the connection is closer still. The womb is a living vessel. The child grows inside a water that becomes more and more its own, and birth comes with the breaking of the waters. The phrase already knows: the first waters, the child’s own.</p>
+          <p>Menstrual blood belongs to the same cycle: the blood-rich lining, the most prepared environment the body can make, offered each month to a life that might grow there.</p>
         </div>
       </div>
     </section>
@@ -124,49 +122,31 @@
       <div class="reading-shell">
         <span class="water-current__mark" aria-hidden="true">≋</span>
         <blockquote>
-          <p><span class="editorial-line">The body did not make these distinctions.</span><span class="editorial-line">The body made a cycle.</span><span class="editorial-line">The culture made the classification.</span></p>
+          <p><span class="editorial-line">Seed, water, blood:</span><span class="editorial-line">the body makes a cycle.</span></p>
         </blockquote>
       </div>
     </section>
 
-    <section class="chapter-section water-movement water-movement--wash" id="block">
-      <div class="chapter-layout">
-        <aside class="water-aside" aria-hidden="true">
-          <span class="water-number">IV</span>
-          <span class="water-sigil water-sigil--veil">◌</span>
-        </aside>
-        <div class="reading-column">
-          <p class="section-kicker">Before the category</p>
-          <h2>What the Block Overrides</h2>
-          <p>The disgust response is learned. This is worth sitting with.</p>
-          <p>It is learned after the body already knew its own water. The child who is taught that what the body produces is unclean receives this teaching after nine months of having lived entirely within that water — having been built by it, cell by cell, in the only environment the body had ever known. The suggestion arrives to override something prior. Something the nervous system already holds in its formation, in the architecture of what it is. The first medium of consciousness was the body's own refined water. The teaching says: forget this. Name it waste. Turn away.</p>
-          <p>And the critical faculty, not yet formed enough to evaluate what it is receiving, accepts the suggestion. Not because the suggestion is true. Because it arrives before truth has any foothold.</p>
-          <p>What shamanic traditions named, across dozens of lineages, as the veiling of original nature — the covering-over of what the being already knows at the level of its formation — operates here in the most literal possible way. The water that built the body is named as the body's contaminant. The loop that sustained the first nine months of life is classified as the thing the sewage system was made to carry away.</p>
-          <p>What the distillation practice restores is not something new. It restores a relationship the body already had. Before thought. Before language. Before any word arrived to close the question.</p>
-        </div>
-      </div>
-    </section>
 
     <section class="chapter-section water-movement" id="memory">
       <div class="chapter-layout">
         <aside class="water-aside" aria-hidden="true">
-          <span class="water-number">V</span>
+          <span class="water-number">III</span>
           <span class="water-sigil water-sigil--memory">✦</span>
         </aside>
         <div class="reading-column">
           <p class="section-kicker">The intimate medium</p>
-          <h2><span class="editorial-line">A Fertilizer That Holds</span><span class="editorial-line">the Memory of Awareness</span></h2>
-          <p>The body's water is not neutral. It carries the signature of what produced it — the dietary baseline, the hormonal state, the electrochemical charge of the body's internal environment at the moment it was made. To refine it further, to separate its fractions and return them, is to work with a medium that already knows the body it came from. A medium that holds the memory of the body's current state in the most intimate possible form.</p>
-          <p class="emphasis-passage"><strong><em>This is what the alchemical tradition encoded in the language of the prima materia — the first matter, humble and overlooked, found everywhere, valued by almost no one. The starting material that was always in the body, always available, always the substance from which the Great Work begins. Not symbolic. Literal.</em></strong></p>
-          <p>And this is what the Āyurvedic tradition held in the concept of <em>śivāmbu</em> — the auspicious water, the water of Śiva — when it named the body's own refined fluid as the substance of the practice rather than its obstacle.</p>
-          <p>The frog's secretion is not the first water. The snake's venom is not the first water. The plant is not the first water. These are all reaching outside for what has been present from the beginning of the body's existence. The first water was always the body's own.</p>
+          <h2>The First Matter</h2>
+          <p>The body’s water carries the signature of the body that made it: its food, its hormonal tide, the inner climate of the hour. In this archive’s reading it holds a memory of awareness. To refine it and return it is to work with a medium that already knows the body it came from.</p>
+          <p class="emphasis-passage"><strong><em>The alchemists describe their prima materia the same way: the first matter, humble and overlooked, found everywhere and valued by almost no one, the substance from which the Great Work begins.</em></strong></p>
+          <p>The <em>Ḍāmara Tantra</em> calls the body’s water <a href="shivambu.html"><em>śivāmbu</em></a>, the water of Śiva, and makes it the substance of the practice.</p>
+          <p class="water-lead">The first water was always the body’s own.</p>
         </div>
       </div>
     </section>
 
     <section class="chapter-section chapter-section--closing water-colophon">
       <div class="reading-shell">
-        <p class="closing-reflection">The previous document names how the word closed the question. This document names what the word was installed to prevent: the recognition that the body was already practicing what it was taught to believe impossible.</p>
         <p class="author-line">Ana Seahawk — Sovereign Biophysics</p>
         <aside class="boundary-card">
           <span class="boundary-glyph" aria-hidden="true">◉</span>
