@@ -35,7 +35,9 @@ source_layer: public-website
 
 In Torremolinos, Olivier’s aged waters went into the still. It was the first run.
 
-The clear water came through first.
+First came the spirit, golden from the overflow.
+
+Then the clear water came through.
 
 It had presence. It held the light, and it sat in the jar with a mirrored quality that brought an old word before there was time to think.
 
@@ -70,7 +72,7 @@ Pandora’s jar was a laboratory. What rises from these waters belongs first to 
 
 ## IV. A Second Witness
 
-Four days later, on 22 February, I distilled my own waters for the first time, on the patio, with three meters reading side by side. The aged waters that went in read 15,450 µS/cm. The clear water read about 630. The dark residue held the most. The meters agreed with one another.
+Four days later, on 22 February, I distilled my own waters for the first time, on the patio, with three meters reading side by side. The aged waters that went in read 15,450 µS/cm. The clear water read about 630, and all three meters read it low. The dark residue held the most.
 
 > The water was already real.
 > The instrument gave it a second witness.
