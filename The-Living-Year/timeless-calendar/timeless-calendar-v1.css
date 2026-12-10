@@ -3,8 +3,8 @@
    The page around it supplies --paper, --ink, --ink-soft, --gold, --line, --display and --body. */
 .tc{--soft:var(--ink-soft);--deep:light-dark(#efe8d8,#2a242b);--text:var(--body);
 --night:light-dark(#34302c,#0f0d11);--moon:light-dark(#fbf6e8,#ece2cc);
---sp:light-dark(#6c8538,#a9c070);--su:light-dark(#b9821f,#e6b95c);--au:light-dark(#b0521f,#e08a5f);--wi:light-dark(#6f4d7d,#b595c4);
---sp-t:light-dark(#e4e9d1,#2d3126);--su-t:light-dark(#f5e7c4,#382f24);--au-t:light-dark(#f1d6c7,#392a26);--wi-t:light-dark(#e4d9e8,#30283a);
+--fi:light-dark(#b0521f,#e08a5f);--ea:light-dark(#6c8538,#a9c070);--ai:light-dark(#b9821f,#e6b95c);--wa:light-dark(#3d6e8c,#8fbad6);
+--fi-t:light-dark(#f1d6c7,#392a26);--ea-t:light-dark(#e4e9d1,#2d3126);--ai-t:light-dark(#f5e7c4,#382f24);--wa-t:light-dark(#d8e5ee,#25303a);
 --sym:'Noto Sans Symbols 2','Noto Sans Symbols','Segoe UI Symbol','Apple Symbols','DejaVu Sans',serif;
 font:17px/1.6 var(--body);color:var(--ink)}
 .tc,.tc *{box-sizing:border-box;min-width:0}
@@ -17,15 +17,15 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc #wheel{display:block;width:100%;height:auto;touch-action:manipulation;cursor:crosshair;border-radius:50%}
 .tc #wheel:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
 .tc #wheel text{dominant-baseline:central;text-anchor:middle;font-family:var(--text)}
-.tc .tint.sp{fill:var(--sp-t)}
-.tc .tint.su{fill:var(--su-t)}
-.tc .tint.au{fill:var(--au-t)}
-.tc .tint.wi{fill:var(--wi-t)}
+.tc .tint.fi{fill:var(--fi-t)}
+.tc .tint.ea{fill:var(--ea-t)}
+.tc .tint.ai{fill:var(--ai-t)}
+.tc .tint.wa{fill:var(--wa-t)}
 .tc #wheel .glyph{font-family:var(--sym);font-size:44px}
-.tc #wheel .glyph.sp{fill:var(--sp)}
-.tc #wheel .glyph.su{fill:var(--su)}
-.tc #wheel .glyph.au{fill:var(--au)}
-.tc #wheel .glyph.wi{fill:var(--wi)}
+.tc #wheel .glyph.fi{fill:var(--fi)}
+.tc #wheel .glyph.ea{fill:var(--ea)}
+.tc #wheel .glyph.ai{fill:var(--ai)}
+.tc #wheel .glyph.wa{fill:var(--wa)}
 .tc #wheel .sname{font-family:var(--display);font-size:19px;letter-spacing:.07em;font-variant:small-caps;fill:var(--soft)}
 .tc .ring{fill:none;stroke:var(--ink);stroke-width:1;opacity:.55}
 .tc .sep{stroke:var(--ink);stroke-width:.8;opacity:.3}
@@ -42,10 +42,11 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc #wheel .cyear{font-family:var(--display);font-weight:500;font-size:44px;fill:var(--soft);font-variant-numeric:lining-nums;letter-spacing:.02em}
 .tc #wheel .sdate{font-family:var(--display);font-weight:500;font-size:128px;fill:var(--ink);font-variant-numeric:lining-nums}
 .tc #wheel .sglyph{font-family:var(--sym);font-size:96px;font-weight:400}
-.tc #wheel .sglyph.sp{fill:var(--sp)}
-.tc #wheel .sglyph.su{fill:var(--su)}
-.tc #wheel .sglyph.au{fill:var(--au)}
-.tc #wheel .sglyph.wi{fill:var(--wi)}
+.tc #wheel .smin{font-size:40px;font-weight:400;fill:var(--soft)}
+.tc #wheel .sglyph.fi{fill:var(--fi)}
+.tc #wheel .sglyph.ea{fill:var(--ea)}
+.tc #wheel .sglyph.ai{fill:var(--ai)}
+.tc #wheel .sglyph.wa{fill:var(--wa)}
 .tc #wheel .ssign{font-family:var(--display);font-variant:small-caps;font-size:30px;letter-spacing:.1em;fill:var(--soft)}
 .tc #wheel .clab{font-family:var(--display);font-variant:small-caps;font-size:24px;letter-spacing:.09em;fill:var(--soft);font-variant-numeric:lining-nums}
 .tc #wheel .clun{font-family:var(--display);font-size:30px;fill:var(--ink);font-variant-numeric:lining-nums}
@@ -69,6 +70,7 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc #wheel.small .clab{font-size:28px}
 .tc #wheel.small .lglyph{font-size:34px}
 .tc #wheel.small .ssign{font-size:34px}
+.tc #wheel.small .smin{font-size:46px}
 .tc #lunwheel{display:block;width:100%;max-width:380px;height:auto;margin:6px auto 0}
 .tc #lunwheel text{dominant-baseline:central;text-anchor:middle;font-family:var(--text)}
 .tc #lunwheel .lg{font-family:var(--sym);font-size:21px;fill:var(--soft)}
@@ -89,6 +91,7 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .lunev svg{width:18px;height:18px}
 .tc .w{color:var(--soft);font-size:14px}
 .tc .daycard .dl{font-size:clamp(28px,3vw,36px)}
+.tc .dl .mn{font-size:.5em;color:var(--soft);font-variant-numeric:lining-nums}
 .tc .daycard .common{color:var(--soft);font-size:14px;margin-top:8px}
 .tc .daycard .note{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
 .tc .backnow{all:unset;cursor:pointer;margin-top:12px;display:inline-block;padding:9px 16px;border:1px solid var(--gold);color:var(--gold);border-radius:3px;font-size:15px}

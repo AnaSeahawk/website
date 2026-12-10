@@ -13,13 +13,13 @@
         <button type="button" id="next" aria-label="The year after, the Sun on the same degree">›</button>
       </div>
       <div class="card daycard" id="daycard" aria-live="polite">
-        <h2 id="dayhead">Today</h2>
+        <h2 id="dayhead">Now</h2>
         <p class="dl" id="dayline"></p>
         <p id="daymore"></p>
         <ul id="dayev" hidden></ul>
         <p class="note" id="daynote" hidden></p>
         <p class="common" id="daycommon"></p>
-        <button type="button" class="backnow" id="backnow" hidden>Back to today</button>
+        <button type="button" class="backnow" id="backnow" hidden>Back to now</button>
       </div>
       <div class="card">
         <h2>This lunation</h2>
@@ -50,8 +50,8 @@
     <div>
       <h2 class="sec">Reading the wheel</h2>
       <ul class="key">
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 15a12 12 0 0 1 24 0" fill="none" stroke="var(--sp)" stroke-width="6"/><path d="M27 15a12 12 0 0 1-24 0" fill="none" stroke="var(--au)" stroke-width="6"/></svg>
-          <div><b>The zodiac.</b> The Sun's path, its twelve signs coloured by their quarter of the year. The year opens at 1º <span class="g">♈︎</span> at the left and runs counter-clockwise, as a chart does. Four gold lines mark where the Sun enters Aries, Cancer, Libra and Capricorn. <span class="tag">The same every year.</span></div></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 15A12 12 0 0 1 15 3" fill="none" stroke="var(--fi)" stroke-width="6"/><path d="M15 3A12 12 0 0 1 27 15" fill="none" stroke="var(--ea)" stroke-width="6"/><path d="M27 15A12 12 0 0 1 15 27" fill="none" stroke="var(--ai)" stroke-width="6"/><path d="M15 27A12 12 0 0 1 3 15" fill="none" stroke="var(--wa)" stroke-width="6"/></svg>
+          <div><b>The zodiac.</b> The Sun's path, its twelve signs coloured by their element: fire, earth, air and water, three times round. The year opens at 1º <span class="g">♈︎</span> at the left and runs counter-clockwise, as a chart does. Four gold lines mark where the Sun enters Aries, Cancer, Libra and Capricorn. <span class="tag">The same every year.</span></div></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><g stroke="var(--ink)" stroke-width="1.2"><line x1="4" y1="8" x2="4" y2="22"/><line x1="10" y1="14" x2="10" y2="22"/><line x1="16" y1="14" x2="16" y2="22"/><line x1="22" y1="11" x2="22" y2="22"/><line x1="28" y1="14" x2="28" y2="22"/></g></svg>
           <div><b>The degrees.</b> Three hundred and sixty, one for each day of the Sun. The Sun's degree is the day's date, and the Sun comes back to each degree once a year. <span class="tag">The same every year.</span></div></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="7" width="28" height="12" rx="2" fill="var(--night)"/><rect x="11" y="7" width="10" height="12" fill="var(--moon)" opacity=".9"/><circle cx="5" cy="13" r="3" fill="var(--night)" stroke="var(--moon)"/><circle cx="16" cy="13" r="3" fill="var(--moon)" stroke="var(--night)"/><path d="M3 25h24" stroke="var(--gold)" stroke-width="2.4"/></svg>
@@ -59,7 +59,7 @@
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2A13 13 0 0 0 2 15L7 15A8 8 0 0 1 15 7Z" fill="var(--gold)" opacity=".35"/><circle cx="15" cy="15" r="13" fill="none" stroke="var(--ink)" opacity=".6"/><circle cx="15" cy="15" r="8" fill="none" stroke="var(--ink)" opacity=".6"/></svg>
           <div><b>The lunation ring.</b> Round the centre, the twelve signs begun again at the Sun, as in the guide: the Sun stands at 1º <span class="g">♈︎</span> of the lunation, and the gold arc runs on to the Moon. The sign it has reached is lit. The ring turns with the Sun, a degree a day. <span class="tag">The day's.</span></div></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><text x="15" y="20" font-size="15" text-anchor="middle" fill="var(--ink)" font-family="Cormorant Garamond, serif" font-weight="600">19º</text></svg>
-          <div><b>The centre.</b> The day's solar date: the Sun's degree and sign, large, with the year of the world above it, and below it the lunation, its angle from the Sun, its sign and its phase.</div></li>
+          <div><b>The centre.</b> The day's solar date: the Sun's degree and sign, large, and in small the minute within the degree, sixty to a degree, so the Sun moves on by one about every twenty-four minutes. The year of the world stands above the date; below it, the lunation, its angle from the Sun, its sign and its phase.</div></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5 22A12 12 0 0 1 25 22" fill="none" stroke="var(--gold)" stroke-width="2.4"/><circle cx="5" cy="22" r="4" fill="var(--gold)"/><circle cx="25" cy="22" r="4" fill="var(--moon)" stroke="var(--ink)"/></svg>
           <div><b>The rim.</b> The day's Sun and Moon on the zodiac, and the gold arc from the Sun on to the Moon: the lunation, as in the guide's clock with two hands. The Sun's degree is lit across the wheel.</div></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="var(--ink)" stroke-width="1" opacity=".6"/><path d="M3 15A12 12 0 0 0 23.5 23.5" fill="none" stroke="var(--gold)" stroke-width="2.4"/><circle cx="3" cy="15" r="3" fill="var(--gold)"/><circle cx="23.5" cy="23.5" r="3.4" fill="var(--moon)" stroke="var(--ink)"/></svg>

@@ -119,7 +119,8 @@ const C = 550, LC = 220, RAD = Math.PI / 180, HOUR = 3600000, DAY = 24 * HOUR, F
 const SIGNS = ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
 const GL = ['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'].map(g => g + '︎');
 const SUN = '☉︎', MOON = '☽︎';
-const SEAS = ['sp','su','au','wi'];
+/* each sign in the colour of its element: fire, earth, air, water, three times round */
+const ELEM = ['fi','ea','ai','wa'];
 const PH = ['new','crescent','first quarter','gibbous','full','disseminating','last quarter','balsamic'];
 const MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -129,6 +130,8 @@ const wrap = v => ((v % 360) + 360) % 360;
 const sg = l => Math.floor(wrap(l) / 30) % 12;
 const ord = l => Math.floor(wrap(l) % 30) + 1 + 'º';
 const place = l => ord(l) + ' <span class="g">' + GL[sg(l)] + '</span>';
+/* the minute within the degree, sixty to a degree: the Sun moves on by one about every 24 minutes of clock time */
+const amin = l => two(Math.floor((wrap(l) % 1) * 60)) + '′';
 const lunDeg = e => Math.min(360, Math.floor(e) + 1) + 'º';
 const lunSign = e => { const v = Math.min(359.999, wrap(e)); return [Math.floor(v % 30) + 1 + 'º', GL[Math.floor(v / 30)]]; };
 const phase = e => PH[Math.min(7, Math.floor(wrap(e) / 45))];
@@ -195,10 +198,10 @@ const $ = id => document.getElementById(id);
 /* the face: signs and degrees, the same every year */
 (function face() {
   let s = circ(527, 'track');
-  for (let i = 0; i < 12; i++) s += `<path class="tint ${SEAS[i / 3 | 0]}" d="${sector(30 * i, 30 * i + 30, 410, 500)}"/>`;
+  for (let i = 0; i < 12; i++) s += `<path class="tint ${ELEM[i % 4]}" d="${sector(30 * i, 30 * i + 30, 410, 500)}"/>`;
   for (let i = 0; i < 12; i++) {
     s += line(30 * i, 410, 500, 'sep');
-    s += label(30 * i + 15, 466, GL[i], 'glyph ' + SEAS[i / 3 | 0]);
+    s += label(30 * i + 15, 466, GL[i], 'glyph ' + ELEM[i % 4]);
     s += label(30 * i + 15, 427, SIGNS[i].toLowerCase(), 'sname', true);
   }
   for (let d = 0; d < 360; d++) s += line(d, 410 - (d % 10 === 0 ? 20 : d % 5 === 0 ? 13 : 7), 410, d % 5 ? 'tick' : 'tick m');
@@ -270,7 +273,7 @@ function drawMoment() {
     const [ax, ay] = pt(sun, 214), [bx, by] = pt(moon, 214);
     s += `<path class="lun" d="${arc(sun, sun + e, 214)}"/>` + sunDisc(ax, ay, 8) + moonIcon(bx, by, 10, e);
     /* the solar date, large */
-    s += `<text class="sdate" x="${C}" y="${C - 50}"><tspan>${ord(sun)}</tspan><tspan class="sglyph ${SEAS[sg(sun) / 3 | 0]}" dx="12">${GL[sg(sun)]}</tspan></text>`;
+    s += `<text class="sdate" x="${C}" y="${C - 50}"><tspan>${ord(sun)}</tspan><tspan class="sglyph ${ELEM[sg(sun) % 4]}" dx="12">${GL[sg(sun)]}</tspan><tspan class="smin" dx="10">${amin(sun)}</tspan></text>`;
     s += txt(C, C + 18, SIGNS[sg(sun)].toLowerCase(), 'ssign');
     const [ld, lg] = lunSign(e);
     s += txt(C, C + 70, `the lunation ${lunDeg(e)}`, 'clab');
@@ -288,8 +291,8 @@ function drawMoment() {
 /* the day, read as the guide reads it */
 function dayCard(t, sun, moon, e) {
   const am = amOf(t), y = yearOf(cur), d = Math.floor(sun);
-  $('dayhead').textContent = mom.kind === 'now' ? 'Today' : mom.kind === 'held' ? 'A day held' : 'A day';
-  $('dayline').innerHTML = `${am} · <span class="g">${SUN}</span> ${place(sun)} – <span class="g">${MOON}</span> ${place(moon)}`;
+  $('dayhead').textContent = mom.kind === 'now' ? 'Now' : mom.kind === 'held' ? 'A day held' : 'A day';
+  $('dayline').innerHTML = `${am} · <span class="g">${SUN}</span> ${place(sun)} <small class="mn">${amin(sun)}</small> – <span class="g">${MOON}</span> ${place(moon)}`;
   const [ld, lg] = lunSign(e);
   $('daymore').innerHTML = `From the Sun on to the Moon, <b>${lunDeg(e)}</b>: the lunation is in <b>${SIGNS[Math.min(11, Math.floor(e / 30))]}</b>, ${ld} <span class="g">${lg}</span>, ${phase(e)}.`;
   /* the same solar day in another year: the Sun is back, the Moon is not */
