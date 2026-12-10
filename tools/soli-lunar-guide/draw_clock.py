@@ -1,11 +1,11 @@
 """Draw "One clock, two hands": the zodiac as a clock dial, the Sun the short
-hand and the Moon the long one, set at the winter gate (21 December 2026).
+hand and the Moon the long one, set as the Sun enters Capricorn (21 December 2026).
 
     python3 tools/soli-lunar-guide/draw_clock.py
 
 Writes The-Living-Year/guide/parts/one-clock-two-hands.html. The dial follows
 the guide's other wheels: 1º Aries at the left, the signs counted on
-anticlockwise, so the winter gate, 1º Capricorn, stands at the top.
+anticlockwise, so 1º Capricorn, where the Sun enters Capricorn, stands at the top.
 """
 from math import cos, sin, radians
 from pathlib import Path
@@ -14,7 +14,7 @@ OUT = Path(__file__).resolve().parents[2] / "The-Living-Year/guide/parts/one-clo
 C = 160
 SUN, MOON = 270.0, 59.0003  # 0°00′00″ ♑︎ and 29°00′01″ ♉︎
 GLYPHS = "♈♉♊♋♌♍♎♏♐♑♒♓"
-SEASON = ["sp", "su", "au", "wi"]
+ELEMENT = ["fi", "ea", "ai", "wa"]  # fire, earth, air, water, from Aries
 
 
 def pt(lon, r):
@@ -40,9 +40,9 @@ def arc(l0, l1, r, cls):
 
 
 s = []
-# the season ring and the signs
+# the ring of signs, each in its element
 for i in range(12):
-    s.append(band(i * 30, i * 30 + 30, 124, 150, f"tint s-{SEASON[i // 3]}"))
+    s.append(band(i * 30, i * 30 + 30, 124, 150, f"tint e-{ELEMENT[i % 4]}"))
 s.append(f'<circle class="ln" cx="{C}" cy="{C}" r="150"></circle>')
 s.append(f'<circle class="ln" cx="{C}" cy="{C}" r="124"></circle>')
 for i in range(12):
@@ -75,12 +75,12 @@ s.append(f'<text class="gl" x="{f(tx)}" y="{f(ty + 6)}" font-size="17" text-anch
 ux, uy = pt(MOON + 8, 100)
 s.append(f'<text class="gl" x="{f(ux)}" y="{f(uy + 6)}" font-size="17" text-anchor="middle">☽︎</text>')
 
-label = ("A clock face whose dial is the zodiac, its twelve signs coloured by season, Aries at the left "
+label = ("A clock face whose dial is the zodiac, its twelve signs coloured by element, Aries at the left "
          "and Capricorn at the top. Two hands: the short hand, the Sun, points straight up at the first "
          "degree of Capricorn; the long hand, the Moon, points to the last degree of Taurus. "
          "A gold arc runs from the Sun on to the Moon: 150 degrees, the lunation.")
 svg = f'<svg viewBox="0 0 320 320" role="img" aria-label="{label}">' + "".join(s) + "</svg>"
-cap = ('The clock at the winter gate, 21 December 2026. The short hand, the Sun, stands at 1º <span class="g">♑︎</span>, '
+cap = ('The clock as the Sun enters Capricorn, 21 December 2026. The short hand, the Sun, stands at 1º <span class="g">♑︎</span>, '
        'the top of the year; it moves one degree a day. The long hand, the Moon, stands at 30º <span class="g">♉︎</span>; '
        'it moves about thirteen. The gold arc from the Sun on to the Moon is the lunation: <b>150º, gibbous</b>. '
        'The hands turn counter-clockwise, the way the signs run on every chart.')

@@ -1,17 +1,18 @@
-/* The Living Year page. Season colours stay fixed in both themes so the
+/* The Living Year page. Each quarter of the wave wears the colour of the
+   sign that opens it, in deep tones that stay fixed in both themes so the
    light lettering on the wave keeps its contrast. */
 .living-year {
-  --band-spring: #416f60;
-  --band-summer: #8a6412;
-  --band-autumn: #713f34;
-  --band-winter: #4c3749;
+  --band-fire: #8e3f1f;
+  --band-water: #2f5d78;
+  --band-air: #8a6412;
+  --band-earth: #4f6b2c;
   --on-band: #f8f4e9;
 }
 .living-year .reading-shell > p { max-width: 62ch; }
 .wavebox { overflow-x: auto; margin: 2.5rem 0 1rem; }
 .wave { display: block; width: 100%; min-width: 38rem; height: auto; font-family: var(--body); }
-.s-spring { fill: var(--band-spring); } .s-summer { fill: var(--band-summer); }
-.s-autumn { fill: var(--band-autumn); } .s-winter { fill: var(--band-winter); }
+.s-fire { fill: var(--band-fire); } .s-water { fill: var(--band-water); }
+.s-air { fill: var(--band-air); } .s-earth { fill: var(--band-earth); }
 .v-season { fill: var(--on-band); font-family: var(--display); font-size: 22px; font-weight: 600; }
 .w-div { stroke: var(--on-band); stroke-width: 1; opacity: .45; }
 .w-glyph { fill: var(--on-band); font-size: 19px; font-family: "Noto Sans Symbols 2", "Noto Sans Symbols", "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; }

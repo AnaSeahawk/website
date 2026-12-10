@@ -214,17 +214,29 @@ a.door:focus-visible {
   border: 1px solid var(--line);
   border-top: 4px solid var(--season-accent);
 }
-/* The quarters are named by the sign that opens them, never by a season:
-   a cardinal sign in the colour of its element marks each one. */
-.season { --season-accent: var(--gold); }
-.sign-mark { display: inline-block; min-width: 1.15em; text-align: center; flex: none; font-family: 'Noto Sans Symbols 2', 'Noto Sans Symbols', 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; font-style: normal; font-weight: 400; line-height: 1; }
-.el-fire { color: #b0521f; } .el-earth { color: #6c8538; } .el-air { color: #a77b19; } .el-water { color: #3d6e8c; }
-:root[data-theme='dark'] .el-fire { color: #e08a5f; } :root[data-theme='dark'] .el-earth { color: #a9c070; }
-:root[data-theme='dark'] .el-air { color: #e6b95c; } :root[data-theme='dark'] .el-water { color: #8fbad6; }
+/* The quarters are named by the sign that opens them, never by a season.
+   Each sign wears the colour of its element; each quarter, and the Circles
+   held in it, wears the colour of the sign that opens it: from Aries fire,
+   from Cancer water, from Libra air, from Capricorn earth. */
+:root { --el-fire: #b0521f; --el-earth: #6c8538; --el-air: #a77b19; --el-water: #3d6e8c; }
+:root[data-theme='dark'] { --el-fire: #e08a5f; --el-earth: #a9c070; --el-air: #e6b95c; --el-water: #8fbad6; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .el-fire { color: #e08a5f; } :root:not([data-theme='light']) .el-earth { color: #a9c070; }
-  :root:not([data-theme='light']) .el-air { color: #e6b95c; } :root:not([data-theme='light']) .el-water { color: #8fbad6; }
+  :root:not([data-theme='light']) { --el-fire: #e08a5f; --el-earth: #a9c070; --el-air: #e6b95c; --el-water: #8fbad6; }
 }
+.sign-mark { display: inline-block; min-width: 1.15em; text-align: center; flex: none; font-family: 'Noto Sans Symbols 2', 'Noto Sans Symbols', 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; font-style: normal; font-weight: 400; line-height: 1; }
+.el-fire { color: var(--el-fire); } .el-earth { color: var(--el-earth); } .el-air { color: var(--el-air); } .el-water { color: var(--el-water); }
+.season { --season-accent: var(--gold); }
+.season--fire { --season-accent: var(--el-fire); } .season--earth { --season-accent: var(--el-earth); }
+.season--air { --season-accent: var(--el-air); } .season--water { --season-accent: var(--el-water); }
+.season { background: linear-gradient(to bottom, color-mix(in srgb, var(--season-accent) 7%, var(--paper)), var(--paper) 10rem); }
+/* the Sun's path in the quarter: a small year wave, this quarter drawn in its colour */
+.season .sun-path { display: flex; align-items: center; gap: 0.6rem; margin: -0.3rem 0 0.9rem; color: var(--ink-soft); font-size: 0.86rem; line-height: 1.4; }
+.season .sun-path svg { flex: none; width: 3.4rem; height: auto; overflow: visible; }
+.season .sun-path .yr { fill: none; stroke: var(--line); stroke-width: 1.4; }
+.season .sun-path .eq { stroke: var(--ink-soft); stroke-width: 0.8; stroke-dasharray: 1.5 2.5; opacity: 0.7; }
+.season .sun-path .q { fill: none; stroke: var(--season-accent); stroke-width: 3; stroke-linecap: round; }
+.season .sun-path .sun { fill: var(--season-accent); stroke: var(--paper); stroke-width: 1.2; }
+.season .sun-path b { color: var(--season-accent); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.74rem; margin-right: 0.35rem; }
 .season h3 { margin: 0; font-family: var(--display); font-size: 1.8rem; font-weight: 600; line-height: 1.1; }
 .season .gate {
   margin: 0.25rem 0 0.8rem;

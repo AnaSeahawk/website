@@ -46,10 +46,10 @@
 .programme-text .guide-part .dl { font-family: var(--display); font-size: 1.05rem; white-space: nowrap; }
 .programme-text .guide-part .nw { white-space: nowrap; }
 .programme-text .guide-part .what { display: block; color: var(--ink-soft); font-size: .84rem; }
-.programme-text .order tr.act td { background: color-mix(in srgb, var(--g-summer) 16%, var(--paper)); }
+.programme-text .order tr.act td { background: color-mix(in srgb, var(--g-day) 16%, var(--paper)); }
 .programme-text .order tr.iv td { background: transparent; }
 .programme-text .order td.skycol { font-size: .82rem; color: var(--ink-soft); width: 38%; }
-.programme-text .lun tr.here td { background: color-mix(in srgb, var(--g-winter) 18%, var(--paper)); }
+.programme-text .lun tr.here td { background: color-mix(in srgb, var(--g-earth) 18%, var(--paper)); }
 .programme-text .lun td:first-child { white-space: nowrap; }
 .programme-text .pos td.sym { width: 1.8rem; text-align: center; font-size: 1.05rem; }
 .programme-text .pos td:nth-child(2) { width: 7rem; color: var(--ink-soft); }
@@ -74,7 +74,7 @@
 .programme-text .guide-part .fig.wide { overflow-x: auto; }
 .programme-text .guide-part .fig.wide svg { min-width: 40rem; max-width: none; }
 .programme-text .sky .line-dl { display: block; margin-top: .15rem; }
-.programme-text .lun tr.here { background: color-mix(in srgb, var(--g-winter) 18%, var(--paper)); }
+.programme-text .lun tr.here { background: color-mix(in srgb, var(--g-earth) 18%, var(--paper)); }
 .programme-text .lun tr.here td { background: transparent; }
 
 /* This evening: the booking box near the top */
