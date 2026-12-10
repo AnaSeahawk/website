@@ -87,10 +87,26 @@
 
 /* the guide's own rules for its drawings, tables and forms */
 .guide-part .wave { width: 100%; height: auto; display: block; }
-.guide-part .wave .e-fi { fill: var(--g-fire-m); }
-.guide-part .wave .e-wa { fill: var(--g-water-m); }
-.guide-part .wave .e-ai { fill: var(--g-air-m); }
-.guide-part .wave .e-ea { fill: var(--g-earth-m); }
+/* each sign a pale tint of its element, edged along the Sun's path in the full colour */
+.guide-part .wave polygon.e-fi, .guide-part .fig .el-key .e-fi { fill: var(--g-fire-p); }
+.guide-part .wave polygon.e-wa, .guide-part .fig .el-key .e-wa { fill: var(--g-water-p); }
+.guide-part .wave polygon.e-ai, .guide-part .fig .el-key .e-ai { fill: var(--g-air-p); }
+.guide-part .wave polygon.e-ea, .guide-part .fig .el-key .e-ea { fill: var(--g-earth-p); }
+.guide-part .wave .edge { fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.guide-part .wave .edge.e-fi, .guide-part .fig .el-key .e-fi { stroke: var(--g-fire); }
+.guide-part .wave .edge.e-ea, .guide-part .fig .el-key .e-ea { stroke: var(--g-earth); }
+.guide-part .wave .edge.e-ai, .guide-part .fig .el-key .e-ai { stroke: var(--g-air); }
+.guide-part .wave .edge.e-wa, .guide-part .fig .el-key .e-wa { stroke: var(--g-water); }
+.guide-part .fig .el-key { margin: .5rem 0 .3rem; font-size: .86rem; color: var(--g-ink, var(--ink-soft)); }
+.guide-part .fig .el-key p { margin: 0 0 .3rem; }
+.guide-part .fig .el-key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; }
+.guide-part .fig .el-key li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; }
+.guide-part .fig .el-key svg { width: 15px; height: 15px; flex: none; margin: 0; }
+.guide-part .fig .el-key rect { stroke-width: 2; }
+.guide-part .fig .el-key b { color: var(--g-dark); font-weight: 600; }
+.guide-part .fig .el-key .g { letter-spacing: .12em; }
+.guide-part .fig .el-key .el-fire { color: var(--g-fire); } .guide-part .fig .el-key .el-earth { color: var(--g-earth); }
+.guide-part .fig .el-key .el-air { color: var(--g-air); } .guide-part .fig .el-key .el-water { color: var(--g-water); }
 .guide-part .wave .curve { fill: none; stroke: var(--g-dark); stroke-width: 1.4; }
 .guide-part .wave .axis { stroke: var(--g-dark); stroke-width: 1; }
 .guide-part .wave .div { stroke: var(--g-parchment); stroke-width: 1; opacity: 0.7; }

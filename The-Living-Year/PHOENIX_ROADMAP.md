@@ -26,7 +26,7 @@ At the start of each Phoenix session, read this file and take the first unchecke
 
 | Existing work | Use in Phoenix |
 | --- | --- |
-| [The Living Year](index.html), [Keeping the Year](keeping-the-year/index.html), and [Living Year styles](living-year-v1.css) | Reuse the page shell, seasonal palette, zodiac glyph treatment, captions and responsive figure patterns. The seasonal wave, analemma and notebook drawing show how the site teaches with diagrams. |
+| [The Living Year](index.html), [True Time](keeping-the-year/index.html), and [Living Year styles](living-year-v1.css) | Reuse the page shell, seasonal palette, zodiac glyph treatment, captions and responsive figure patterns. The seasonal wave, analemma and notebook drawing show how the site teaches with diagrams. |
 | [The Solar Journal: A First Notebook](https://github.com/AnaSeahawk/living-year/blob/main/notebook/first-notebook.md) | Follow the degree ruler, year strip and nested Sun-to-Moon wheel as a teaching model. Each figure advances the same example by one step. |
 | [Sky line](../sky-v1.js) | Reuse the optional current-sky display and its ordinal notation conventions. It interpolates twelve-hour Sun and Moon samples from November 2026 into April 2028. Use a separate ephemeris solver for historical and future personal passages. |
 | Parent workspace `.agents/skills/phoenix-calculator/scripts/phoenix.py` and `scripts/run` | Reuse as the starting reference for integer longitude arithmetic, sequence solving, ordinal formatting, time-zone display and the Aries-ingress AM convention. Check ephemeris backend flags and compare fixtures before treating it as the production reference. |

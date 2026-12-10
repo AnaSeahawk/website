@@ -77,7 +77,7 @@ page = f"""<!doctype html>
   <link rel="stylesheet" href="/The-Living-Year/circle-hero-v1.css">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261210a">
+  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261210c">
   <link rel="stylesheet" href="/The-Living-Year/pulse-of-life/programme-v1.css?v=20261210a">
 </head>
 <body>

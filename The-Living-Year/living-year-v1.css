@@ -1,21 +1,33 @@
-/* The Living Year page. Each sign on the wave wears the colour of its
-   element (fire, earth, air, water, three times round), in deep tones that
-   stay fixed in both themes so the light lettering keeps its contrast. */
-.living-year {
-  --band-fire: #8e3f1f;
-  --band-water: #2f5d78;
-  --band-air: #8a6412;
-  --band-earth: #4f6b2c;
-  --on-band: #f8f4e9;
-}
+/* The Living Year page. Each sign on the wave wears its element (fire, earth,
+   air, water, three times round): a pale tint mixed from the site's element
+   colours, so it follows the theme, edged along the Sun's path in the full
+   colour. Night paper takes a little more of the colour. */
+.living-year { --el-tint: 26%; }
+:root[data-theme='dark'] .living-year { --el-tint: 36%; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .living-year { --el-tint: 36%; } }
 .living-year .reading-shell > p { max-width: 62ch; }
 .wavebox { overflow-x: auto; margin: 2.5rem 0 1rem; }
 .wave { display: block; width: 100%; min-width: 38rem; height: auto; font-family: var(--body); }
-.s-fire { fill: var(--band-fire); } .s-water { fill: var(--band-water); }
-.s-air { fill: var(--band-air); } .s-earth { fill: var(--band-earth); }
-.v-season { fill: var(--on-band); font-family: var(--display); font-size: 22px; font-weight: 600; }
-.w-div { stroke: var(--on-band); stroke-width: 1; opacity: .45; }
-.w-glyph { fill: var(--on-band); font-size: 19px; font-family: "Noto Sans Symbols 2", "Noto Sans Symbols", "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; }
+.s-fire { fill: color-mix(in srgb, var(--el-fire) var(--el-tint), var(--paper)); }
+.s-earth { fill: color-mix(in srgb, var(--el-earth) var(--el-tint), var(--paper)); }
+.s-air { fill: color-mix(in srgb, var(--el-air) var(--el-tint), var(--paper)); }
+.s-water { fill: color-mix(in srgb, var(--el-water) var(--el-tint), var(--paper)); }
+.w-edge { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.w-edge.e-fire, .el-key .s-fire { stroke: var(--el-fire); } .w-edge.e-earth, .el-key .s-earth { stroke: var(--el-earth); }
+.w-edge.e-air, .el-key .s-air { stroke: var(--el-air); } .w-edge.e-water, .el-key .s-water { stroke: var(--el-water); }
+.w-div { stroke: var(--paper); stroke-width: 1.5; }
+.w-glyph { font-size: 19px; font-family: "Noto Sans Symbols 2", "Noto Sans Symbols", "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; }
+.w-glyph.e-fire { fill: var(--el-fire); } .w-glyph.e-earth { fill: var(--el-earth); }
+.w-glyph.e-air { fill: var(--el-air); } .w-glyph.e-water { fill: var(--el-water); }
+/* the key to the colours */
+.el-key { margin: .4rem 0 1.4rem; font-size: .92rem; color: var(--ink-soft); }
+.el-key p { margin: 0 0 .35rem; }
+.el-key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; }
+.el-key li { display: inline-flex; align-items: center; gap: .4rem; margin: 0; }
+.el-key svg { width: 18px; height: 18px; flex: none; }
+.el-key rect { stroke-width: 2; }
+.el-key b { color: var(--ink); font-weight: 600; }
+.el-key .g { font-family: "Noto Sans Symbols 2", "Noto Sans Symbols", "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; letter-spacing: .12em; }
 .v-axis { stroke: var(--ink); stroke-width: 1.2; }
 .w-gate { stroke: var(--ink); stroke-width: 2.5; }
 .v-moon { fill: var(--ink); stroke: var(--paper); stroke-width: 2; }
