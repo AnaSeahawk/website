@@ -1,7 +1,7 @@
-"""Build A Timeless Calendar from its sources.
+"""Build The True Calendar from its sources.
 
-    python3 tools/timeless-calendar/build.py            the site page, /The-Living-Year/timeless-calendar/
-    python3 tools/timeless-calendar/build.py out.html   also a one-file copy, for the claude.ai artifact
+    python3 tools/true-calendar/build.py            the site page, /The-Living-Year/true-calendar/
+    python3 tools/true-calendar/build.py out.html   also a one-file copy, for the claude.ai artifact
 
 ephem.js works out the Sun and the Moon; script.js draws the wheel and reads the day;
 calendar.css styles everything under .tc; body.html is the calendar itself;
@@ -19,10 +19,10 @@ css = (here / 'calendar.css').read_text()
 body = (here / 'body.html').read_text()
 v = hashlib.sha256((css + script).encode()).hexdigest()[:10]  # changes whenever the calendar does, so no stale copy is served
 
-out = site / 'The-Living-Year' / 'timeless-calendar'
+out = site / 'The-Living-Year' / 'true-calendar'
 out.mkdir(exist_ok=True)
-(out / 'timeless-calendar-v1.css').write_text(css)
-(out / 'timeless-calendar-v1.js').write_text(script)
+(out / 'true-calendar-v1.css').write_text(css)
+(out / 'true-calendar-v1.js').write_text(script)
 page = (here / 'site.html').read_text().replace('__V__', v).replace('__BODY__', body.replace('__GUIDE__', '/The-Living-Year/guide/'))
 (out / 'index.html').write_text(page)
 print(out / 'index.html', len(page), 'bytes')

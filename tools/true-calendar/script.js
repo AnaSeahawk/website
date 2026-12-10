@@ -8,7 +8,7 @@ const SUN = '☉︎', MOON = '☽︎';
 const ELEM = ['fi','ea','ai','wa'];
 const PH = ['new','crescent','first quarter','gibbous','full','disseminating','last quarter','balsamic'];
 const MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-const WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const WD = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 
 const n1 = v => Math.round(v * 10) / 10;
 const wrap = v => ((v % 360) + 360) % 360;
@@ -23,9 +23,28 @@ const phase = e => PH[Math.min(7, Math.floor(wrap(e) / 45))];
 const ptc = (c, l, r) => [c - r * Math.cos(l * RAD), c + r * Math.sin(l * RAD)];
 const pt = (l, r) => ptc(C, l, r);
 const two = n => String(n).padStart(2, '0');
-const hm = t => { const d = new Date(t); return two(d.getUTCHours()) + ':' + two(d.getUTCMinutes()); };
+/* the common calendar, read by the clock of a place: Greenwich, Universal Time, unless another is chosen */
+let zone = 'UTC';
+const fmts = {};
+function zp(t) {
+  let f = fmts[zone];
+  if (!f) {
+    const o = { timeZone: zone, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' };
+    try { f = new Intl.DateTimeFormat('en-GB', { ...o, timeZoneName: 'shortOffset' }); } catch (e) { f = new Intl.DateTimeFormat('en-GB', { ...o, timeZoneName: 'short' }); }
+    fmts[zone] = f;
+  }
+  const o = {}; for (const x of f.formatToParts(new Date(t))) o[x.type] = x.value;
+  const y = +o.year, m = +o.month - 1, d = +o.day;
+  return { y, m, d, wd: new Date(Date.UTC(y, m, d)).getUTCDay(), h: +o.hour % 24, mi: +o.minute, off: o.timeZoneName || '' };
+}
+/* the clock's distance from Universal Time at a moment, and the moment a place's clock reads a given date and time */
+const offAt = t => { const q = zp(t); return Date.UTC(q.y, q.m, q.d, q.h, q.mi) - Math.floor(t / 60000) * 60000; };
+function fromClock(y, m, d, h, mi) { const g = Date.UTC(y, m, d, h, mi); return g - offAt(g - offAt(g)); }
+const offName = o => zone === 'UTC' || o === 'GMT' || o === 'UTC' ? 'UTC' : o.replace(/^GMT/, 'UTC').replace('-', '−');
+const placeName = z => z === 'UTC' ? 'Greenwich' : z.split('/').pop().replace(/_/g, ' ');
+const hm = t => { const q = zp(t); return two(q.h) + ':' + two(q.mi); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-function day(t, withYear) { const d = new Date(t); return WD[d.getUTCDay()] + ' ' + d.getUTCDate() + ' ' + MON[d.getUTCMonth()].slice(0, 3) + (withYear ? ' ' + d.getUTCFullYear() : ''); }
+function day(t, withYear) { const q = zp(t); return WD[q.wd].slice(0, 3) + ' ' + q.d + ' ' + MON[q.m].slice(0, 3) + (withYear ? ' ' + q.y : ''); }
 function eclipse(ecl, full) { return (/^[aeiou]/.test(ecl) ? 'an ' : 'a ') + ecl + ' eclipse of the ' + (full ? 'Moon' : 'Sun'); }
 
 function sectorc(c, a, b, r1, r2) {
@@ -75,6 +94,11 @@ function lunationOf(t) {
   const back = EPH.crossings(EPH.elong, 0, t - 31 * DAY, t, DAY / 2), t0 = back[back.length - 1];
   return { t0, tf: EPH.crossings(EPH.elong, 180, t0 + 10 * DAY, t0 + 20 * DAY, DAY / 2)[0], t1: EPH.crossings(EPH.elong, 0, t0 + 25 * DAY, t0 + 33 * DAY, DAY / 2)[0] };
 }
+/* the moment the Moon reaches a longitude, the nearest to a given moment: within half a month either side */
+function whenMoon(target, near) {
+  const off = ((wrap(target - EPH.moon(near)) + 180) % 360) - 180, g = near + off / 13.176 * DAY;
+  return EPH.solve(EPH.moon, target, g - 2.5 * DAY, g + 2.5 * DAY);
+}
 function amOf(t) { const ce = new Date(t).getUTCFullYear(); return t >= EPH.ingress(ce) ? ce + 3894 : ce + 3893; }
 
 const svg = document.getElementById('wheel');
@@ -112,7 +136,9 @@ const $ = id => document.getElementById(id);
 })();
 
 /* the moment the page shows: now, a day held, or a day under the pointer */
-let cur = 0, mom = { t: Date.now(), kind: 'now' }, held = null, faceOnly = false, marks = [];
+let cur = 0, mom = { t: Date.now(), kind: 'now' }, held = null, faceOnly = false, marks = [], move = 'sun';
+/* what a touch on the wheel moves: the Sun, a day for each degree, or the Moon, about two hours for each */
+const degOf = t => Math.floor(wrap(move === 'moon' ? EPH.moon(t) : EPH.sun(t)));
 
 /* the year's rings: the Moon's light and the year at the centre */
 function yearLayer(y) {
@@ -143,7 +169,8 @@ function yearLayer(y) {
 /* the day on the wheel: its degree, its lunation, the Sun and the Moon, the date at the centre */
 function drawMoment() {
   const t = mom.t, y = yearOf(cur), sun = wrap(EPH.sun(t)), moon = wrap(EPH.moon(t)), e = wrap(moon - sun), L = lunationOf(t), d = Math.floor(sun);
-  let s = `<path class="sel" d="${sector(d, d + 1, 296, 500)}"/>`;
+  const dm = move === 'moon' ? Math.floor(moon) : d;
+  let s = `<path class="sel" d="${sector(dm, dm + 1, 296, 500)}"/>`;
   if (!faceOnly) {
     /* this lunation, along the year's light */
     const a = Math.max(L.t0, y.t0), b = Math.min(L.t1, y.t1);
@@ -167,16 +194,29 @@ function drawMoment() {
   /* the two hands on the rim, and the gold arc from the Sun on to the Moon */
   s += `<path class="lun" d="${arc(sun, sun + e, 527)}"/>`;
   const [sx, sy] = pt(sun, 527), [mx, my] = pt(moon, 527);
-  s += sunDisc(sx, sy, 14) + moonIcon(mx, my, 12, e);
+  const [vx, vy] = move === 'moon' ? [mx, my] : [sx, sy];
+  s += `<circle class="mover" cx="${n1(vx)}" cy="${n1(vy)}" r="20"/>` + sunDisc(sx, sy, 14) + moonIcon(mx, my, 12, e);
   $('liveg').innerHTML = s;
   dayCard(t, sun, moon, e);
   lunCard(t, e, L);
+  clockDraw(t);
+}
+
+/* the translator: the moment on the wheel by the clock of a place */
+function clockDraw(t) {
+  const q = zp(t);
+  $('clockday').textContent = `${WD[q.wd]} ${q.d} ${MON[q.m]} ${q.y}`;
+  $('clocktime').textContent = two(q.h) + ':' + two(q.mi);
+  $('clockzone').textContent = (zone === 'UTC' ? 'Greenwich · Universal Time' : placeName(zone)) + (zone === 'UTC' ? '' : ' · ' + offName(q.off));
+  if (document.activeElement !== $('clockdate')) $('clockdate').value = `${String(q.y).padStart(4, '0')}-${two(q.m + 1)}-${two(q.d)}`;
+  if (document.activeElement !== $('clockhm')) $('clockhm').value = two(q.h) + ':' + two(q.mi);
 }
 
 /* the day, read as the guide reads it */
 function dayCard(t, sun, moon, e) {
   const am = amOf(t), y = yearOf(cur), d = Math.floor(sun);
-  $('dayhead').textContent = mom.kind === 'now' ? 'Now' : mom.kind === 'held' ? 'A day held' : 'A day';
+  const unit = move === 'moon' || mom.kind === 'clock' ? 'moment' : 'day';
+  $('dayhead').textContent = mom.kind === 'now' ? 'Now' : mom.kind === 'hover' ? 'A ' + unit : 'A ' + unit + ' held';
   $('dayline').innerHTML = `${am} · <span class="g">${SUN}</span> ${place(sun)} <small class="mn">${amin(sun)}</small> – <span class="g">${MOON}</span> ${place(moon)}`;
   const [ld, lg] = lunSign(e);
   $('daymore').innerHTML = `From the Sun on to the Moon, <b>${lunDeg(e)}</b>: the lunation is in <b>${SIGNS[Math.min(11, Math.floor(e / 30))]}</b>, ${ld} <span class="g">${lg}</span>, ${phase(e)}.`;
@@ -193,7 +233,6 @@ function dayCard(t, sun, moon, e) {
   for (const m of marks) if (m.deg === d) ev.push(`✦ ${esc(m.name || 'A mark')}.`);
   $('dayev').innerHTML = ev.map(x => `<li>${x}</li>`).join('');
   $('dayev').hidden = !ev.length;
-  $('daycommon').textContent = `${day(t, true)} · ${hm(t)} UT`;
   $('backnow').hidden = held === null;
 }
 
@@ -226,15 +265,16 @@ function table() {
   rows.sort((a, b) => a.t - b.t);
   let lastYear = 0, nextDone = false;
   $('days').tBodies[0].innerHTML = rows.map(r => {
-    const d = new Date(r.t), yr = d.getUTCFullYear(), show = yr !== lastYear;
+    const q = zp(r.t), yr = q.y, show = yr !== lastYear;
     lastYear = yr;
     const isNext = !nextDone && r.t > tn && tn >= y.t0;
     if (isNext) nextDone = true;
     const cls = [r.gate ? 'gate' : '', r.end ? '' : 'pick', isNext ? 'next' : ''].join(' ').trim();
     const e = wrap(r.moon - r.sun), lun = r.gate ? `<span class="t">the lunation ${lunDeg(e)}, ${phase(e)}</span>` : '';
-    return `<tr class="${cls}" data-t="${r.end ? '' : r.t}"><td class="nb">${place(r.sun)}</td><td>${r.what}</td><td class="nb">${place(r.moon)}${lun}</td><td class="cd"><span class="nb">${d.getUTCDate()} ${MON[d.getUTCMonth()].slice(0, 3)}${show ? ' ' + yr : ''}</span><span class="t">${hm(r.t)}</span></td></tr>`;
+    return `<tr class="${cls}" data-t="${r.end ? '' : r.t}"><td class="nb">${place(r.sun)}</td><td>${r.what}</td><td class="nb">${place(r.moon)}${lun}</td><td class="cd"><span class="nb">${q.d} ${MON[q.m].slice(0, 3)}${show ? ' ' + yr : ''}</span><span class="t">${hm(r.t)}</span></td></tr>`;
   }).join('');
   $('daystitle').textContent = 'Days worth an entry · ' + y.am;
+  $('daysut').textContent = `Common dates and times by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}. Touch a row to read that day on the wheel.`;
 }
 
 /* marks on the face: degrees kept from year to year */
@@ -245,6 +285,7 @@ function marksDraw() {
   $('retg').innerHTML = s;
   $('marks').innerHTML = marks.map((m, i) => { const t = whenSun(y, m.deg); return `<li><span>✦ <b>${esc(m.name || 'A mark')}</b> · ${place(m.deg + 0.5)} <span class="w">· in ${y.am}, ${day(t, true)}</span></span><button type="button" data-i="${i}" aria-label="Remove ${esc(m.name || 'this mark')}">×</button></li>`; }).join('');
 }
+/* marks keep the key they were first saved under, so none are lost */
 function marksSave() { try { localStorage.setItem('timeless-marks', JSON.stringify(marks)); } catch (e) { } }
 try { const v = JSON.parse(localStorage.getItem('timeless-marks') || '[]'); if (Array.isArray(v)) marks = v.filter(m => m && Number.isInteger(m.deg) && m.deg >= 0 && m.deg < 360).map(m => ({ name: String(m.name || '').slice(0, 40), deg: m.deg })); } catch (e) { }
 
@@ -262,7 +303,8 @@ function setMoment(t, kind) {
   drawMoment();
 }
 const toNow = () => { held = null; setMoment(Date.now(), 'now'); };
-const hold = t => { held = t; setMoment(t, 'held'); };
+const hold = (t, kind = 'held') => { held = t; setMoment(t, kind); };
+const inRange = t => { const a = amOf(t); return a >= FIRST && a <= LAST; };
 /* another year, the Sun on the same point of the zodiac */
 function toYear(am) {
   am = Math.max(FIRST, Math.min(LAST, am | 0));
@@ -283,23 +325,28 @@ function degreeAt(ev) {
   return Math.floor(wrap(Math.atan2(q.y - C, C - q.x) / RAD)) % 360;
 }
 const midDeg = (am, d) => whenSun(yearOf(am), d + 0.5);
+/* the moment the moving one stands at a degree: the Sun within the year shown, the Moon nearest the moment held */
+const moveTo = (c, near) => move === 'moon' ? whenMoon(c + 0.5, near) : midDeg(cur, c);
 svg.addEventListener('pointermove', ev => {
   if (held !== null || ev.pointerType !== 'mouse') return;
   const c = degreeAt(ev);
   if (c === null) { if (mom.kind === 'hover') toNow(); return; }
-  if (mom.kind !== 'hover' || Math.floor(wrap(EPH.sun(mom.t))) !== c) setMoment(midDeg(cur, c), 'hover');
+  if (mom.kind !== 'hover' || degOf(mom.t) !== c) { const t = moveTo(c, Date.now()); if (inRange(t)) setMoment(t, 'hover'); }
 });
 svg.addEventListener('pointerleave', ev => { if (held === null && mom.kind === 'hover') toNow(); });
 svg.addEventListener('click', ev => {
   const c = degreeAt(ev); if (c === null) return;
-  if (held !== null && Math.floor(wrap(EPH.sun(held))) === c) { toNow(); return; }
-  hold(midDeg(cur, c));
+  if (held !== null && degOf(held) === c) { toNow(); return; }
+  const t = moveTo(c, held === null ? Date.now() : held);
+  if (inRange(t)) hold(t);
 });
 svg.addEventListener('keydown', ev => {
   const k = ev.key;
   if (k === 'ArrowLeft' || k === 'ArrowDown' || k === 'ArrowRight' || k === 'ArrowUp') {
     ev.preventDefault();
-    let am = cur, d = Math.floor(wrap(EPH.sun(mom.t))) + (k === 'ArrowRight' || k === 'ArrowUp' ? 1 : -1);
+    const step = k === 'ArrowRight' || k === 'ArrowUp' ? 1 : -1;
+    if (move === 'moon') { const t = whenMoon(degOf(mom.t) + step + 0.5, mom.t); if (inRange(t)) hold(t); return; }
+    let am = cur, d = degOf(mom.t) + step;
     if (d > 359) { d -= 360; am++; } else if (d < 0) { d += 360; am--; }
     if (am >= FIRST && am <= LAST) hold(midDeg(am, d));
   } else if (k === 'Escape') toNow();
@@ -314,6 +361,48 @@ $('prev').addEventListener('click', () => toYear(cur - 1));
 $('next').addEventListener('click', () => toYear(cur + 1));
 $('yearin').addEventListener('change', () => { const v = parseInt($('yearin').value, 10); if (v >= FIRST && v <= LAST) toYear(v); else $('yearin').value = cur; });
 $('mode-year').addEventListener('click', () => setMode(false));
+const HINT = {
+  sun: 'Touch a degree and the Sun goes there: a day for each degree, the Moon running on about thirteen degrees a day.',
+  moon: 'Touch a degree and the Moon goes there, the nearest time it stands on that degree: about two hours for each degree, while the Sun barely moves.'
+};
+function setMove(m) {
+  move = m;
+  $('move-sun').setAttribute('aria-pressed', String(m === 'sun')); $('move-moon').setAttribute('aria-pressed', String(m === 'moon'));
+  $('movehint').textContent = HINT[m];
+  drawMoment();
+}
+$('move-sun').addEventListener('click', () => setMove('sun'));
+$('move-moon').addEventListener('click', () => setMove('moon'));
+/* the place whose clock reads the moment: kept from visit to visit */
+function placesFill() {
+  const here = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { return ''; } })();
+  let zs = [];
+  try { zs = Intl.supportedValuesOf('timeZone'); } catch (e) { zs = ['Africa/Cairo', 'Africa/Johannesburg', 'America/Bogota', 'America/Los_Angeles', 'America/Mexico_City', 'America/New_York', 'America/Sao_Paulo', 'Asia/Bangkok', 'Asia/Kolkata', 'Asia/Tokyo', 'Australia/Perth', 'Australia/Sydney', 'Europe/Berlin', 'Europe/London', 'Europe/Paris', 'Pacific/Auckland']; }
+  for (const z of [here, zone]) if (z && z !== 'UTC' && !zs.includes(z)) zs.push(z);
+  const groups = {};
+  for (const z of zs) { const r = z.split('/')[0]; if (!z.includes('/') || r === 'Etc') continue; (groups[r] = groups[r] || []).push(z); }
+  let h = '<option value="UTC">Greenwich · Universal Time</option>';
+  if (here && here !== 'UTC') h += `<option value="${esc(here)}">Here · ${esc(placeName(here))}</option>`;
+  for (const r of Object.keys(groups).sort()) h += `<optgroup label="${esc(r)}">` + groups[r].sort((a, b) => placeName(a).localeCompare(placeName(b))).map(z => `<option value="${esc(z)}">${esc(placeName(z))}</option>`).join('') + '</optgroup>';
+  $('clockplace').innerHTML = h;
+  $('clockplace').value = zone;
+}
+try { const z = localStorage.getItem('true-calendar-place'); if (z) { new Intl.DateTimeFormat('en', { timeZone: z }); zone = z; } } catch (e) { zone = 'UTC'; }
+placesFill();
+$('clockplace').addEventListener('change', () => {
+  zone = $('clockplace').value || 'UTC';
+  try { localStorage.setItem('true-calendar-place', zone); } catch (e) { }
+  table(); marksDraw(); drawMoment();
+});
+function clockSet() {
+  const dv = $('clockdate').value, tv = $('clockhm').value || '12:00';
+  const [y, m, d] = dv.split('-').map(Number), [h, mi] = tv.split(':').map(Number);
+  if (!(y && m && d) || isNaN(h) || isNaN(mi)) return;
+  const t = fromClock(y, m - 1, d, h, mi);
+  if (inRange(t)) hold(t, 'clock');
+}
+$('clockform').addEventListener('change', ev => { if (ev.target !== $('clockplace')) clockSet(); });
+$('clockform').addEventListener('submit', ev => { ev.preventDefault(); clockSet(); });
 $('mode-face').addEventListener('click', () => setMode(true));
 $('marksign').innerHTML = SIGNS.map((n, i) => `<option value="${i}">${GL[i]} ${n}</option>`).join('');
 $('markform').addEventListener('submit', ev => {
@@ -327,6 +416,7 @@ $('markform').addEventListener('submit', ev => {
 });
 $('marks').addEventListener('click', ev => { const b = ev.target.closest('button[data-i]'); if (!b) return; marks.splice(+b.dataset.i, 1); marksSave(); marksDraw(); drawMoment(); });
 
+$('movehint').textContent = HINT.sun;
 const ro = new ResizeObserver(() => svg.classList.toggle('small', svg.clientWidth < 540));
 ro.observe(svg);
 toNow();

@@ -1,4 +1,4 @@
-/* A Timeless Calendar: the wheel, the lunation circle and their reading.
+/* The True Calendar: the wheel, the lunation circle and their reading.
    Everything sits under .tc so it lives inside the site's pages and the artifact alike.
    The page around it supplies --paper, --ink, --ink-soft, --gold, --line, --display and --body. */
 .tc{--soft:var(--ink-soft);--deep:light-dark(#efe8d8,#2a242b);--text:var(--body);
@@ -115,6 +115,16 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .modes button{all:unset;cursor:pointer;min-height:44px;text-align:center;font-size:15px;color:var(--soft);padding:0 8px}
 .tc .modes button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .tc .modes button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.tc .under{display:grid;gap:12px;margin-top:clamp(14px,2vw,22px)}
+.tc .under>.hint{margin:0;color:var(--soft);font-size:14px;text-align:center}
+.tc .mover{fill:none;stroke:var(--gold);stroke-width:1.8}
+.tc .clock .clockday{font:500 clamp(24px,2.6vw,30px)/1.2 var(--display);margin:2px 0 0}
+.tc .clock .clocktime{font:500 clamp(30px,3.4vw,40px)/1.15 var(--display);font-variant-numeric:lining-nums tabular-nums;margin:0}
+.tc .clock .clocktime small{font:15px var(--text);color:var(--soft);margin-left:6px}
+.tc form.clockform{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,8rem);gap:8px;margin-top:12px}
+.tc form.clockform label{display:grid;gap:2px;font-size:14px;color:var(--soft)}
+.tc form.clockform .wide{grid-column:1/-1}
+.tc .clock .hint{margin-top:10px}
 .tc .marks{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
 .tc .marks li{display:grid;grid-template-columns:minmax(0,1fr) 36px;gap:6px;align-items:center;font-size:15px;border-top:1px solid var(--line);padding-top:6px}
 .tc .marks li button{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;color:var(--soft);border-radius:50%}
@@ -166,6 +176,6 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .card{padding:14px}}
 @media print{
   .book-masthead,.site-footer,.skip-link,.tc .panel,.tc .below,.tc .close-band,.tc-after{display:none!important}
-  .tc .first{display:block}.tc .live{display:none}
+  .tc .first{display:block}.tc .live,.tc .under{display:none}
   .tc #wheel{max-width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
