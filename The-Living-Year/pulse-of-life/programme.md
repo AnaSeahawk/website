@@ -2,7 +2,7 @@
 title: The Pulse of Life
 eyebrow: Prelude · The Sun enters Capricorn
 deck: Renewal and Revelation
-description: "The Pulse of Life, a Circle of The Living Year as the Sun enters Capricorn, Monday 21 December 2026, 14:30–16:30 CST. The whole programme, free to read."
+description: "The Pulse of Life, a Circle of The Living Year as the Sun enters Capricorn, Monday 21 December 2026, 14:30–16:30 CST, 20:30 UT. The whole programme, free to read."
 ---
 
 ::: line
@@ -10,19 +10,19 @@ One cycle is turning toward renewal. The other is approaching revelation.
 :::
 
 ::: when
-[A Circle · Monday 21 December 2026 · 14:30–16:30 CST]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
+[A Circle · Monday 21 December 2026 · 14:30–16:30 CST · 20:30 UT]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
 :::
 
 ::: evening
-[This evening]{.ev-kicker}
+[The Circle]{.ev-kicker}
 
 <img class="ev-photo" src="/assets/pulse-of-life/hosts-photo.webp" width="900" height="600" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, a gold heartbeat line in the sky above them">
 
-**Monday 21 December 2026 · 14:30–16:30 CST** · by video, hosted by Ana Seahawk
+**Monday 21 December 2026 · 14:30–16:30 CST · 20:30–22:30 UT** · by video, hosted by Ana Seahawk
 
 With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying the language of the sky down into ordinary days, where it can be learned, spoken and lived: a guide for anyone setting out to read it.
 
-Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
+Speaking seats, each held with a contribution of US$10. Listening seats, US$5.
 
 [Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
 
@@ -47,7 +47,7 @@ Two of these rhythms meet on this afternoon. The Sun reaches the turning point o
 [Monday 21 December 2026 · 14:50 CST]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
 :::
 
-Here the Living Year begins.
+Here the Living Year first gathers.
 
 ::: motto
 The sky is our timekeeper.
@@ -239,13 +239,13 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 :::
 
 ::: evening
-[Take a seat]{.ev-kicker}
+[Choose your seat]{.ev-kicker}
 
 <img class="ev-photo" src="/assets/pulse-of-life/hosts-photo.webp" width="900" height="600" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, a gold heartbeat line in the sky above them">
 
-**Monday 21 December 2026 · 14:30–16:30 CST** · by video
+**Monday 21 December 2026 · 14:30–16:30 CST · 20:30–22:30 UT** · by video
 
-Four speaking seats open, each held with a contribution of US$10. Listening seats, US$5.
+Speaking seats, each held with a contribution of US$10. Listening seats, US$5.
 
 [Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
 
