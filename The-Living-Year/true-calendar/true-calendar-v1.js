@@ -214,6 +214,11 @@ function whenMoon(target, near) {
   const off = ((wrap(target - EPH.moon(near)) + 180) % 360) - 180, g = near + off / 13.176 * DAY;
   return EPH.solve(EPH.moon, target, g - 2.5 * DAY, g + 2.5 * DAY);
 }
+/* the moment the Sun reaches a longitude, the nearest to a given moment: across the turn of the year too */
+function whenSunNear(target, near) {
+  const off = ((wrap(target - EPH.sun(near)) + 180) % 360) - 180, g = near + off / 0.98565 * DAY;
+  return EPH.solve(EPH.sun, target, g - 8 * DAY, g + 8 * DAY);
+}
 function amOf(t) { const ce = new Date(t).getUTCFullYear(); return t >= EPH.ingress(ce) ? ce + 3894 : ce + 3893; }
 
 const svg = document.getElementById('wheel');
@@ -433,16 +438,46 @@ function setMode(face) {
 }
 
 /* touch and keys */
-function degreeAt(ev) {
+/* where the pointer stands on the wheel: its longitude, and how far out */
+function pointAt(ev) {
   const p = svg.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY;
-  const q = p.matrixTransform(svg.getScreenCTM().inverse()), r = Math.hypot(q.x - C, q.y - C);
-  if (r < 280 || r > 548) return null;
-  return Math.floor(wrap(Math.atan2(q.y - C, C - q.x) / RAD)) % 360;
+  const q = p.matrixTransform(svg.getScreenCTM().inverse());
+  return { l: wrap(Math.atan2(q.y - C, C - q.x) / RAD), r: Math.hypot(q.x - C, q.y - C) };
 }
+function degreeAt(ev) { const a = pointAt(ev); return a.r < 280 || a.r > 548 ? null : Math.floor(a.l) % 360; }
+/* the one that moves can be taken hold of along its line, and dragged */
+function onMover(ev) {
+  const a = pointAt(ev); if (a.r < 200 || a.r > 552) return false;
+  const l = move === 'moon' ? EPH.moon(mom.t) : EPH.sun(mom.t);
+  return Math.abs(((a.l - l + 540) % 360) - 180) < 6;
+}
+let drag = null, dragged = false, frame = 0;
+svg.addEventListener('pointerdown', ev => {
+  if (ev.button > 0 || degreeAt(ev) === null && !onMover(ev)) return;
+  if (ev.pointerType !== 'mouse' && !onMover(ev)) return;
+  drag = { x: ev.clientX, y: ev.clientY, moved: false };
+  svg.setPointerCapture(ev.pointerId);
+});
+/* on a touch screen, a finger on the Sun or the Moon drags it instead of scrolling the page */
+svg.addEventListener('touchstart', ev => { const tt = ev.touches[0]; if (tt && onMover(tt)) ev.preventDefault(); }, { passive: false });
+function dragTo(ev) {
+  if (!drag.moved) { if (Math.hypot(ev.clientX - drag.x, ev.clientY - drag.y) < 5) return; drag.moved = true; svg.classList.add('dragging'); }
+  const a = pointAt(ev);
+  cancelAnimationFrame(frame);
+  frame = requestAnimationFrame(() => {
+    const t = move === 'moon' ? whenMoon(a.l, mom.t) : whenSunNear(a.l, mom.t);
+    if (inRange(t)) hold(t);
+  });
+}
+function dragEnd() { if (!drag) return; dragged = drag.moved; drag = null; svg.classList.remove('dragging'); }
+svg.addEventListener('pointerup', dragEnd);
+svg.addEventListener('pointercancel', dragEnd);
 const midDeg = (am, d) => whenSun(yearOf(am), d + 0.5);
 /* the moment the moving one stands at a degree: the Sun within the year shown, the Moon nearest the moment held */
 const moveTo = (c, near) => move === 'moon' ? whenMoon(c + 0.5, near) : midDeg(cur, c);
 svg.addEventListener('pointermove', ev => {
+  if (drag) { dragTo(ev); return; }
+  if (ev.pointerType === 'mouse') svg.classList.toggle('grab', onMover(ev));
   if (held !== null || ev.pointerType !== 'mouse') return;
   const c = degreeAt(ev);
   if (c === null) { if (mom.kind === 'hover') toNow(); return; }
@@ -450,6 +485,7 @@ svg.addEventListener('pointermove', ev => {
 });
 svg.addEventListener('pointerleave', ev => { if (held === null && mom.kind === 'hover') toNow(); });
 svg.addEventListener('click', ev => {
+  if (dragged) { dragged = false; return; }
   const c = degreeAt(ev); if (c === null) return;
   if (held !== null && degOf(held) === c) { toNow(); return; }
   const t = moveTo(c, held === null ? Date.now() : held);
@@ -477,8 +513,8 @@ $('next').addEventListener('click', () => toYear(cur + 1));
 $('yearin').addEventListener('change', () => { const v = parseInt($('yearin').value, 10); if (v >= FIRST && v <= LAST) toYear(v); else $('yearin').value = cur; });
 $('mode-year').addEventListener('click', () => setMode(false));
 const HINT = {
-  sun: 'Touch a degree and the Sun goes there: a day for each degree, the Moon running on about thirteen degrees a day.',
-  moon: 'Touch a degree and the Moon goes there, the nearest time it stands on that degree: about two hours for each degree, while the Sun barely moves.'
+  sun: 'Touch a degree and the Sun goes there, or take hold of the Sun and drag it round: a day for each degree, the Moon running on about thirteen degrees a day. Dragged past Aries, it carries on into the next year.',
+  moon: 'Touch a degree and the Moon goes there, the nearest time it stands on that degree, or take hold of the Moon and drag it round, lunation after lunation: about two hours for each degree, while the Sun barely moves.'
 };
 function setMove(m) {
   move = m;
