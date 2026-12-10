@@ -8,3 +8,5 @@ Approved by Ana, after three drafts shown privately: "yes, put it live ... True 
 - The Circle that opens each quarter is now True Time on every page that names it; its address stays `/The-Living-Year/keeping-the-year/` (1962653).
 
 The reading Circle in the quarter from Capricorn, listed at first as The Quiet Shelf, is now The Turning: "A reading Circle: books from the shelf, read together." Approved by Ana: "The Turning, put it live with the new line."
+
+Every date on The Living Year now carries the sky line the page opens with: the Sun's degree and sign, the Moon's, and the lunation's degree and phase, worked out by `sky-v1.js` for the moment the date names. It stands beside the Circles on the calendar, the two dates the Sun enters Capricorn and Aries, the four quarter cards and each opening in the year table; each new moon in the table shows the degree where the Sun and the Moon meet. The calendar dates stay. The Women's Circle card now gives its time, 16:30 UT. "The Circles in the seasons" is now "The Circles in each quarter", and the same change runs through The Living Year and True Time pages (6f991a7). Approved by Ana: "yes, put it live."
