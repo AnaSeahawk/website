@@ -214,14 +214,17 @@ a.door:focus-visible {
   border: 1px solid var(--line);
   border-top: 4px solid var(--season-accent);
 }
-.season--spring { --season-accent: #416f60; }
-.season--summer { --season-accent: #a77b19; }
-.season--autumn { --season-accent: #713f34; }
-.season--winter { --season-accent: #6e4f69; }
-:root[data-theme='dark'] .season--spring { --season-accent: #70a08f; }
-:root[data-theme='dark'] .season--summer { --season-accent: #d3aa55; }
-:root[data-theme='dark'] .season--autumn { --season-accent: #b06f61; }
-:root[data-theme='dark'] .season--winter { --season-accent: #b293ad; }
+/* The quarters are named by the sign that opens them, never by a season:
+   a cardinal sign in the colour of its element marks each one. */
+.season { --season-accent: var(--gold); }
+.sign-mark { display: inline-block; min-width: 1.15em; text-align: center; flex: none; font-family: 'Noto Sans Symbols 2', 'Noto Sans Symbols', 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; font-style: normal; font-weight: 400; line-height: 1; }
+.el-fire { color: #b0521f; } .el-earth { color: #6c8538; } .el-air { color: #a77b19; } .el-water { color: #3d6e8c; }
+:root[data-theme='dark'] .el-fire { color: #e08a5f; } :root[data-theme='dark'] .el-earth { color: #a9c070; }
+:root[data-theme='dark'] .el-air { color: #e6b95c; } :root[data-theme='dark'] .el-water { color: #8fbad6; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .el-fire { color: #e08a5f; } :root:not([data-theme='light']) .el-earth { color: #a9c070; }
+  :root:not([data-theme='light']) .el-air { color: #e6b95c; } :root:not([data-theme='light']) .el-water { color: #8fbad6; }
+}
 .season h3 { margin: 0; font-family: var(--display); font-size: 1.8rem; font-weight: 600; line-height: 1.1; }
 .season .gate {
   margin: 0.25rem 0 0.8rem;

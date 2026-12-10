@@ -107,7 +107,7 @@ page = f"""<!doctype html>
           <p class="hero-deck"><span class="editorial-line">{html.escape(deck)}</span></p>
         </div>
         <figure class="work-photo">
-          <img class="programme-cover" src="/assets/pulse-of-life/cover.webp" alt="Watercolour: a nearly full Moon above the low winter Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars.">
+          <img class="programme-cover" src="/assets/pulse-of-life/cover.webp" alt="Watercolour: a nearly full Moon above the low Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars.">
         </figure>
       </div>
     </header>
