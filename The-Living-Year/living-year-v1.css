@@ -1,6 +1,6 @@
-/* The Living Year page. Each quarter of the wave wears the colour of the
-   sign that opens it, in deep tones that stay fixed in both themes so the
-   light lettering on the wave keeps its contrast. */
+/* The Living Year page. Each sign on the wave wears the colour of its
+   element (fire, earth, air, water, three times round), in deep tones that
+   stay fixed in both themes so the light lettering keeps its contrast. */
 .living-year {
   --band-fire: #8e3f1f;
   --band-water: #2f5d78;
