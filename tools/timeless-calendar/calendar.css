@@ -1,0 +1,168 @@
+/* A Timeless Calendar: the wheel, the lunation circle and their reading.
+   Everything sits under .tc so it lives inside the site's pages and the artifact alike.
+   The page around it supplies --paper, --ink, --ink-soft, --gold, --line, --display and --body. */
+.tc{--soft:var(--ink-soft);--deep:light-dark(#efe8d8,#2a242b);--text:var(--body);
+--night:light-dark(#34302c,#0f0d11);--moon:light-dark(#fbf6e8,#ece2cc);
+--sp:light-dark(#6c8538,#a9c070);--su:light-dark(#b9821f,#e6b95c);--au:light-dark(#b0521f,#e08a5f);--wi:light-dark(#6f4d7d,#b595c4);
+--sp-t:light-dark(#e4e9d1,#2d3126);--su-t:light-dark(#f5e7c4,#382f24);--au-t:light-dark(#f1d6c7,#392a26);--wi-t:light-dark(#e4d9e8,#30283a);
+--sym:'Noto Sans Symbols 2','Noto Sans Symbols','Segoe UI Symbol','Apple Symbols','DejaVu Sans',serif;
+font:17px/1.6 var(--body);color:var(--ink)}
+.tc,.tc *{box-sizing:border-box;min-width:0}
+.tc .band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.tc .wrap{max-width:1240px;margin-inline:auto}
+.tc .g{font-family:var(--sym);font-style:normal}
+.tc .first{display:grid;gap:clamp(20px,3vw,44px);align-items:start;margin-top:clamp(18px,3vw,32px)}
+@media(min-width:960px){.tc .first{grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr)}}
+.tc .wheelbox{max-width:880px;width:100%;margin-inline:auto}
+.tc #wheel{display:block;width:100%;height:auto;touch-action:manipulation;cursor:crosshair;border-radius:50%}
+.tc #wheel:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
+.tc #wheel text{dominant-baseline:central;text-anchor:middle;font-family:var(--text)}
+.tc .tint.sp{fill:var(--sp-t)}
+.tc .tint.su{fill:var(--su-t)}
+.tc .tint.au{fill:var(--au-t)}
+.tc .tint.wi{fill:var(--wi-t)}
+.tc #wheel .glyph{font-family:var(--sym);font-size:44px}
+.tc #wheel .glyph.sp{fill:var(--sp)}
+.tc #wheel .glyph.su{fill:var(--su)}
+.tc #wheel .glyph.au{fill:var(--au)}
+.tc #wheel .glyph.wi{fill:var(--wi)}
+.tc #wheel .sname{font-family:var(--display);font-size:19px;letter-spacing:.07em;font-variant:small-caps;fill:var(--soft)}
+.tc .ring{fill:none;stroke:var(--ink);stroke-width:1;opacity:.55}
+.tc .sep{stroke:var(--ink);stroke-width:.8;opacity:.3}
+.tc .tick{stroke:var(--ink);stroke-width:.7;opacity:.45}
+.tc .tick.m{opacity:.8;stroke-width:1}
+.tc #wheel .dnum{font-size:15px;fill:var(--soft)}
+.tc .night{fill:none;stroke:var(--night);stroke-width:54}
+.tc .glow{fill:var(--moon)}
+.tc .new{fill:var(--night);stroke:var(--moon);stroke-width:1.6}
+.tc .full{fill:var(--moon);stroke:var(--night);stroke-width:1.4}
+.tc .ecl{fill:none;stroke:var(--gold);stroke-width:2.4}
+.tc .gate{stroke:var(--gold);stroke-width:1.7}
+.tc #wheel .yname{font-family:var(--display);font-variant:small-caps;font-size:20px;letter-spacing:.08em;fill:var(--soft)}
+.tc #wheel .cyear{font-family:var(--display);font-weight:500;font-size:44px;fill:var(--soft);font-variant-numeric:lining-nums;letter-spacing:.02em}
+.tc #wheel .sdate{font-family:var(--display);font-weight:500;font-size:128px;fill:var(--ink);font-variant-numeric:lining-nums}
+.tc #wheel .sglyph{font-family:var(--sym);font-size:96px;font-weight:400}
+.tc #wheel .sglyph.sp{fill:var(--sp)}
+.tc #wheel .sglyph.su{fill:var(--su)}
+.tc #wheel .sglyph.au{fill:var(--au)}
+.tc #wheel .sglyph.wi{fill:var(--wi)}
+.tc #wheel .ssign{font-family:var(--display);font-variant:small-caps;font-size:30px;letter-spacing:.1em;fill:var(--soft)}
+.tc #wheel .clab{font-family:var(--display);font-variant:small-caps;font-size:24px;letter-spacing:.09em;fill:var(--soft);font-variant-numeric:lining-nums}
+.tc #wheel .clun{font-family:var(--display);font-size:30px;fill:var(--ink);font-variant-numeric:lining-nums}
+.tc #wheel .lglyph{font-family:var(--sym);font-size:30px;fill:var(--soft)}
+.tc #wheel .lglyph.on{fill:var(--ink)}
+.tc .lunhi{fill:var(--gold);fill-opacity:.2}
+.tc .lunyear{fill:none;stroke:var(--gold);stroke-width:3.2}
+.tc .lunend{stroke:var(--gold);stroke-width:2.2}
+.tc .track{fill:none;stroke:var(--line);stroke-width:1}
+.tc .lun{fill:none;stroke:var(--gold);stroke-width:3.2;opacity:.8}
+.tc .sunm{fill:var(--gold)}
+.tc .sund{fill:var(--paper)}
+.tc .mdark{fill:var(--night)}
+.tc .mlit{fill:var(--moon)}
+.tc .mring{fill:none;stroke:var(--ink);stroke-width:1}
+.tc .sel{fill:var(--gold);fill-opacity:.26;stroke:var(--gold);stroke-width:.9}
+.tc .ret{fill:var(--gold)}
+.tc .retl{stroke:var(--gold);stroke-width:1.4;stroke-dasharray:5 5}
+.tc #wheel.small .fine{display:none}
+.tc #wheel.small .clun{font-size:36px}
+.tc #wheel.small .clab{font-size:28px}
+.tc #wheel.small .lglyph{font-size:34px}
+.tc #wheel.small .ssign{font-size:34px}
+.tc #lunwheel{display:block;width:100%;max-width:380px;height:auto;margin:6px auto 0}
+.tc #lunwheel text{dominant-baseline:central;text-anchor:middle;font-family:var(--text)}
+.tc #lunwheel .lg{font-family:var(--sym);font-size:21px;fill:var(--soft)}
+.tc #lunwheel .lg.on{fill:var(--ink)}
+.tc #lunwheel .lcap{font-family:var(--display);font-variant:small-caps;font-size:16px;letter-spacing:.09em;fill:var(--soft)}
+.tc #lunwheel .lbig{font-family:var(--display);font-weight:500;font-size:66px;fill:var(--ink);font-variant-numeric:lining-nums}
+.tc #lunwheel .lsign{font-size:16px;fill:var(--ink)}
+.tc #lunwheel .lphase{font-family:var(--display);font-style:italic;font-size:25px;fill:var(--ink)}
+.tc .qsep{stroke:var(--ink);stroke-width:1.2;opacity:.6}
+.tc .ph{opacity:.42}
+.tc .ph.on{opacity:1}
+.tc .phon{fill:none;stroke:var(--gold);stroke-width:1.6}
+.tc .lunev{list-style:none;padding:0;margin:10px 0 0;display:grid}
+.tc .lunev button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;min-height:44px;padding:6px 4px;border-top:1px solid var(--line);font-size:16px}
+.tc .lunev button:hover{background:var(--paper)}
+.tc .lunev button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.tc .lunev button.past{color:var(--soft)}
+.tc .lunev svg{width:18px;height:18px}
+.tc .w{color:var(--soft);font-size:14px}
+.tc .daycard .dl{font-size:clamp(28px,3vw,36px)}
+.tc .daycard .common{color:var(--soft);font-size:14px;margin-top:8px}
+.tc .daycard .note{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
+.tc .backnow{all:unset;cursor:pointer;margin-top:12px;display:inline-block;padding:9px 16px;border:1px solid var(--gold);color:var(--gold);border-radius:3px;font-size:15px}
+.tc .backnow:hover{background:var(--gold);color:var(--paper)}
+.tc .backnow:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tc [hidden]{display:none!important}
+.tc .panel{display:grid;gap:16px}
+.tc .yearbar{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;border-block:1px solid var(--line)}
+.tc .yearbar button{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;font:500 26px/1 var(--display);color:var(--ink);border-radius:50%}
+.tc .yearbar button:hover{background:var(--deep)}
+.tc .yearbar button:focus-visible{outline:2px solid var(--gold)}
+.tc .yearbar button:disabled{opacity:.25;cursor:default;background:none}
+.tc .yearmid{display:grid;justify-items:center;padding-block:4px}
+.tc .yearmid input{all:unset;width:5ch;text-align:center;font:500 30px/1.15 var(--display);color:var(--ink);border-bottom:1px solid transparent;-moz-appearance:textfield}
+.tc .yearmid input::-webkit-inner-spin-button,.tc .yearmid input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.tc .yearmid input:hover{border-bottom-color:var(--line)}
+.tc .yearmid input:focus-visible{border-bottom-color:var(--gold)}
+.tc .yearmid small{font-size:14px;color:var(--soft)}
+.tc .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tc .modes{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.tc .modes button{all:unset;cursor:pointer;min-height:44px;text-align:center;font-size:15px;color:var(--soft);padding:0 8px}
+.tc .modes button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.tc .modes button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.tc .marks{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
+.tc .marks li{display:grid;grid-template-columns:minmax(0,1fr) 36px;gap:6px;align-items:center;font-size:15px;border-top:1px solid var(--line);padding-top:6px}
+.tc .marks li button{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;color:var(--soft);border-radius:50%}
+.tc .marks li button:hover{background:var(--paper);color:var(--ink)}
+.tc .marks li button:focus-visible{outline:2px solid var(--gold)}
+.tc .ret-form .wide{grid-column:1/-1}
+.tc .ret-form button[type=submit]{color:var(--paper);background:var(--gold);padding:0 16px}
+.tc .ret-form button[type=submit]:hover{color:var(--paper);background:var(--gold);filter:brightness(1.08)}
+.tc .blankline{stroke:var(--soft);stroke-width:1}
+.tc .card{padding:16px 18px;background:var(--deep);border-radius:4px}
+.tc .card h2{font:500 15px/1.3 var(--text);color:var(--soft);margin:0 0 4px}
+.tc .dl{font:500 clamp(26px,2.6vw,31px)/1.25 var(--display);font-variant-numeric:lining-nums;margin:0 0 6px;white-space:nowrap;overflow-x:auto}
+.tc .card p{margin:4px 0 0;font-size:16px}
+.tc .card ul{margin:8px 0 0;padding-left:1.1rem;font-size:16px}
+.tc .card .hint{color:var(--soft);font-size:14px}
+.tc .nb{white-space:nowrap}
+.tc form.ret-form{display:grid;grid-template-columns:minmax(0,1fr) 5.2rem auto;gap:8px;align-items:end}
+.tc form.ret-form label{display:grid;gap:2px;font-size:14px;color:var(--soft)}
+.tc select,.tc input{font:16px var(--text);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:3px;height:44px;padding:0 8px;width:100%}
+.tc select:focus-visible,.tc input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.tc .ret-form button{all:unset;cursor:pointer;height:44px;padding:0 12px;font-size:15px;color:var(--soft);border-radius:3px}
+.tc .ret-form button:hover{color:var(--ink);background:var(--paper)}
+.tc .ret-form button:focus-visible{outline:2px solid var(--gold)}
+.tc .below{display:grid;gap:clamp(24px,4vw,56px)}
+@media(min-width:960px){.tc .below{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.tc h2.sec{font:500 clamp(26px,3vw,32px)/1.1 var(--display);margin:0 0 12px}
+.tc .key{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.tc .key li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start}
+.tc .key svg{width:30px;height:30px}
+.tc .key b{font-weight:500}
+.tc .key .tag{color:var(--soft);font-size:14px}
+.tc .prose p{margin:0 0 12px;max-width:40rem}
+.tc .scroll{overflow-x:auto}
+.tc table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.tc th{font:500 13px/1.3 var(--text);color:var(--soft);text-align:left;padding:0 10px 6px 0;border-bottom:1px solid var(--soft)}
+.tc td{padding:7px 10px 7px 0;border-top:1px solid var(--line);vertical-align:baseline}
+.tc tr.gate td{color:var(--gold)}
+.tc tr.pick{cursor:pointer}
+.tc tr.pick:hover td{background:var(--deep)}
+.tc tr.next td:nth-child(2)::after{content:"next";margin-left:8px;font-size:12px;color:var(--paper);background:var(--gold);padding:1px 6px;border-radius:9px}
+.tc td .t{display:block;color:var(--soft);font-size:13px}
+.tc td.cd{color:var(--soft);font-size:14px}
+.tc .ut{color:var(--soft);font-size:14px;margin:8px 0 0}
+.tc .close{font:italic 400 clamp(22px,2.6vw,28px)/1.3 var(--display);text-align:center;color:var(--ink);margin:0}
+.tc .close a{color:var(--gold)}
+.tc a{color:var(--gold)}
+@media(max-width:600px){.tc table{font-size:14px}
+.tc th,.tc td{padding:6px 6px 6px 0}
+.tc .card{padding:14px}}
+@media print{
+  .book-masthead,.site-footer,.skip-link,.tc .panel,.tc .below,.tc .close-band,.tc-after{display:none!important}
+  .tc .first{display:block}.tc .live{display:none}
+  .tc #wheel{max-width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
