@@ -7,4 +7,4 @@ Approved by Ana, after three drafts shown privately: "yes, put it live ... True 
 - The waves: each sign a pale tint of its element, edged along the Sun's path in the full colour, clear in the light and dark themes alike; a key names the four elements and their signs, under each wave and above the quarter cards (1962653).
 - The Circle that opens each quarter is now True Time on every page that names it; its address stays `/The-Living-Year/keeping-the-year/` (1962653).
 
-Still open: a name for the reading Circle in the quarter from Capricorn, listed for now as The Quiet Shelf.
+The reading Circle in the quarter from Capricorn, listed at first as The Quiet Shelf, is now The Turning: "A reading Circle: books from the shelf, read together." Approved by Ana: "The Turning, put it live with the new line."
