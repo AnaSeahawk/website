@@ -195,7 +195,7 @@ Each quarter opens with a cardinal sign, holds steady in a fixed sign, and turns
 
 ## One clock, two hands
 
-The Sun and the Moon together are one clock with two hands: the Sun the slow hand, the Moon the fast. Each unit of their positions marks a span of time.
+The Sun and the Moon together are one clock with two hands: the Sun the slow hand, the Moon the fast. Each unit of their positions marks a span of time. [The True Calendar](/The-Living-Year/true-calendar/) turns both hands on one wheel, for any moment.
 
 [[part: one-clock-two-hands]]
 
@@ -333,7 +333,7 @@ The Living Year is a gathering place for exploring the rhythms of the Sun and Mo
 
 There is no first day to wait for. The year is already turning, and it is entered wherever it is met: the Sun in whatever degree it holds, the Moon in whatever phase. A guide arrives when it arrives, and that is the moment. The first entry is the beginning.
 
-The Living Year continues at anaseahawk.com, in the Circles of each season.
+The Living Year continues at anaseahawk.com, in the Circles of each quarter.
 
 At each new Moon, a short letter follows this guide, with what the lunation brings.
 
