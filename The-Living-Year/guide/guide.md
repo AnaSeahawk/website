@@ -29,15 +29,15 @@ The Living Year offers a timeless way of keeping a journal — one that records 
 
 ## One quarter, closer
 
-### The Sun's climb through spring
+### The Sun's climb from Aries to Cancer
 
 [[part: one-quarter-closer]]
 
 ::: aside
-Every quarter takes the same three steps. Summer comes down 3¼, 8¾, 11½ to the Libra gate. Autumn goes on down 11½, 8¾, 3¼ to the Capricorn gate. Winter climbs 3¼, 8¾, 11½ back to Aries. This height is the Sun's declination.
+Every quarter takes the same three steps. From Cancer the Sun comes down 3¼, 8¾, 11½ to Libra. From Libra it goes on down 11½, 8¾, 3¼ to Capricorn. From Capricorn it climbs 3¼, 8¾, 11½ back to Aries. This height is the Sun's declination.
 :::
 
-The days differ a little too. The Sun moves a little faster through the signs near the Capricorn gate and a little slower near the Cancer gate, so spring holds about 93 days, summer 94, autumn 90 and winter 89.
+The days differ a little too. The Sun moves a little faster through the signs near Capricorn and a little slower near Cancer, so the quarter from Aries holds about 93 days, from Cancer 94, from Libra 90 and from Capricorn 89.
 
 ## The figure of eight
 
@@ -45,11 +45,11 @@ The days differ a little too. The Sun moves a little faster through the signs ne
 
 Mark the Sun from the same place at the same clock hour through a whole year, and it draws a tall figure of eight.
 
-1.  **The height comes from the angle.** It is the wave of page one, seen in the sky: highest at the summer gate, lowest at the winter gate.
+1.  **The height comes from the angle.** It is the wave of page one, seen in the sky: highest as the Sun enters Cancer, lowest as it enters Capricorn.
 2.  **The width comes from the clock.** The Sun keeps uneven time against the clock, arriving at its noon place up to about sixteen minutes early or late through the year. At a fixed clock hour it drifts east or west, and the line opens into loops.
-3.  **One loop is larger.** The Sun is nearest the Earth in early January and moves fastest through the zodiac then, so the winter loop is wide and the summer loop small.
+3.  **One loop is larger.** The Sun is nearest the Earth in early January and moves fastest through the zodiac then, so the loop through Capricorn is wide and the loop through Cancer small.
 
-Around midday the figure stands upright along the meridian; at other hours it leans, and near sunrise and sunset it lies over on its side. South of the equator it is the same figure seen facing north, so it appears the other way up: the wide December loop high in the summer sky.
+Around midday the figure stands upright along the meridian; at other hours it leans, and near sunrise and sunset it lies over on its side. South of the equator it is the same figure seen facing north, so it appears the other way up, the wide Capricorn loop at the top.
 
 ## How the date is found
 
@@ -63,7 +63,7 @@ Around midday the figure stands upright along the meridian; at other hours it le
 ### With the day
 
 1.  **Solar time.** Sunrise, noon and sunset for that place, looked up. Solar noon and clock noon are rarely the same moment.
-2.  **The quarter.** Spring, Summer, Autumn or Winter.
+2.  **The quarter.** Named by the sign that opens it: Aries, Cancer, Libra or Capricorn.
 3.  **The calendar.** The calendar date, small, for meeting the world, with the hour in solar time at the place.
 
 **Where the numbers come from.** [astro-charts.com/chart-of-moment](https://astro-charts.com/chart-of-moment/). Under When · Where, set the date, time and place. The Sun and Moon are listed under Now in the sky, in tropical degrees and minutes.
@@ -187,7 +187,7 @@ A new Moon is 1º ♈︎ of the lunation. By the eight phases, 213º is a full M
 
 One sign is 30º, and the twelve make 360º. To place a day in the whole year, take where the sign before it ends and add the degree: 10º ♏︎ is 210 and 10, the 220th degree. Moon minus Sun gives the phase. Below zero, add 360. Or count the signs around the circle from the Sun on to the Moon, 30º for each.
 
-Each season opens with a cardinal sign at its gate, holds steady in a fixed sign, and turns toward the next in a mutable one. The four elements, fire, earth, air and water, go round the year three times.
+Each quarter opens with a cardinal sign, holds steady in a fixed sign, and turns toward the next in a mutable one. The four elements, fire, earth, air and water, go round the year three times.
 
 ### The four quarters
 
@@ -203,8 +203,8 @@ The Sun and the Moon together are one clock with two hands: the Sun the slow han
 
 The Sun goes once round the zodiac in a year, so its position says where the moment sits in the year.
 
-1.  **Its sign** gives the month and the season: which part of the wave, how long the light, whether the days lengthen or shorten.
-2.  **Its degree** gives the day. The Sun moves about one degree a day, so each degree is one day of the year. 1º ♑︎ is the first day of winter, whatever the calendar calls it.
+1.  **Its sign** gives the month and the quarter: which part of the wave, how long the light, whether the days lengthen or shorten.
+2.  **Its degree** gives the day. The Sun moves about one degree a day, so each degree is one day of the year. 1º ♑︎ is the first day of the quarter from Capricorn, whatever the calendar calls it.
 3.  **Its minute** gives about 24 minutes of that day. Sixty minutes make the degree, and sixty times 24 minutes make the day.
 4.  **Its second** gives about 24 seconds.
 
@@ -238,7 +238,7 @@ The pace is never quite even. The Sun travels fastest in early January, when it 
 2.  **The distance between them is the lunation.** The Moon less the Sun gives the phase. Neither hand gives it alone; it is their relationship. [→ the eight phases](#the-eight-phases)
 3.  **The year of the world settles which round it is.** The same Sun degree comes back every year. The same Sun degree with the same Moon degree comes back together only about every nineteen years. The year at the head of the date line names which return this is.
 
-### At the winter gate
+### As the Sun enters Capricorn
 
 ::: dateline
 5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎
@@ -289,7 +289,7 @@ The Moon keeps the same four points, at its own hours. The moment a body reaches
 
 - **The daily turn, clockwise.** Once a day the whole sky turns above the still Earth, carrying the zodiac and the Sun and Moon with it. Each sign rises at the eastern horizon, crosses the meridian in the south and sets in the west. On the chart the turn runs clockwise, so the degree rising and the degree on the meridian move forward through the signs: the whole zodiac rises in a day, about a sign every two hours, some quicker, some slower.
 - **On through the signs, counter-clockwise.** Within that turn the Sun and the Moon move the other way, on through the signs in their order: the Sun about 1º a day, the Moon about 13º. On the chart this runs counter-clockwise. This forward motion is called direct; the Sun and the Moon are always direct. It is the motion the date line reads.
-- **Slowest of all, precession.** Precession is a different, much slower movement. The zodiac is the reference: it is counted from the gates, so the signs keep their seasons. The fixed stars move forward through it, about 1º in 72 years, once round in some 26,000.
+- **Slowest of all, precession.** Precession is a different, much slower movement. The zodiac is the reference: it is counted from 1º ♈︎, where the Sun crosses the celestial equator, so the signs keep their places in the wave. The fixed stars move forward through it, about 1º in 72 years, once round in some 26,000.
 - **The two together.** Moving against the turn, the Moon comes back to the horizon about fifty minutes later each day. The Sun comes back about four minutes later against the stars; the clock keeps time by the Sun, so the stars rise four minutes earlier each night, and through the year the whole night sky rounds the seasons.
 - **The four angles.** The Ascendant is the degree rising in the east; the Midheaven, the degree on the meridian toward the south; the Descendant, the degree setting in the west; the IC, the degree at midnight, out of sight, toward the north. In most charts they stand nearer or farther than a quarter apart, as the signs rise quicker or slower.
 
@@ -301,11 +301,11 @@ South of the equator a chart is drawn the same way, east on the left; there the 
 
 Any day can be written. A few stand at the turns of the year, and keep the journal in step with the sky.
 
-1.  **The four gates.** The Sun enters Aries, Cancer, Libra and Capricorn: the turns of the wave, and the first day of each quarter.
+1.  **The four turns.** The Sun enters Aries, Cancer, Libra and Capricorn: the turns of the wave, and the first day of each quarter.
 2.  **The new Moon.** Sun and Moon in the same degree, 1º ♈︎ of the lunation. Each lunation begins here.
 3.  **The solar return.** Each year the Sun returns to the exact longitude it held at birth, to the degree and minute. That solar return is a personal new year, and a good day for an entry.
 
-### Winter · 5920
+### From Capricorn · 5920
 
 [[part: days-worth-an-entry]]
 
