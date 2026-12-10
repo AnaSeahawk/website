@@ -7,8 +7,8 @@ ephem.js works out the Sun and the Moon; script.js draws the wheel and reads the
 calendar.css styles everything under .tc; body.html is the calendar itself;
 site.html and artifact.html are the two pages that hold it.
 """
+import hashlib
 import sys
-from datetime import date
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
@@ -17,7 +17,7 @@ eph = (here / 'ephem.js').read_text().replace("if (typeof module !== 'undefined'
 script = (here / 'script.js').read_text().replace('__EPHEM__', eph.strip()).strip() + '\n'
 css = (here / 'calendar.css').read_text()
 body = (here / 'body.html').read_text()
-v = date.today().strftime('%Y%m%d')
+v = hashlib.sha256((css + script).encode()).hexdigest()[:10]  # changes whenever the calendar does, so no stale copy is served
 
 out = site / 'The-Living-Year' / 'timeless-calendar'
 out.mkdir(exist_ok=True)
