@@ -37,6 +37,13 @@
 .sky-line .sky-part::before { content: "·"; display: inline-block; width: 2em; letter-spacing: 0; text-align: center; }
 .sky-line .sky-g { font-family: "Segoe UI Symbol", "Noto Sans Symbols", "Noto Sans Symbols 2", "DejaVu Sans", "Apple Symbols", serif; font-size: 1.35em; font-weight: 400; letter-spacing: 0; line-height: 1; color: var(--gold); }
 .sky-line .sky-moon { width: 1.05em; height: 1.05em; vertical-align: -0.17em; color: var(--gold); }
+/* The sky line beside a calendar date: the Sun, the Moon and the lunation
+   at the moment the date names, worked out by sky-v1.js. */
+.sky-line.sky-at { padding: 0.3rem 0 0; overflow: hidden; }
+.sky-at[hidden], .sky-nm[hidden] { display: none; }
+.season .sky-line.sky-at { padding-bottom: 0.55rem; }
+.sky-nm { margin-left: 0.6em; white-space: nowrap; color: var(--ink-soft); font-size: 0.86em; font-variant-numeric: tabular-nums; }
+.sky-nm .sky-g { font-family: "Segoe UI Symbol", "Noto Sans Symbols", "Noto Sans Symbols 2", "DejaVu Sans", "Apple Symbols", serif; color: var(--gold); }
 .sky-band { border-bottom: 1px solid var(--line); background: var(--surface-wash); }
 .sky-band .sky-line { margin-inline: auto; }
 .page-sky { margin-bottom: 1.6rem; padding: 0; }

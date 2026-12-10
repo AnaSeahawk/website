@@ -41,25 +41,26 @@
     el('circle', { cx: c, cy: c, r: r, fill: 'none', stroke: 'currentColor', 'stroke-width': '0.8' });
     return svg;
   }
-  var hours = (Date.now() - Date.parse(T.start)) / 3600000;
-  var x = hours / T.stepHours, i = Math.floor(x);
-  if (i < 0 || i >= T.sun.length - 1) return;
-  var sun = at(T.sun, i, x - i), moon = at(T.moon, i, x - i);
-  var e = (moon - sun + 360) % 360, p = phase(e);
-  var words = 'Sun ' + place(sun) + ' · Moon ' + place(moon) + ' · the lunation ' + lunDeg(e) + ', ' + p;
+  /* The Sun and the Moon at a moment, while the table reaches it. */
+  function skyAt(ms) {
+    var x = (ms - Date.parse(T.start)) / 3600000 / T.stepHours, i = Math.floor(x);
+    if (!(i >= 0 && i < T.sun.length - 1)) return null;
+    return { sun: at(T.sun, i, x - i), moon: at(T.moon, i, x - i) };
+  }
   function span(cls, t) {
     var s = document.createElement('span');
     if (cls) s.className = cls;
-    s.textContent = t;
+    if (t) s.textContent = t;
     return s;
   }
-  document.querySelectorAll('[data-sky]').forEach(function (el) {
-    var box = el.querySelector('[data-sky-text]');
+  /* The line itself: the Sun, the Moon and the lunation, each kept whole, so
+     a narrow screen wraps the line between them. The dots that divide them
+     are drawn by shape-v1.css. */
+  function fill(box, sky) {
+    var sun = sky.sun, moon = sky.moon, e = (moon - sun + 360) % 360, p = phase(e);
+    var words = 'Sun ' + place(sun) + ' · Moon ' + place(moon) + ' · the lunation ' + lunDeg(e) + ', ' + p;
     var shown = span('sky-glyphs');
     shown.setAttribute('aria-hidden', 'true');
-    /* Three parts, the Sun, the Moon and the lunation, each kept whole, so
-       a narrow screen wraps the line between them. The dots that divide
-       them are drawn by shape-v1.css. */
     function part() { var s = span('sky-part'); shown.appendChild(s); return s; }
     var sunPart = part(), moonPart = part(), lunPart = part();
     sunPart.appendChild(span('sky-g', '\u2609\uFE0E'));
@@ -73,6 +74,29 @@
     box.textContent = '';
     box.appendChild(span('visually-hidden', words));
     box.appendChild(shown);
+  }
+  /* A new moon: the Sun and the Moon together on one degree. */
+  function fillNew(box, sky) {
+    var shown = span('sky-glyphs');
+    shown.setAttribute('aria-hidden', 'true');
+    shown.appendChild(span('sky-g', '\u2609\uFE0E\u263D\uFE0E'));
+    shown.appendChild(document.createTextNode(' ' + deg(sky.sun) + ' '));
+    shown.appendChild(span('sky-g', glyph(sky.sun)));
+    box.textContent = '';
+    box.appendChild(span('visually-hidden', 'the Sun and the Moon at ' + place(sky.sun)));
+    box.appendChild(shown);
+  }
+  /* Today, at the top of the page. */
+  var now = skyAt(Date.now());
+  if (now) document.querySelectorAll('[data-sky]').forEach(function (el) {
+    fill(el.querySelector('[data-sky-text]'), now);
+    el.hidden = false;
+  });
+  /* Beside a calendar date: the sky at the moment it names. */
+  document.querySelectorAll('[data-sky-at]').forEach(function (el) {
+    var sky = skyAt(Date.parse(el.getAttribute('data-sky-at')));
+    if (!sky) return;
+    (el.getAttribute('data-sky-form') === 'new' ? fillNew : fill)(el, sky);
     el.hidden = false;
   });
 })();
