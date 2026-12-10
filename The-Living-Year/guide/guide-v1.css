@@ -1,7 +1,11 @@
 /* The Soli Lunar Guide on the site.
    The page wears the site's own style; this sheet only draws the guide's
-   figures, forms and season tables, in the site's colours. Colour always
-   means season, and only season. */
+   figures, forms and sign tables, in the site's colours. Colour means
+   element: each sign in the colour of its element, each quarter in the
+   colour of the sign that opens it (from Aries fire, from Cancer water,
+   from Libra air, from Capricorn earth). Gold and violet also mark light
+   and dark: day and night, waxing and waning. The figure of eight keeps
+   the colours it was first drawn in. */
 
 .guide-part {
   --g-dark: var(--ink);
@@ -13,15 +17,18 @@
   --g-display: var(--display);
   --g-caps: var(--display);
   --g-sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
-  --g-spring: #7f9a45; --g-summer: #d9a03a; --g-autumn: #c4612f; --g-winter: #7e5a8c;
-  --g-spring-m: color-mix(in srgb, var(--g-spring) 55%, var(--paper));
-  --g-summer-m: color-mix(in srgb, var(--g-summer) 55%, var(--paper));
-  --g-autumn-m: color-mix(in srgb, var(--g-autumn) 55%, var(--paper));
-  --g-winter-m: color-mix(in srgb, var(--g-winter) 55%, var(--paper));
-  --g-spring-p: color-mix(in srgb, var(--g-spring) 22%, var(--paper));
-  --g-summer-p: color-mix(in srgb, var(--g-summer) 22%, var(--paper));
-  --g-autumn-p: color-mix(in srgb, var(--g-autumn) 22%, var(--paper));
-  --g-winter-p: color-mix(in srgb, var(--g-winter) 22%, var(--paper));
+  --g-fire: #c4612f; --g-earth: #7f9a45; --g-air: #d9a03a; --g-water: #3f7db3;
+  --g-day: #d9a03a; --g-night: #7e5a8c;
+  --g-fire-m: color-mix(in srgb, var(--g-fire) 55%, var(--paper));
+  --g-earth-m: color-mix(in srgb, var(--g-earth) 55%, var(--paper));
+  --g-air-m: color-mix(in srgb, var(--g-air) 55%, var(--paper));
+  --g-water-m: color-mix(in srgb, var(--g-water) 55%, var(--paper));
+  --g-fire-p: color-mix(in srgb, var(--g-fire) 22%, var(--paper));
+  --g-earth-p: color-mix(in srgb, var(--g-earth) 22%, var(--paper));
+  --g-air-p: color-mix(in srgb, var(--g-air) 22%, var(--paper));
+  --g-water-p: color-mix(in srgb, var(--g-water) 22%, var(--paper));
+  --g-day-p: color-mix(in srgb, var(--g-day) 22%, var(--paper));
+  --g-night-p: color-mix(in srgb, var(--g-night) 22%, var(--paper));
   margin: 1.4rem 0;
   color: var(--ink);
 }
@@ -39,10 +46,11 @@
 .guide-part [fill="#faf8f4"], .guide-part [fill="#f5f0e8"], .guide-text [fill="#faf8f4"] { fill: var(--paper); }
 .guide-part [stroke="#f5f0e8"], .guide-part [stroke="#faf8f4"] { stroke: var(--paper); }
 .guide-part [fill="#e8dfd3"] { fill: var(--paper-deep); }
-.guide-part [fill="#f5e7c4"] { fill: var(--g-summer-p); }
-.guide-part [fill="#e4d9e8"] { fill: var(--g-winter-p); }
-.guide-part [fill="#e4e9d1"] { fill: var(--g-spring-p); }
-.guide-part [fill="#f1d6c7"] { fill: var(--g-autumn-p); }
+.guide-part [fill="#f5e7c4"] { fill: var(--g-day-p); } /* day and waxing; air shares its gold */
+.guide-part [fill="#e4d9e8"] { fill: var(--g-night-p); }
+.guide-part [fill="#f1d6c7"] { fill: var(--g-fire-p); }
+.guide-part [fill="#e4e9d1"] { fill: var(--g-earth-p); }
+.guide-part [fill="#d8e5ee"] { fill: var(--g-water-p); }
 
 /* the text around the parts */
 .guide-text .phase { display: inline-block; width: 1.25rem; height: 1.25rem; vertical-align: -0.25rem; margin-right: 0.45rem; }
@@ -79,10 +87,26 @@
 
 /* the guide's own rules for its drawings, tables and forms */
 .guide-part .wave { width: 100%; height: auto; display: block; }
-.guide-part .wave .sp { fill: var(--g-spring-m); }
-.guide-part .wave .su { fill: var(--g-summer-m); }
-.guide-part .wave .au { fill: var(--g-autumn-m); }
-.guide-part .wave .wi { fill: var(--g-winter-m); }
+/* each sign a pale tint of its element, edged along the Sun's path in the full colour */
+.guide-part .wave polygon.e-fi, .guide-part .fig .el-key .e-fi { fill: var(--g-fire-p); }
+.guide-part .wave polygon.e-wa, .guide-part .fig .el-key .e-wa { fill: var(--g-water-p); }
+.guide-part .wave polygon.e-ai, .guide-part .fig .el-key .e-ai { fill: var(--g-air-p); }
+.guide-part .wave polygon.e-ea, .guide-part .fig .el-key .e-ea { fill: var(--g-earth-p); }
+.guide-part .wave .edge { fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.guide-part .wave .edge.e-fi, .guide-part .fig .el-key .e-fi { stroke: var(--g-fire); }
+.guide-part .wave .edge.e-ea, .guide-part .fig .el-key .e-ea { stroke: var(--g-earth); }
+.guide-part .wave .edge.e-ai, .guide-part .fig .el-key .e-ai { stroke: var(--g-air); }
+.guide-part .wave .edge.e-wa, .guide-part .fig .el-key .e-wa { stroke: var(--g-water); }
+.guide-part .fig .el-key { margin: .5rem 0 .3rem; font-size: .86rem; color: var(--g-ink, var(--ink-soft)); }
+.guide-part .fig .el-key p { margin: 0 0 .3rem; }
+.guide-part .fig .el-key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; }
+.guide-part .fig .el-key li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; }
+.guide-part .fig .el-key svg { width: 15px; height: 15px; flex: none; margin: 0; }
+.guide-part .fig .el-key rect { stroke-width: 2; }
+.guide-part .fig .el-key b { color: var(--g-dark); font-weight: 600; }
+.guide-part .fig .el-key .g { letter-spacing: .12em; }
+.guide-part .fig .el-key .el-fire { color: var(--g-fire); } .guide-part .fig .el-key .el-earth { color: var(--g-earth); }
+.guide-part .fig .el-key .el-air { color: var(--g-air); } .guide-part .fig .el-key .el-water { color: var(--g-water); }
 .guide-part .wave .curve { fill: none; stroke: var(--g-dark); stroke-width: 1.4; }
 .guide-part .wave .axis { stroke: var(--g-dark); stroke-width: 1; }
 .guide-part .wave .div { stroke: var(--g-parchment); stroke-width: 1; opacity: 0.7; }
@@ -143,33 +167,38 @@
 .guide-part .yr td { padding-block: 0.12rem; }
 .guide-part .yr td:first-child, .guide-part  .yr td:nth-child(2), .guide-part  .yr td:last-child { white-space: nowrap; }
 .guide-part td.sym { width: 2rem; text-align: center; font-size: 1rem; }
-.guide-part .fig .cell.s-sp, .guide-part  .fig .tint.s-sp { fill: var(--g-spring-p); }
-.guide-part .fig .cell.s-su, .guide-part  .fig .tint.s-su { fill: var(--g-summer-p); }
-.guide-part .fig .cell.s-au, .guide-part  .fig .tint.s-au { fill: var(--g-autumn-p); }
-.guide-part .fig .cell.s-wi, .guide-part  .fig .tint.s-wi { fill: var(--g-winter-p); }
-.guide-part .fig .cell.s-sp, .guide-part  .fig .cell.s-su, .guide-part  .fig .cell.s-au, .guide-part  .fig .cell.s-wi { stroke: var(--g-dark); stroke-width: 1; }
-.guide-part .fig .here { fill: var(--g-autumn-m); stroke: var(--g-dark); stroke-width: 1.6; }
-.guide-part .fig .tint { stroke: none; }
-.guide-part tr.s-sp td { background: var(--g-spring-p); }
-.guide-part tr.s-su td { background: var(--g-summer-p); }
-.guide-part tr.s-au td { background: var(--g-autumn-p); }
-.guide-part tr.s-wi td { background: var(--g-winter-p); }
-.guide-part tr[class^="s-"] td:first-child { box-shadow: inset 3px 0 0 var(--g-sc); padding-left: 0.5rem; }
-.guide-part tr.s-sp { --sc: var(--g-spring); }
-.guide-part tr.s-su { --sc: var(--g-summer); }
-.guide-part tr.s-au { --sc: var(--g-autumn); }
-.guide-part tr.s-wi { --sc: var(--g-winter); }
+.guide-part .fig .cell.e-fi, .guide-part .fig .tint.e-fi { fill: var(--g-fire-p); }
+.guide-part .fig .cell.e-ea, .guide-part .fig .tint.e-ea { fill: var(--g-earth-p); }
+.guide-part .fig .cell.e-ai, .guide-part .fig .tint.e-ai { fill: var(--g-air-p); }
+.guide-part .fig .cell.e-wa, .guide-part .fig .tint.e-wa { fill: var(--g-water-p); }
+.guide-part .fig .here { stroke: var(--g-dark); stroke-width: 1.6; }
+.guide-part .fig .here.e-fi { fill: var(--g-fire-m); }
+.guide-part .fig .here.e-ea { fill: var(--g-earth-m); }
+.guide-part .fig .here.e-ai { fill: var(--g-air-m); }
+.guide-part .fig .here.e-wa { fill: var(--g-water-m); }
+
+.guide-part tr.e-fi td { background: var(--g-fire-p); }
+.guide-part tr.e-ea td { background: var(--g-earth-p); }
+.guide-part tr.e-ai td { background: var(--g-air-p); }
+.guide-part tr.e-wa td { background: var(--g-water-p); }
+
+.guide-part tr.e-fi { --sc: var(--g-fire); }
+.guide-part tr.e-ea { --sc: var(--g-earth); }
+.guide-part tr.e-ai { --sc: var(--g-air); }
+.guide-part tr.e-wa { --sc: var(--g-water); }
 .guide-part .sw { display: inline-block; width: 0.62rem; height: 0.62rem; border-radius: 50%; margin-right: 0.45rem; vertical-align: -0.02rem; }
-.guide-part .sw.s-sp { background: var(--g-spring); }
-.guide-part .sw.s-su { background: var(--g-summer); }
-.guide-part .sw.s-au { background: var(--g-autumn); }
-.guide-part .sw.s-wi { background: var(--g-winter); }
+.guide-part .sw.e-fi { background: var(--g-fire); }
+.guide-part .sw.e-ea { background: var(--g-earth); }
+.guide-part .sw.e-ai { background: var(--g-air); }
+.guide-part .sw.e-wa { background: var(--g-water); }
+.guide-part .fig .tint { stroke: none; }
+.guide-part tr[class^="e-"] td:first-child { box-shadow: inset 3px 0 0 var(--g-sc); padding-left: 0.5rem; }
 .guide-part .quarter { width: 100%; height: auto; display: block; }
 .guide-part .quarter .band { stroke: none; }
-.guide-part .quarter .b0 { fill: var(--g-spring-p); }
-.guide-part .quarter .b1 { fill: #edf0dd; }
-.guide-part .quarter .b2 { fill: var(--g-spring-p); }
-.guide-part .quarter .curve { fill: none; stroke: var(--g-spring); stroke-width: 2.4; stroke-linecap: round; }
+.guide-part .quarter .b0 { fill: var(--g-fire-p); }
+.guide-part .quarter .b1 { fill: var(--g-earth-p); }
+.guide-part .quarter .b2 { fill: var(--g-air-p); }
+.guide-part .quarter .curve { fill: none; stroke: var(--g-fire); stroke-width: 2.4; stroke-linecap: round; }
 .guide-part .quarter .lvl { stroke: var(--g-ink); stroke-width: 0.8; stroke-dasharray: 2 3; opacity: 0.7; }
 .guide-part .quarter .ax { stroke: var(--g-dark); stroke-width: 1; }
 .guide-part .quarter .rise { stroke: var(--g-dark); stroke-width: 1.2; }

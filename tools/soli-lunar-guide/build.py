@@ -74,11 +74,11 @@ page = f"""<!doctype html>
   <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
   <link rel="stylesheet" href="/site-menu-v1.css">
   <link rel="stylesheet" href="/navigation-v2.css">
-  <link rel="stylesheet" href="/shape-v1.css?v=20261201a">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261210a">
   <link rel="stylesheet" href="/The-Living-Year/circle-hero-v1.css">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261205d">
+  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261210c">
   <style>
     .guide-mark {{ width: min(15rem, 60vw); height: auto; display: block; margin: 0 auto; }}
     .guide-after .formkit-form {{ width: 100% !important; max-width: none !important; margin: 1.1rem 0 0 !important; padding: 0 !important; background: transparent !important; border: 0 !important; }}
@@ -155,7 +155,7 @@ page = f"""<!doctype html>
           </div>
         </form>
         <nav class="threshold" aria-label="Where next">
-          <a class="t-gather" href="/The-Living-Year/keeping-the-year/"><span>Gather</span><b>Keeping the Year, the Circle →</b></a>
+          <a class="t-gather" href="/The-Living-Year/keeping-the-year/"><span>Gather</span><b>True Time, the Circle →</b></a>
           <a class="t-gather" href="/The-Living-Year/"><span>The year</span><b>The Living Year →</b></a>
         </nav>
       </div>

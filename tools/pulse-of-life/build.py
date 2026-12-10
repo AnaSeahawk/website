@@ -73,12 +73,12 @@ page = f"""<!doctype html>
   <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
   <link rel="stylesheet" href="/site-menu-v1.css">
   <link rel="stylesheet" href="/navigation-v2.css">
-  <link rel="stylesheet" href="/shape-v1.css?v=20261201a">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261210a">
   <link rel="stylesheet" href="/The-Living-Year/circle-hero-v1.css">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261205d">
-  <link rel="stylesheet" href="/The-Living-Year/pulse-of-life/programme-v1.css?v=20261205a">
+  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261210c">
+  <link rel="stylesheet" href="/The-Living-Year/pulse-of-life/programme-v1.css?v=20261210a">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the programme</a>
@@ -107,7 +107,7 @@ page = f"""<!doctype html>
           <p class="hero-deck"><span class="editorial-line">{html.escape(deck)}</span></p>
         </div>
         <figure class="work-photo">
-          <img class="programme-cover" src="/assets/pulse-of-life/cover.webp" alt="Watercolour: a nearly full Moon above the low winter Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars.">
+          <img class="programme-cover" src="/assets/pulse-of-life/cover.webp" alt="Watercolour: a nearly full Moon above the low Sun rising over violet hills, snowy pine branches in front, framed by a ring of crescents and gold stars.">
         </figure>
       </div>
     </header>

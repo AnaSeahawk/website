@@ -1,8 +1,8 @@
 ---
 title: The Pulse of Life
-eyebrow: Prelude · The Winter Gate
+eyebrow: Prelude · The Sun enters Capricorn
 deck: Renewal and Revelation
-description: "The Pulse of Life, a Circle of The Living Year at the winter gate, Monday 21 December 2026, 14:30–16:30 CST. The whole programme, free to read."
+description: "The Pulse of Life, a Circle of The Living Year as the Sun enters Capricorn, Monday 21 December 2026, 14:30–16:30 CST. The whole programme, free to read."
 ---
 
 ::: line
@@ -41,7 +41,7 @@ The light of a day, rising and setting. The Moon, filling and emptying. The seas
 
 With attention back on the cycles themselves, time begins to show qualities as well as quantities. Each moment sits somewhere inside a larger unfolding, carrying something of what came before and something of what is still to come.
 
-Two of these rhythms meet on this afternoon. The Sun reaches the turning point of its year, the winter gate. The Moon, three days from full, is nearing the height of its month. Two cycles, each at its own stage, in the same sky:
+Two of these rhythms meet on this afternoon. The Sun reaches the turning point of its year and enters Capricorn. The Moon, three days from full, is nearing the height of its month. Two cycles, each at its own stage, in the same sky:
 
 ::: when
 [Monday 21 December 2026 · 14:50 CST]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
@@ -57,25 +57,25 @@ The sky is our timekeeper.
 Act I
 :::
 
-## The Sun at the gate
+## The Sun enters Capricorn
 
 [[part: year-as-a-wave]]
 
-Through the year the Sun rides north and south of the celestial equator, and the guide draws that ride as a wave. Spring and summer lift above the line, cresting at the Cancer gate; autumn and winter run south of it. On this afternoon the Sun reaches the lowest point of the wave: 1º ♑︎, the winter gate.
+Through the year the Sun rides north and south of the celestial equator, and the guide draws that ride as a wave. From Aries to Libra the wave lifts above the line, cresting as the Sun enters Cancer; from Libra back to Aries it runs south of it. On this afternoon the Sun reaches the lowest point of the wave: 1º ♑︎, as it enters Capricorn.
 
 ::: when
 [21 December 2026 · 14:50 CST]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
 :::
 
-The old word for it is *solstice*, the Sun standing. For a few days its noon height barely changes, as if the year were holding its breath. North of the equator this is the longest night and the shortest day; at noon the Sun stands lowest in the southern sky and every shadow is the longest of the year. Then the light begins its return.
+The old word for it is *solstice*, the Sun standing. For a few days its noon height barely changes, as if the year were holding its breath. North of the equator this is the longest night and the shortest day; at noon the Sun stands lowest in the southern sky and every shadow is the longest of the year. Then the light begins its return. South of the equator it is the other way round: the longest day, the shortest night, the Sun at its highest.
 
 :::: pair
 [[part: the-analemma]]
 
 ::: {}
-The analemma shows the same moment another way. Marked at one clock hour through a whole year, the Sun draws a tall figure of eight; the winter gate is its southern tip, the bottom of the loop, where the Sun turns back north.
+The analemma shows the same moment another way. Marked at one clock hour through a whole year, the Sun draws a tall figure of eight; 1º ♑︎ is its southern tip, the bottom of the loop, where the Sun turns back north.
 
-A turning point, then, and a threshold. The Sun at the gate is the start of the climb back toward the light, though nothing of that climb is visible yet. Winter is the season when things take form out of sight: a time to gather what the year has given, to notice what has ripened, and to sense what wants to be carried forward.
+A turning point, then, and a threshold. Entering Capricorn, the Sun begins its climb back north, though nothing of that climb is visible yet. Capricorn opens the quarter when things take form out of sight: a time to gather what the year has given, to notice what has ripened, and to sense what wants to be carried forward.
 :::
 ::::
 
@@ -89,13 +89,13 @@ Act II
 
 ## The Moon nearly full
 
-[[part: two-zodiacs-at-the-gate]]
+[[part: two-zodiacs-at-capricorn]]
 
 The Sun's year is a cycle of position: one body moving through the zodiac. The Moon's month is a cycle of relationship: the changing angle between the Moon and the Sun, seen from the Earth. Dane Rudhyar called it soli-lunar and read its eight phases as the stages of a single unfolding. The Soli Lunar Guide carries his beginning further, with a zodiac of its own that starts at every New Moon.
 
 [[part: table-lun]]
 
-At the gate the Moon stands in the 150º of the lunation, waxing gibbous: 30º ♌︎ in the inner zodiac, 30º ♉︎ on the outer ring. The last degree of a sign on both rings.
+As the Sun enters Capricorn, the Moon stands in the 150º of the lunation, waxing gibbous: 30º ♌︎ in the inner zodiac, 30º ♉︎ on the outer ring. The last degree of a sign on both rings.
 
 [[part: the-eight-phases]]
 
@@ -114,12 +114,12 @@ Act III
 ## Renewal and revelation
 
 ::: lead
-The solar light reaches its seasonal low while the lunar light nears its fullest. One cycle is turning toward renewal; the other is approaching revelation.
+The solar wave reaches its low while the lunar light nears its fullest. One cycle is turning toward renewal; the other is approaching revelation.
 :::
 
 [[part: the-two-forces]]
 
-In *The Pulse of Life* (1942), the book this Circle is named in honour of, Dane Rudhyar reads the year as the interplay of two forces. A Day-force, the pull toward the individual, toward difference and self; a Night-force, the pull toward the whole, toward relationship and shared life. Through the year they rise and fall against each other. At the winter gate the Night-force stands at its height, and inside that height the first stir of a new individual impulse begins. Every culmination holds the seed of the next movement.
+In *The Pulse of Life* (1942), the book this Circle is named in honour of, Dane Rudhyar reads the year as the interplay of two forces. A Day-force, the pull toward the individual, toward difference and self; a Night-force, the pull toward the whole, toward relationship and shared life. Through the year they rise and fall against each other. As the Sun enters Capricorn, the Night-force stands at its height, and inside that height the first stir of a new individual impulse begins. Every culmination holds the seed of the next movement.
 
 A life never runs on one cycle alone. Something can be beginning while something else is ripening; something returning while something else takes shape for the first time. On this afternoon the sky shows it plainly: the Sun at a threshold of renewal, the Moon nearing a moment of revelation, both at once.
 
@@ -149,7 +149,7 @@ In hand
 
 Two small brass instruments will be passed in front of the camera during the Circle.
 
-**The ring dial** is a pocket sundial. Hung from its cord and turned to the Sun, it lets a single point of light fall on a scale inside the ring, and the hour is read from where it lands. It needs nothing but the Sun and the day's place in the year. At the winter gate, ☉︎ 1º ♑︎, its slider is set to the very end of the date scale, where the Sun's year turns.
+**The ring dial** is a pocket sundial. Hung from its cord and turned to the Sun, it lets a single point of light fall on a scale inside the ring, and the hour is read from where it lands. It needs nothing but the Sun and the day's place in the year. As the Sun enters Capricorn, ☉︎ 1º ♑︎, its slider is set to the very end of the date scale, where the Sun's year turns.
 
 **The nocturnal** tells the hour by night. Held up to the north, its arm is turned to line up with the stars that wheel around the Pole Star, and the hour is read from the dial. One instrument for the Sun, one for the stars: between them, the whole day.
 
@@ -201,7 +201,7 @@ Six speaking seats in the inner ring, Ana's and Li's among them, and the open se
 A little presenting, then the floor opens, then back to the slides. Between the acts there is time to listen, to speak, or to step away for a glass of water without missing a slide.
 
 ::: note
-*Times are a working order; they settle once the slides are made, keeping the winter gate inside Act I.*
+*Times are a working order; they settle once the slides are made, keeping the Sun’s entry into Capricorn inside Act I.*
 :::
 
 ::: kicker
@@ -224,7 +224,7 @@ It is in the unfolding that the magic happens.
 For reference
 :::
 
-## The sky at the gate
+## The sky as the Sun enters Capricorn
 
 ::: when
 [Monday 21 December 2026 · 14:50 CST · 20:50 UT]{.cal} [5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎]{.dl}
