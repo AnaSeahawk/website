@@ -22,9 +22,9 @@ One cycle is turning toward renewal. The other is approaching revelation.
 
 With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying the language of the sky down into ordinary days, where it can be learned, spoken and lived: a guide for anyone setting out to read it.
 
-Speaking seats, each held with a contribution of US$10. Listening seats, US$5.
+Speaking seats, each held with a contribution of US$10. For this first Circle the listening seats are free, offered in the spirit of dāna; a gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
 
-[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
+[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
 
 [How a Witnessed Circle is held →](/conversations/#held){.ev-more}
 :::
@@ -245,9 +245,9 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 
 **Monday 21 December 2026 · 14:30–16:30 CST · 20:30–22:30 UT** · by video
 
-Speaking seats, each held with a contribution of US$10. Listening seats, US$5.
+Speaking seats, each held with a contribution of US$10. For this first Circle the listening seats are free, offered in the spirit of dāna; a gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
 
-[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · US$5](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
+[Speaking seat · US$10](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
 
 [How a Witnessed Circle is held →](/conversations/#held){.ev-more}
 :::
