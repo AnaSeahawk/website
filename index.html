@@ -73,17 +73,59 @@
       letter-spacing: 0.01em;
     }
     @media (max-width: 560px) { .hero-subtitle { font-size: 0.98rem; } }
-    /* Coming up: the next calls, as cards, right under the arrival. */
-    .coming { padding-block: clamp(1.75rem, 4vw, 2.75rem) 0; }
-    .coming__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin-top: .6rem; }
-    .coming-card { display: grid; grid-template-columns: minmax(0, 42%) 1fr; gap: 1rem; align-items: center; padding: .7rem; border: 1px solid var(--line); border-top: 3px solid var(--door-gather); border-radius: 4px; background: var(--surface-wash, transparent); color: inherit; text-decoration: none; }
-    .coming-card:hover, .coming-card:focus-visible { box-shadow: var(--interactive-shadow); }
-    .coming-card img { display: block; width: 100%; height: auto; border-radius: 2px; }
-    .coming-card > span { display: grid; gap: .4rem; }
-    .coming-card b { font-family: var(--display); font-weight: 600; font-size: 1.35rem; line-height: 1.15; }
-    .coming-card > span > span { color: var(--ink-soft); font-size: .95rem; line-height: 1.45; }
-    .coming-card i { font-style: normal; font-weight: 600; }
-    .coming__all { margin: 1rem 0 0; }
+    /* Socials: a small row of round icons, under the name and again at the foot. */
+    .social-row { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .85rem; }
+    .social-row a { display: grid; place-items: center; width: 2.35rem; height: 2.35rem; border: 1px solid var(--line); border-radius: 50%; color: var(--ink-soft); transition: color .18s ease, border-color .18s ease, transform .18s ease; }
+    .social-row a:hover, .social-row a:focus-visible { color: var(--gold); border-color: var(--gold); transform: translateY(-2px); }
+    .social-row svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .hero { margin-bottom: 11.5rem; }
+    @media (max-width: 720px) { .hero { margin-bottom: 11rem; } .hero-card { bottom: -9rem; } }
+
+    /* The Living Year door holds the next gatherings, small. The title link stretches over the card. */
+    .door--gather { transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+    .door--gather:hover, .door--gather:focus-within { transform: translateY(-3px); border-color: var(--door-accent); box-shadow: var(--interactive-shadow); }
+    .door__link { color: inherit; text-decoration: none; }
+    .door__link::after { content: ''; position: absolute; inset: 0; z-index: 2; }
+    .door__events { position: relative; z-index: 3; display: grid; gap: .6rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); }
+    .door__events-h { color: var(--ink-soft); font-size: .7rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+    .mini-event { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); gap: .75rem; align-items: center; color: var(--ink); text-decoration: none; }
+    .mini-event img { width: 3.4rem; height: 4.25rem; object-fit: cover; border-radius: 3px; border: 1px solid var(--line); }
+    .mini-event > span { display: grid; gap: .1rem; }
+    .mini-event b { font-family: var(--display); font-weight: 600; font-size: 1.08rem; line-height: 1.15; }
+    .mini-event small { color: var(--ink-soft); font-size: .82rem; }
+    .mini-event .btn-details { padding: .28rem .8rem; margin-top: .3rem; font-size: .84rem; }
+
+    /* The guide, as one slim band. */
+    #guide { padding-block: 0; }
+    .gift-band { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.25rem 2.5rem; align-items: center; padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 2rem); color: var(--paper); background: var(--ink); border-radius: 6px; }
+    .gift-band__head { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: 1rem; align-items: center; }
+    .gift-band__mark { width: 4.25rem; height: auto; }
+    .gift-band h2 { margin: 0 0 .2rem; font-family: var(--display); font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 500; line-height: 1.1; }
+    .gift-band p { margin: 0; color: rgba(248, 244, 233, .74); font-size: .95rem; }
+    .gift-band p a { color: var(--gold-bright); white-space: nowrap; }
+    .gift-band .formkit-form .formkit-input, .gift-band .formkit-form .formkit-submit { border-radius: 999px !important; min-height: 44px !important; }
+    .gift-band .formkit-form .formkit-input { padding-inline: 1.1rem !important; }
+    @media (max-width: 820px) {
+      .gift-band { grid-template-columns: 1fr; }
+      .gift-band .formkit-form .formkit-fields { grid-template-columns: 1fr 1fr !important; }
+      .gift-band .formkit-form .formkit-submit { grid-column: 1 / -1; }
+    }
+    @media (max-width: 420px) { .gift-band .formkit-form .formkit-fields { grid-template-columns: 1fr !important; } }
+
+    /* One calm ending: sister sites, socials, giving. */
+    .closing-band { padding-block: clamp(2.5rem, 5vw, 3.5rem) 0; }
+    .closing-band .sisters { gap: 1rem 2rem; }
+    @media (min-width: 821px) { .closing-band .sisters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; } }
+    .closing-band__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+    .closing-band__row .social-row { margin: 0; }
+    .give { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .6rem; }
+    .give p { margin: 0 .4rem 0 0; color: var(--ink-soft); font-size: .92rem; }
+    .give-pill { display: inline-block; padding: .35rem .95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: .88rem; text-decoration: none; transition: border-color .18s ease, color .18s ease; }
+    .give-pill:hover, .give-pill:focus-visible { border-color: var(--gold); color: var(--gold); }
+    .give__pills { display: inline-flex; gap: .5rem; }
+    .site-footer { margin-top: 2rem; }
+    .site-footer .footer-emblem { width: 4.5rem; height: 4.5rem; }
+    @media (prefers-reduced-motion: reduce) { .social-row a, .door--gather { transition: none; } }
   </style>
 </head>
 <body>
@@ -102,6 +144,13 @@
         <h1 class="hero-name">Ana Seahawk</h1>
         <p class="hero-statement">Living as Art</p>
         <p class="hero-subtitle">where nature, individuality and creative expression meet</p>
+        <nav class="social-row" aria-label="Ana Seahawk elsewhere">
+          <a href="https://www.youtube.com/@AnaSeahawk" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"></path></svg></a>
+          <a href="https://www.instagram.com/anaseahawk" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg></a>
+          <a href="https://t.me/AnaSeahawk" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11.2l6.2 2.2L18 7.5l-6.8 7.4 7.3 5.1z"></path><path d="m11.2 14.9-.9 4.6 2.6-3.4"></path></svg></a>
+          <a href="https://www.facebook.com/AnaSeahawk" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M15 7.8h-1.6a2 2 0 0 0-2 2V21M8.8 13h5.6"></path></svg></a>
+          <a href="https://x.com/AnaSeahawk" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19 4l-5.9 6.8M10.6 13.4 5 20"></path></svg></a>
+        </nav>
       </div>
     </div>
   </header>
@@ -110,23 +159,6 @@
     <div class="sky-band" data-sky hidden>
       <p class="shell sky-line"><b>Today</b> <span data-sky-text></span></p>
     </div>
-
-    <section class="coming" aria-labelledby="coming-h">
-      <div class="shell">
-        <p class="eyebrow" id="coming-h">Coming up</p>
-        <div class="coming__grid">
-          <a class="coming-card" href="https://mother-spirit.com/gatherings/open-circle/">
-            <img src="/assets/conversations/mother-spirit-open-circle-2026-12-13.webp" width="800" height="1000" loading="lazy" alt="Ana Seahawk laughing with her hands on her heart, in a city garden in autumn light, pigeons rising around her">
-            <span><b>Mother Spirit · Open Circle</b><span>Sunday 13 December, 17:00 UT, online. <em>The Wisdom We Gather Along the Way</em>, hosted by Ana Seahawk. Free, in the spirit of dāna.</span><i class="btn-details">Details and registration →</i></span>
-          </a>
-          <a class="coming-card" href="/The-Living-Year/pulse-of-life/">
-            <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, under the title The Pulse of Life, hosted by Ana Seahawk with Li Goldragon">
-            <span><b>The Pulse of Life</b><span>Monday 21 December, 20:30 UT, online, as the Sun enters Capricorn. Hosted by Ana Seahawk with Li Goldragon, astrologer.</span><i class="btn-details">The programme and seats →</i></span>
-          </a>
-        </div>
-        <p class="coming__all"><a href="/conversations/#circles">All Circles and conversations →</a></p>
-      </div>
-    </section>
 
     <section class="section">
       <div class="shell intro-grid">
@@ -150,13 +182,23 @@
       </div>
 
       <div class="shell doors">
-        <a class="door door--gather" href="/The-Living-Year/">
+        <div class="door door--gather">
           <img class="door__pic door__pic--mark" src="/assets/home/living-year.webp" width="192" height="192" alt="" loading="lazy">
           <span class="door__verb">Gather</span>
-          <h3>The Living Year</h3>
+          <h3><a class="door__link" href="/The-Living-Year/">The Living Year</a></h3>
           <p>Circles through the turning year, kept by the Sun and the Moon. The year opens when the Sun enters Aries, in March 2027.</p>
-          <p class="door__next"><span>Next on the calendar</span>Mother Spirit Open Circle · Sunday 13 December<br>The Pulse of Life · Monday 21 December<br>Last gathered: Women’s Shivambu Circle · Friday 11 December</p>
-        </a>
+          <div class="door__events">
+            <span class="door__events-h">Next on the calendar</span>
+            <a class="mini-event" href="https://mother-spirit.com/gatherings/open-circle/">
+              <img src="/assets/conversations/mother-spirit-open-circle-2026-12-13.webp" width="800" height="1000" loading="lazy" alt="">
+              <span><b>Mother Spirit · Open Circle</b><small>Sunday 13 December · 17:00 UT · free</small><i class="btn-details">Details →</i></span>
+            </a>
+            <a class="mini-event" href="/The-Living-Year/pulse-of-life/">
+              <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="">
+              <span><b>The Pulse of Life</b><small>Monday 21 December · 20:30 UT</small><i class="btn-details">Details →</i></span>
+            </a>
+          </div>
+        </div>
         <a class="door door--read" href="/Writing/">
           <img class="door__pic" src="/assets/home/writing.webp" width="192" height="192" alt="" loading="lazy">
           <span class="door__verb">Read</span>
@@ -164,26 +206,26 @@
           <p>Sovereign Biophysics, Śivāmbu, Āyurveda and Urbaculture. Everyday practice and the research that grows alongside it, open to everyone.</p>
           <p class="door__next"><span>Begin with</span>Sovereign Biophysics: How to Read This Archive</p>
         </a>
-        <a class="door door--talk" href="/conversations/">
+        <a class="door door--talk" href="/conversations/#book">
           <img class="door__pic" src="/assets/home/conversations-seated.webp" width="228" height="228" alt="" loading="lazy">
           <span class="door__verb">Talk</span>
           <h3>Conversations &amp; Circles</h3>
           <p>Conversations one to one, and Circles around one subject, by video, wherever you are.</p>
-          <p class="door__next"><span>In the year’s first lunation</span>The Living Waters · from Aries</p>
+          <p class="door__next"><span>Book a time</span>One to one, or a Circle for your group</p>
         </a>
       </div>
     </section>
 
-    <section class="section section--paper" id="guide">
-      <div class="shell field-letter gift-letter">
-        <div>
-          <p class="eyebrow">A gift at the door</p>
-          <h2>The Soli Lunar Guide</h2>
-          <p>How to date any notebook by the Sun and the Moon: where the Sun stands in its year, the phase of the Moon, and the place on Earth where the page was written. Free, and the way into the True Time Circle. <a href="/The-Living-Year/guide/">Read the whole guide&nbsp;→</a></p>
-          <p>Leave an email, and the guide arrives as a welcome: one click in the first email confirms the address and opens the A5 edition, ready to print and keep. A letter follows at each new moon, with word of new Circles and writing, and between new moons a short note whenever a Circle or call is set at short notice. Unsubscribe at any time.</p>
+    <section class="section" id="guide">
+      <div class="shell gift-band">
+        <div class="gift-band__head">
+          <img class="gift-band__mark" src="/assets/living-year-roundel-360.webp" width="351" height="360" alt="" loading="lazy">
+          <div>
+            <h2>The Soli Lunar Guide</h2>
+            <p>Date any page by the Sun and the Moon. Free. <a href="/The-Living-Year/guide/">Read the guide&nbsp;→</a></p>
+          </div>
         </div>
         <div>
-          <img class="gift-mark" src="/assets/living-year-roundel-360.webp" srcset="/assets/living-year-roundel-360.webp 351w, /assets/living-year-roundel.webp 703w" sizes="10rem" width="351" height="360" alt="" loading="lazy">
           <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
           <form action="https://app.kit.com/forms/10224590/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10224590" data-uid="78f97b8f73" data-format="inline" data-version="5" min-width="400 500 600 700 800">
             <div data-style="clean">
@@ -195,7 +237,7 @@
                 </div>
                 <div class="formkit-field">
                   <label class="visually-hidden" for="field-name">First name</label>
-                  <input id="field-name" class="formkit-input" name="fields[first_name]" placeholder="first name" type="text">
+                  <input id="field-name" class="formkit-input" name="fields[first_name]" placeholder="name (optional)" type="text">
                 </div>
                 <button data-element="submit" class="formkit-submit" type="submit">
                   <span class="formkit-spinner" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -208,7 +250,7 @@
       </div>
     </section>
 
-    <section class="section" id="sisters">
+    <section class="closing-band" id="sisters">
       <div class="shell">
         <p class="eyebrow">Sister sites</p>
         <ul class="sisters">
@@ -216,41 +258,18 @@
           <li><img class="sister-pic" src="/assets/home/water-of-life.webp" width="192" height="192" alt="" loading="lazy"><a href="https://water.mother-spirit.com/" target="_blank" rel="noopener">The Water of Life ↗</a><small>A cooperative archive of observations</small></li>
           <li><img class="sister-pic" src="/assets/home/womens-circle.webp" width="192" height="192" alt="" loading="lazy"><a href="https://circle.mother-spirit.com/" target="_blank" rel="noopener">Women’s Shivambu Circle ↗</a><small>A gathering for women, online</small></li>
         </ul>
-      </div>
-    </section>
-
-    <section class="section section--follow" id="follow">
-      <div class="shell">
-        <p class="eyebrow">Follow along</p>
-        <h2 class="follow-title">Elsewhere, too.</h2>
-        <div class="social-grid">
-          <a class="social-tile" href="https://www.youtube.com/@AnaSeahawk" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"></path></svg>
-            <span class="social-tile__name">YouTube</span>
-          </a>
-          <a class="social-tile" href="https://www.instagram.com/anaseahawk" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg>
-            <span class="social-tile__name">Instagram</span>
-          </a>
-          <a class="social-tile" href="https://t.me/AnaSeahawk" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11.2l6.2 2.2L18 7.5l-6.8 7.4 7.3 5.1z"></path><path d="m11.2 14.9-.9 4.6 2.6-3.4"></path></svg>
-            <span class="social-tile__name">Telegram</span>
-          </a>
-          <a class="social-tile" href="https://www.facebook.com/AnaSeahawk" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M15 7.8h-1.6a2 2 0 0 0-2 2V21M8.8 13h5.6"></path></svg>
-            <span class="social-tile__name">Facebook</span>
-          </a>
-          <a class="social-tile" href="https://x.com/AnaSeahawk" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19 4l-5.9 6.8M10.6 13.4 5 20"></path></svg>
-            <span class="social-tile__name">X</span>
-          </a>
-        </div>
-        <div class="support-block">
-          <p class="eyebrow">Support the work</p>
-          <p>Much of this work is offered freely. If it has meant something to you, you are welcome to give in return.</p>
-          <div class="support-links">
-            <a class="button" href="https://www.paypal.com/paypalme/vivarium" target="_blank" rel="noopener">Give by PayPal</a>
-            <a class="button" href="https://wise.com/pay/me/joannel78" target="_blank" rel="noopener">Give by Wise</a>
+        <div class="closing-band__row" id="follow">
+          <nav class="social-row" aria-label="Follow along">
+            <a href="https://www.youtube.com/@AnaSeahawk" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"></path></svg></a>
+            <a href="https://www.instagram.com/anaseahawk" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg></a>
+            <a href="https://t.me/AnaSeahawk" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11.2l6.2 2.2L18 7.5l-6.8 7.4 7.3 5.1z"></path><path d="m11.2 14.9-.9 4.6 2.6-3.4"></path></svg></a>
+            <a href="https://www.facebook.com/AnaSeahawk" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M15 7.8h-1.6a2 2 0 0 0-2 2V21M8.8 13h5.6"></path></svg></a>
+            <a href="https://x.com/AnaSeahawk" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19 4l-5.9 6.8M10.6 13.4 5 20"></path></svg></a>
+          </nav>
+          <div class="give">
+            <p>Much of this work is offered freely.</p>
+            <span class="give__pills"><a class="give-pill" href="https://www.paypal.com/paypalme/vivarium" target="_blank" rel="noopener">Give by PayPal</a>
+            <a class="give-pill" href="https://wise.com/pay/me/joannel78" target="_blank" rel="noopener">Give by Wise</a></span>
           </div>
         </div>
       </div>
@@ -266,11 +285,6 @@
         <p>© Ana Seahawk</p>
       </div>
     </div>
-    <nav class="footer-links" aria-label="Elsewhere">
-      <a href="#follow">Follow along</a>
-      <a href="/The-Living-Year/guide/">The Soli Lunar Guide</a>
-      <a href="/conversations/">Conversations &amp; Circles</a>
-    </nav>
   </footer>
   <script src="theme-v1.js" defer=""></script>
 
