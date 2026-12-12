@@ -1,0 +1,50 @@
+/* Sources, bibliographies and notes fold away under one line. Shared by every page that has them. */
+
+.sources-fold {
+  margin: 1.5rem 0 2rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.sources-fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  color: var(--gold);
+  font-family: var(--body);
+  font-size: .74rem;
+  font-weight: 600;
+  letter-spacing: .16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  list-style: none;
+  cursor: pointer;
+}
+
+.sources-fold > summary::-webkit-details-marker { display: none; }
+
+.sources-fold > summary::after {
+  content: "+";
+  font-family: var(--display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.sources-fold[open] > summary::after { content: "−"; }
+
+.sources-fold > summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.sources-fold > summary:hover { color: var(--ink); }
+
+.sources-fold__body { padding: .2rem 0 1rem; }
+
+@media print {
+  .sources-fold > summary::after { content: ""; }
+}
