@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="/shape-v1.css?v=20261206a">
   <link rel="stylesheet" href="/page-hero-pair-v1.css">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
+  <link rel="stylesheet" href="/sources-v1.css">
   <style>
     .cc-feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 0; margin: 2rem 0 1.4rem; border: 1px solid var(--line); border-top: 4px solid var(--door-gather); border-radius: 3px; overflow: hidden; color: inherit; text-decoration: none; background: var(--surface-wash, transparent); }
     .cc-feature:hover, .cc-feature:focus-visible { box-shadow: var(--interactive-shadow); }
@@ -165,6 +166,37 @@
 .cc-poster>span>span{color:var(--ink-soft);font-size:.95rem;line-height:1.45}
 .cc-poster i{font-style:normal;font-weight:600}
 @media (max-width:420px){.cc-poster{grid-template-columns:1fr}.cc-poster img{max-width:300px;justify-self:center}}
+/* Booking as rows; Circles ahead small (12 Dec 2026). */
+.book-wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.book-wrap .cc-call{margin:0;max-width:300px}
+.book-list{display:grid;gap:.6rem}
+.book-row{display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto;gap:.5rem 1rem;align-items:center;padding:.9rem 1.1rem;background:var(--paper);border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;transition:border-color .18s ease,box-shadow .18s ease}
+.book-row:hover,.book-row:focus-visible{border-color:var(--gold);box-shadow:var(--interactive-shadow)}
+.book-row .cc-clock{width:46px;height:46px}
+.book-row--group img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.book-row__what{display:grid;grid-template-columns:auto 1fr;column-gap:.7rem;align-items:baseline}
+.book-row__what b{font-family:var(--display);font-size:1.45rem;font-weight:500;line-height:1.1}
+.book-row__what i{font-style:normal;color:var(--gold);font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.book-row__what span{grid-column:1/-1;color:var(--ink-soft);font-size:.93rem;line-height:1.4;margin-top:.15rem}
+.book-row .btn-register,.book-row .btn-details{width:auto;margin:0;padding:.5rem 1.1rem;white-space:nowrap}
+.book-row--group .book-row__what b{font-size:1.25rem}
+.book-row[hidden]{display:none}
+#book .booking-note{margin-top:1.4rem}
+@media (max-width:820px){.book-wrap{grid-template-columns:1fr}.book-wrap .cc-call{max-width:240px;justify-self:center}}
+@media (max-width:520px){.book-row{grid-template-columns:2.8rem minmax(0,1fr)}.book-row .btn-register,.book-row .btn-details{grid-column:2;justify-self:start}}
+.cc-held-fold{max-width:52rem;margin:2.2rem auto 0}
+.cc-held-fold .cc-evening{margin-top:.6rem}
+.cc-ahead{padding-top:0}
+.ahead-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.8rem;max-width:46rem;margin:0 auto}
+.mini-event{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.9rem;align-items:center;padding:.7rem;border:1px solid var(--line);border-top:3px solid var(--door-gather);border-radius:6px;background:var(--surface-wash,transparent);color:var(--ink);text-decoration:none}
+.mini-event:hover,.mini-event:focus-visible{box-shadow:var(--interactive-shadow)}
+.mini-event img{width:4rem;height:5rem;object-fit:cover;border-radius:3px;border:1px solid var(--line)}
+.mini-event>span{display:grid;gap:.12rem}
+.mini-event b{font-family:var(--display);font-weight:600;font-size:1.12rem;line-height:1.15}
+.mini-event small{color:var(--ink-soft);font-size:.82rem}
+.mini-event .mini-event__kind{color:var(--door-gather);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.mini-event .btn-details{padding:.28rem .8rem;margin-top:.35rem;font-size:.84rem}
+.cc-ahead .cc-every{margin-top:1rem}
 @media (prefers-reduced-motion:reduce){.cc-card *,.cc-clock *,.cc-seat *{animation:none!important}.cc-card .speak-a,.cc-card .eq-a{opacity:1}}
 @media (max-width:760px){.cc-pair,.cc-facts{grid-template-columns:1fr}.cc-tiles{grid-template-columns:1fr}.cc-seasons{grid-template-columns:repeat(2,minmax(0,1fr))}.cc-group{grid-template-columns:1fr;justify-items:center;text-align:center}.cc-group .cc-h3{text-align:center}}
 </style>
@@ -207,7 +239,8 @@
       <div class="shell">
         <p class="section-kicker">Book a conversation</p>
         <h2 id="book-title">Choose your time.</h2>
-        <p class="booking-intro">Introductory prices. A sentence about the subject is plenty.</p>
+        <p class="booking-intro">Introductory prices. Not sure where to begin? Start with twenty minutes. A sentence about the subject is plenty.</p>
+        <div class="book-wrap">
         <figure class="cc-card cc-call" data-live><svg viewBox="0 0 240 190" role="img" aria-label="A video call between Ana and you: each lights up in turn while speaking">
             <defs><clipPath id="cc-pa"><rect x="14" y="30" width="102" height="112" rx="6"/></clipPath><clipPath id="cc-pb"><rect x="124" y="30" width="102" height="112" rx="6"/></clipPath></defs>
             <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
@@ -221,28 +254,29 @@
             <g class="tag"><rect x="129" y="128" width="34" height="10" rx="3"/><text x="133" y="135.6">You</text><g class="eq eq-b"><rect x="150" y="130" width="2" height="6" rx="1"/><rect x="154" y="130" width="2" height="6" rx="1"/><rect x="158" y="130" width="2" height="6" rx="1"/></g></g>
             <circle class="ctl" cx="98" cy="164" r="8"/><circle class="ctl" cx="120" cy="164" r="8"/><rect class="ox" x="134" y="158" width="20" height="12" rx="6"/>
           </svg></figure>
-        <div class="booking-grid" data-live>
-          <a class="booking-card" href="https://cal.com/anaseahawk/20minutes" target="_blank" rel="noopener">
+        <div class="book-list" data-live>
+          <a class="book-row" href="https://cal.com/anaseahawk/20minutes" target="_blank" rel="noopener">
             <svg class="cc-clock" viewBox="0 0 56 56" aria-hidden="true"><circle class="face" cx="28" cy="28" r="22"/><circle class="fill" cx="28" cy="28" r="11" pathLength="100" style="--n:33.4"/></svg>
-            <span class="booking-card__length">20 minutes</span>
-            <span class="booking-card__price">US$45</span>
-            <p>Hello, a question, or a first look at whether it fits. Any subject.</p>
-            <span class="booking-card__cta">Book&nbsp; ↗</span>
+            <span class="book-row__what"><b>20 minutes</b><i>US$45</i><span>Hello, a question, or a first look at whether it fits. Any subject.</span></span>
+            <span class="btn-register">Book&nbsp;↗</span>
           </a>
-          <a class="booking-card" href="https://cal.com/anaseahawk/60minutes" target="_blank" rel="noopener">
+          <a class="book-row" href="https://cal.com/anaseahawk/60minutes" target="_blank" rel="noopener">
             <svg class="cc-clock" viewBox="0 0 56 56" aria-hidden="true"><circle class="face" cx="28" cy="28" r="22"/><circle class="fill" cx="28" cy="28" r="11" pathLength="100" style="--n:100"/></svg>
-            <span class="booking-card__length">60 minutes</span>
-            <span class="booking-card__price">US$125</span>
-            <p>One subject, in depth.</p>
-            <span class="booking-card__cta">Book&nbsp; ↗</span>
+            <span class="book-row__what"><b>60 minutes</b><i>US$125</i><span>One subject, in depth.</span></span>
+            <span class="btn-register">Book&nbsp;↗</span>
           </a>
-          <a class="booking-card" href="https://cal.com/anaseahawk/90minutes" target="_blank" rel="noopener">
+          <a class="book-row" href="https://cal.com/anaseahawk/90minutes" target="_blank" rel="noopener">
             <svg class="cc-clock" viewBox="0 0 56 56" aria-hidden="true"><circle class="face" cx="28" cy="28" r="22"/><circle class="fill" cx="28" cy="28" r="11" pathLength="100" style="--n:100"/><circle class="fill2" cx="28" cy="28" r="25.5" pathLength="100" style="--n:50"/></svg>
-            <span class="booking-card__length">90 minutes</span>
-            <span class="booking-card__price">US$180</span>
-            <p>A long conversation, or any Circle taken one to one.</p>
-            <span class="booking-card__cta">Book&nbsp; ↗</span>
+            <span class="book-row__what"><b>90 minutes</b><i>US$180</i><span>A long conversation, or any Circle taken one to one.</span></span>
+            <span class="btn-register">Book&nbsp;↗</span>
           </a>
+          <a class="book-row book-row--group js-write" id="groups" data-u="anaseahawk" data-d="gmail.com" data-s="A Circle for our group" hidden>
+            <img src="/assets/conversations/group-circle.webp" width="480" height="240" loading="lazy" alt="">
+            <span class="book-row__what"><b>A Circle for your group</b><i>free call</i><span>Friends, a community or an organisation, on any subject. Shaped and priced together, in person when a host invites. Begins with a free 15-minute call.</span></span>
+            <span class="btn-details">Write to Ana&nbsp;↗</span>
+          </a>
+          <noscript><p class="booking-note">A Circle for your group: write to anaseahawk (at) gmail (dot) com.</p></noscript>
+        </div>
         </div>
         <p class="booking-note">Have an observation from your own auto-urine practice? The conversation for <a href="https://water.mother-spirit.com/">The Water of Life</a> archive is free.</p>
       </div>
@@ -290,32 +324,22 @@
           </svg></div>
           <figcaption><b>Open Circle</b>
           <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span></figcaption>
-          <a class="cc-poster" href="https://circle.mother-spirit.com">
-            <img src="/sovereign-biophysics-distillation/assets/womens-shivambu-circle-hosts-v1.webp" width="1055" height="1319" loading="lazy" alt="Ana Seahawk, Megan Macdonald and Fiona Gardner together in sunlit woodland, their names beneath them">
-            <span><b>Women’s Shivambu Circle</b><span>Last gathered Friday 11 December, online. An Open Circle hosted by Ana Seahawk, Fiona Gardner and Megan Macdonald of Mother Spirit. Limited seats, US$5. The next date is announced on its own page.</span><i class="btn-details">Details and the next date →</i></span>
-          </a>
-          <a class="cc-poster" href="https://mother-spirit.com/gatherings/open-circle/">
-            <img src="/assets/conversations/mother-spirit-open-circle-2026-12-13.webp" width="800" height="1000" loading="lazy" alt="Ana Seahawk laughing with her hands on her heart, in a city garden in autumn light, pigeons rising around her">
-            <span><b>Mother Spirit · Open Circle</b><span>Sunday 13 December, 17:00 UT, online. <em>The Wisdom We Gather Along the Way</em>, hosted by Ana Seahawk. Free, in the spirit of dāna.</span><i class="btn-details">Details and registration →</i></span>
-          </a>
         </figure>
         <figure class="cc-style" id="witnessed-circle">
           <div class="cc-style__art wc"><svg class="wc-svg" viewBox="0 0 400 400" role="img" aria-label="A Witnessed Circle seen from above: around the subject at the centre, an inner ring of seven seats, six of them speaking seats and one left empty, the open seat; around that, an outer ring of listening seats."><circle class="wc-outer" cx="200" cy="200" r="172"/><circle class="wc-inner" cx="200" cy="200" r="108"/><circle class="wc-sun" cx="200" cy="200" r="30"/><circle class="wc-sunring" cx="200" cy="200" r="44"/><circle class="wc-speak" cx="200.0" cy="120.0" r="16"/><circle class="wc-open" cx="137.5" cy="150.1" r="16"/><circle class="wc-speak" cx="122.0" cy="217.8" r="16"/><circle class="wc-speak" cx="165.3" cy="272.1" r="16"/><circle class="wc-speak" cx="234.7" cy="272.1" r="16"/><circle class="wc-speak" cx="278.0" cy="217.8" r="16"/><circle class="wc-speak" cx="262.5" cy="150.1" r="16"/><circle class="wc-listen" cx="175.3" cy="60.2" r="11"/><circle class="wc-listen" cx="129.0" cy="77.0" r="11"/><circle class="wc-listen" cx="91.2" cy="108.7" r="11"/><circle class="wc-listen" cx="66.6" cy="151.4" r="11"/><circle class="wc-listen" cx="58.0" cy="200.0" r="11"/><circle class="wc-listen" cx="66.6" cy="248.6" r="11"/><circle class="wc-listen" cx="91.2" cy="291.3" r="11"/><circle class="wc-listen" cx="129.0" cy="323.0" r="11"/><circle class="wc-listen" cx="175.3" cy="339.8" r="11"/><circle class="wc-listen" cx="224.7" cy="339.8" r="11"/><circle class="wc-listen" cx="271.0" cy="323.0" r="11"/><circle class="wc-listen" cx="308.8" cy="291.3" r="11"/><circle class="wc-listen" cx="333.4" cy="248.6" r="11"/><circle class="wc-listen" cx="342.0" cy="200.0" r="11"/><circle class="wc-listen" cx="333.4" cy="151.4" r="11"/><circle class="wc-listen" cx="308.8" cy="108.7" r="11"/><circle class="wc-listen" cx="271.0" cy="77.0" r="11"/><circle class="wc-listen" cx="224.7" cy="60.2" r="11"/></svg></div>
           <figcaption><b>Witnessed Circle</b>
           <span>Two rings. An inner ring of speaking seats around the subject, with one seat left open; the listening seats around them, witnessing. Suited to a larger gathering. The Living Year Circles are held this way.</span></figcaption>
           <ul class="wc-legend" aria-label="The seats of a Witnessed Circle">
-        <li><i class="wc-key wc-key--speak"></i>speaking seat · six in all</li>
-        <li><i class="wc-key wc-key--open"></i>the open seat</li>
-        <li><i class="wc-key wc-key--listen"></i>listening seat</li>
-      </ul>
-          <a class="cc-poster" href="/The-Living-Year/pulse-of-life/">
-            <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, under the title The Pulse of Life, hosted by Ana Seahawk with Li Goldragon">
-            <span><b>The Pulse of Life</b><span>Monday 21 December, as the Sun enters Capricorn. Hosted by Ana Seahawk with Li Goldragon, astrologer.</span><i class="btn-details">The programme and seats →</i></span>
-          </a>
+            <li><i class="wc-key wc-key--speak"></i>speaking seat · six in all</li>
+            <li><i class="wc-key wc-key--open"></i>the open seat</li>
+            <li><i class="wc-key wc-key--listen"></i>listening seat</li>
+          </ul>
         </figure>
       </div>
 
-      <h3 class="cc-h3" id="held">How a Witnessed Circle is held</h3>
+      <details class="sources-fold cc-held-fold" id="held">
+        <summary>How a Witnessed Circle is held</summary>
+        <div class="sources-fold__body">
       <ol class="cc-evening" aria-label="The shape of an evening, about two hours">
         <li class="ev-end" style="--m:10"><b>Overture</b><span>welcome</span></li>
         <li class="ev-act" style="--m:12"><b>Act I</b><span>presenting</span></li>
@@ -339,18 +363,26 @@
         <dd>The whole evening is recorded, so the acts and intervals flow without stopping. Only Ana’s own presenting is kept, for short public clips. Every other voice and face is cut and deleted: never kept, never watched back, never shared. Everyone can speak freely.</dd></div>
       </dl>
 
-      <h3 class="cc-h3" id="living-year-circles">The Living Year Circles</h3>
-      <p class="cc-sub">Witnessed Circles, held by the Sun’s turning. Each has its own page, with the programme of the evening and a booking button for each kind of seat. Dates, seats and contributions are listed at least a week ahead.</p>
-      <p class="cc-note">In the year’s first lunation, <a href="/The-Living-Year/living-waters/">The Living Waters</a>. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
-      <span id="living-waters"></span><span id="shivambu"></span><span id="soil-makers"></span><span id="eco-enzymes"></span><span id="the-body-as-home"></span><span id="shivambu-deeper-work"></span><span id="winter-shelf"></span><span id="year-gathered"></span><span id="as-above-so-below"></span><a class="cc-every" id="seasons" href="/The-Living-Year/#circles"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><span><b>Every Circle, quarter by quarter</b> · on The Living Year →</span></a>
+        </div>
+      </details>
+    </div></section>
 
-      <div class="cc-group" id="groups">
-        <img src="/assets/conversations/group-circle.webp" width="480" height="240" loading="lazy" alt="Four friends on a sofa and floor cushions, gathered around a laptop on a low table, joining a Circle together">
-        <div><h3 class="cc-h3">A Circle for your group</h3>
-        <p>For a community, friends or an organisation, on any subject. A small group gathers as an Open Circle, a larger one as a Witnessed Circle. Shaped and priced together, and in person when a host invites. A free 15-minute call to plan it, by email.</p>
-        <a class="booking-card__cta js-write" data-u="anaseahawk" data-d="gmail.com" data-s="A Circle for our group" hidden>Write to Ana&nbsp; ↗</a>
-        <noscript><p>Write to anaseahawk (at) gmail (dot) com.</p></noscript></div>
+    <section class="chapter-section cc-ahead" id="living-year-circles"><div class="cc-shell">
+      <p class="cc-kicker">Coming up</p>
+      <h2 class="cc-lead">Circles ahead</h2>
+      <p class="cc-sub">The Living Year Circles are Witnessed Circles, held by the Sun’s turning. Each has its own page, with the programme and a booking button for each kind of seat, listed at least a week ahead.</p>
+      <div class="ahead-list">
+        <a class="mini-event" href="https://mother-spirit.com/gatherings/open-circle/">
+          <img src="/assets/conversations/mother-spirit-open-circle-2026-12-13.webp" width="800" height="1000" loading="lazy" alt="">
+          <span><small class="mini-event__kind">Mother Spirit · Open Circle</small><b>The Wisdom We Gather Along the Way</b><small>Sunday 13 December · 17:00 UT · free</small><i class="btn-details">Details →</i></span>
+        </a>
+        <a class="mini-event" href="/The-Living-Year/pulse-of-life/">
+          <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="">
+          <span><small class="mini-event__kind">The Living Year · Witnessed Circle</small><b>The Pulse of Life</b><small>Monday 21 December · 20:30 UT · with Li Goldragon</small><i class="btn-details">Details →</i></span>
+        </a>
       </div>
+      <p class="cc-note">The year opens with <a href="/The-Living-Year/living-waters/">The Living Waters</a> as the Sun enters Aries. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
+      <span id="living-waters"></span><span id="shivambu"></span><span id="soil-makers"></span><span id="eco-enzymes"></span><span id="the-body-as-home"></span><span id="shivambu-deeper-work"></span><span id="winter-shelf"></span><span id="year-gathered"></span><span id="as-above-so-below"></span><span id="seasons"></span><a class="cc-every" href="/The-Living-Year/#circles"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg><span><b>Every Circle, quarter by quarter</b> · on The Living Year →</span></a>
     </div></section>
 
     <section class="chapter-section chapter-section--wash" id="where-it-began">
@@ -368,7 +400,7 @@
             <figcaption>Gatherings in Penang, Malaysia, 2016–2018. Today they meet by video.</figcaption>
           </figure>
           <figure class="guest-words">
-            <blockquote><p>“I was pleasantly surprised at how much I learned from Anna about sustainable agriculture methods… how we can work in harmony with nature (plants, soil) to sustain life.”</p><cite>Monica, 2018</cite></blockquote>
+            <blockquote><p>“I was pleasantly surprised at how much I learned from Ana about sustainable agriculture methods… how we can work in harmony with nature (plants, soil) to sustain life.”</p><cite>Monica, 2018</cite></blockquote>
             <blockquote><p>“Unlike any commercial place listed as an eco-stay… real efforts to live more sustainably are taking place. LED lighting, seedlings, recycling, fermentation – I learned so much.”</p><cite>Mandy, Bangkok, 2017</cite></blockquote>
             <blockquote><p>“Not merely a place to stay!… using edible plants to screen the windows for both beauty and augmenting the larder!”</p><cite>Ingrid, Sydney, 2020</cite></blockquote>
             <figcaption>Guests at the Vivarium, Penang, 2016–2020: a home shared with guests, lived by these practices.</figcaption>
@@ -399,6 +431,10 @@
       a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d + '?subject=' + encodeURIComponent(a.dataset.s);
       a.hidden = false;
     });
+    (function () {
+      function openHeld() { var t = location.hash && document.getElementById(location.hash.slice(1)); var d = t && t.closest('details'); if (d) { d.open = true; t.scrollIntoView(); } }
+      openHeld(); window.addEventListener('hashchange', openHeld);
+    })();
   </script>
   <script>
     (function(){var els=document.querySelectorAll('[data-live]');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-live')});return}
