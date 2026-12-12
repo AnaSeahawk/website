@@ -1,0 +1,429 @@
+.women-hero {
+  background:
+    radial-gradient(circle at 73% 20%, color-mix(in srgb, var(--gold) 13%, transparent), transparent 34%),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface) 78%, transparent), transparent);
+}
+
+.women-plate img {
+  aspect-ratio: 1003 / 1568;
+  object-fit: cover;
+  object-position: center;
+}
+
+.movement-map {
+  position: relative;
+  z-index: 3;
+  color: var(--ink-soft);
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.movement-map__grid {
+  display: grid;
+}
+
+.movement-map__grid--five {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.movement-map a {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  min-height: 74px;
+  padding: 0.8rem 1rem;
+  color: inherit;
+  border-right: 1px solid var(--line);
+  font-family: var(--body);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.movement-map a:first-child {
+  border-left: 1px solid var(--line);
+}
+
+.movement-map a:hover,
+.movement-map a:focus-visible {
+  color: var(--gold);
+  background: var(--pending-wash);
+}
+
+.movement-map a span {
+  color: var(--gold);
+  font-size: 0.63rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+
+.woa-movement {
+  scroll-margin-top: 5rem;
+}
+
+.woa-movement--wash {
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+}
+
+.woa-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.05rem;
+  color: var(--gold);
+}
+
+.woa-number {
+  font-size: .65rem;
+  font-weight: 600;
+  letter-spacing: .18em;
+}
+
+.woa-sigil {
+  display: grid;
+  width: 3.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--rule));
+  border-radius: 50%;
+  color: var(--gold);
+  font-family: var(--display);
+  font-size: 1.35rem;
+}
+
+.woa-lead,
+.single-word {
+  font-family: var(--display);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.single-word {
+  margin: 2.2rem 0;
+  color: var(--gold);
+  text-align: center;
+}
+
+.emphasis-passage {
+  margin: 2.1rem 0;
+  font-family: var(--display);
+  font-size: 1.23em;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.woa-closing {
+  margin: 2.8rem 0 0;
+  padding: 1.8rem 1.5rem;
+  border-block: 1px solid var(--gold);
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-style: italic;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.woa-closing p {
+  margin: 0;
+}
+
+.source-note {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 760px) {
+  .movement-map__grid--five {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .movement-map a {
+    justify-content: center;
+    min-height: 62px;
+    padding-inline: 0.35rem;
+    font-size: 0;
+  }
+
+  .movement-map a span {
+    font-size: 0.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .movement-map a {
+    transition: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .woa-aside {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .woa-sigil {
+    width: 2.85rem;
+  }
+
+  .women-plate figcaption .editorial-line {
+    display: block;
+  }
+}
+
+:root[data-theme="dark"] .women-plate img {
+  filter: saturate(.84) brightness(.76) contrast(1.05);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .women-plate img {
+    filter: saturate(.84) brightness(.76) contrast(1.05);
+  }
+}
+
+/* The gallery of women */
+
+.portraits {
+  display: grid;
+  gap: 2.4rem;
+  margin: 2.6rem 0 0;
+}
+
+.portrait {
+  padding-left: 1.3rem;
+  border-left: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line));
+}
+
+.portrait h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.portrait-place {
+  margin: .35rem 0 .8rem;
+  color: var(--gold);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.portrait p:not(.portrait-place) {
+  margin: 0 0 .9rem;
+  font-size: 1.04rem;
+}
+
+.portrait blockquote {
+  margin: 1rem 0 0;
+  font-family: var(--display);
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.portrait blockquote p { margin: 0; }
+
+/* Cleopatra's serpent */
+
+.ouroboros {
+  width: min(320px, 78%);
+  margin: 1.8rem auto .6rem;
+  text-align: center;
+}
+
+.ouroboros img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  opacity: .88;
+}
+
+.ouroboros figcaption {
+  margin-top: .9rem;
+  color: var(--ink-soft);
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+:root[data-theme="dark"] .ouroboros img {
+  filter: invert(1) sepia(.35) saturate(1.4) hue-rotate(5deg);
+  mix-blend-mode: screen;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ouroboros img {
+    filter: invert(1) sepia(.35) saturate(1.4) hue-rotate(5deg);
+    mix-blend-mode: screen;
+  }
+}
+
+/* Sources and the closing verse */
+
+.source-verse {
+  margin: 2.2rem 0;
+  padding-left: 1.3rem;
+  border-left: 1px solid var(--gold);
+}
+
+.source-verse p { margin: 0 0 .7rem; }
+
+.source-verse .sanskrit {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.source-verse cite {
+  display: block;
+  margin-top: .6rem;
+  color: var(--gold);
+  font-size: .72rem;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.name-list {
+  margin: 1.8rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.name-list li {
+  margin: 0 0 .7rem;
+}
+
+.name-list em {
+  font-family: var(--display);
+  font-size: 1.25em;
+}
+
+.more-names {
+  margin-top: 3.2rem !important;
+}
+
+.name-list--women {
+  margin: 1.6rem 0 2rem;
+}
+
+.name-list--women li {
+  margin: 0 0 1.15rem;
+  padding-left: 1.1rem;
+  border-left: 1px solid color-mix(in srgb, var(--verdigris) 55%, transparent);
+  line-height: 1.45;
+}
+
+.woa-name {
+  display: block;
+  color: var(--verdigris);
+  font-family: var(--display);
+  font-size: 1.42rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.woa-when {
+  display: block;
+  margin-top: .15rem;
+  color: var(--ink-soft);
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.woa-line {
+  display: block;
+  margin-top: .25rem;
+  font-size: 1rem;
+}
+
+.reading-column .portrait blockquote p {
+  font-size: 1.3rem;
+  line-height: 1.35;
+}
+
+.reading-column .portrait p.single-word {
+  margin: 1.4rem 0 .4rem;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  text-align: left;
+}
+
+/* Images from the old books */
+
+.woa-figure {
+  margin: 2rem auto 2.2rem;
+  text-align: center;
+}
+
+.woa-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+.woa-figure figcaption {
+  margin-top: .75rem;
+  color: var(--ink-soft);
+  font-family: var(--display);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.woa-figure--plate img {
+  padding: .55rem;
+  background: var(--paper);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line));
+  box-shadow: 0 10px 30px rgba(40, 30, 20, .12);
+}
+
+.woa-figure--portrait { max-width: 300px; }
+.woa-figure--wide { max-width: 440px; }
+.woa-figure--small { max-width: 240px; }
+
+.woa-figure--thumb {
+  max-width: 150px;
+  margin: .9rem 0 .4rem;
+  text-align: left;
+}
+
+.woa-figure--thumb figcaption { font-size: .9rem; }
+
+.woa-figure--round img {
+  border-radius: 50%;
+}
+
+.woa-figure--line img {
+  mix-blend-mode: multiply;
+  opacity: .9;
+}
+
+:root[data-theme="dark"] .woa-figure--line img {
+  filter: invert(1) sepia(.35) saturate(1.3) hue-rotate(5deg);
+  mix-blend-mode: screen;
+}
+
+:root[data-theme="dark"] .woa-figure--plate img,
+:root[data-theme="dark"] .woa-figure--round img {
+  filter: brightness(.86) saturate(.9);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .woa-figure--line img {
+    filter: invert(1) sepia(.35) saturate(1.3) hue-rotate(5deg);
+    mix-blend-mode: screen;
+  }
+
+  :root:not([data-theme="light"]) .woa-figure--plate img,
+  :root:not([data-theme="light"]) .woa-figure--round img {
+    filter: brightness(.86) saturate(.9);
+  }
+}

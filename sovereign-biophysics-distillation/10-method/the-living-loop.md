@@ -235,7 +235,7 @@ The practice has always pointed toward a place.
 
 Not a clinic. Not a school. Not a retreat centre in any commercial sense. A working laboratory — with a kitchen, a garden, a bath, a still, the animals that make the diet possible, and the full infrastructure for the practice to run at its natural scale. A place where people can come and see what this actually looks like — the diet, the distillation, the animals that feed the body that produces the practice, the daily relationship with the body's own living waters. There is no body without what feeds it. The cows are not separate from the practice. They are part of the same living relationship.
 
-The women of the past had this. Caterina Sforza had her herb garden and laboratory. The Alexandrian women had the apparatus and the space to use it. Mary Meudrac had students. The knowledge moved because there was a place for it to move through.
+The women of the past had this. Caterina Sforza had her herb garden and laboratory. The Alexandrian women had the apparatus and the space to use it. Marie Meurdrac had students. The knowledge moved because there was a place for it to move through.
 
 **What the place looks like:**
 
