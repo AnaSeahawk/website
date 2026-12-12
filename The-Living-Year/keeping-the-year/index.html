@@ -19,8 +19,29 @@
   <link rel="stylesheet" href="/The-Living-Year/circle-hero-v1.css">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <style>.ky-season{display:inline-flex;align-items:center;gap:.45rem}.ky-gates .ss{width:30px;height:30px}
-  .ky-guide-row{display:grid;grid-template-columns:90px 1fr;gap:1.2rem;align-items:start}.ky-guide-row img{width:90px;height:auto;border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.12);transform:rotate(-2deg)}
-  .ky-mark{display:inline-flex;align-items:center;gap:.5rem}.ky-mark .ss{width:30px;height:30px}</style>
+  .ky-guide-row{display:grid;grid-template-columns:90px 1fr;gap:1.2rem;align-items:start}.ky-guide-row img{width:90px;height:auto}
+  .ky-mark{display:inline-flex;align-items:center;gap:.5rem}.ky-mark .ss{width:30px;height:30px}    /* Gather and Talk, the same cards as on the home page. */
+    .ky-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 2.5rem 0; }
+    .ky-doors .door { position: relative; padding: 1.5rem 1.4rem 1.4rem; }
+    .ky-doors .door h3 { font-size: clamp(1.6rem, 2.6vw, 2rem); }
+    .door__pic { position: absolute; top: 1.2rem; right: 1.2rem; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--door-accent); background: var(--paper); }
+    .door__pic--mark { padding: 2px; }
+    .door__verb, .door h3 { padding-right: 72px; }
+    .door--gather { transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+    .door--gather:hover, .door--gather:focus-within { transform: translateY(-3px); border-color: var(--door-accent); box-shadow: var(--interactive-shadow); }
+    .door__link { color: inherit; text-decoration: none; }
+    .door__link::after { content: ''; position: absolute; inset: 0; z-index: 2; }
+    .door__events { position: relative; z-index: 3; display: grid; gap: .6rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); }
+    .door__events-h { color: var(--ink-soft); font-size: .7rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+    .mini-event { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); gap: .75rem; align-items: center; color: var(--ink); text-decoration: none; }
+    .mini-event img { width: 3.4rem; height: 4.25rem; object-fit: cover; border-radius: 3px; border: 1px solid var(--line); }
+    .mini-event > span { display: grid; gap: .1rem; }
+    .mini-event b { font-family: var(--display); font-weight: 600; font-size: 1.08rem; line-height: 1.15; }
+    .mini-event small { color: var(--ink-soft); font-size: .82rem; }
+    .mini-event .btn-details { padding: .28rem .8rem; margin-top: .3rem; font-size: .84rem; }
+    @media (max-width: 40rem) { .ky-doors { grid-template-columns: minmax(0, 1fr); } }
+    @media (prefers-reduced-motion: reduce) { .door--gather { transition: none; } }
+  </style>
   <style>
     .ky-pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 2rem 0 .6rem; padding: 0; list-style: none; }
     .ky-pages img { display: block; width: 100%; height: auto; border-radius: 2px; box-shadow: 0 1px 6px rgba(0,0,0,.12); }
@@ -37,6 +58,8 @@
     .ky-read { margin-top: .4rem; } .ky-read th { width: 34%; font-weight: 500; }
     .ky-gates .ky-deg { display: block; font-family: var(--display); font-size: 1.05rem; margin: .15rem 0; letter-spacing: .02em; }
     .ky-gates .s-spring { color: #7f9a45; } .ky-gates .s-summer { color: #d9a03a; } .ky-gates .s-autumn { color: #c4612f; } .ky-gates .s-winter { color: #7e5a8c; }
+    .ky-pages li.ky-pages__mark { display: flex; align-items: center; justify-content: center; }
+    .ky-pages .ky-pages__mark img { width: 88%; box-shadow: none; border-radius: 50%; }
     @media (max-width: 40rem) { .ky-pages { gap: .45rem; } }
   </style>
 </head>
@@ -129,11 +152,11 @@
           <p class="ky-caption">From Ana’s notebook: the year drawn as a wave through its twelve signs, and the arc from the Sun to the Moon worked out by hand.</p>
 
           <ul class="ky-pages" aria-label="Pages from the Soli Lunar Guide">
-            <li><img src="/assets/keeping-the-year/guide-cover.webp" width="900" height="1275" loading="lazy" alt="The cover of The Living Year, A Soli Lunar Guide: a watercolour roundel of the Sun as a golden star cradled by the crescent Moon, within the four quarters of the year"></li>
+            <li class="ky-pages__mark"><img src="/assets/living-year-roundel.webp" srcset="/assets/living-year-roundel-360.webp 351w, /assets/living-year-roundel.webp 703w" sizes="(max-width: 40rem) 30vw, 13rem" width="703" height="720" loading="lazy" alt="The emblem of the Soli Lunar Guide: the Sun as a golden star cradled by the crescent Moon, within the four quarters of the year"></li>
             <li><img src="/assets/keeping-the-year/guide-how-the-date-is-found.webp" width="900" height="1275" loading="lazy" alt="A page of the guide titled How the Date Is Found, listing the Sun, the Moon, the year and the place"></li>
             <li><img src="/assets/keeping-the-year/guide-worksheet.webp" width="900" height="1275" loading="lazy" alt="The guide’s worksheet page, with lines to fill in for the Sun, the Moon, the phase, the year and the place"></li>
           </ul>
-          <p class="ky-caption">Pages from the Soli Lunar Guide: the cover, how the date is found, and the worksheet.</p>
+          <p class="ky-caption">The Soli Lunar Guide: its emblem, how the date is found, and the worksheet.</p>
 
           <figure class="ky-photo">
             <img src="/assets/keeping-the-year/ring.webp" srcset="/assets/keeping-the-year/ring-700.webp 700w, /assets/keeping-the-year/ring.webp 1400w" sizes="(max-width: 40rem) 100vw, 40rem" width="1400" height="788" loading="lazy" alt="Under a clear blue sky, Li Goldragon shades his eyes and holds a small brass ring dial up to the Sun by its cord, trees and a white church steeple behind him">
@@ -171,19 +194,31 @@
 
           <p class="workshop-closing">The sky is our timekeeper.</p>
 
-          <div class="workshop-own">
-            <h3 class="workshop-group">Joining</h3>
-            <p>The first True Time Circle opens <a href="/The-Living-Year/#circles">The Living Year</a> as the Sun enters Aries, between 20 March and the new moon of 6 April 2027. <a href="/The-Living-Year/living-waters/">The Living Waters</a> follows in the year’s first lunation. Dates, seats and costs are listed at least one week ahead, here and in the new-moon letter, and seats are booked one at a time.</p>
-            <p>To take the subject alone, book a <b>90-minute conversation</b> and name <i>True Time</i>. For a Circle of your own group, write to Ana.</p>
-            <div class="workshop-actions">
-              <a class="booking-card__cta" href="/conversations/#book">Book a conversation&nbsp;→</a>
-              <a class="booking-card__cta js-write" data-u="anaseahawk" data-d="gmail.com" data-s="A Circle for our group: True Time" hidden>A Circle for your group&nbsp;→</a>
+          <div class="doors ky-doors">
+            <div class="door door--gather">
+              <img class="door__pic door__pic--mark" src="/assets/home/living-year.webp" width="192" height="192" alt="" loading="lazy">
+              <span class="door__verb">Gather</span>
+              <h3><a class="door__link" href="/The-Living-Year/">The Living Year</a></h3>
+              <p>Circles through the turning year, kept by the Sun and the Moon. The year opens when the Sun enters Aries, in March 2027.</p>
+              <div class="door__events">
+                <span class="door__events-h">Next on the calendar</span>
+                <a class="mini-event" href="/The-Living-Year/pulse-of-life/">
+                  <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="">
+                  <span><b>The Pulse of Life</b><small>Monday 21 December · 20:30 UT</small><i class="btn-details">Details →</i></span>
+                </a>
+              </div>
             </div>
-            <noscript><p>For a group, write to anaseahawk (at) gmail (dot) com.</p></noscript>
+            <a class="door door--talk" href="/conversations/#book">
+              <img class="door__pic" src="/assets/home/conversations-seated.webp" width="228" height="228" alt="" loading="lazy">
+              <span class="door__verb">Talk</span>
+              <h3>Conversations &amp; Circles</h3>
+              <p>Conversations one to one, and Circles around one subject, by video, wherever you are.</p>
+              <p class="door__next"><span>Book a time</span>One to one, or a Circle for your group</p>
+            </a>
           </div>
 
           <div class="workshop-own workshop-own--read">
-            <div class="ky-guide-row"><a href="/The-Living-Year/guide/"><img src="/assets/keeping-the-year/guide-cover-240.webp" width="240" height="340" loading="lazy" alt="The cover of A Soli Lunar Guide"></a><div><h3 class="workshop-group">The Soli Lunar Guide</h3>
+            <div class="ky-guide-row"><a href="/The-Living-Year/guide/"><img src="/assets/living-year-roundel-360.webp" width="351" height="360" loading="lazy" alt=""></a><div><h3 class="workshop-group">The Soli Lunar Guide</h3>
             <p>A short guide to dating any notebook by the sky, open to read in full, and by email as an A5 edition to keep, with a letter at each new moon after it.</p>
             <a class="booking-card__cta" href="/The-Living-Year/guide/">Read the guide&nbsp;→</a>
           </div></div></div>
@@ -191,14 +226,6 @@
       </div>
     </section>
 
-    <section class="chapter-section">
-      <div class="reading-shell">
-        <nav class="threshold" aria-label="Where next">
-          <a class="t-gather" href="/The-Living-Year/#circles"><span>Gather</span><b>All the Circles in The Living Year →</b></a>
-          <a class="t-talk" href="/conversations/"><span>Talk</span><b>Conversations &amp; Circles →</b></a>
-        </nav>
-      </div>
-    </section>
   </main>
 
   <footer class="shell site-footer">
