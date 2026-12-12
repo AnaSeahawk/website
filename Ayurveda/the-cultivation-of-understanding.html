@@ -23,6 +23,14 @@
     .diagram .dg-f-bg { fill: var(--dg-bg); } .diagram .dg-s-bg { stroke: var(--dg-bg); } .diagram .dg-f-ink { fill: var(--dg-ink); } .diagram .dg-s-ink { stroke: var(--dg-ink); } .diagram .dg-f-soft { fill: var(--dg-soft); } .diagram .dg-s-soft { stroke: var(--dg-soft); } .diagram .dg-f-gold { fill: var(--dg-gold); } .diagram .dg-s-gold { stroke: var(--dg-gold); } .diagram .dg-f-sage { fill: var(--dg-sage); } .diagram .dg-s-sage { stroke: var(--dg-sage); } .diagram .dg-f-tan { fill: var(--dg-tan); } .diagram .dg-s-tan { stroke: var(--dg-tan); } .diagram .dg-f-leaf { fill: var(--dg-leaf); } .diagram .dg-s-leaf { stroke: var(--dg-leaf); } .diagram .dg-f-core { fill: var(--dg-core); } .diagram .dg-s-core { stroke: var(--dg-core); } .diagram .dg-f-core2 { fill: var(--dg-core2); } .diagram .dg-s-core2 { stroke: var(--dg-core2); } .diagram .dg-f-pale { fill: var(--dg-pale); } .diagram .dg-s-pale { stroke: var(--dg-pale); }
     .diagram rect.dg-f-bg { fill: none; }
     [lang="sa"] { font-family: "Noto Serif Devanagari", serif; }
+    .cu-figure { margin: 2rem auto 2.2rem; text-align: center; }
+    .cu-figure img { display: block; width: 100%; height: auto; margin-inline: auto; }
+    .cu-figure figcaption { margin-top: .7rem; color: var(--ink-soft); font-family: var(--display); font-size: 1rem; font-style: italic; line-height: 1.35; }
+    .cu-figure--plate img { padding: .5rem; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(40, 30, 20, .1); }
+    .cu-figure--leaf { margin: 0 0 2.4rem; }
+    .cu-figure--word { max-width: 240px; margin: .6rem auto 1.4rem; }
+    :root[data-theme="dark"] .cu-figure--plate img, :root[data-theme="dark"] .cu-figure--leaf img { filter: brightness(.86); }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cu-figure--plate img, :root:not([data-theme="light"]) .cu-figure--leaf img { filter: brightness(.86); } }
     .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: .4rem; }
     .word-line [lang="sa"] { font-size: 1.7rem; line-height: 1.4; color: var(--room-accent, var(--verdigris)); }
     .word-line em { font-size: 1.3rem; }
@@ -112,6 +120,10 @@
         <aside class="margin-note"><span class="note-number">RECITATION</span></aside>
         <div class="reading-column">
           <p>A word can become a doorway. A verse gives the word its relationships. A recitation carries those relationships into the rhythm of an ordinary day, and the language of Āyurveda is returned to for the understanding it invites.</p>
+          <figure class="cu-figure cu-figure--plate">
+            <picture><source srcset="assets/susruta-palm-leaves-v1.webp" type="image/webp"><img src="assets/susruta-palm-leaves-v1.jpg" width="1100" height="814" loading="lazy" alt="Seven long palm leaves of a Sanskrit manuscript, closely written in dark ink, one leaf with a small painted panel of seated figures."></picture>
+            <figcaption>Leaves of the <em>Suśruta Saṃhitā</em>, Nepal, text of the 12th–13th century. Los Angeles County Museum of Art.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -125,8 +137,8 @@
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">श्लोक</span></span><span class="w-iast"><em>śloka</em></span><span class="w-gloss">the verse</span></p></div>
           <p>A classical teaching in its own metre. The translation is read, then the Sanskrit again, until sound and meaning inform one another.</p>
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">मन्त्र</span></span><span class="w-iast"><em>mantra</em></span><span class="w-gloss">the composition</span></p></div>
-          <p>An original composition in English that gathers several classical teachings together, written for this collection.</p>
-          <figure class="plate"><a href="assets/three-ways-of-recitation.svg"><svg class="diagram" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="twr-t twr-d">
+          <p>A composition in English, drawn from the verse and written for this collection.</p>
+          <figure class="plate"><a href="assets/three-ways-of-recitation.svg"><svg class="diagram" width="100%" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="twr-t twr-d">
 
 <title id="twr-t">Three ways of recitation</title><desc id="twr-d">Three nested circles. At the centre, शब्द śabda, the word: a doorway. Around it, श्लोक śloka, the verse, which gives the word its relationships. Around both, मन्त्र mantra, the composition, which carries them into the day.</desc>
 <rect width="600" height="600" fill="#faf8f1" class="dg-f-bg"/>
@@ -159,16 +171,16 @@
           <h3 class="sub">The word</h3>
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">स्वस्थ</span></span><span class="w-iast"><em>svastha</em></span><span class="w-gloss">well, healthy; standing in oneself</span></p></div>
           <p>Its classical medical meaning holds bodily balance together with serenity of mind and senses.</p>
+          <figure class="cu-figure cu-figure--word"><img src="assets/cultivation-svastha-v1.webp" width="480" height="480" loading="lazy" alt="Watercolour of a woman seated at ease on a cushion, eyes closed, hands resting in her lap, a warm glow at her centre."></figure>
           <h3 class="sub">The verse</h3>
           <p class="verse verse--dev" lang="sa">समदोषः समाग्निश्च समधातुमलक्रियः ।<br>प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते ॥</p>
           <p class="verse verse--iast"><em>samadoṣaḥ samāgniś ca</em><br><em>samadhātumalakriyaḥ |</em><br><em>prasannātmendriyamanāḥ</em><br><em>svastha ity abhidhīyate ||</em></p>
           <p>Doṣas in balance, the fire even, the tissues and the body’s releasing in harmony; self, senses and mind clear and serene: such a one is called svastha, at home in oneself.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>One whose doṣas and digestive fire are balanced, whose bodily constituents and processes of elimination are harmonious, and whose self, senses, and mind are serene is called healthy.</p></details>
-          <p class="source-note"><em>Suśruta Saṃhitā, Sūtrasthāna 15.44 (passage 8; numbering varies by edition).</em></p>
+          <p class="source-note"><em>Suśruta Saṃhitā, Sūtrasthāna 15.44 (passage 8; numbering varies by edition).</em> Further foundations: 4, 5, 7, 8, 16.</p>
           <h3 class="sub">Mantra of wholeness</h3>
-          <p class="mantra">My body, my senses, my mind, and my self are held in relationship.<br>Health is harmony within that relationship.<br>I cultivate equilibrium.<br>I nourish that which sustains me.<br>I attend to that which passes through me.<br>I return to clarity, steadiness, and balance.</p>
-          <p class="contemplation"><b>Contemplation:</b> What aspects of my wellbeing have escaped my attention because I have been thinking of health only in terms of illness?</p>
-          <p class="source-note"><em>Further foundations: 4, 5, 7, 8, 16.</em></p>
+          <p class="mantra">Body, senses, mind and self,<br>held in one relationship.<br>The fire even, the waters moving,<br>what is taken in and what is let go, in harmony.<br>Clear and serene, I am at home in myself.</p>
+          <p class="contemplation"><b>Contemplation:</b> What does it feel like, today, to be at home in oneself?</p>
         </div>
       </div>
     </section>
@@ -180,16 +192,16 @@
           <h3 class="sub">The word</h3>
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">साम्य</span></span><span class="w-iast"><em>sāmya</em></span><span class="w-gloss">evenness, equilibrium</span></p></div>
           <p>In Āyurveda, equilibrium is a living balance: proportion rather than sameness, movement held in measure.</p>
+          <figure class="cu-figure cu-figure--word"><img src="assets/cultivation-samya-v1.webp" width="480" height="480" loading="lazy" alt="Watercolour of a brass hand-balance hanging level, golden grain in one pan and green leaves in the other."></figure>
           <h3 class="sub">The verse</h3>
           <p class="verse verse--dev" lang="sa">इत्युक्तं कारणं कार्यं धातुसाम्यमिहोच्यते ।<br>धातुसाम्यक्रिया चोक्ता तन्त्रस्यास्य प्रयोजनम् ॥</p>
           <p class="verse verse--iast"><em>ity uktaṃ kāraṇaṃ kāryaṃ</em><br><em>dhātusāmyam ihocyate |</em><br><em>dhātusāmyakriyā coktā</em><br><em>tantrasyāsya prayojanam ||</em></p>
           <p>The causes have been spoken. What they serve is balance among the body’s tissues, and to bring that balance about is the whole purpose of this teaching.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>Having described the causes, we now declare the intended result: equilibrium among the bodily constituents. The restoration of this equilibrium is the purpose of this teaching.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.53 (passage 7).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.53 (passage 7).</em> Further foundations: 6–10, 39–40.</p>
           <h3 class="sub">Mantra of equilibrium</h3>
-          <p class="mantra">I attend to what is excessive.<br>I attend to what is insufficient.<br>I recognize what is already in harmony.<br>I cultivate what supports balance,<br>without disturbing what is well.<br>I make room for change without demanding perfection.</p>
-          <p class="contemplation"><b>Contemplation:</b> Where in my daily life might balance mean doing less, and where might it mean receiving more support?</p>
-          <p class="source-note"><em>Further foundations: 6–10, 39–40.</em></p>
+          <p class="mantra">What is too much, softened.<br>What is too little, fed.<br>What is already whole, left whole.<br>Balance is a living measure,<br>and I move within it.</p>
+          <p class="contemplation"><b>Contemplation:</b> Where does balance ask for less, and where for more?</p>
         </div>
       </div>
     </section>
@@ -206,11 +218,10 @@
           <p class="verse verse--iast"><em>sarvadā sarvabhāvānāṃ</em><br><em>sāmānyaṃ vṛddhikāraṇam |</em><br><em>hrāsahetur viśeṣaś ca</em><br><em>pravṛttir ubhayasya tu ||</em></p>
           <p>Always, in everything, likeness brings increase and difference brings decrease. Each comes alive only in its use.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>In all things, similarity is a cause of increase, and difference is a cause of decrease. Both principles operate through their application.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.44 (passage 6).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.44 (passage 6).</em> Further foundations: 10, 25–26, 45.</p>
           <h3 class="sub">Mantra of qualities</h3>
-          <p class="mantra">I learn to perceive what is present.<br>I notice warmth and coolness, lightness and heaviness,<br>movement and stillness.<br>I observe what increases and what diminishes.<br>I do not confuse a name with the nature of a thing.<br>I let observation deepen my understanding.</p>
-          <p class="contemplation"><b>Contemplation:</b> Describe an ordinary experience in terms of its qualities before naming or evaluating it. What becomes visible?</p>
-          <p class="source-note"><em>Further foundations: 10, 25–26, 45.</em></p>
+          <p class="mantra">Warm and cool, heavy and light,<br>moving and still:<br>the qualities before the names.<br>Like gathers like; difference lessens.<br>I watch what grows, and what grows less.</p>
+          <p class="contemplation"><b>Contemplation:</b> An ordinary moment, told only by its qualities: what appears?</p>
         </div>
       </div>
     </section>
@@ -222,16 +233,16 @@
           <h3 class="sub">The word</h3>
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">अग्नि</span></span><span class="w-iast"><em>agni</em></span><span class="w-gloss">fire; in Āyurveda, digestion and transformation</span></p></div>
           <p>Carried to the way experience is taken in, it becomes a contemplative image.</p>
+          <figure class="cu-figure cu-figure--word"><img src="assets/cultivation-agni-v1.webp" width="480" height="480" loading="lazy" alt="Watercolour of a small clay oil lamp with a steady flame beside a pot of rice warming over embers."></figure>
           <h3 class="sub">The verse</h3>
           <p class="verse verse--dev" lang="sa">मात्राशी सर्वकालं स्यान्मात्रा ह्यग्नेः प्रवर्तिका ।<br>मात्रां द्रव्याण्यपेक्षन्ते गुरूण्यपि लघून्यपि ॥</p>
           <p class="verse verse--iast"><em>mātrāśī sarvakālaṃ syān</em><br><em>mātrā hy agneḥ pravartikā |</em><br><em>mātrāṃ dravyāṇy apekṣante</em><br><em>gurūṇy api laghūny api ||</em></p>
           <p>Eat in measure, always: measure is what kindles the fire. Heavy or light, every food asks for its measure.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>One should always eat in proper measure, for proper measure supports the digestive fire. All foods depend upon appropriate quantity, whether heavy or light.</p></details>
-          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 8.1 (passage 17).</em></p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 8.1 (passage 17).</em> Further foundations: 17–21, 38.</p>
           <h3 class="sub">Mantra of transformation</h3>
-          <p class="mantra">I honour the process by which nourishment becomes part of me.<br>I receive with attention.<br>I give myself time to assimilate what I receive.<br>I respect my need for sufficient nourishment.<br>I cultivate a rhythm of receiving, transforming, and releasing.<br>I allow experience to ripen into understanding.</p>
-          <p class="contemplation"><b>Contemplation:</b> What is the difference between receiving something and having the time and capacity to assimilate it?</p>
-          <p class="source-note"><em>Further foundations: 17–21, 38.</em></p>
+          <p class="mantra">Measure kindles the fire.<br>Heavy or light, each thing asks its measure.<br>Received with attention, given time,<br>what is taken in becomes the body,<br>and experience ripens into understanding.</p>
+          <p class="contemplation"><b>Contemplation:</b> What measure keeps the fire bright?</p>
         </div>
       </div>
     </section>
@@ -248,11 +259,10 @@
           <p class="verse verse--iast"><em>mātrākālakriyābhūmi-</em><br><em>dehadoṣaguṇāntaram |</em><br><em>prāpya tattaddhi dṛśyante</em><br><em>te te bhāvās tathā tathā ||</em></p>
           <p>Through measure and season, preparation and place, the body, its doṣas and its qualities, each thing shows itself now one way, now another.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>Things are observed to act differently according to quantity, time, preparation, place, body, doṣas, and qualities.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 25.46 (passage 25).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 25.46 (passage 25).</em> Further foundations: 25, 26, 35, 46.</p>
           <h3 class="sub">Mantra of place, time, and nature</h3>
-          <p class="mantra">I attend to the nature of what I receive.<br>I attend to its measure, its preparation, and its time.<br>I recognize the influence of place and season.<br>I honour the particular nature of my own being.<br>My choices arise from relationship and understanding.</p>
-          <p class="contemplation"><b>Contemplation:</b> What has changed in my surroundings, season, or circumstances since I established a particular habit?</p>
-          <p class="source-note"><em>Further foundations: 25, 26, 35, 46.</em></p>
+          <p class="mantra">The same thing, in another season, another place,<br>shows another face.<br>Its measure, its preparation, its hour,<br>the nature of this body:<br>each choice rises from all of them together.</p>
+          <p class="contemplation"><b>Contemplation:</b> What has the season changed since this habit began?</p>
         </div>
       </div>
     </section>
@@ -264,16 +274,16 @@
           <h3 class="sub">The word</h3>
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">क्रम</span></span><span class="w-iast"><em>krama</em></span><span class="w-gloss">succession, order, sequence</span></p></div>
           <p>The classical teaching on changing a habit moves gradually, step by step.</p>
+          <figure class="cu-figure cu-figure--word"><img src="assets/cultivation-krama-v1.webp" width="480" height="480" loading="lazy" alt="Watercolour of flat stepping stones crossing a clear stream, a wet footprint on the nearest stone."></figure>
           <h3 class="sub">The verse</h3>
           <p class="verse verse--dev" lang="sa">उचितादहिताद्धीमान्क्रमशो विरमेन्नरः ।<br>हितं क्रमेण सेवेत क्रमश्चात्रोपदिश्यते ॥</p>
           <p class="verse verse--iast"><em>ucitād ahitād dhīmān</em><br><em>kramaśo viramen naraḥ |</em><br><em>hitaṃ krameṇa seveta</em><br><em>kramaś cātropadiśyate ||</em></p>
           <p>Step by step, the wise let go of what harms, even when it has grown familiar. Step by step, they take up what is wholesome. Here the teaching is: gradually.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>An intelligent person should gradually withdraw from unwholesome habits, even those to which one is accustomed. One should cultivate what is wholesome in a gradual and orderly manner.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.36 (passage 27).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.36 (passage 27).</em> Further foundations: 27–28, 35–36.</p>
           <h3 class="sub">Mantra of gradual transformation</h3>
-          <p class="mantra">Gradually, I release what no longer serves life.<br>Gradually, I cultivate what nourishes life.<br>Through repetition, understanding becomes conduct.<br>Through conduct, wholesome qualities become established.<br>I give transformation its proper time.</p>
-          <p class="contemplation"><b>Contemplation:</b> What small, sustainable change would express something I have already understood?</p>
-          <p class="source-note"><em>Further foundations: 27–28, 35–36.</em></p>
+          <p class="mantra">Step by step, the familiar harm is set down.<br>Step by step, the wholesome is taken up.<br>Repeated, understanding becomes conduct;<br>practised, conduct becomes nature.<br>Change is given its time.</p>
+          <p class="contemplation"><b>Contemplation:</b> Which small step already follows from what is understood?</p>
         </div>
       </div>
     </section>
@@ -285,16 +295,16 @@
           <h3 class="sub">The word</h3>
           <div class="words"><p class="w"><span class="w-dev"><span lang="sa">सत्त्व</span></span><span class="w-iast"><em>sattva</em></span><span class="w-gloss">being, clarity; in some Āyurvedic contexts, the mind</span></p><p class="w"><span class="w-dev"><span lang="sa">रजस्</span></span><span class="w-iast"><em>rajas</em></span><span class="w-gloss">activity, agitation</span></p><p class="w"><span class="w-dev"><span lang="sa">तमस्</span></span><span class="w-iast"><em>tamas</em></span><span class="w-gloss">darkness, inertia</span></p></div>
           <p>Caraka names rajas and tamas as the doṣas of the mind: changing qualities of attention.</p>
+          <figure class="cu-figure cu-figure--word"><img src="assets/cultivation-sattva-v1.webp" width="480" height="480" loading="lazy" alt="Watercolour of a wide bowl of still clear water reflecting a pale sky, a lotus bud resting beside it."></figure>
           <h3 class="sub">The verse</h3>
           <p class="verse verse--dev" lang="sa">धीधैर्यात्मादिविज्ञानं मनोदोषौषधं परम् ॥</p>
           <p class="verse verse--iast"><em>dhīdhairyātmādivijñānaṃ</em><br><em>manodoṣauṣadhaṃ param ||</em></p>
           <p>For the troubles of the mind, the finest medicine is understanding, steadiness, and knowing the self.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>Intelligence, steadfastness, and knowledge of the self and related matters are the foremost remedies for disturbances of the mind.</p></details>
-          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.26cd (excerpt; passage 13).</em></p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 1.26cd (excerpt; passage 13).</em> Further foundations: 11–13, 30, 33–34, 42.</p>
           <h3 class="sub">Mantra of clarity</h3>
-          <p class="mantra">I make room for clarity amid agitation.<br>I make room for awareness amid obscurity.<br>I need not follow every impulse that arises.<br>I observe without condemning what I observe.<br>May understanding guide my attention.<br>May steadiness and compassion accompany my actions.</p>
-          <p class="contemplation"><b>Contemplation:</b> Can I recognize the changing quality of my attention without turning it into a judgment about who I am?</p>
-          <p class="source-note"><em>Further foundations: 11–13, 30, 33–34, 42.</em></p>
+          <p class="mantra">Within agitation, a space of clarity.<br>Within heaviness, a lamp of awareness.<br>An impulse can rise and pass unfollowed.<br>Understanding, steadiness, knowing the self:<br>the mind’s own medicine.</p>
+          <p class="contemplation"><b>Contemplation:</b> Can the changing weather of attention be watched without becoming a verdict?</p>
         </div>
       </div>
     </section>
@@ -311,11 +321,10 @@
           <p class="verse verse--iast"><em>dhīdhṛtismṛtivibhraṣṭaḥ</em><br><em>karma yat kurute 'śubham |</em><br><em>prajñāparādhaṃ taṃ vidyāt</em><br><em>sarvadoṣaprakopaṇam ||</em></p>
           <p>When discernment slips, when steadiness and memory fall away, and an unwholesome act is done, know it as prajñāparādha, the error of understanding, which stirs every doṣa.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>An unwholesome act performed when discernment, fortitude, and recollection have failed is called prajñāparādha, an error of understanding. It is said to aggravate all the doṣas.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.102 (passage 31).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.102 (passage 31).</em> Further foundations: 29–35, 37.</p>
           <h3 class="sub">Mantra of discernment</h3>
-          <p class="mantra">May my intelligence see clearly.<br>May I distinguish the beneficial from the detrimental.<br>May my memory retain what experience has taught me.<br>May my resolve sustain what my understanding reveals.<br>May my actions arise from discernment.</p>
-          <p class="contemplation"><b>Contemplation:</b> Where is there a distance between what I understand and what I actually do? What support might help bridge it?</p>
-          <p class="source-note"><em>Further foundations: 29–35, 37.</em></p>
+          <p class="mantra">May discernment see clearly,<br>memory keep what experience has taught,<br>steadiness carry what understanding shows,<br>and every action rise from all three.</p>
+          <p class="contemplation"><b>Contemplation:</b> Where does knowing part from doing, and what draws them together?</p>
         </div>
       </div>
     </section>
@@ -332,11 +341,10 @@
           <p class="verse verse--iast"><em>āgantūnām anutpattāv</em><br><em>eṣa mārgo nidarśitaḥ |</em><br><em>prājñaḥ prāg eva tat kuryād</em><br><em>dhitaṃ vidyād yad ātmanaḥ ||</em></p>
           <p>This is the way shown for keeping outer harm from arising: the wise, before anything is needed, do what they know is good for them.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>This is the path described for preventing disturbances arising from outside. The wise person should undertake in advance whatever is known to be beneficial for oneself.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.54 (passage 36).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 7.54 (passage 36).</em> Further foundations: 16, 19, 27, 35–38.</p>
           <h3 class="sub">Mantra of nourishment and care</h3>
-          <p class="mantra">I learn to recognize what supports life.<br>I do not mistake familiarity for nourishment.<br>I make space for rest, sustenance, and care.<br>I attend to wellbeing before distress demands my attention.<br>I receive help when help is needed.<br>I cultivate the conditions in which life may flourish.</p>
-          <p class="contemplation"><b>Contemplation:</b> What is already supporting my wellbeing that deserves more recognition and care?</p>
-          <p class="source-note"><em>Further foundations: 16, 19, 27, 35–38.</em></p>
+          <p class="mantra">Before anything is needed,<br>the good is tended.<br>Familiar and nourishing are not always the same.<br>Rest, food and care, given before distress calls:<br>so life is kept.</p>
+          <p class="contemplation"><b>Contemplation:</b> What already sustains life here, quietly, and asks to be tended?</p>
         </div>
       </div>
     </section>
@@ -353,11 +361,10 @@
           <p class="verse verse--iast"><em>tad eva yuktaṃ bhaiṣajyaṃ</em><br><em>yad ārogyāya kalpate |</em><br><em>sa caiva bhiṣajāṃ śreṣṭho</em><br><em>rogebhyo yaḥ pramocayet ||</em></p>
           <p>Fitting medicine is whatever leads to health, and the best of physicians is the one who frees people from illness.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>That is the appropriate medicine which brings about health. That is the finest physician who frees people from illness.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.134 (passage 49).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Sūtrasthāna 1.134 (passage 49).</em> Further foundations: 14–16, 25–26, 34, 37, 45–50.</p>
           <h3 class="sub">Mantra of responsible understanding</h3>
-          <p class="mantra">May I remain receptive to knowledge.<br>May I distinguish observation from assumption.<br>May I seek understanding before drawing conclusions.<br>May I recognize the limits of my own knowledge.<br>May I welcome skillful care, wherever it is found.<br>May the wellbeing of life guide my judgment.</p>
-          <p class="contemplation"><b>Contemplation:</b> What would help me evaluate an idea more carefully?</p>
-          <p class="source-note"><em>Further foundations: 14–16, 25–26, 34, 37, 45–50.</em></p>
+          <p class="mantra">Fitting is whatever brings health.<br>Knowledge fitted to this body, this season, this hour,<br>reasoned and tried,<br>with the wellbeing of life its only measure.</p>
+          <p class="contemplation"><b>Contemplation:</b> What makes a remedy fitting here, now?</p>
         </div>
       </div>
     </section>
@@ -374,11 +381,10 @@
           <p class="verse verse--iast"><em>kāle hitaṃ mitaṃ brūyād</em><br><em>avisaṃvādi peśalam |</em><br><em>pūrvābhibhāṣī sumukhaḥ</em><br><em>suśīlaḥ karuṇāmṛduḥ ||</em></p>
           <p>Speak in season: words that help, in measure, true and gentle. Be the first to greet, with an open face, kind in nature, soft with compassion.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>Speak at the proper time. Speak what is beneficial and measured, truthful and gentle. Be welcoming, pleasant in manner, of good conduct, compassionate, and tender toward others.</p></details>
-          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.26 (passage 43).</em></p>
+          <p class="source-note"><em>Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.26 (passage 43).</em> Further foundations: 41–44.</p>
           <h3 class="sub">Mantra of compassionate speech</h3>
-          <p class="mantra">May my words arise from understanding.<br>May they be truthful, measured, and kind.<br>May I recognize the suffering of others without overlooking my own needs.<br>May I listen before I answer.<br>May my knowledge become a means of care.<br>May compassion accompany what I understand.</p>
-          <p class="contemplation"><b>Contemplation:</b> Before speaking, consider whether the words are timely, truthful, useful and gentle.</p>
-          <p class="source-note"><em>Further foundations: 41–44.</em></p>
+          <p class="mantra">Words in their season:<br>helpful, measured, true and gentle.<br>The first to greet, with an open face,<br>listening before answering,<br>soft with compassion, toward others and toward myself.</p>
+          <p class="contemplation"><b>Contemplation:</b> Before speaking: is it timely, true, helpful and gentle?</p>
         </div>
       </div>
     </section>
@@ -395,11 +401,10 @@
           <p class="verse verse--iast"><em>indriyābhigrahaḥ karma</em><br><em>manasaḥ svasya nigrahaḥ |</em><br><em>ūho vicāraś ca tataḥ</em><br><em>paraṃ buddhiḥ pravartate ||</em></p>
           <p>The mind’s work is to guide the senses and to hold itself, to wonder and to weigh. Beyond these, discernment takes up its own work.</p>
           <details class="literal"><summary>Close to the Sanskrit</summary><p>The functions of the mind are to direct the senses, restrain itself, form hypotheses, and examine. Beyond these functions, discriminating intelligence proceeds.</p></details>
-          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.21 (passage 33).</em></p>
+          <p class="source-note"><em>Caraka Saṃhitā, Śārīrasthāna 1.21 (passage 33).</em> Further foundations: 12–13, 30–35, 39.</p>
           <h3 class="sub">Mantra of attention</h3>
-          <p class="mantra">I notice where my attention travels.<br>I return to what deserves my attention.<br>I allow a thought to arise without making it a certainty.<br>I allow a feeling to arise without making it a command.<br>I cultivate the space in which understanding can emerge.<br>May my attention become an instrument of discernment.</p>
-          <p class="contemplation"><b>Contemplation:</b> When attention wanders, what is it drawn toward? What happens when I gently return to something I have chosen to attend to?</p>
-          <p class="source-note"><em>Further foundations: 12–13, 30–35, 39.</em></p>
+          <p class="mantra">Attention travels, and is called home.<br>A thought rises, and need not be a certainty.<br>A feeling rises, and need not be a command.<br>To wonder, to weigh, and beyond them,<br>discernment.</p>
+          <p class="contemplation"><b>Contemplation:</b> When attention wanders, where does it go, and what happens as it returns?</p>
         </div>
       </div>
     </section>
@@ -407,9 +412,12 @@
       <div class="chapter-layout">
         <aside class="margin-note"><span class="note-number">THE DAY</span></aside>
         <div class="reading-column">
+          <figure class="cu-figure cu-figure--leaf">
+            <picture><source srcset="assets/susruta-painted-leaf-v1.webp" type="image/webp"><img src="assets/susruta-painted-leaf-v1.jpg" width="1100" height="150" loading="lazy" alt="A single palm leaf of Sanskrit text with a bright red painted panel of a teacher and a listener at its centre."></picture>
+          </figure>
           <h2>Into the day</h2>
-          <p>There is no prescribed number of repetitions. Begin with one word, one verse or one mantra. Read it slowly. Attend to its meaning. Speak it aloud, if it wants a voice, in a natural tone. Return to a phrase during the day and notice how it meets experience.</p>
-          <p>A Sanskrit learner might begin with the word, move to the classical verse, and finish with the English recitation. Another reader might begin with the English mantra and follow the source references back into the language of Āyurveda. Both journeys are welcome.</p>
+          <p>No number of repetitions is set. A word, a verse or a mantra can each stand alone. One reader moves from the word to the verse to the English; another begins with the mantra and follows the references back into the Sanskrit.</p>
+          <p>Spoken aloud, a phrase finds its own tone, and returns through the day as experience meets it.</p>
           <p>The practice is a growing attentiveness: to experience, to language, to knowledge and to action.</p>
         </div>
       </div>
