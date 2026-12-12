@@ -73,6 +73,17 @@
       letter-spacing: 0.01em;
     }
     @media (max-width: 560px) { .hero-subtitle { font-size: 0.98rem; } }
+    /* Coming up: the next calls, as cards, right under the arrival. */
+    .coming { padding-block: clamp(1.75rem, 4vw, 2.75rem) 0; }
+    .coming__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin-top: .6rem; }
+    .coming-card { display: grid; grid-template-columns: minmax(0, 42%) 1fr; gap: 1rem; align-items: center; padding: .7rem; border: 1px solid var(--line); border-top: 3px solid var(--door-gather); border-radius: 4px; background: var(--surface-wash, transparent); color: inherit; text-decoration: none; }
+    .coming-card:hover, .coming-card:focus-visible { box-shadow: var(--interactive-shadow); }
+    .coming-card img { display: block; width: 100%; height: auto; border-radius: 2px; }
+    .coming-card > span { display: grid; gap: .4rem; }
+    .coming-card b { font-family: var(--display); font-weight: 600; font-size: 1.35rem; line-height: 1.15; }
+    .coming-card > span > span { color: var(--ink-soft); font-size: .95rem; line-height: 1.45; }
+    .coming-card i { font-style: normal; font-weight: 600; }
+    .coming__all { margin: 1rem 0 0; }
   </style>
 </head>
 <body>
@@ -99,6 +110,23 @@
     <div class="sky-band" data-sky hidden>
       <p class="shell sky-line"><b>Today</b> <span data-sky-text></span></p>
     </div>
+
+    <section class="coming" aria-labelledby="coming-h">
+      <div class="shell">
+        <p class="eyebrow" id="coming-h">Coming up</p>
+        <div class="coming__grid">
+          <a class="coming-card" href="https://mother-spirit.com/gatherings/open-circle/">
+            <img src="/assets/conversations/mother-spirit-open-circle-2026-12-13.webp" width="800" height="1000" loading="lazy" alt="Ana Seahawk laughing with her hands on her heart, in a city garden in autumn light, pigeons rising around her">
+            <span><b>Mother Spirit · Open Circle</b><span>Sunday 13 December, 17:00 UT, online. <em>The Wisdom We Gather Along the Way</em>, hosted by Ana Seahawk. Free, in the spirit of dāna.</span><i class="btn-details">Details and registration →</i></span>
+          </a>
+          <a class="coming-card" href="/The-Living-Year/pulse-of-life/">
+            <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, under the title The Pulse of Life, hosted by Ana Seahawk with Li Goldragon">
+            <span><b>The Pulse of Life</b><span>Monday 21 December, 20:30 UT, online, as the Sun enters Capricorn. Hosted by Ana Seahawk with Li Goldragon, astrologer.</span><i class="btn-details">The programme and seats →</i></span>
+          </a>
+        </div>
+        <p class="coming__all"><a href="/conversations/#circles">All Circles and conversations →</a></p>
+      </div>
+    </section>
 
     <section class="section">
       <div class="shell intro-grid">
