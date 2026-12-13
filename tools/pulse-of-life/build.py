@@ -79,7 +79,7 @@ page = f"""<!doctype html>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
   <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261210c">
   <link rel="stylesheet" href="/sources-v1.css">
-  <link rel="stylesheet" href="/The-Living-Year/pulse-of-life/programme-v1.css?v=20261212a">
+  <link rel="stylesheet" href="/The-Living-Year/pulse-of-life/programme-v1.css?v=20261213a">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the programme</a>
@@ -139,6 +139,7 @@ page = f"""<!doctype html>
   <script src="/theme-v1.js" defer></script>
   <script src="/navigation-v2.js" defer></script>
   <script src="/sky-v1.js?v=20261201a" defer></script>
+  <script src="/circle-turn-v1.js" defer></script>
 </body>
 </html>
 """

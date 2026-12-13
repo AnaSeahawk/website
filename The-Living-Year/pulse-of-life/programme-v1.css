@@ -86,5 +86,14 @@
 .programme-text .evening .ev-book--listen { background: var(--door-talk, #5a3d6b); }
 .programme-text .evening .ev-book:hover, .programme-text .evening .ev-book:focus-visible { box-shadow: var(--interactive-shadow); }
 .programme-text .evening .ev-more { font-weight: 600; }
+.programme-text .evening .ev-book del { opacity: .7; font-weight: 400; margin-right: .2em; text-decoration-thickness: 1.5px; }
 @media print { .programme-text .evening .ev-book { display: none; } }
 .programme-text .evening .ev-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; margin: 0 0 .9rem; }
+
+/* The two rings: a hand goes up around the outer ring, the ring turns, that seat comes into the open seat and speaks (moved by /circle-turn-v1.js). */
+.pl-rings [data-seat] circle:first-child { transition: fill .5s; }
+.pl-rings [data-seat].is-speaking circle:first-child { fill: #c4612f; }
+.pl-rings .pl-halo { opacity: 0; transition: opacity .6s; }
+.pl-rings.has-voice .pl-halo { animation: pl-halo 1.8s ease-in-out infinite; }
+@keyframes pl-halo { 0%, 100% { opacity: .22; } 50% { opacity: .55; } }
+.pl-rings .ct-hand rect { fill: #e0a93a; stroke: #f5f0e8; stroke-width: .9; }

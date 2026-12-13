@@ -22,11 +22,11 @@ One cycle is turning toward renewal. The other is approaching revelation.
 
 With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying the language of the sky down into ordinary days, where it can be learned, spoken and lived: a guide for anyone setting out to read it.
 
-Speaking seats, each held with a contribution of US$5. For this first Circle the listening seats are free, offered in the spirit of dāna; a gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
+One kind of seat for everyone, with the open seat for anyone who wishes to speak. A seat in a Circle is US$5; this first one is free, an introductory offer in the spirit of dāna. A gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
 
-[Speaking seat · US$5](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
+[A seat in the Circle · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
 
-[How a Witnessed Circle is held →](/conversations/#held){.ev-more}
+[How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
 
 ## An invitation to inhabit time
@@ -64,7 +64,7 @@ The programme
 
 [[part: the-two-rings]]
 
-Six speaking seats in the inner ring, Ana's and Li's among them, and the open seat beside them; the listening seats all around. [How a Witnessed Circle is held →](/conversations/#held)
+In the inner ring, those holding the Circle, and the open seat beside them; everyone else all around, listening and free to come forward. [How an Open Circle is held →](/conversations/#held)
 
 [[part: table-order]]
 
@@ -298,15 +298,15 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 </details>
 
 ::: evening
-[Choose your seat]{.ev-kicker}
+[Take a seat]{.ev-kicker}
 
 <img class="ev-photo" src="/assets/pulse-of-life/hosts-photo.webp" width="900" height="600" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, a gold heartbeat line in the sky above them">
 
 **Monday 21 December 2026 · 14:30–16:30 CST · 20:30–22:30 UT** · by video
 
-Speaking seats, each held with a contribution of US$5. For this first Circle the listening seats are free, offered in the spirit of dāna; a gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
+One kind of seat for everyone, with the open seat for anyone who wishes to speak. A seat in a Circle is US$5; this first one is free, an introductory offer in the spirit of dāna. A gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
 
-[Speaking seat · US$5](https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking){.ev-book} [Listening seat · free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book .ev-book--listen}
+[A seat in the Circle · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
 
-[How a Witnessed Circle is held →](/conversations/#held){.ev-more}
+[How an Open Circle is held →](/conversations/#held){.ev-more}
 :::

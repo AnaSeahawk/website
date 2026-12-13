@@ -142,6 +142,21 @@
 .wc-key{display:inline-block;width:1rem;height:1rem;border-radius:50%}
 .wc-key--speak{background:var(--seat-speak)}.wc-key--listen{background:var(--seat-listen)}
 .wc-key--open{border:2px dashed var(--seat-speak)}
+.oc-still{position:relative;overflow:hidden}
+.oc-still img{position:absolute;inset:0;margin:auto;height:88%;width:auto;aspect-ratio:1/1;object-fit:contain}
+#witnessed-circle{position:absolute}
+.oc [data-seat] .wc-listen{transition:fill .5s}
+.oc [data-seat].is-speaking .wc-listen{fill:var(--seat-speak)}
+.oc .oc-halo{fill:var(--gold-bright);opacity:0;transition:opacity .6s}
+.oc .has-voice .oc-halo,.oc svg.has-voice .oc-halo{animation:oc-halo 1.8s ease-in-out infinite}
+@keyframes oc-halo{0%,100%{opacity:.2}50%{opacity:.5}}
+.oc .ct-hand rect{fill:var(--gold-bright);stroke:var(--paper);stroke-width:.9}
+.cc-practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.6rem;max-width:36rem;margin:2.6rem auto 0;text-align:center}
+.cc-practice figure{margin:0}
+.cc-practice img{display:block;width:min(200px,100%);height:auto;margin:0 auto .3rem}
+.cc-practice figcaption,.cc-practice__third{font-family:var(--display);font-size:1.4rem;line-height:1.2;margin:0}
+.cc-practice__third{grid-column:1/-1}
+.cc-practice__credit{grid-column:1/-1;margin:0;color:var(--ink-soft);font-size:.85rem}
 .cc-evening{list-style:none;display:flex;gap:3px;margin:0 auto;padding:0;max-width:52rem}
 .cc-evening li{flex:var(--m) 1 0;min-width:0;display:grid;gap:.15rem;align-content:start}
 .cc-evening li::before{content:"";display:block;height:1.4rem;border-radius:3px;margin-bottom:.35rem}
@@ -308,41 +323,35 @@
     <section class="chapter-section" id="circles"><div class="cc-shell">
       <p class="cc-kicker">Circles · by video</p>
       <h2 class="cc-lead">One subject, many voices.</h2>
-      <p class="cc-sub">Every voice counts. A Circle is held in one of two ways.</p>
+      <p class="cc-sub">Every voice counts. Every Circle is an Open Circle.</p>
 
       <div class="cc-styles">
         <figure class="cc-style" id="open-circle">
-          <div class="cc-card cc-card--circle cc-style__art" data-live><svg viewBox="0 0 240 190" role="img" aria-label="A Circle seen from above: eight people on cushions around a sun on a woven rug, each lighting up in turn as they speak">
-            <defs><radialGradient id="cc-glow"><stop offset="0" stop-color="#fff4c8" stop-opacity=".95"/><stop offset=".45" stop-color="#f2c45a" stop-opacity=".55"/><stop offset="1" stop-color="#f2c45a" stop-opacity="0"/></radialGradient></defs>
-            <rect class="fr" x="4" y="4" width="232" height="182" rx="10"/>
-            <image href="/assets/conversations/circle-from-above.webp" x="32" y="7" width="176" height="176"/>
-            <circle class="cc-sunglow" cx="120" cy="95" r="26" fill="url(#cc-glow)"/>
-            <g transform="rotate(0 120 95)"><g class="cc-p" style="--i:0"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(45 120 95)"><g class="cc-p" style="--i:1"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(90 120 95)"><g class="cc-p" style="--i:2"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(135 120 95)"><g class="cc-p" style="--i:3"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(180 120 95)"><g class="cc-p" style="--i:4"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(225 120 95)"><g class="cc-p" style="--i:5"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(270 120 95)"><g class="cc-p" style="--i:6"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-            <g transform="rotate(315 120 95)"><g class="cc-p" style="--i:7"><circle class="cc-glow" cx="120" cy="35" r="24" fill="url(#cc-glow)"/><path class="cc-voice" d="M120 57v15" pathLength="10"/></g></g>
-          </svg></div>
-          <figcaption><b>Open Circle</b>
-          <span>One ring, every seat the same. A hand goes up, the host invites, and one voice speaks at a time, so no one talks over anyone. Anyone may speak. Suited to a small group.</span></figcaption>
+          <div class="cc-style__art wc oc-still"><img src="/assets/conversations/circle-from-above.webp" width="900" height="900" loading="lazy" alt="A Circle seen from above: eight people on cushions in a ring around a sun on a woven rug"></div>
+          <figcaption><b>The Open Circle</b>
+          <span>The circle has holders, not an audience. In the inner ring sit those holding the Circle, named on its page: its hosts and presenters, or for a group, those who asked for it. Beside them, one seat is left open.</span></figcaption>
         </figure>
-        <figure class="cc-style" id="witnessed-circle">
-          <div class="cc-style__art wc"><svg class="wc-svg" viewBox="0 0 400 400" role="img" aria-label="A Witnessed Circle seen from above: around the subject at the centre, an inner ring of seven seats, six of them speaking seats and one left empty, the open seat; around that, an outer ring of listening seats."><circle class="wc-outer" cx="200" cy="200" r="172"/><circle class="wc-inner" cx="200" cy="200" r="108"/><circle class="wc-sun" cx="200" cy="200" r="30"/><circle class="wc-sunring" cx="200" cy="200" r="44"/><circle class="wc-speak" cx="200.0" cy="120.0" r="16"/><circle class="wc-open" cx="137.5" cy="150.1" r="16"/><circle class="wc-speak" cx="122.0" cy="217.8" r="16"/><circle class="wc-speak" cx="165.3" cy="272.1" r="16"/><circle class="wc-speak" cx="234.7" cy="272.1" r="16"/><circle class="wc-speak" cx="278.0" cy="217.8" r="16"/><circle class="wc-speak" cx="262.5" cy="150.1" r="16"/><circle class="wc-listen" cx="175.3" cy="60.2" r="11"/><circle class="wc-listen" cx="129.0" cy="77.0" r="11"/><circle class="wc-listen" cx="91.2" cy="108.7" r="11"/><circle class="wc-listen" cx="66.6" cy="151.4" r="11"/><circle class="wc-listen" cx="58.0" cy="200.0" r="11"/><circle class="wc-listen" cx="66.6" cy="248.6" r="11"/><circle class="wc-listen" cx="91.2" cy="291.3" r="11"/><circle class="wc-listen" cx="129.0" cy="323.0" r="11"/><circle class="wc-listen" cx="175.3" cy="339.8" r="11"/><circle class="wc-listen" cx="224.7" cy="339.8" r="11"/><circle class="wc-listen" cx="271.0" cy="323.0" r="11"/><circle class="wc-listen" cx="308.8" cy="291.3" r="11"/><circle class="wc-listen" cx="333.4" cy="248.6" r="11"/><circle class="wc-listen" cx="342.0" cy="200.0" r="11"/><circle class="wc-listen" cx="333.4" cy="151.4" r="11"/><circle class="wc-listen" cx="308.8" cy="108.7" r="11"/><circle class="wc-listen" cx="271.0" cy="77.0" r="11"/><circle class="wc-listen" cx="224.7" cy="60.2" r="11"/></svg></div>
-          <figcaption><b>Witnessed Circle</b>
-          <span>Two rings. An inner ring of speaking seats around the subject, with one seat left open; the listening seats around them, witnessing. Suited to a larger gathering. The Living Year Circles are held this way.</span></figcaption>
-          <ul class="wc-legend" aria-label="The seats of a Witnessed Circle">
-            <li><i class="wc-key wc-key--speak"></i>speaking seat · six in all</li>
+        <figure class="cc-style" id="how-it-moves"><span id="witnessed-circle"></span>
+          <div class="cc-style__art wc oc" data-live><svg class="wc-svg" data-circle-turn data-r="142" data-inward="62" viewBox="0 0 400 400" role="img" aria-label="An Open Circle seen from above: around the subject at the centre, an inner ring of those holding the Circle with one seat left open; around them, a ring of listeners. A hand goes up somewhere around the ring, the ring turns to bring that listener to the open seat, and they speak and return."><circle class="wc-outer" cx="200" cy="200" r="172"/><circle class="wc-inner" cx="200" cy="200" r="108"/><circle class="wc-sun" cx="200" cy="200" r="30"/><circle class="wc-sunring" cx="200" cy="200" r="44"/><circle class="oc-halo" data-halo cx="200" cy="120" r="30"/><circle class="wc-open" cx="200" cy="120" r="16"/><circle class="wc-speak" cx="280.0" cy="200.0" r="16"/><circle class="wc-speak" cx="200.0" cy="280.0" r="16"/><circle class="wc-speak" cx="120.0" cy="200.0" r="16"/><g class="oc-ring" data-ring><g data-seat><circle class="wc-listen" cx="200.0" cy="58.0" r="11"/></g><g data-seat><circle class="wc-listen" cx="248.6" cy="66.6" r="11"/></g><g data-seat><circle class="wc-listen" cx="291.3" cy="91.2" r="11"/></g><g data-seat><circle class="wc-listen" cx="323.0" cy="129.0" r="11"/></g><g data-seat><circle class="wc-listen" cx="339.8" cy="175.3" r="11"/></g><g data-seat><circle class="wc-listen" cx="339.8" cy="224.7" r="11"/></g><g data-seat><circle class="wc-listen" cx="323.0" cy="271.0" r="11"/></g><g data-seat><circle class="wc-listen" cx="291.3" cy="308.8" r="11"/></g><g data-seat><circle class="wc-listen" cx="248.6" cy="333.4" r="11"/></g><g data-seat><circle class="wc-listen" cx="200.0" cy="342.0" r="11"/></g><g data-seat><circle class="wc-listen" cx="151.4" cy="333.4" r="11"/></g><g data-seat><circle class="wc-listen" cx="108.7" cy="308.8" r="11"/></g><g data-seat><circle class="wc-listen" cx="77.0" cy="271.0" r="11"/></g><g data-seat><circle class="wc-listen" cx="60.2" cy="224.7" r="11"/></g><g data-seat><circle class="wc-listen" cx="60.2" cy="175.3" r="11"/></g><g data-seat><circle class="wc-listen" cx="77.0" cy="129.0" r="11"/></g><g data-seat><circle class="wc-listen" cx="108.7" cy="91.2" r="11"/></g><g data-seat><circle class="wc-listen" cx="151.4" cy="66.6" r="11"/></g></g></svg></div>
+          <figcaption><b>How it moves</b>
+          <span>Anyone around the ring may raise a hand, in no set order. The ring turns to bring that voice into the open seat to speak, and then back to listening.</span></figcaption>
+          <ul class="wc-legend" aria-label="The seats of an Open Circle">
+            <li><i class="wc-key wc-key--speak"></i>those holding the Circle</li>
             <li><i class="wc-key wc-key--open"></i>the open seat</li>
-            <li><i class="wc-key wc-key--listen"></i>listening seat</li>
+            <li><i class="wc-key wc-key--listen"></i>all around, listening</li>
           </ul>
         </figure>
       </div>
 
+      <div class="cc-practice">
+        <figure><img src="/assets/conversations/speaking-seat.webp" width="400" height="400" loading="lazy" alt="A woman in green, sitting cross-legged on a cushion at her laptop, speaking with an open hand"><figcaption>Speak with intention.</figcaption></figure>
+        <figure><img src="/assets/conversations/listening-seat.webp" width="400" height="400" loading="lazy" alt="A man wrapped in a shawl, sitting on a cushion at his laptop with a cup of tea, listening with a hand on his heart"><figcaption>Listen with attention.</figcaption></figure>
+        <p class="cc-practice__third">Tend the well-being of the circle.</p>
+        <p class="cc-practice__credit">The three practices of <i>The Circle Way</i>, by Christina Baldwin and Ann Linnea.</p>
+      </div>
+
       <details class="sources-fold cc-held-fold" id="held">
-        <summary>How a Witnessed Circle is held</summary>
+        <summary>How an Open Circle is held</summary>
         <div class="sources-fold__body">
       <ol class="cc-evening" aria-label="The shape of an evening, about two hours">
         <li class="ev-end" style="--m:10"><b>Overture</b><span>welcome</span></li>
@@ -357,12 +366,12 @@
       <p class="cc-note">About two hours. Each act is a little presenting, in pictures. In each interval the floor opens to conversation.</p>
 
       <dl class="cc-held">
-        <div><dt>Six speaking seats</dt>
-        <dd>Six in all, the host’s among them. Each guest speaker holds one too, and the rest are open to book; each Circle’s page gives the number open that evening. The opening round belongs to the speaking seats: a turn each to arrive and be introduced, or to pass.</dd></div>
+        <div><dt>The inner ring</dt>
+        <dd>Up to six, named on each Circle’s page: its hosts and presenters, or for a group’s own Circle, those who asked for it. They open the evening and carry the presenting.</dd></div>
         <div><dt>The open seat</dt>
-        <dd>A listener who raises a hand may be invited into the empty seat, one at a time and as time allows, to speak briefly and return to the outer ring. Then the seat stands empty again. It is never booked. Questions are welcome in the chat as well, beginning with QUESTION so the host sees them.</dd></div>
-        <div><dt>Contributions</dt>
-        <dd>A speaking seat is held with a contribution of US$10, a listening seat with US$5. At the first Circle, The Pulse of Life, a speaking seat is held with US$5, and the listening seats are free, offered in the spirit of dāna.</dd></div>
+        <dd>Always left empty. A listener who raises a hand is invited in, one at a time and as time allows, to speak and return to the ring. It is never booked. Questions are welcome in the chat as well, beginning with QUESTION so the host sees them.</dd></div>
+        <div><dt>A seat</dt>
+        <dd>One kind of seat, held with a contribution of US$5. The first Circle, The Pulse of Life, is free, offered in the spirit of dāna.</dd></div>
         <div><dt>The recording</dt>
         <dd>The whole evening is recorded, so the acts and intervals flow without stopping. Only Ana’s own presenting is kept, for short public clips. Every other voice and face is cut and deleted: never kept, never watched back, never shared. Everyone can speak freely.</dd></div>
       </dl>
@@ -374,7 +383,7 @@
     <section class="chapter-section cc-ahead" id="living-year-circles"><div class="cc-shell">
       <p class="cc-kicker">Coming up</p>
       <h2 class="cc-lead">Circles ahead</h2>
-      <p class="cc-sub">The Living Year Circles are Witnessed Circles, held by the Sun’s turning. Each has its own page, with the programme and a booking button for each kind of seat, listed at least a week ahead.</p>
+      <p class="cc-sub">The Living Year Circles are Open Circles, held by the Sun’s turning. Each has its own page, with the programme and the booking, listed at least a week ahead.</p>
       <div class="ahead-list">
         <a class="mini-event" href="https://mother-spirit.com/gatherings/open-circle/">
           <img src="/assets/conversations/mother-spirit-open-circle-2026-12-13.webp" width="800" height="1000" loading="lazy" alt="">
@@ -382,7 +391,7 @@
         </a>
         <a class="mini-event" href="/The-Living-Year/pulse-of-life/">
           <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="">
-          <span><small class="mini-event__kind">The Living Year · Witnessed Circle</small><b>The Pulse of Life</b><small>Monday 21 December · 20:30 UT · with Li Goldragon</small><i class="btn-details">Details →</i></span>
+          <span><small class="mini-event__kind">The Living Year · Open Circle</small><b>The Pulse of Life</b><small>Monday 21 December · 20:30 UT · free · with Li Goldragon</small><i class="btn-details">Details →</i></span>
         </a>
       </div>
       <p class="cc-note">The year opens with <a href="/The-Living-Year/keeping-the-year/">True Time</a> as the Sun enters Aries. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
@@ -444,6 +453,7 @@
     (function(){var els=document.querySelectorAll('[data-live]');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-live')});return}
     var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-live');o.unobserve(e.target)}})},{threshold:.4});els.forEach(function(e){o.observe(e)})})();
   </script>
+  <script src="/circle-turn-v1.js" defer></script>
   <script src="/theme-v1.js" defer></script>
   <script src="/navigation-v2.js" defer></script>
   <script src="/sky-v1.js?v=20261201a" defer></script>
