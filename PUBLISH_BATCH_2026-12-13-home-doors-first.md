@@ -26,3 +26,10 @@ intro"; "love the quotes you picked"; "lets keep as is and publish").
       middle phrase is quoted; it matches sanskritdocuments.org exactly (the
       verse's closing words vary between editions, so they are left out).
   - The hero social icons stay on one line on phones.
+
+## Follow-up, same day: the rooms linked in the introduction
+
+Approved by Ana ("Publish"), after she asked for Śivāmbu and "soil" to be
+linked like Āyurveda. The introduction now links Śivāmbu → /Shivambu/,
+Āyurveda → /Ayurveda/ and soil → /Urbaculture/; "ferments and the shape of
+a home" stay plain.
