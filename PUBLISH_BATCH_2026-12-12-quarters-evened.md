@@ -21,3 +21,11 @@ at most per quarter, nothing removed, and Soil Makers stays in Aries.
 
 Open: the True Time section still says it "opens each quarter", but it is
 listed only under Aries. Ana to decide.
+
+## Follow-up, same day: True Time opens the year
+
+Ana's answer to the open question was "Opens the year". Approved: "Publish".
+- `The-Living-Year/index.html`: "the Circle that opens the year".
+- `The-Living-Year/keeping-the-year/index.html`: the meta description, the
+  eyebrow ("Opens the year"), and the timing paragraph now name only the
+  Sun's entry into Aries.
