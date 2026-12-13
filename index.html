@@ -79,7 +79,15 @@
     .social-row a:hover, .social-row a:focus-visible { color: var(--gold); border-color: var(--gold); transform: translateY(-2px); }
     .social-row svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
     .hero { margin-bottom: 11.5rem; }
+    .home-verse { max-width: 34rem; margin: 0 auto 2.6rem; padding: 0 1rem; text-align: center; }
+    .home-verse p { margin: 0; }
+    .home-verse__sanskrit { color: var(--gold); font-family: var(--display); font-style: italic; font-size: clamp(1.15rem, 2.6vw, 1.45rem); line-height: 1.4; }
+    .home-verse__english { margin-top: .7rem !important; color: var(--ink); font-family: var(--display); font-size: clamp(1.2rem, 2.8vw, 1.55rem); line-height: 1.35; }
+    .home-verse cite { display: block; margin-top: .9rem; color: var(--ink-soft); font-size: .7rem; font-style: normal; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+    .home-verse--waters { margin-bottom: 3rem; }
+    .home-verse::before { content: "◌"; display: block; margin-bottom: .9rem; color: var(--gold); font-size: 1.1rem; }
     @media (max-width: 720px) { .hero { margin-bottom: 11rem; } .hero-card { bottom: -9rem; } }
+    @media (max-width: 480px) { .hero-card .social-row { flex-wrap: nowrap; gap: .3rem; } .hero-card .social-row a { width: 2.2rem; height: 2.2rem; flex: none; } }
 
     /* The Living Year door holds the next gatherings, small. The title link stretches over the card. */
     .door--gather { transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
@@ -160,27 +168,12 @@
       <p class="shell sky-line"><b>Today</b> <span data-sky-text></span></p>
     </div>
 
-    <section class="section">
-      <div class="shell intro-grid">
-        <div>
-          <figure class="living-field-art">
-            <img src="/assets/living-field-daylight-v1.webp"
-              srcset="/assets/living-field-daylight-v1-760.webp 760w, /assets/living-field-daylight-v1.webp 1672w"
-              sizes="(max-width: 560px) calc(100vw - 2rem - 10px), (max-width: 820px) calc(100vw - 3rem - 10px), 506px"
-              width="1672" height="941" loading="lazy" decoding="async"
-              alt="Gold light traces the curve of a shoulder through clear blue-green water beneath emerald mountain ridges.">
-          </figure>
-          <p class="eyebrow">A living field</p>
-          <h2 class="display-title">Returning to what was never absent.</h2>
-        </div>
-        <div class="intro-copy">
-          <p>The body holds its own mysteries, and its waters offer a doorway into deeper intimacy with oneself.</p>
-          <p>Ana Seahawk is a practitioner of Śivāmbu (the water of life, urine) and a Chartered Herbalist who carries these studies into <a href="/Ayurveda/">Āyurveda</a>, and her own practice into Sovereign Biophysics: writing and research that begin in the body and stay close to it.</p>
-          <p>Her inquiry reaches well beyond the body. Gold cast at a goldsmith’s bench, a house of her own design on an island bluff, hens and soil in Laos, fruit peels fermenting in a jar. One question runs through all of it: how to live within the living world, and what to bring into it.</p>
-          <p><a href="/About/">The life behind the work →</a></p>
-        </div>
-      </div>
-
+    <section class="section home-doors">
+      <blockquote class="home-verse">
+        <p class="home-verse__sanskrit" lang="sa">jyotiṣāṃ ravir aṃśumān …<br>nakṣatrāṇām ahaṃ śaśī</p>
+        <p class="home-verse__english">Of lights, I am the radiant Sun;<br>among the stars, the Moon.</p>
+        <cite><em>Bhagavad Gītā</em> 10.21</cite>
+      </blockquote>
       <div class="shell doors">
         <div class="door door--gather">
           <img class="door__pic door__pic--mark" src="/assets/home/living-year.webp" width="192" height="192" alt="" loading="lazy">
@@ -214,6 +207,32 @@
           <p class="door__next"><span>Book a time</span>One to one, or a Circle for your group</p>
         </a>
       </div>
+    </section>
+
+    <section class="section home-intro">
+      <blockquote class="home-verse home-verse--waters">
+        <p class="home-verse__sanskrit" lang="sa">tāḥ samudrāt samudram evāpiyanti<br>sa samudra eva bhavati</p>
+        <p class="home-verse__english">From the sea they return to the sea,<br>and become the sea itself.</p>
+        <cite><em>Chāndogya Upaniṣad</em> 6.10.1, of the rivers</cite>
+      </blockquote>
+      <div class="shell intro-grid">
+        <div>
+          <figure class="living-field-art">
+            <img src="/assets/living-field-daylight-v1.webp"
+              srcset="/assets/living-field-daylight-v1-760.webp 760w, /assets/living-field-daylight-v1.webp 1672w"
+              sizes="(max-width: 560px) calc(100vw - 2rem - 10px), (max-width: 820px) calc(100vw - 3rem - 10px), 506px"
+              width="1672" height="941" loading="lazy" decoding="async"
+              alt="Gold light traces the curve of a shoulder through clear blue-green water beneath emerald mountain ridges.">
+          </figure>
+          <p class="eyebrow">A living field</p>
+          <h2 class="display-title">Returning to what was never absent.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>The body holds its own mysteries, its waters a doorway into deeper intimacy with oneself. From Śivāmbu (the water of life, urine) and <a href="/Ayurveda/">Āyurveda</a> to soil, ferments and the shape of a home, one question runs through all of it: how to live within the living world, and what to bring into it.</p>
+          <p><a href="/About/">The life behind the work →</a></p>
+        </div>
+      </div>
+
     </section>
 
     <section class="section" id="guide">
