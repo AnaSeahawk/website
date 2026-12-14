@@ -22,9 +22,9 @@ One cycle is turning toward renewal. The other is approaching revelation.
 
 With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying the language of the sky down into ordinary days, where it can be learned, spoken and lived: a guide for anyone setting out to read it.
 
-One kind of seat for everyone, with the open seat for anyone who wishes to speak. A seat in a Circle is US$5; this first one is free, an introductory offer in the spirit of dāna. A gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
+Our first Living Year Circle, offered free.
 
-[A seat in the Circle · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
+[Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
 
 [How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
@@ -35,7 +35,7 @@ One kind of seat for everyone, with the open seat for anyone who wishes to speak
 Time, a living rhythm we take part in.
 :::
 
-Two of these rhythms meet on this afternoon. The Sun reaches the turning point of its year and enters Capricorn. The Moon, three days from full, is nearing the height of its month.
+Two rhythms meet, as the Sun reaches its turning point and enters Capricorn, and the Moon, three days from full, nears the height of its month.
 
 <details class="sources-fold">
 <summary>Read more</summary>
@@ -298,15 +298,15 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 </details>
 
 ::: evening
-[Take a seat]{.ev-kicker}
+[Join the Circle]{.ev-kicker}
 
 <img class="ev-photo" src="/assets/pulse-of-life/hosts-photo.webp" width="900" height="600" alt="Li Goldragon and Ana Seahawk side by side at dusk by an old stone wall, a gold heartbeat line in the sky above them">
 
 **Monday 21 December 2026 · 14:30–16:30 CST · 20:30–22:30 UT** · by video
 
-One kind of seat for everyone, with the open seat for anyone who wishes to speak. A seat in a Circle is US$5; this first one is free, an introductory offer in the spirit of dāna. A gift in return is welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
+Our first Living Year Circle, offered free.
 
-[A seat in the Circle · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
+[Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
 
 [How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
