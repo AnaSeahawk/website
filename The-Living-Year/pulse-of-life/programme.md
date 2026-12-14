@@ -24,7 +24,9 @@ With **Li Goldragon**, astrologer and guest speaker. Li has a gift for carrying 
 
 Our first Living Year Circle, offered free.
 
-[Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
+[Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk/pulse-of-life-2026-12-21){.ev-book}
+
+Gifts are welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
 
 [How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
@@ -306,7 +308,9 @@ Tropical zodiac, seen from the Earth, Swiss Ephemeris. Degrees are ordinal: 1º 
 
 Our first Living Year Circle, offered free.
 
-[Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening){.ev-book}
+[Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk/pulse-of-life-2026-12-21){.ev-book}
+
+Gifts are welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
 
 [How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
