@@ -64,7 +64,7 @@ The programme
 
 [[part: the-two-rings]]
 
-In the inner ring, the hosts, and the open seat beside them; all around, the circle, listening and free to come forward. [How an Open Circle is held →](/conversations/#held)
+The hosts, and the open seat beside them; all around, the circle, listening. [How an Open Circle is held →](/conversations/#held)
 
 [[part: table-order]]
 
