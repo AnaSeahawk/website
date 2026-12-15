@@ -268,7 +268,19 @@ Most charts give positions to the minute, so the Moon returns a birth time to wi
 
 **To read one backward.** Open the chart of the moment, set the birth date and place, and move the time until the Moon shows the chart's degree and minute. Two minutes on the clock move the Moon about one minute of arc. [→ where the numbers come from](#how-the-date-is-found)
 
-**The example, read backward.** That morning the Moon held 12°32′ ♊︎ for less than two minutes, from about 10:33 to 10:34 by the clock. The time given is 10:34 am: 9:34 in the Sun’s time at that place, where solar noon came at 1:00 by the clock. [→ the example](#an-example-entry)
+**The example, read backward.** Each mark narrows the moment.
+
+::: {.t .stack}
+| Given | The moment |
+|:--|:--|
+| 5868 | 1974 |
+| ☉︎ 10º ♏︎ | 2 November |
+| ☽︎ 13º ♊︎ | 9:36 to 11:21 am |
+| ☉︎ 9°52′ ♏︎ | 10:23 to 10:47 am |
+| ☽︎ 12°32′ ♊︎ | 10:32 to 10:34 am |
+:::
+
+That morning the Moon held 12°32′ ♊︎ for less than two minutes, from 10:32 to 10:34 by the clock. The time given is 10:34 am: 9:34 in the Sun’s time at that place, where solar noon came at 1:00 by the clock. [→ the example](#an-example-entry)
 
 ## The day's four points
 
