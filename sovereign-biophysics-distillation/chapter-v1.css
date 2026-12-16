@@ -594,3 +594,8 @@ a.chapter-nav-item:focus-visible { color: var(--gold); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Five footer links: stack the footer before the links crowd the closing words. */
+@media (max-width: 1000px) {
+  .site-footer { grid-template-columns: 1fr; }
+}

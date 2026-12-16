@@ -79,3 +79,9 @@
   .site-menu .site-menu__book { padding: 0.25rem 0.6rem; }
   .site-menu .theme-toggle { margin-left: auto; }
 }
+
+/* Five links: keep each on one line between phone and wide screens. */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .site-menu { gap: 0.95rem; font-size: 0.92rem; }
+  .site-menu a, .site-brand .wordmark { white-space: nowrap; }
+}
