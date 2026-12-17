@@ -14,6 +14,7 @@ The room's front page is `index.html`. Its pieces, in reading order:
 
 - [Home as a relationship](home-as-a-relationship.html), the opening essay (moved from the Ways of Living front page)
 - [Living with What Is Here](living-with-what-is-here.html), formerly titled Urbaculture
+- [Eco Enzyme & Homemade Vinegar](eco-enzyme.html), brought forward from `living-ferments/water-alchemy.md`
 - [A Room for Living](a-room-for-living.html)
 - [Place Readings](place-readings.html)
 
