@@ -1,0 +1,236 @@
+---
+title: "Circles: the master"
+status: working master
+updated: 2026-12-19
+serves:
+  - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
+  - mother-spirit.com: home, /gatherings/, /gatherings/community-call/, /gatherings/open-circle/
+  - circle.mother-spirit.com: home, /before/
+---
+
+# Circles: the master
+
+All of the wording about Circles lives here, in one place. When something
+changes, it changes here first, then on the sites. Each part below says where it
+appears. The wording is kept as it stands on the pages; a site may use a part
+whole or in its own shorter form, but the **names** never change.
+
+---
+
+## 1. The names
+
+These are names of things, so they are capitalised everywhere, on every site.
+
+**The kind of gathering**
+- **Open Circle**: how every Circle is held. Hosts, one open seat, the circle all around, raised hands.
+
+**The two kinds of Circle** (held the same way)
+- **Sharing Circle**: gathers what each voice has lived. (A "listening circle" is the same thing; the name is Sharing Circle.)
+- **Interactive Learning Circle**: opens a subject, a little presenting in pictures, then the floor opens to all.
+
+**How a seat is held**
+- **Free to Book**: the gift comes after.
+- **Paid Seat**: a set price, paid when booking.
+- **Dāna**: offered freely, kept alive by gifts. Only for Mother Spirit's Community Call.
+
+### The card line
+
+Every card says three things, in this order:
+
+> where it belongs · the kind of Circle · how the seat is held
+
+| Card | Line |
+|---|---|
+| The Pulse of Life | The Living Year · Interactive Learning Circle · Free to Book |
+| Community Call | Community Call · Sharing Circle · Dāna |
+| Women's Shivambu Circle | Women's Shivambu Circle · Sharing Circle · Paid Seat |
+| A guest-presenter Circle | The Living Year · Interactive Learning Circle · Paid Seat |
+
+The price, when there is one, goes on the date line below: `US$5 · online · 90 minutes`.
+
+---
+
+## 2. The Open Circle
+
+*Appears: anaseahawk.com Conversations (Circles); Mother Spirit home and Gatherings, in shorter form.*
+
+**Kicker:** Circles · by video
+**Lead:** One subject, many voices.
+
+Every voice counts. Every Circle is an Open Circle.
+
+Two kinds of Circle, held the same way. A **Sharing Circle** gathers what each
+voice has lived. An **Interactive Learning Circle** opens a subject, a little
+presenting in pictures, then the floor opens to all. Each Circle's page names
+its kind.
+
+### The Open Circle
+
+One to three hosts open the circle and hold its flow, named on each Circle's
+page. Beside them, one seat is left open. All around sits the circle.
+
+### How it moves
+
+Anyone in the circle may raise a hand at any moment, even while the circle turns
+or someone speaks. Hands are taken in the order they rose: the circle turns to
+bring each voice into the open seat, to speak in turn.
+
+**Legend:** the hosts · the open seat · the circle · a raised hand
+
+**The moving diagram** (`circle-turn-v2.js`, attribute `data-circle-turn-order`):
+hands go up one by one at random moments, in livelier and quieter spells, up to
+seven at once. Each carries its place in line; 1 is next. The circle turns the
+nearer way to bring number 1 into the open seat; it speaks and goes back, and
+the rest move up. It runs without end. Still for anyone who prefers reduced
+motion.
+
+**Alt text:** An Open Circle seen from above: around the subject at the centre,
+the hosts with one seat left open beside them, and the circle all around. Hands
+go up one by one at any moment, each numbered by its place in line; the circle
+turns to bring each in turn to the open seat, to speak.
+
+### The three practices
+
+Speak with intention.
+Listen with attention.
+Tend the well-being of the circle.
+
+*The three practices of The Circle Way, by Christina Baldwin and Ann Linnea.*
+
+---
+
+## 3. How an Interactive Learning Circle is held
+
+*Appears: anaseahawk.com Conversations (`#held`); linked from the Pulse of Life page.*
+
+| Overture | Act I | Interval I | Act II | Interval II | Act III | Interval III | Curtain |
+|---|---|---|---|---|---|---|---|
+| welcome | presenting | conversation | presenting | conversation | presenting | conversation | closing |
+
+About two hours. Each act is a little presenting, in pictures. In each interval
+the floor opens to conversation.
+
+**The hosts and presenters.** One to three hosts open the circle and hold its
+flow. The presenters carry the acts, and a host may present too. All are named
+on each Circle's page, or for a group's own Circle, those who asked for it.
+
+**The open seat.** Raise a hand to be invited to speak in turn, one at a time
+and as time allows. It is never booked. Questions are welcome in the chat as
+well, beginning with QUESTION so the host sees them.
+
+## 4. How a Sharing Circle is held
+
+*To come.* Its own shape (opening, rounds, closing, length) is still to be
+described by Ana. The Women's Shivambu Circle's own flow lives on
+circle.mother-spirit.com ("How we sit together", "Before the circle").
+
+---
+
+## 5. Seats: Free to Book or Paid Seat
+
+*Appears: anaseahawk.com Conversations (seats card, `#seats`).*
+
+One kind of seat in each Circle, the same for everyone, held one of two ways.
+**Free to Book**, with the gift after: US$7–23 suggested, lighter for a Sharing
+Circle, fuller for an Interactive Learning Circle; any amount is welcome, and no
+one is turned away. Or a **Paid Seat**, at a set price paid when booking, as for
+some Circles with a guest presenter. Each Circle's card and page say which,
+before booking. *How giving works →*
+
+### The gift comes after
+
+*Appears: anaseahawk.com The Living Year (`#giving`).*
+
+Many Circles are Free to Book, and the gift comes after. The suggested gift is
+US$7–23, lighter for a Sharing Circle, fuller for an Interactive Learning
+Circle. Any amount is welcome, and the choice belongs to each person. No one is
+turned away.
+
+Some Circles have a Paid Seat, at a set price, often when a guest presenter
+joins. Each Circle's page says which, before booking.
+
+There is no beginning to wait for. The Living Year begins with whichever Circle
+comes first, and the one after is simply the next. Each is announced by letter
+as it nears.
+
+A standing monthly gift by PayPal is also welcome, for anyone who wishes to
+carry the work along.
+
+Give by PayPal or Wise.
+
+*These gifts are how this work is lived: the teaching, the travel, the rooms it
+is made in. This way of giving is new, and may change as it finds its form.*
+
+**Links.** PayPal (once or monthly):
+`https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY`
+· Wise: `https://wise.com/pay/me/joannel78`
+
+The PayPal page reads: "A gift for Ana Seahawk, for The Living Year and all the
+work around it. Once or each month, thank you." Its heading shows the PayPal
+business name, "Consulting", which the form cannot change.
+
+### Dāna
+
+*Appears: Mother Spirit, the Community Call only.*
+
+Offered in the spirit of dāna, the practice of generosity. Gifts are welcome,
+never required. Mother Spirit is held as seva, freely offered service, and kept
+alive by dāna, the gifts of those it nourishes.
+
+---
+
+## 6. The recording
+
+*Appears: anaseahawk.com Conversations.*
+
+Every Circle is recorded: to learn to hold the circle better, and to cut short
+clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
+is seen and heard; no other voice or face is ever part of it. Everyone can speak
+freely.
+
+---
+
+## 7. Circles ahead
+
+*Appears: anaseahawk.com Conversations.*
+
+**Kicker:** Coming up · **Lead:** Circles ahead
+
+Every Circle here is an Open Circle. Each has its own page, with the programme
+and the booking, listed at least a week ahead.
+
+*(cards, each with its card line)*
+
+The Circles are kept in True Time, by the Sun and Moon. Between Circles: the
+free Soli Lunar Guide, and a letter at each new moon with the Circles ahead.
+
+---
+
+## 8. A Circle for your group
+
+*Appears: anaseahawk.com Conversations (booking list).*
+
+Friends, a community or an organisation, on any subject, as a Sharing Circle or
+an Interactive Learning Circle. Shaped and priced together, in person when a
+host invites. Begins with a free 15-minute call.
+
+A group's Circle may be held privately, within an organisation, in Ana's own
+community, or as a collaboration through Mother Spirit or Ana's own work. Not
+yet said on the card; add "held privately, or opened here for others to join"
+if the question keeps coming.
+
+---
+
+## Decisions
+
+- **19 Dec 2026.** Two kinds of Circle, Sharing and Interactive Learning, held
+  the same way. Names capitalised on every site. Card line: where · kind ·
+  seat. Seats are Free to Book or Paid Seat; Dāna only for the Community Call.
+  Paid Seats may come into The Living Year when a guest presenter joins; no
+  page promises that every seat is free. Suggested gift US$7–23. The
+  monthly gift runs through the PayPal Donate page. "How it moves" shows
+  numbered hands rising at any moment, taken in order, without end. The
+  held section is open on the page, not a drop-down. Every Circle is
+  recorded, watched back to learn, never shared; only Ana in clips.
+- **Earlier (Dec 2026).** Dāna kept for Mother Spirit's free monthly offering;
+  The Living Year has no fixed opening; the quarterly place was dropped.
