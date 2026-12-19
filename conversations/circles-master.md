@@ -4,7 +4,7 @@ status: working master
 updated: 2026-12-19
 serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
-  - mother-spirit.com: home, /gatherings/, /gatherings/community-call/, /gatherings/open-circle/
+  - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/, /gatherings/open-circle/
   - circle.mother-spirit.com: home, /before/
 ---
 
@@ -32,6 +32,29 @@ These are names of things, so they are capitalised everywhere, on every site.
 - **Free to Book**: the gift comes after.
 - **Paid Seat**: a set price, paid when booking.
 - **Dāna**: offered freely, kept alive by gifts. Only for Mother Spirit's Community Call.
+
+### The kinds and seats, explained
+
+*Appears: Mother Spirit Gatherings ("Two kinds of Circle", "How a seat is held").*
+
+**Two kinds of Circle.** Both are Open Circles, held the same way. Each card names its kind.
+
+- **Sharing Circle.** Gathers what each voice has lived. There is no presenting:
+  the hosts open the circle, and experiences, questions and discoveries are
+  shared in turn. About ninety minutes. The Community Call and the Women's
+  Shivambu Circle are Sharing Circles.
+- **Interactive Learning Circle.** Opens a subject. Between a welcome and a
+  closing come three short acts of presenting, in pictures, each followed by an
+  interval where the floor opens to conversation. About two hours. The Pulse of
+  Life is an Interactive Learning Circle. *How it is held →*
+
+**How a seat is held.**
+
+- **Dāna.** Offered freely, in the spirit of dāna, the practice of generosity.
+  Gifts are welcome, never required.
+- **Free to Book.** Free to book, with a gift after, as each person chooses. No
+  one is turned away.
+- **Paid Seat.** A set price, paid when booking, shown on the card.
 
 ### The card line
 
