@@ -30,7 +30,7 @@ These are names of things, so they are capitalised everywhere, on every site.
 
 **How a seat is held**
 - **Free to Book**: the gift comes after.
-- **Paid Seat**: a set price, paid when booking.
+- **Paid Seat**: a set price, paid when booking. Limited seats; non-refundable and non-transferable.
 - **Dāna**: offered freely, kept alive by gifts. Only for Mother Spirit's Community Call, which is always Dāna, whatever its kind (usually a Sharing Circle; now and then it may be an Interactive Learning Circle).
 
 ### The kinds and seats, explained
@@ -54,7 +54,8 @@ These are names of things, so they are capitalised everywhere, on every site.
   Gifts are welcome, never required.
 - **Free to Book.** Free to book, with a gift after, as each person chooses. No
   one is turned away.
-- **Paid Seat.** A set price, paid when booking, shown on the card.
+- **Paid Seat.** A set price, paid when booking, shown on the card. Limited
+  seats; non-refundable and non-transferable.
 
 ### The card line
 
@@ -181,8 +182,8 @@ One kind of seat in each Circle, the same for everyone, held one of two ways.
 **Free to Book**, with the gift after: US$7–23 suggested, lighter for a Sharing
 Circle, fuller for an Interactive Learning Circle; any amount is welcome, and no
 one is turned away. Or a **Paid Seat**, at a set price paid when booking, as for
-some Circles with a guest presenter. Each Circle's card and page say which,
-before booking. *How giving works →*
+some Circles with a guest presenter; limited seats, non-refundable and
+non-transferable. Each Circle's card and page say which, before booking. *How giving works →*
 
 ### The gift comes after
 
@@ -228,7 +229,8 @@ alive by dāna, the gifts of those it nourishes.
 
 ## 6. The recording
 
-*Appears: anaseahawk.com Conversations.*
+*Appears: anaseahawk.com Conversations; Mother Spirit Gatherings and Community
+Call; circle.mother-spirit.com "Before the circle"; every Cal.com description.*
 
 Every Circle is recorded: to learn to hold the circle better, and to cut short
 clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
@@ -268,6 +270,65 @@ if the question keeps coming.
 
 ---
 
+## 9. Cal.com: the booking description
+
+*Every Circle's Cal.com event uses this shape, so nothing changes once someone
+clicks through. Card buttons on the sites lead to the Circle's own page first,
+never straight to Cal.com.*
+
+```
+<Circle name>
+<where> · <kind> · <seat>
+<date · time in UT · online · length>
+
+<One or two sentences: what the Circle is about.>
+Hosted by <hosts>, with <presenters>.
+
+How it is held: <link to #held-sharing or #held>
+
+<Seat, one of:>
+  Free to Book. The gift comes after: US$7–23 suggested, lighter for a Sharing
+  Circle, fuller for an Interactive Learning Circle. Any amount is welcome; no
+  one is turned away. Give by PayPal (once or monthly):
+  https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY
+  · or Wise: https://wise.com/pay/me/joannel78
+  Paid Seat · US$<price>. Limited seats; non-refundable and non-transferable.
+  Dāna. Offered in the spirit of dāna, the practice of generosity. Gifts are
+  welcome, never required.
+
+Every Circle is recorded: to learn to hold the circle better, and to cut short
+clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
+is seen and heard; no other voice or face is ever part of it.
+
+Before the Circle: a quiet, private place; headphones with a built-in
+microphone. <Circle page link>
+```
+
+---
+
+## 10. Making a Circle, and after it
+
+**When a Circle is made** (kind and seat are decided then, not before):
+
+1. Name its kind (Sharing or Interactive Learning) and its seat (Free to Book,
+   Paid Seat, or Dāna for the Community Call).
+2. Its own page, with the card line at the top and the programme.
+3. The Cal.com event, using section 9.
+4. Its card where it belongs, with "Details →" to its page: anaseahawk.com
+   Conversations "Circles ahead" (and The Living Year if it is one); Mother
+   Spirit Gatherings and home if it belongs there.
+5. Announced at least a week ahead, here and in the new-moon letter.
+
+**When it has been held:**
+
+1. Its cards come down, everywhere they were (anaseahawk.com Conversations,
+   home and The Living Year; Mother Spirit home and Gatherings).
+2. Its page changes from "Register" to a held page: "Held on <date>", the
+   booking button gone.
+3. The Cal.com event is hidden.
+
+---
+
 ## Decisions
 
 - **19 Dec 2026.** Two kinds of Circle, Sharing and Interactive Learning, held
@@ -279,5 +340,10 @@ if the question keeps coming.
   numbered hands rising at any moment, taken in order, without end. The
   held section is open on the page, not a drop-down. Every Circle is
   recorded, watched back to learn, never shared; only Ana in clips.
+- **19 Dec 2026, later.** Paid Seats: limited, non-refundable and
+  non-transferable (Ana: like a cinema ticket; the seat could have gone to
+  someone else). The recording line goes wherever a Circle is booked. Kind and
+  seat are decided when a Circle is made. Cal.com descriptions follow
+  section 9.
 - **Earlier (Dec 2026).** Dāna kept for Mother Spirit's free monthly offering;
   The Living Year has no fixed opening; the quarterly place was dropped.
