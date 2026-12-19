@@ -1,8 +1,8 @@
 /* The open seat, with hands in order.
    Any svg[data-circle-turn-order] holds a ring group [data-ring] of seats
    [data-seat], placed clockwise from the top in equal steps, and a glow
-   [data-halo] at the open seat. Hands go up anywhere around the ring on their
-   own uneven clock, in flurries and lulls, up to data-hands at once (7). Each
+   [data-halo] at the open seat. Hands go up one by one anywhere around the
+   ring, at random moments of their own, up to data-hands at once (7). Each
    carries its place in line. The ring turns, whichever way is nearer, to bring
    number 1 to the open seat; it speaks and goes back, and the rest move up.
    It runs on without end. Still for anyone who prefers reduced motion.
@@ -93,32 +93,33 @@
       var place = 'translate(' + hx.toFixed(1) + ' ' + hy.toFixed(1) + ') rotate(' + (base + 90) + ')';
       ring.appendChild(h.hand); ring.appendChild(h.num);
       queue.push(h); renumber();
-      tween(380, function (t) {
+      tween(260, function (t) {
         h.hand.setAttribute('transform', place + ' scale(' + (0.3 + 1.2 * t).toFixed(3) + ')');
         h.hand.setAttribute('opacity', t.toFixed(3));
         h.num.setAttribute('opacity', t.toFixed(3));
       });
     }
 
-    // Hands go up on their own clock: sometimes a flurry, sometimes a lull.
-    // An empty circle soon stirs, even in the middle of a lull.
+    // Hands go up on their own clock, one by one, at any moment: while the
+    // circle turns, while someone speaks, in a quiet spell. No two at once.
+    // The room has its moods: livelier spells and quieter ones.
+    var lively = true, moodEnds = performance.now() + between(12000, 24000);
     function pause() {
-      var r = Math.random();
-      if (!queue.length) return between(600, 2000);
-      if (r < .4) return between(250, 700);      // another in the flurry
-      if (r < .75) return between(4000, 8000);   // a breath
-      return between(14000, 26000);              // a lull
+      var now = performance.now();
+      if (now > moodEnds) { lively = !lively; moodEnds = now + between(12000, 24000); }
+      if (!queue.length) return between(400, 1200);   // an empty circle soon stirs
+      return 700 + -Math.log(1 - Math.random()) * (lively ? 1900 : 4500);
     }
     function hands() {
       var due = performance.now() + pause();
       (function tick() {
         var now = performance.now();
-        if (!queue.length && due - now > 2000) due = now + between(600, 2000);
+        if (!queue.length && due - now > 1200) due = now + between(400, 1200);
         if (now >= due) {
           if (queue.length < most) raise();
           due = now + pause();
         }
-        setTimeout(tick, 200);
+        setTimeout(tick, 100);
       })();
     }
 
@@ -129,14 +130,14 @@
       var r0 = rot, r1 = rot + delta;
       var rad = h.base * Math.PI / 180;
       var dx = -Math.cos(rad) * inward, dy = -Math.sin(rad) * inward;
-      return tween(520 + 14 * Math.abs(delta), function (t) {
+      return tween(300 + 6 * Math.abs(delta), function (t) {
         rot = r0 + (r1 - r0) * t;
         ring.setAttribute('transform', 'rotate(' + rot.toFixed(2) + ' ' + cx + ' ' + cy + ')');
         renumber();
       })
         .then(function () {
           top = h.idx;
-          return tween(950, function (t) {
+          return tween(550, function (t) {
             seat.setAttribute('transform', 'translate(' + (dx * t).toFixed(2) + ' ' + (dy * t).toFixed(2) + ')');
             h.hand.setAttribute('opacity', (1 - t).toFixed(3));
             h.num.setAttribute('opacity', (1 - t).toFixed(3));
@@ -147,27 +148,25 @@
           renumber();
           seat.classList.add('is-speaking');
           svg.classList.add('has-voice');
-          return wait(between(2000, 3200));
+          return wait(between(1100, 1700));
         })
         .then(function () {
           seat.classList.remove('is-speaking');
           svg.classList.remove('has-voice');
-          return tween(950, function (t) {
+          return tween(550, function (t) {
             seat.setAttribute('transform', 'translate(' + (dx * (1 - t)).toFixed(2) + ' ' + (dy * (1 - t)).toFixed(2) + ')');
           });
         })
-        .then(function () { seat.removeAttribute('transform'); return wait(500); });
+        .then(function () { seat.removeAttribute('transform'); return wait(250); });
     }
 
     // The circle takes whoever is first in line, for as long as the page is open.
     function voices() {
-      (queue.length ? speakNext() : wait(300)).then(voices);
+      (queue.length ? speakNext() : wait(150)).then(voices);
     }
 
-    // It opens with a small flurry, so the numbers show at once.
-    var opening = 2 + Math.floor(Math.random() * 3), p = wait(400);
-    for (var i = 0; i < opening; i++) p = p.then(raise).then(function () { return wait(between(250, 650)); });
-    p.then(function () { hands(); return wait(900); }).then(voices);
+    // It opens with one hand; the rest come in their own time.
+    wait(300).then(function () { raise(); hands(); return wait(700); }).then(voices);
   }
 
   var all = document.querySelectorAll('svg[data-circle-turn-order]');
