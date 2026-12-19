@@ -31,7 +31,7 @@ These are names of things, so they are capitalised everywhere, on every site.
 **How a seat is held**
 - **Free to Book**: the gift comes after.
 - **Paid Seat**: a set price, paid when booking.
-- **Dāna**: offered freely, kept alive by gifts. Only for Mother Spirit's Community Call.
+- **Dāna**: offered freely, kept alive by gifts. Only for Mother Spirit's Community Call, which is always Dāna, whatever its kind (usually a Sharing Circle; now and then it may be an Interactive Learning Circle).
 
 ### The kinds and seats, explained
 
@@ -67,6 +67,7 @@ Every card says three things, in this order:
 | The Pulse of Life | The Living Year · Interactive Learning Circle · Free to Book |
 | Community Call | Community Call · Sharing Circle · Dāna |
 | Women's Shivambu Circle | Women's Shivambu Circle · Sharing Circle · Paid Seat |
+| Community Call, a learning month | Community Call · Interactive Learning Circle · Dāna |
 | A guest-presenter Circle | The Living Year · Interactive Learning Circle · Paid Seat |
 
 The price, when there is one, goes on the date line below: `US$5 · online · 90 minutes`.
@@ -143,9 +144,32 @@ well, beginning with QUESTION so the host sees them.
 
 ## 4. How a Sharing Circle is held
 
-*To come.* Its own shape (opening, rounds, closing, length) is still to be
-described by Ana. The Women's Shivambu Circle's own flow lives on
-circle.mother-spirit.com ("How we sit together", "Before the circle").
+*Appears: anaseahawk.com Conversations (`#held-sharing`); linked from Mother
+Spirit Gatherings. Drawn from the Women's Shivambu Circle's public "Before the
+circle" page, which keeps its own fuller, Śivāmbu-specific version.*
+
+1. **Welcome.** The circle opens.
+2. **The theme.** A few words to open the subject.
+3. **The agreements.** How the circle is held is named.
+4. **Arriving.** A short meditation, to arrive together.
+5. **Opening round.** A name, and one word for how each is arriving. Thirty seconds at most.
+6. **The first question.** What does this bring up? Not belief, not practice, just what is there.
+7. **Open circle.** The hosts offer brief reflections, then the floor opens to everyone.
+8. **Closing round.** One word, feeling or image to leave with.
+9. **After.** A few minutes to linger, or leave quietly.
+
+About ninety minutes, with no presenting. The opening round is a greeting, not a
+story: every voice is heard once, early on. Between shares, the circle takes one
+quiet breath together.
+
+**The hosts.** Three roles pass between the hosts: the host guides the flow,
+sitting in the circle as a peer; the guardian watches the pace and holds the
+pause; the timekeeper keeps the rhythm, so every voice has room.
+
+**Hand or pause.** A raised hand is a wish to speak, taken in turn. A pause is
+different: anyone may type PAUSE in the chat at any moment. The guardian names
+it, the circle takes one breath in silence, and carries on. No reason is ever
+needed.
 
 ---
 
@@ -220,9 +244,9 @@ freely.
 **Kicker:** Coming up · **Lead:** Circles ahead
 
 Every Circle here is an Open Circle. Each has its own page, with the programme
-and the booking, listed at least a week ahead.
+and the booking; dates are announced at least a week ahead.
 
-*(cards, each with its card line)*
+*(cards, each with its card line; every button reads "Details →" and leads to the Circle's own page, never straight to booking)*
 
 The Circles are kept in True Time, by the Sun and Moon. Between Circles: the
 free Soli Lunar Guide, and a letter at each new moon with the Circles ahead.

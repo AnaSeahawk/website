@@ -119,6 +119,12 @@
 .cc-held dt{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.2;margin-bottom:.3rem}
 .cc-held dd{margin:0;color:var(--ink-soft);line-height:1.5}
 .cc-held-block{margin-top:2.6rem}
+.cc-steps{list-style:none;counter-reset:st;max-width:40rem;margin:0 auto;padding:0;display:grid;gap:.15rem}
+.cc-steps li{counter-increment:st;display:grid;grid-template-columns:2rem 9.5rem 1fr;gap:.6rem;align-items:baseline;padding:.45rem 0;border-top:1px solid var(--line)}
+.cc-steps li::before{content:counter(st);font-family:var(--display);color:var(--gold);font-size:1.1rem}
+.cc-steps b{font-family:var(--display);font-weight:600;font-size:1.1rem}
+.cc-steps span{color:var(--ink-soft)}
+@media (max-width:560px){.cc-steps li{grid-template-columns:1.6rem 1fr}.cc-steps span{grid-column:2}}
 .cc-seats{max-width:44rem;margin:2.4rem auto 1rem;padding:1.4rem 1.6rem;background:var(--paper);border:1.5px solid var(--line);border-top:3px solid var(--gold);border-radius:10px}
 .cc-seats .cc-h3{margin:0 0 .7rem}
 .cc-seats p{margin:0;color:var(--ink-soft);line-height:1.55}
@@ -360,6 +366,28 @@
         <p class="cc-practice__credit">The three practices of <i>The Circle Way</i>, by Christina Baldwin and Ann Linnea.</p>
       </div>
 
+      <div class="cc-held-block" id="held-sharing">
+      <h3 class="cc-h3">How a Sharing Circle is held</h3>
+      <ol class="cc-steps" aria-label="The shape of a Sharing Circle, about ninety minutes">
+        <li><b>Welcome</b><span>The circle opens.</span></li>
+        <li><b>The theme</b><span>A few words to open the subject.</span></li>
+        <li><b>The agreements</b><span>How the circle is held is named.</span></li>
+        <li><b>Arriving</b><span>A short meditation, to arrive together.</span></li>
+        <li><b>Opening round</b><span>A name, and one word for how each is arriving. Thirty seconds at most.</span></li>
+        <li><b>The first question</b><span>What does this bring up? Not belief, not practice, just what is there.</span></li>
+        <li><b>Open circle</b><span>The hosts offer brief reflections, then the floor opens to everyone.</span></li>
+        <li><b>Closing round</b><span>One word, feeling or image to leave with.</span></li>
+        <li><b>After</b><span>A few minutes to linger, or leave quietly.</span></li>
+      </ol>
+      <p class="cc-note">About ninety minutes, with no presenting. The opening round is a greeting, not a story: every voice is heard once, early on. Between shares, the circle takes one quiet breath together.</p>
+      <dl class="cc-held">
+        <div><dt>The hosts</dt>
+        <dd>Three roles pass between the hosts: the host guides the flow, sitting in the circle as a peer; the guardian watches the pace and holds the pause; the timekeeper keeps the rhythm, so every voice has room.</dd></div>
+        <div><dt>Hand or pause</dt>
+        <dd>A raised hand is a wish to speak, taken in turn. A pause is different: anyone may type PAUSE in the chat at any moment. The guardian names it, the circle takes one breath in silence, and carries on. No reason is ever needed.</dd></div>
+      </dl>
+      </div>
+
       <div class="cc-held-block" id="held">
       <h3 class="cc-h3">How an Interactive Learning Circle is held</h3>
       <ol class="cc-evening" aria-label="The shape of an Interactive Learning Circle, about two hours">
@@ -392,11 +420,15 @@
     <section class="chapter-section cc-ahead" id="living-year-circles"><div class="cc-shell">
       <p class="cc-kicker">Coming up</p>
       <h2 class="cc-lead">Circles ahead</h2>
-      <p class="cc-sub">Every Circle here is an Open Circle. Each has its own page, with the programme and the booking, listed at least a week ahead.</p>
+      <p class="cc-sub">Every Circle here is an Open Circle. Each has its own page, with the programme and the booking; dates are announced at least a week ahead.</p>
       <div class="ahead-list">
         <a class="mini-event" href="/The-Living-Year/pulse-of-life/">
           <img src="/assets/pulse-of-life/hosts.webp" width="800" height="1000" loading="lazy" alt="">
           <span><small class="mini-event__kind">The Living Year · Interactive Learning Circle · Free to Book</small><b>The Pulse of Life</b><small>Monday 21 December · 20:30 UT · free · with Li Goldragon</small><i class="btn-details">Details →</i></span>
+        </a>
+        <a class="mini-event" href="https://circle.mother-spirit.com/" target="_blank" rel="noopener">
+          <img src="/assets/conversations/womens-shivambu-circle-hosts.webp" width="1200" height="800" loading="lazy" alt="">
+          <span><small class="mini-event__kind">Women’s Shivambu Circle · Sharing Circle · Paid Seat</small><b>Women’s Shivambu Circle</b><small>US$5 · online · 90 minutes · next date to come · with Megan Macdonald and Fiona Gardner</small><i class="btn-details">Details →</i></span>
         </a>
       </div>
       <p class="cc-note">The Circles are kept in <a href="/The-Living-Year/keeping-the-year/">True Time</a>, by the Sun and Moon. Between Circles: the free <a href="/The-Living-Year/guide/">Soli Lunar Guide</a>, and a letter at each new moon with the Circles ahead.</p>
