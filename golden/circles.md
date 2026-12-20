@@ -6,7 +6,7 @@ serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
   - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/, /gatherings/open-circle/
   - circle.mother-spirit.com: home, /before/
-  - anaseahawk.com: each series page (first: /The-Living-Year/from-plant-to-body/)
+  - anaseahawk.com: each series page, the first at /The-Living-Year/from-plant-to-body/
 ---
 
 # Circles: a Golden Document
