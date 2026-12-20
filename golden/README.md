@@ -15,6 +15,12 @@ excludes it).
 | [Offers & Giving](offers-and-giving.md) | One-to-one prices, what is free, the Talk card, the gift sentence and its links, the PayPal page. |
 
 Named, not yet made:
+- **A Series in Circles**: how a season of Circles is made, from the sky
+  calendar to the storyboard. A story in movements, pairs that learn then
+  share, one thread carried through, and the calendar and storyboard forms.
+  Growing from the running record of From Plant to Body (Dec 2026 to Mar 2027),
+  in the-vessel `in-development/sky-calendar-2027/how-this-series-was-made.md`;
+  made after that round, ready for the next.
 - **Names & Doorways**: each section's name and one-line description, the gold
   way-back line for each level, how home, the Writing shelf and the sister sites
   describe the same rooms.
