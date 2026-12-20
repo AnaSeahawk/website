@@ -219,8 +219,10 @@ wording.
 `https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY`
 · Wise: `https://wise.com/pay/me/joannel78`
 
-The PayPal page reads: "A gift for Ana Seahawk, for The Living Year and all the
-work around it. Once or each month, thank you." Its heading shows the PayPal
+The PayPal page reads (since 19 Dec 2026, for all the work, not one project):
+"A gift for Ana Seahawk and all her work: the research, the writing, the
+Circles and the year. Once or each month, thank you." (124 of PayPal's 127
+characters.) Its heading shows the PayPal
 business name, "Consulting", which the form cannot change.
 
 ### Dāna
