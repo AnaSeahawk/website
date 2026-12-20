@@ -1,5 +1,5 @@
 ---
-title: "Circles: the master"
+title: "Circles: a Golden Document"
 status: working master
 updated: 2026-12-19
 serves:
@@ -8,9 +8,10 @@ serves:
   - circle.mother-spirit.com: home, /before/
 ---
 
-# Circles: the master
+# Circles: a Golden Document
 
-All of the wording about Circles lives here, in one place. When something
+One of the Golden Documents (see `golden/README.md`). All of the wording about
+Circles lives here, in one place. When something
 changes, it changes here first, then on the sites. Each part below says where it
 appears. The wording is kept as it stands on the pages; a site may use a part
 whole or in its own shorter form, but the **names** never change.
@@ -206,24 +207,9 @@ A gift carries this work along: once or monthly by PayPal, or once by Wise.
 *These gifts are how this work is lived: the teaching, the travel, the rooms it
 is made in. This way of giving is new, and may change as it finds its form.*
 
-**The gift sentence, the same everywhere** (Ana, 19 Dec 2026): "A gift
-carries this work along: once or monthly by PayPal, or once by Wise." It is for
-the work in general, not one Circle. It stands on the home page (with the two
-buttons, #give), The Living Year's gift section, the Pulse of Life page and its
-programme. Slides and anything read aloud use the short address
-**anaseahawk.com/give**, which leads to the home page's gift buttons. Wise has no
-monthly gift, so it is always "once by Wise". Mother Spirit keeps its own Dāna
-wording.
-
-**Links.** PayPal (once or monthly):
-`https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY`
-· Wise: `https://wise.com/pay/me/joannel78`
-
-The PayPal page reads (since 19 Dec 2026, for all the work, not one project):
-"A gift for Ana Seahawk and all her work: the research, the writing, the
-Circles and the year. Once or each month, thank you." (124 of PayPal's 127
-characters.) Its heading shows the PayPal
-business name, "Consulting", which the form cannot change.
+**The gift sentence, its links and the PayPal page** belong to the work as a
+whole, so they live in **Offers & Giving** (`golden/offers-and-giving.md`,
+section 6). The suggested gift for Circles stays here.
 
 ### Dāna
 
