@@ -1,11 +1,12 @@
 ---
 title: "Circles: a Golden Document"
 status: working master
-updated: 2026-12-19
+updated: 2026-12-20
 serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
   - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/, /gatherings/open-circle/
   - circle.mother-spirit.com: home, /before/
+  - anaseahawk.com: each series page (first: /The-Living-Year/from-plant-to-body/)
 ---
 
 # Circles: a Golden Document
@@ -57,6 +58,26 @@ These are names of things, so they are capitalised everywhere, on every site.
   one is turned away.
 - **Paid Seat.** A set price, paid when booking, shown on the card. Limited
   seats; non-refundable and non-transferable.
+
+### The marks of the two kinds
+
+*Appears: every series page (the wave, the calendar, the cards), and wherever
+the two kinds are shown side by side.*
+
+Each kind wears its own colour and shape, everywhere it appears, so the rhythm
+of a series can be seen at a glance. The shape carries it for anyone who cannot
+tell the colours apart.
+
+| Kind | Colour | Shape | Light | Dark |
+|---|---|---|---|---|
+| **Interactive Learning Circle** | violet | a round ring ◯ | `#6a4f9a` | `#b9a3e3` |
+| **Sharing Circle** | rose | a diamond ◇ | `#a4466a` | `#e394b3` |
+
+Neither is an element colour. The elements (fire, earth, air, water) stay with
+the Sun: the dot inside the ring, the band across a card's top, "Sun in
+Capricorn · earth". On a card the kind shows as a coloured left edge and its
+name in its colour; in a calendar, as the cell's edge and ◯ or ◇ beside the
+kind; on the wave, as the ring or diamond round each pin.
 
 ### The card line
 
@@ -147,15 +168,19 @@ well, beginning with QUESTION so the host sees them.
 ## 4. How a Sharing Circle is held
 
 *Appears: anaseahawk.com Conversations (`#held-sharing`); linked from Mother
-Spirit Gatherings. Drawn from the Women's Shivambu Circle's public "Before the
-circle" page, which keeps its own fuller, Śivāmbu-specific version.*
+Spirit Gatherings. The flow was drawn from the Women's Shivambu Circle's public
+"Before the circle" page, which keeps its own fuller, Śivāmbu-specific version
+and its own first question ("What does this bring up? Not belief, not
+practice, just what is there").*
 
 1. **Welcome.** The circle opens.
-2. **The theme.** A few words to open the subject.
+2. **The theme.** A few words to open the subject. In a series, the subject
+   the Learning Circle opened the week before.
 3. **The agreements.** How the circle is held is named.
 4. **Arriving.** A short meditation, to arrive together.
 5. **Opening round.** A name, and one word for how each is arriving. Thirty seconds at most.
-6. **The first question.** What does this bring up? Not belief, not practice, just what is there.
+6. **The first question.** Drawn from the subject, and named on the Circle's
+   own page. In a series, it carries on from the Learning Circle before it.
 7. **Open circle.** The hosts offer brief reflections, then the floor opens to everyone.
 8. **Closing round.** One word, feeling or image to leave with.
 9. **After.** A few minutes to linger, or leave quietly.
@@ -163,6 +188,10 @@ circle" page, which keeps its own fuller, Śivāmbu-specific version.*
 About ninety minutes, with no presenting. The opening round is a greeting, not a
 story: every voice is heard once, early on. Between shares, the circle takes one
 quiet breath together.
+
+The flow is the same in every Sharing Circle; the theme and the first question
+belong to each one. A Sharing Circle welcomes everyone, whether or not they came
+to the Learning Circle before it.
 
 **The hosts.** Three roles pass between the hosts: the host guides the flow,
 sitting in the circle as a peer; the guardian watches the pace and holds the
@@ -317,10 +346,61 @@ microphone. <Circle page link>
 **When it has been held:**
 
 1. Its cards come down, everywhere they were (anaseahawk.com Conversations,
-   home and The Living Year; Mother Spirit home and Gatherings).
+   home and The Living Year; Mother Spirit home and Gatherings). A series
+   page is never taken down: see section 11.
 2. Its page changes from "Register" to a held page: "Held on <date>", the
    booking button gone.
 3. The Cal.com event is hidden.
+
+---
+
+## 11. Circles in series
+
+*Appears: each series page; The Living Year ("Circles in series"); the
+new-moon letter that announces a series.*
+
+Circles come in **series**. A series follows what the sky offers: it begins
+when it is ready, and may open in one quarter of the Sun's year and close in
+the next. The quarters stay part of true time, never shelves the Circles sit
+on, and no Circle is promised to a quarter ahead of time.
+
+**Its shape.** A series is made of movements. A movement is usually a pair: an
+Interactive Learning Circle, the tuning, and a week later a Sharing Circle, the
+first time playing together. A series may close on a single Sharing Circle.
+Say the count plainly at the top: "Five movements, held in nine Circles."
+
+**Each Circle stands on its own**, and holds its own energy: come to one, to
+two, or to any. A Sharing Circle welcomes everyone, whether or not they came to
+the Learning Circle before it. Made as a series, they also hold a quieter gift
+for anyone who carries the thread through all of it.
+
+**Its page** shows the whole series at once:
+
+1. The name, its line, and its first and last dates both ways: the calendar
+   date and the date line (Sun, Moon, lunation degree and phase).
+2. Where it falls in the year: its stretch of the Living Year wave, each
+   Circle pinned where the Sun stands, the Sun's place on each pin, the dot in
+   the element of the Sun's sign, the ring or diamond of its kind (section 1).
+3. A drop-down, "See the series on a calendar": the Circles on an ordinary
+   month grid, for ease of meeting. Only the series: no held dates, calls or
+   private days.
+4. A card for each Circle, by movement: its kind, title, date and times (CST
+   and UT), date line, one-line description, its short poem, and one brief
+   line on why its sky was chosen, naming what the sky does while the circle
+   is gathered.
+
+**Booking.** The first pair opens together, when the series is announced; each
+later Circle opens at least a week ahead, its card saying "Booking opens a week
+ahead" until then.
+
+**After.** A series page is never taken down. When the series closes, its past
+Circles fold into a drop-down and the page joins the archive: The Living Year
+keeps its own journal on the site, and each series builds on the last. Any
+series, any pair or any single Circle can be offered again, to one person as a
+conversation or to a group as a Circle of its own.
+
+The running record of the first series, and the steps for making the next, are
+in the Golden Document still to be made: **A Series in Circles**.
 
 ---
 
@@ -340,5 +420,12 @@ microphone. <Circle page link>
   someone else). The recording line goes wherever a Circle is booked. Kind and
   seat are decided when a Circle is made. Cal.com descriptions follow
   section 9.
+- **20 Dec 2026.** Each kind of Circle has its mark: Interactive Learning
+  Circle violet with a round ring, Sharing Circle rose with a diamond; the
+  elements stay with the Sun. A Sharing Circle's flow is fixed, but its theme
+  and first question belong to each Circle, in a series carrying on from the
+  Learning Circle before it (the Women's Circle keeps its own question).
+  Circles come in series, not quarters (section 11); a series page stays,
+  folded into the archive, and any part of it can be offered again.
 - **Earlier (Dec 2026).** Dāna kept for Mother Spirit's free monthly offering;
   The Living Year has no fixed opening; the quarterly place was dropped.
