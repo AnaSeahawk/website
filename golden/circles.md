@@ -374,6 +374,15 @@ two, or to any. A Sharing Circle welcomes everyone, whether or not they came to
 the Learning Circle before it. Made as a series, they also hold a quieter gift
 for anyone who carries the thread through all of it.
 
+**Its emblem.** Every series has an emblem of its own, never the Living Year
+roundel (that one belongs to The Living Year and the Soli Lunar Guide). It is
+kin to the roundel: a circle with a fine gold rim and star points, a glowing
+centre, vibrant and lit, and it reads at a glance at card size on both
+themes. A single Circle outside a series carries its own image too. The
+emblem marks the series' cards wherever they appear. From Plant to Body: the
+Wild rose, a five-petalled rose rooted in luminous amber water in a clear
+flask (`assets/from-plant-to-body/emblem*`).
+
 **Its page** shows the whole series at once:
 
 1. The name, its line, and its first and last dates both ways: the calendar
@@ -427,5 +436,8 @@ in the Golden Document still to be made: **A Series in Circles**.
   Learning Circle before it (the Women's Circle keeps its own question).
   Circles come in series, not quarters (section 11); a series page stays,
   folded into the archive, and any part of it can be offered again.
+  Later the same day: every series has an emblem of its own, kin to the Living
+  Year roundel but never the roundel itself; From Plant to Body's is the Wild
+  rose (chosen from three Codex directions).
 - **Earlier (Dec 2026).** Dāna kept for Mother Spirit's free monthly offering;
   The Living Year has no fixed opening; the quarterly place was dropped.
