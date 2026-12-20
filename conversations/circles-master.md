@@ -201,13 +201,19 @@ There is no beginning to wait for. The Living Year begins with whichever Circle
 comes first, and the one after is simply the next. Each is announced by letter
 as it nears.
 
-A standing monthly gift by PayPal is also welcome, for anyone who wishes to
-carry the work along.
-
-Give by PayPal or Wise.
+A gift carries this work along: once or monthly by PayPal, or once by Wise.
 
 *These gifts are how this work is lived: the teaching, the travel, the rooms it
 is made in. This way of giving is new, and may change as it finds its form.*
+
+**The gift sentence, the same everywhere** (Ana, 19 Dec 2026): "A gift
+carries this work along: once or monthly by PayPal, or once by Wise." It is for
+the work in general, not one Circle. It stands on the home page (with the two
+buttons, #give), The Living Year's gift section, the Pulse of Life page and its
+programme. Slides and anything read aloud use the short address
+**anaseahawk.com/give**, which leads to the home page's gift buttons. Wise has no
+monthly gift, so it is always "once by Wise". Mother Spirit keeps its own Dāna
+wording.
 
 **Links.** PayPal (once or monthly):
 `https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY`
@@ -289,9 +295,10 @@ How it is held: <link to #held-sharing or #held>
 <Seat, one of:>
   Free to Book. The gift comes after: US$7–23 suggested, lighter for a Sharing
   Circle, fuller for an Interactive Learning Circle. Any amount is welcome; no
-  one is turned away. Give by PayPal (once or monthly):
+  one is turned away. A gift carries this work along: once or monthly by
+  PayPal:
   https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY
-  · or Wise: https://wise.com/pay/me/joannel78
+  · or once by Wise: https://wise.com/pay/me/joannel78
   Paid Seat · US$<price>. Limited seats; non-refundable and non-transferable.
   Dāna. Offered in the spirit of dāna, the practice of generosity. Gifts are
   welcome, never required.

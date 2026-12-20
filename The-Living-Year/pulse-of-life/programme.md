@@ -26,7 +26,7 @@ Our first Living Year Circle, offered free.
 
 [Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk/pulse-of-life-2026-12-21){.ev-book}
 
-Gifts are welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
+A gift carries this work along: once or monthly by [PayPal](https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY), or once by [Wise](https://wise.com/pay/me/joannel78).
 
 [How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
@@ -310,7 +310,7 @@ Our first Living Year Circle, offered free.
 
 [Register for a seat · ~~US$5~~ free](https://cal.com/anaseahawk/pulse-of-life-2026-12-21){.ev-book}
 
-Gifts are welcome, by [PayPal](https://www.paypal.com/paypalme/vivarium) or [Wise](https://wise.com/pay/me/joannel78).
+A gift carries this work along: once or monthly by [PayPal](https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY), or once by [Wise](https://wise.com/pay/me/joannel78).
 
 [How an Open Circle is held →](/conversations/#held){.ev-more}
 :::
