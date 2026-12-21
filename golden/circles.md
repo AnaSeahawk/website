@@ -42,7 +42,7 @@ These are names of things, so they are capitalised everywhere, on every site.
 **Two kinds of Circle.** Both are Open Circles, held the same way. Each card names its kind.
 
 - **Sharing Circle.** Gathers what each voice has lived. There is no presenting:
-  the hosts open the circle, and experiences, questions and discoveries are
+  the host or hosts open the circle, and experiences, questions and discoveries are
   shared in turn. About ninety minutes. The Community Call and the Women's
   Shivambu Circle are Sharing Circles.
 - **Interactive Learning Circle.** Opens a subject. Between a welcome and a
@@ -113,8 +113,8 @@ its kind.
 
 ### The Open Circle
 
-One to three hosts open the circle and hold its flow, named on each Circle's
-page. Beside them, one seat is left open. All around sits the circle.
+One host, or up to three, opens the circle and holds its flow, named on each
+Circle's page. Beside them, one seat is left open. All around sits the circle.
 
 ### How it moves
 
@@ -157,8 +157,8 @@ Tend the well-being of the circle.
 About two hours. Each act is a little presenting, in pictures. In each interval
 the floor opens to conversation.
 
-**The hosts and presenters.** One to three hosts open the circle and hold its
-flow. The presenters carry the acts, and a host may present too. All are named
+**The hosts and presenters.** One host, or up to three, opens the circle and
+holds its flow. The presenters carry the acts, and a host may present too. All are named
 on each Circle's page, or for a group's own Circle, those who asked for it.
 
 **The open seat.** Raise a hand to be invited to speak in turn, one at a time
@@ -181,7 +181,7 @@ practice, just what is there").*
 5. **Opening round.** A name, and one word for how each is arriving. Thirty seconds at most.
 6. **The first question.** Drawn from the subject, and named on the Circle's
    own page. In a series, it carries on from the Learning Circle before it.
-7. **Open circle.** The hosts offer brief reflections, then the floor opens to everyone.
+7. **Open circle.** A brief reflection from the host, or each host, then the floor opens to everyone.
 8. **Closing round.** One word, feeling or image to leave with.
 9. **After.** A few minutes to linger, or leave quietly.
 
@@ -193,9 +193,11 @@ The flow is the same in every Sharing Circle; the theme and the first question
 belong to each one. A Sharing Circle welcomes everyone, whether or not they came
 to the Learning Circle before it.
 
-**The hosts.** Three roles pass between the hosts: the host guides the flow,
-sitting in the circle as a peer; the guardian watches the pace and holds the
-pause; the timekeeper keeps the rhythm, so every voice has room.
+**The hosts.** A Sharing Circle is often hosted solo, sometimes by up to
+three. Three roles are held either way: the host guides the flow, sitting in
+the circle as a peer; the guardian watches the pace and holds the pause; the
+timekeeper keeps the rhythm, so every voice has room. A solo host holds all
+three; with more hosts, the roles pass between them.
 
 **Hand or pause.** A raised hand is a wish to speak, taken in turn. A pause is
 different: anyone may type PAUSE in the chat at any moment. The guardian names
@@ -439,5 +441,9 @@ in the Golden Document still to be made: **A Series in Circles**.
   Later the same day: every series has an emblem of its own, kin to the Living
   Year roundel but never the roundel itself; From Plant to Body's is the Wild
   rose (chosen from three Codex directions).
+  Later still (Ana): a Sharing Circle is often hosted solo, holding all three
+  roles (host, guardian, timekeeper); "one host, or up to three" everywhere.
+  A general link to how Circles are held goes to the Sharing Circle first
+  (`#held-sharing`), with the Interactive Learning Circle just below it.
 - **Earlier (Dec 2026).** Dāna kept for Mother Spirit's free monthly offering;
   The Living Year has no fixed opening; the quarterly place was dropped.
