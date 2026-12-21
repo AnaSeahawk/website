@@ -364,8 +364,12 @@ same on its page, its card, its slides, its letter and its Journal entry, in
 this order: the year of the world, the Sun, the Moon, and the lunation (its
 degree and the name of its phase):
 
-    5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · 270º disseminating
+    5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · ◐ 270º disseminating
 
+The ◐ stands for the Moon's icon, drawn as the home page's sky line draws it
+(`moonIcon` in `sky-v1.js`): the Moon as it looks at that lunation, lit on
+the right while waxing, in the accent colour. For a static page or slide,
+`tools/living-year/moon_icon.py` writes the same drawing as inline SVG.
 Degrees are ordinal; the lunation is the Moon's distance ahead of the Sun,
 1º–360º, named by the eight phases (new, crescent, first quarter, gibbous,
 full, disseminating, last quarter, balsamic). Never the Sun and Moon without
@@ -504,8 +508,8 @@ in the Golden Document still to be made: **A Series in Circles**.
   A general link to how Circles are held goes to the Sharing Circle first
   (`#held-sharing`), with the Interactive Learning Circle just below it.
 - **21 Dec 2026.** The date line always carries the lunation, degree and
-  phase, after the Sun and the Moon (Ana, seeing it missing from the last
-  Pulse slide).
+  phase and its Moon icon as on the home page, after the Sun and the Moon
+  (Ana, seeing it missing from the last Pulse slide).
 - **21 Dec 2026.** A held Circle is never taken down: its page becomes an
   entry in The Soli Lunar Journal, the record of every Circle held, with the
   programme read straight through and the slides in one drop-down (Ana, the

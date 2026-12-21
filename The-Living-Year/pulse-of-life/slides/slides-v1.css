@@ -154,3 +154,4 @@ body.present .slide.on {
 .l-series .fp-moves .ks { display: flex; gap: 22px; font-size: 24px; font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; }
 .l-series .k-learn { color: #6a4f9a; }
 .l-series .k-share { color: #a4466a; }
+.slide .sky-moon { width: .92em; height: .92em; vertical-align: -0.12em; color: var(--gold); }
