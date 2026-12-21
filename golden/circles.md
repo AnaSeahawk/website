@@ -375,8 +375,23 @@ microphone. <Circle page link>
 1. Its cards come down, everywhere they were (anaseahawk.com Conversations,
    home and The Living Year; Mother Spirit home and Gatherings). A series
    page is never taken down: see section 11.
-2. Its page changes from "Register" to a held page: "Held on <date>", the
-   booking button gone.
+2. Its page becomes its entry in **The Soli Lunar Journal**
+   (`/The-Living-Year/journal/`), the record of every Circle held, at the same
+   address so links already shared still work:
+   - the top gold line reads The Living Year · The Soli Lunar Journal, and the
+     date line reads "Held on <date>";
+   - the Register button and the closing booking card go; the gift sentence,
+     the hosts and the "How … is held →" link stay, and the card names its
+     kind ("an Interactive Learning Circle");
+   - drawings of how the Circle runs live (the wheel of hosts, the open seat)
+     go; the running order and every act stay;
+   - every "Read more" opens out, so the programme reads straight through;
+     sources and reference tables stay folded;
+   - the slides, if any, come in one drop-down, "The slides", with a link to
+     show them full screen;
+   - the page leads onward to the Journal first.
+   The Journal lists it, newest first: picture, kind, title, sky line, the day
+   it was held. The Living Year's "Circles held" card leads to the Journal.
 3. The Cal.com event is hidden.
 
 ---
@@ -476,5 +491,9 @@ in the Golden Document still to be made: **A Series in Circles**.
   roles (host, guardian, timekeeper); "one host, or up to three" everywhere.
   A general link to how Circles are held goes to the Sharing Circle first
   (`#held-sharing`), with the Interactive Learning Circle just below it.
+- **21 Dec 2026.** A held Circle is never taken down: its page becomes an
+  entry in The Soli Lunar Journal, the record of every Circle held, with the
+  programme read straight through and the slides in one drop-down (Ana, the
+  morning of the Pulse of Life). Section 10 gives the steps.
 - **Earlier (Dec 2026).** Dāna kept for Mother Spirit's free monthly offering;
   The Living Year has no fixed opening; the quarterly place was dropped.

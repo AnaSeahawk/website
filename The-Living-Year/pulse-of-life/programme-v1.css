@@ -97,3 +97,8 @@
 .pl-rings.has-voice .pl-halo { animation: pl-halo 1.8s ease-in-out infinite; }
 @keyframes pl-halo { 0%, 100% { opacity: .22; } 50% { opacity: .55; } }
 .pl-rings .ct-hand rect { fill: #e0a93a; stroke: #f5f0e8; stroke-width: .9; }
+
+/* After the Circle: the slides, held in one drop-down (21 Dec 2026) */
+.slides-fold .sources-fold__body { display: grid; gap: 1.1rem; }
+.slide-shot { margin: 0; }
+.slide-shot img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid color-mix(in srgb, currentColor 14%, transparent); }

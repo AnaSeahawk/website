@@ -1,0 +1,133 @@
+/* The Pulse of Life slides: 1920 × 1080, in the site's light style. */
+body.slides { margin: 0; background: #d8d0c0; }
+.deck { padding: 16px; display: grid; gap: 24px; justify-content: center; max-width: none; }
+body.png .deck { padding: 0; gap: 0; }
+
+.slide {
+  width: 1920px; height: 1080px; box-sizing: border-box; position: relative; overflow: hidden;
+  background: var(--paper); color: var(--ink);
+  padding: 72px 120px 84px; display: flex; flex-direction: column; align-items: center;
+  font-family: var(--body); font-size: 34px; line-height: 1.4;
+}
+.slide .bar {
+  position: absolute; left: 120px; right: 120px; display: flex; justify-content: space-between;
+  font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em;
+  font-size: 24px; color: var(--ink-soft);
+}
+.slide header.bar { top: 34px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.slide footer.bar { bottom: 30px; }
+.slide h1 {
+  font-family: var(--display); font-weight: 500; font-size: 84px; line-height: 1.05;
+  margin: 40px 0 0; text-align: center; color: var(--ink);
+}
+.slide .sub {
+  font-family: var(--display); font-style: italic; font-size: 38px; color: var(--ink-soft);
+  margin: 10px 0 0; text-align: center; max-width: 1400px;
+}
+.slide .stage {
+  flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 28px; margin-top: 24px;
+}
+.slide .guide-part { margin: 0; width: 100%; max-width: none; display: flex; justify-content: center; }
+.slide .guide-part figure, .slide .guide-part .fig { margin: 0; max-width: none; width: auto; }
+
+.slide .guide-part.wide svg { height: auto; width: 1500px; max-height: 560px; }
+.slide .guide-part figcaption, .slide .guide-part .cap, .slide .guide-part p { display: none; }
+
+.slide .dl { font-family: var(--display); font-size: 64px; margin: 0; white-space: nowrap; }
+.slide .dl.huge { font-size: 96px; }
+.slide .dl.blank { color: var(--ink-soft); letter-spacing: .04em; }
+.slide .cal {
+  font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em;
+  font-size: 40px; color: var(--gold); margin: 0;
+}
+.slide .big { font-family: var(--display); font-size: 96px; line-height: 1.12; text-align: center; margin: 0; }
+.slide .small { font-family: var(--display); font-style: italic; font-size: 40px; color: var(--ink-soft); text-align: center; margin: 0; max-width: 1400px; }
+.slide .under { font-size: 38px; text-align: center; margin: 0; max-width: 1500px; }
+.slide .side { font-family: var(--display); font-size: 46px; line-height: 1.3; margin: 0; max-width: 620px; }
+
+/* layouts */
+.l-cover { flex-direction: row; }
+.l-cover .stage { display: grid; grid-template-columns: 820px 1fr; grid-template-rows: auto auto; column-gap: 80px; align-content: center; margin: 0; }
+.l-cover h1 { position: absolute; left: 1020px; top: 300px; text-align: left; font-size: 120px; margin: 0; }
+.l-cover .sub { position: absolute; left: 1020px; top: 440px; text-align: left; font-size: 46px; }
+.l-cover .stage img { grid-row: 1 / 3; width: 820px; height: 820px; object-fit: contain; }
+.l-cover .stage .dl { align-self: end; margin-top: 380px; font-size: 56px; }
+.l-cover .stage .cal { align-self: start; }
+
+.l-photo .stage img { max-height: 760px; max-width: 100%; border-radius: 6px; box-shadow: var(--shadow); }
+.l-moment .stage, .l-ask .stage, .l-words .stage { gap: 40px; }
+.l-ask .big { font-style: italic; font-size: 80px; }
+.l-ask .small { font-style: normal; font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em; font-size: 34px; }
+.l-ask .small::before { content: ""; display: block; width: 260px; height: 1px; background: var(--gold); margin: 0 auto 36px; }
+.l-pair .stage { flex-direction: row; gap: 80px; }
+.l-pair .stage .guide-part { width: auto; }
+
+.l-table .stage .guide-part { zoom: 1.6; width: 1000px; }
+.l-table .stage .guide-part p { display: block; }
+
+table.calc { border-collapse: collapse; font-size: 42px; }
+table.calc th { text-align: left; font-weight: 400; color: var(--ink-soft); padding: 18px 48px 18px 0; }
+table.calc td { padding: 18px 24px; border-bottom: 1px solid var(--line); }
+table.calc tr:first-child td { border-top: 1px solid var(--line); }
+table.calc b { font-family: var(--display); font-weight: 600; font-size: 1.15em; }
+table.calc.ex { font-size: 38px; }
+
+ol.steps { font-size: 42px; margin: 0; padding-left: 1.2em; max-width: 1400px; }
+ol.steps li { margin: 8px 0; }
+ol.four { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 340px); gap: 40px; text-align: center; }
+ol.four li { border-top: 2px solid var(--gold); padding-top: 22px; }
+ol.four b { display: block; font-family: var(--display); font-weight: 500; font-size: 50px; }
+ol.four span { display: block; font-size: 32px; color: var(--ink-soft); font-style: italic; }
+
+/* larger figures and photos than the page's reading column allows */
+/*main*/ .slide .stage .fig > svg { height: 690px !important; width: auto !important; max-width: 1680px !important; max-height: none !important; }
+.slide .stage .guide-part.wide .fig > svg { height: auto !important; width: 1560px !important; max-height: 600px !important; }
+.l-pair .stage .fig > svg { height: 690px !important; max-width: 1000px !important; }
+.l-photo .stage img { height: 780px !important; width: auto !important; max-width: none !important; max-height: none !important; }
+.l-table .stage .guide-part { zoom: 2; width: 820px; }
+.l-table.s-wide .stage .guide-part { zoom: 1.5; width: 1100px; }
+.slide .stage .guide-part .fig, .slide .stage .guide-part figure { max-width: none !important; width: auto !important; }
+
+/* The Timepiece: two tables side by side */
+.twin { display: flex; gap: 140px; align-items: flex-start; }
+.twin .cap { font-family: var(--display); font-size: 40px; color: var(--ink-soft); margin: 0 0 18px; font-style: italic; }
+
+/* A birthday in the sky: the numbers under each part */
+ol.four .v { margin: 28px 0 0; font-size: 40px; line-height: 1.5; }
+ol.four .v b { font-size: 56px; font-weight: 600; }
+
+/* The working: the five blocks in three columns, larger */
+.l-table.s-working .stage .guide-part { zoom: 2.5; width: 640px; }
+.l-table.s-working .stage .guide-part .work { grid-template-columns: repeat(3, 1fr); gap: 1.1rem 2rem; }
+
+/* The eight phases: named, with their degrees */
+ol.phases { list-style: none; padding: 0; margin: 0; font-size: 34px; display: grid; gap: 10px; }
+ol.phases li { display: grid; grid-template-columns: 44px 250px 190px 200px; align-items: center; gap: 16px; padding: 6px 14px; border-radius: 6px; }
+ol.phases .ic svg { width: 40px; height: 40px; display: block; }
+ol.phases .mn-d { fill: #3d3428; }
+ol.phases .mn-l { fill: #f6f0e2; }
+ol.phases b { font-family: var(--display); font-weight: 500; font-size: 40px; }
+ol.phases .sp { font-variant-numeric: tabular-nums; }
+ol.phases i { color: var(--ink-soft); font-size: 32px; }
+ol.phases li.now { background: rgba(120, 80, 140, .12); }
+.l-pair .stage:has(ol.phases) { gap: 60px; }
+.l-pair .stage:has(ol.phases) .fig > svg { height: 600px !important; }
+
+/* The close: the Gītā verse, its Sanskrit beneath */
+.slide .big.verse { font-style: italic; font-size: 66px; line-height: 1.22; margin-bottom: 8px; }
+.slide .iast { font-family: var(--body); font-style: normal; font-size: 38px; line-height: 1.5; letter-spacing: .01em; color: var(--ink); text-align: center; margin: -16px 0 0; }
+.slide .big.verse + .iast { margin-top: 0; }
+.slide .cite { font-family: var(--display); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em; font-size: 32px; text-align: center; margin: 0; }
+.slide .cite::before { content: ""; display: block; width: 260px; height: 1px; background: var(--gold); margin: 0 auto 28px; }
+
+/* Present mode (press P): one slide fills the window, the rest wait */
+body.present { background: #000; overflow: hidden; }
+body.present .slide { display: none; }
+body.present .slide.on {
+  display: flex; position: fixed; left: 50%; top: 50%;
+  transform: translate(-50%, -50%) scale(var(--k, 1));
+}
+
+/* The last slide: the gift line, quiet at the foot */
+.slide .gift { font-family: var(--body); font-size: 28px; line-height: 1.5; color: var(--ink-soft); text-align: center; margin: 12px 0 0; }
