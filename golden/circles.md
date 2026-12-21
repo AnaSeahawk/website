@@ -413,7 +413,11 @@ the lunation.
    `circle.mother-spirit.com/journal/`): each call or circle on the one page,
    with no page of its own. Each entry: "Gathered on <date>" (no hour), the
    date line, a line on its sky. Where there is more to keep (a write-up, the
-   full sky), it opens in a drop-down; no wheel or raised hands. The date
+   full sky), it opens in a drop-down; no wheel or raised hands, no photo.
+   The title and description used on social media become part of the
+   record. Entries are grouped by the year of the world, each heading named
+   from the Sun's entry into Aries ("since the Sun entered Aries, 20 March
+   2026"). The date
    line of a gathering with no recorded hour is read for 16:00 UT.
 3. The Cal.com event is hidden.
 
