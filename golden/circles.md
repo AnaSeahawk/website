@@ -359,6 +359,18 @@ microphone. <Circle page link>
 
 ## 10. Making a Circle, and after it
 
+**The date line, everywhere.** Every Circle carries its sky in one line, the
+same on its page, its card, its slides, its letter and its Journal entry, in
+this order: the year of the world, the Sun, the Moon, and the lunation (its
+degree and the name of its phase):
+
+    5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · 270º disseminating
+
+Degrees are ordinal; the lunation is the Moon's distance ahead of the Sun,
+1º–360º, named by the eight phases (new, crescent, first quarter, gibbous,
+full, disseminating, last quarter, balsamic). Never the Sun and Moon without
+the lunation.
+
 **When a Circle is made** (kind and seat are decided then, not before):
 
 1. Name its kind (Sharing or Interactive Learning) and its seat (Free to Book,
@@ -491,6 +503,9 @@ in the Golden Document still to be made: **A Series in Circles**.
   roles (host, guardian, timekeeper); "one host, or up to three" everywhere.
   A general link to how Circles are held goes to the Sharing Circle first
   (`#held-sharing`), with the Interactive Learning Circle just below it.
+- **21 Dec 2026.** The date line always carries the lunation, degree and
+  phase, after the Sun and the Moon (Ana, seeing it missing from the last
+  Pulse slide).
 - **21 Dec 2026.** A held Circle is never taken down: its page becomes an
   entry in The Soli Lunar Journal, the record of every Circle held, with the
   programme read straight through and the slides in one drop-down (Ana, the
