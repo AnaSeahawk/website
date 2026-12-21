@@ -455,3 +455,10 @@ a:hover > .btn-details, a:focus-visible > .btn-details { background: var(--gold)
 :is(a, span, i).btn-register { color: #fff; background: var(--oxblood); border: 1.5px solid var(--oxblood); }
 a.btn-register:hover, a:hover > .btn-register { filter: brightness(1.1); }
 @media (prefers-reduced-motion: reduce) { .btn-details, .btn-register { transition: none; } }
+
+/* The marks of the two kinds of Circle (golden/circles.md, section 1):
+   Interactive Learning Circle violet with a round ring, Sharing Circle rose
+   with a diamond. Neither is an element colour. */
+:root { --k-learn: #6a4f9a; --k-share: #a4466a; }
+:root[data-theme='dark'] { --k-learn: #b9a3e3; --k-share: #e394b3; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --k-learn: #b9a3e3; --k-share: #e394b3; } }

@@ -50,3 +50,27 @@
 .year-table small { display: block; color: var(--ink-soft); font-size: .9rem; }
 
 .journal-line { font-family: var(--display); font-style: italic; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.3; border-left: 2px solid var(--gold); padding-left: 1.2rem; margin: 2rem 0; }
+
+/* the wave's new moons carry the Sun's place; the Circles sit on it as on
+   their series page: ring or diamond of their kind, dot of the Sun's element */
+.w-sp { fill: var(--ink-soft); font-size: 12px; font-family: "Noto Sans Symbols 2", "Noto Sans Symbols", "DejaVu Sans", var(--body), sans-serif; }
+.wave .ring { fill: var(--paper); stroke-width: 2.2; }
+.wave .ring.k-learn { stroke: var(--k-learn); } .wave .ring.k-share { stroke: var(--k-share); }
+.wave .pin { stroke: none; } .wave .pin.e-fire { fill: var(--el-fire); } .wave .pin.e-earth { fill: var(--el-earth); }
+.wave .pin.e-air { fill: var(--el-air); } .wave .pin.e-water { fill: var(--el-water); }
+.w-circ { fill: var(--ink); font-size: 14px; font-weight: 600; } .wave a:hover .w-circ { text-decoration: underline; }
+.w-circ .k-learn { fill: var(--k-learn); } .w-bracket { fill: none; stroke: var(--ink-soft); stroke-width: 1.2; }
+.v-ecl { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 2 2.5; }
+.w-gp { fill: var(--ink); font-size: 13px; font-family: "Noto Sans Symbols 2", "Noto Sans Symbols", "DejaVu Sans", var(--body), sans-serif; }
+.wave-key { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; font-size: .9rem; margin: .4rem 0 1.2rem; color: var(--ink); }
+.wave-key .km { font-weight: 700; margin-right: .2rem; } .wave-key .km-ecl { color: var(--ink-soft); }
+.wave-key .k-learn, .wave-key .k-share { font-weight: 600; }
+.wave-key .k-learn .km { color: var(--k-learn); } .wave-key .k-share .km { color: var(--k-share); }
+.wave-key-el { color: var(--ink-soft); }
+.wave-key .km-ecl { font-size: 1.25em; line-height: 1; }
+/* the sextant, small, beside the wave's opening words */
+.ly-sextant { float: right; width: 16rem; margin: .3rem 0 1rem 1.6rem; }
+.ly-sextant img { display: block; width: 100%; height: auto; border-radius: 3px; }
+.ly-sextant figcaption { font-size: .8rem; line-height: 1.4; color: var(--ink-soft); font-style: italic; margin-top: .4rem; }
+.wavebox { clear: both; }
+@media (max-width: 40rem) { .ly-sextant { float: none; width: 100%; margin: 0 0 1rem; } }
