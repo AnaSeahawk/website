@@ -408,6 +408,13 @@ the lunation.
    - the page leads onward to the Journal first.
    The Journal lists it, newest first: picture, kind, title, sky line, the day
    it was held. The Living Year's "Circles held" card leads to the Journal.
+   Mother Spirit and the Women's Shivambu Circle keep their own, shorter
+   Journals (`mother-spirit.com/gatherings/journal/`,
+   `circle.mother-spirit.com/journal/`): each call or circle on the one page,
+   with no page of its own. Each entry: "Gathered on <date>" (no hour), the
+   date line, a line on its sky. Where there is more to keep (a write-up, the
+   full sky), it opens in a drop-down; no wheel or raised hands. The date
+   line of a gathering with no recorded hour is read for 16:00 UT.
 3. The Cal.com event is hidden.
 
 ---
