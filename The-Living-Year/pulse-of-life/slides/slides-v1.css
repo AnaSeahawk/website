@@ -133,10 +133,10 @@ body.present .slide.on {
 .slide .gift { font-family: var(--body); font-size: 28px; line-height: 1.5; color: var(--ink-soft); text-align: center; margin: 12px 0 0; }
 
 /* The next Circles: From Plant to Body (21 Dec 2026) */
-.l-series .stage { flex-direction: row; align-items: center; justify-content: center; gap: 90px; }
-.l-series .fp-mark { position: relative; flex: 0 0 640px; isolation: isolate; }
+.l-series .stage { flex-direction: row; align-items: center; justify-content: center; gap: 80px; }
+.l-series .fp-mark { position: relative; flex: 0 0 560px; isolation: isolate; }
 .l-series .fp-mark::before { content: ""; position: absolute; inset: -12%; border-radius: 50%; background: radial-gradient(closest-side, rgba(246,205,110,.55), rgba(246,205,110,.16) 62%, transparent); z-index: -1; }
-.l-series .fp-mark img { display: block; width: 640px; height: 640px; object-fit: contain; }
+.l-series .fp-mark img { display: block; width: 560px; height: 560px; object-fit: contain; }
 .l-series .fp-text { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 1000px; }
 .l-series .fp-text > * { text-align: left; margin: 0; }
 .l-series .big { font-size: 92px; line-height: 1.02; }
@@ -149,3 +149,8 @@ body.present .slide.on {
 .l-series .dl { font-size: 44px; }
 .l-series .fp-url { font-family: var(--display); font-size: 30px; color: var(--gold); letter-spacing: .02em; }
 .l-series .gift { font-size: 22px; margin-top: 4px; color: var(--ink-soft); text-align: left; }
+.l-series .fp-moves li { display: grid; grid-template-columns: 74px 440px auto; align-items: baseline; }
+.l-series .fp-moves b { width: auto; }
+.l-series .fp-moves .ks { display: flex; gap: 22px; font-size: 24px; font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; }
+.l-series .k-learn { color: #6a4f9a; }
+.l-series .k-share { color: #a4466a; }
