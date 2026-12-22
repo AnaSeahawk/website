@@ -280,6 +280,14 @@ clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
 is seen and heard; no other voice or face is ever part of it. Everyone can speak
 freely.
 
+When a Circle is held by several, the line names them. For From Plant to Body
+(five Sharing Circles, on Cal.com since 22 Dec 2026):
+
+Every Circle is recorded: to learn to hold the circle better, and to cut short
+clips of the hosts' own speaking. Recordings are never shared. In any clip only
+Ana, Megan and Fiona are seen and heard; no other voice or face is ever part of
+it.
+
 **An Interactive Learning Circle** (StreamYard, live on YouTube):
 
 Streamed live on YouTube, and kept there; the stream, and clips cut from it,
@@ -351,6 +359,7 @@ How it is held: <link to #held-sharing or #held>
 Every Circle is recorded: to learn to hold the circle better, and to cut short
 clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
 is seen and heard; no other voice or face is ever part of it.
+  (Held by several: the line in section 6 that names them.)
 
 Before the Circle: a quiet, private place; headphones with a built-in
 microphone. <Circle page link>
@@ -498,6 +507,7 @@ in the Golden Document still to be made: **A Series in Circles**.
   host every Circle, in StreamYard and in Meet. Three Speak seats are left of
   the six on screen. Every Circle of the series starts at 16:30 UT (10:30 CST).
   The streams move to the Mother Spirit YouTube channel.
+  In clips from its Sharing Circles, all three hosts may be seen and heard.
 - **21 Dec 2026.** After the Pulse of Life (Google Meet: slides awkward to
   share, people hard to leave out of the recording) and the call with Fiona
   streamed from StreamYard to YouTube days before: Interactive Learning
