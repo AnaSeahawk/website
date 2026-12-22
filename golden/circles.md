@@ -276,12 +276,15 @@ Call; circle.mother-spirit.com "Before the circle"; every Cal.com description.*
 **A Sharing Circle** (Google Meet, not streamed):
 
 Every Circle is recorded: to learn to hold the circle better, and to cut short
-clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
-is seen and heard; no other voice or face is ever part of it. Everyone can speak
-freely.
+clips of the hosts' own speaking. Recordings are never shared. In any clip only
+the hosts are seen and heard; no other voice or face is ever part of it.
+Everyone can speak freely.
 
-When a Circle is held by several, the line names them. For From Plant to Body
-(five Sharing Circles, on Cal.com since 22 Dec 2026):
+This is the general line, on Conversations and Gatherings. A single Circle's own
+page or booking names its hosts instead. Where Ana hosts alone: "clips of Ana's
+own speaking" and "only Ana is seen and heard" (the Community Call, and
+circle.mother-spirit.com). For From Plant to Body (five Sharing Circles, on
+Cal.com since 22 Dec 2026):
 
 Every Circle is recorded: to learn to hold the circle better, and to cut short
 clips of the hosts' own speaking. Recordings are never shared. In any clip only
@@ -507,7 +510,8 @@ in the Golden Document still to be made: **A Series in Circles**.
   host every Circle, in StreamYard and in Meet. Three Speak seats are left of
   the six on screen. Every Circle of the series starts at 16:30 UT (10:30 CST).
   The streams move to the Mother Spirit YouTube channel.
-  In clips from its Sharing Circles, all three hosts may be seen and heard.
+  In clips from its Sharing Circles, all three hosts may be seen and heard; the
+  general line on Conversations and Gatherings now says "the hosts".
 - **21 Dec 2026.** After the Pulse of Life (Google Meet: slides awkward to
   share, people hard to leave out of the recording) and the call with Fiona
   streamed from StreamYard to YouTube days before: Interactive Learning
