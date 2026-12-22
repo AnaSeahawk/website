@@ -170,8 +170,10 @@ StreamYard and streamed live on YouTube. Five seats sit with Ana in the
 studio, to speak (StreamYard's free plan holds six on screen): these are the
 seats booked on Cal.com, and each booking carries the studio link. Anyone may
 watch on YouTube without booking and write in the chat; the open seat is
-offered from the chat when a seat is free. The stream stays on YouTube. The
-slides are shared from StreamYard.
+offered from the chat when a seat is free. The stream stays on YouTube and
+becomes part of the record, and of what is shared from it. The slides are
+shared from StreamYard. In the Overture Ana names how to speak unseen: camera
+off, or a word in the chat to be taken off the stage.
 
 ## 4. How a Sharing Circle is held
 
@@ -274,9 +276,11 @@ freely.
 
 **An Interactive Learning Circle** (StreamYard, live on YouTube):
 
-Streamed live on YouTube, and kept there. Those who take one of the five seats
-are seen and heard in the stream; those watching are not, unless they write in
-the chat. Anyone who would rather not be seen can watch and write instead.
+Streamed live on YouTube, and kept there; the stream, and clips cut from it,
+may be shared. Those on the stage are seen and heard in it; those watching are
+not, unless they write in the chat. Anyone who would rather speak without being
+seen can turn off their camera, or say so in the chat and Ana takes them off
+the stage. This is said aloud in the Overture, before the first act.
 
 ---
 
