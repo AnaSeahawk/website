@@ -22,7 +22,7 @@ repository without being served; the repository itself is public.
 | `golden/` | the Golden Documents: one source for each wording that repeats |
 | `ACCESS_BOUNDARIES.md` | what public, community and private mean here |
 | `PUBLISH_CHECKLIST.md` | the look before each publish |
-| `REVIEW_QUEUE.md`, `PUBLISH_BATCH_*.md` | the record of what was released, and when |
+| `RELEASES.md` | the release log: what went live, when, and what was decided |
 
 Nothing is published without Ana's approval.
 

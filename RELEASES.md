@@ -1,0 +1,218 @@
+# Release log
+
+What went live on anaseahawk.com, and what Ana decided along the way. Newest
+first. Nothing goes live without Ana's yes, and each release gets one entry
+here: the date, what changed, and any decision that will matter later.
+
+Until 17 December 2026 each release had its own `PUBLISH_BATCH_…` file, and a
+review queue stood beside them. They were gathered here on 22 December. The
+originals, with file lists, checks and Ana's words of approval, are in this
+repository's history, at commit `01f8414`.
+
+What is waiting for Ana is in the Vessel's queue, not here. Wording that
+repeats across pages is in `golden/`.
+
+---
+
+## December 2026
+
+**22 Dec · From Plant to Body and the Pulse, after the Circle.** The Pulse of
+Life becomes a held entry in the past tense, with its slides. From Plant to
+Body moves to 16:30 UT, with three hosts and three Speak seats. The recording
+line names the hosts.
+
+**20–21 Dec · From Plant to Body.** The series page goes live with its Circles,
+The Living Year is reflowed around it, and it follows the Pulse on the home
+page. Each series has its own emblem; this one has the wild rose. Learning
+Circles go to StreamYard and YouTube, with five seats; Sharing Circles stay on
+Meet.
+
+**19 Dec · Circles, giving, and the Golden Documents.** Two kinds of Circle and
+three kinds of seat, held the same way everywhere. One gift sentence across the
+site, by PayPal or Wise. True Time is "a Circle for keeping the year". Privacy
+is linked in the footers. The `golden/` folder begins.
+
+**16–18 Dec · The Sanctuary and El Santuario.** A new page in two languages, on
+the menu of every page. A map with terrain and trains, then other ground and
+four possible places.
+
+**17 Dec · Eco Enzyme & Homemade Vinegar.** A new Urbaculture page: one jar, two
+uses.
+- Ana's recipe stays 1 : 4–5 : 10, about 100 g of sugar to the litre. The
+  common 1 : 3 : 10 recipe is noted beside it.
+- Harvest by colander, cloth, rest, then siphon. No coffee filter.
+- The drinking batch begins with a brewed, sweetened tea.
+- Left out: the shrub stories that could not be confirmed, and the workshop
+  photo, which shows guests' faces.
+
+**14–15 Dec · Small things.** The Pulse of Life books on the main Cal.com
+account, free, with 27 seats. Gold top lines lead one step back on The Phoenix,
+About and How to Read This Archive. The Golden Lexicon says Śivāmbu in place of
+"urine therapy". The A5 guide is reprinted from the live page.
+
+**13 Dec · One form, the Open Circle.** "Witnessed Circle" is retired. The price
+split between speaking and listening had felt like separation. Listening is
+part of the Circle, not a lesser seat. By the end of the day: one to three
+hosts, never "inner ring", and one key on every drawing: the hosts, the open
+seat, the circle, a raised hand. The Pulse of Life is free, as an introduction.
+
+**13 Dec · Home, doors first.** The three doors move up under the sky line, and
+the introduction becomes one paragraph in Ana's wording. "What to bring" is kept
+over "what we bring". Two verses: Bhagavad Gītā 10.21 and Chāndogya Upaniṣad
+6.10.1, of which only the middle phrase is quoted, since the closing words vary
+between editions.
+
+**13 Dec · Conversations.** The Water of Life has its own free booking row, with
+its picture.
+
+**13 Dec · About.** Soil, the hen and her chicks, and the bicycle join the story.
+The trainings fold into a drop-down. The ending matches the other rooms.
+Personal photos carry no place or date.
+
+**12 Dec · A shorter, clearer site.** Nine pages in one day:
+- **Home:** lighter, like a front page of links. The next gatherings sit small
+  inside The Living Year door.
+- **Conversations:** booking first.
+- **The Living Year:** Circles first. The guide's mark is the round emblem, never
+  a sheet of paper.
+- **The quarters:** three Circles at most in each. Soil Makers stays in Aries.
+  True Time opens the year, as the Sun enters Aries.
+- **The Pulse of Life:** 2,240 words to 930 in view, every sentence kept in folds.
+- **True Time:** the same Gather and Talk cards as home, so people recognise them.
+- **Writing and Urbaculture:** "Begin here" first, and a small picture by every
+  link. No photo of Ana on How to Read This Archive.
+- **Home as a Relationship:** 1,139 words to about 430. Her son stays, unnamed.
+- **Freedom Is Love:** 1,500 words to 1,000. The debt forgiveness, and Matthew
+  Humphreys at Mooney Falls, are family history, documented in family records
+  and not online. The Phoenix line says no "confirmed". The Spanish edition is
+  1980, Colección Ceiba; the diaries run 1934–1962.
+
+**12 Dec · Three pieces rewritten.**
+- **The Bion Experiments and the Blue Luminosity:** shorter, every quotation
+  checked against Reich's books, and closing on Bhagavad Gītā 7.8. From here,
+  sources fold away across the site.
+- **Women of Alchemy:** five movements, sixteen portraits, and 29 more women
+  named. The Milan exhibition is not named, and Megan's photographs from it are
+  not used.
+- **The Cultivation of Understanding:** twelve mantras rewritten from their
+  verses. One open question each, and no instructions.
+
+**11 Dec · Privacy, and the first seats.** The privacy page opens at `/privacy/`;
+Google needs it for Aether's sign-in to Ana's own accounts. The Women's Circle is
+marked last gathered. Listening seats at the Pulse become free, and speaking
+seats US$5 (both replaced on 13 December).
+
+**10 Dec · The True Calendar.** A Timeless Calendar opens in the morning and is
+renamed the same day; the old address forwards. The Sun and Moon can be dragged
+or tapped.
+
+**10 Dec · The Living Year without gates or season names.** Each turn is named by
+the sign the Sun enters, each quarter by the sign that opens it, and the Sun's
+path is northbound or southbound, so it holds in either hemisphere. Every sign
+wears the colour of its element. The opening Circle becomes True Time, and the
+reading Circle becomes The Turning. Every date carries its sky line.
+
+**10 Dec · A way back.** A gold line leads back from the research pages. Sovereign
+Biophysics has twelve chapters, not thirteen.
+
+**6 Dec · The guide as a welcome.** The A5 guide arrives when a reader confirms
+the sign-up; a letter follows each new moon. "Living as Art" replaces "Open to
+everyone" on Writing. Every room leads back one step: essay, room, Writing,
+home. The front page gains its line, "where nature, individuality and creative
+expression meet", chosen because it reads aloud naturally and feels warm. The
+flask with the A becomes the link picture: "I kind of feel like that's my logo
+now." Register and Details buttons look the same on every site.
+
+**6 Dec · Edges and Play.** A lighter invitation, two illustrations, and a link
+to Somatic Awareness from A Room for Living.
+
+**5 Dec · A Soli Lunar Guide.** The whole guide opens to read on its own page,
+then moves to Markdown in the site's own style. The PDF is only ever printed
+from the page. New section: the twelve signs of the lunation. The zodiac is the
+reference, and the fixed stars move through it.
+
+**5 Dec · The Pulse of Life.** The programme goes live for Monday 21 December.
+
+**4 Dec · Āyurveda and The Art of Making Space.** Āyurveda becomes a doorway. The
+Art of Making Space opens with an introduction and seven essays; The Art of
+Inhabiting begins with Somatic Awareness, which moves here from Ways of Living.
+The drafts in the Vessel remain the text of record.
+
+**4 Dec · Urbaculture becomes a room.** Four pieces in reading order. The old Ways
+of Living addresses forward.
+
+**4 Dec · Sovereign Biophysics.** Agni (Chapter IX) and the June synthesis open as
+dated reading editions.
+
+**1 Dec · Āyurveda, The Language of Life.** An introduction and five pathways.
+Every verse in Devanāgarī, IAST and English. The room says the translations were
+made in conversation between Ana and Claude. The choir story in The Spoken Word
+is told unnamed: "This choir story could be anyone's."
+
+## November 2026
+
+**25 Nov · The Tortoise in the Bowl.** The essay on urine divination in Tibet,
+with a companion page for its notes and 119 citations. It makes no claim that
+divination diagnoses illness.
+
+**25 Nov · The Phoenix.** The illustrated reader edition, with its wheel, passage
+tables and a worked example. Visitors can enter their own longitude; it is
+calculated in the browser and goes nowhere. Speaking notes stay out.
+
+**24 Nov · The research rooms open.** Before and After the Still (Experiments), At
+the Still (Method) and the Dictionary. The measurements are carried over
+unchanged. The daylight painting joins the home page, and four pages get
+smaller header pictures on wide screens.
+
+**23 Nov · Urbaculture and A Room for Living.** The essay is rewritten, and its
+practical part becomes a page of its own. "Plates are illustrative. All design
+is site-specific."
+
+**14 Nov · Urbaculture, Place Readings, and a tidy.** Place Readings gains "For
+hosts on Airbnb", naming no private person or town. Booking uses the 20, 60 and
+90-minute events. Unlinked drafts leave the served site. The pointer to the
+Inanna chapter is taken out of Women of Alchemy, to return when that chapter
+opens.
+
+**13 Nov · Śivāmbu has its own doorway.** The introduction keeps its address, with
+the title "Beginning with the Body's Own Waters".
+
+**9 Nov · A new shape for the site.** One menu on every page. About opens with The
+Life Behind the Work: learning-led, without dates or relationship history, with
+Ana's mother and grandmother kept. Śivāmbu is the name used for the practice.
+PADI Divemaster, not a scuba teacher; Dominion Herbal College for the Chartered
+Herbalist studies. Learning is described, never a clinical qualification.
+
+## October 2026
+
+**10–11 Oct · Reich and the bions.** The analysis page, then its own painting of
+the blue. The painting is imagined, not evidence. Copyrighted books are quoted
+briefly, with citations, and never hosted.
+
+## September 2026
+
+**7 Sep · Chapter VI, Śivāmbu.** Three verses checked against the held translation
+of the *Damar Tantra*; the chapter says plainly that the text's date is not
+established. *Pūtimuttabhesajja* is Mahāvagga I.30.4, and is not to be merged
+with VI.14.7, which concerns cow's urine.
+
+**6 Sep · Chapters II to V.** Manifesto of the Clear Mirror, The First Water, Women
+of Alchemy, The Jar Held to the Light. Ana confirmed permission to use Olivier's
+name in the account of the first distillation.
+
+**5 Sep · The Golden Lexicon** opens as Chapter I, with its sources corrected and
+unsupported claims removed. The gold-and-silver emblem is approved. **Markdown
+sources are no longer served**: a chapter opens only as a reviewed, designed
+page. This still holds.
+
+**4 Sep · A new front page**, light and dark themes, and How to Read This Archive,
+the first chapter to open.
+
+## Earlier in 2026
+
+**20 Jun.** The report on the June 20 aged-blend fractionation. The other person
+whose water was used is not named.
+
+**15 Mar.** The first release: the thesis, the Golden Syphon protocol, the first
+experiment report, the fourth-phase analysis, the fresh and aged synthesis, harm
+reduction, and four plant notes.

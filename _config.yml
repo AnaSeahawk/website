@@ -22,6 +22,5 @@ exclude:
   - "README.md"
   - "ARCHITECTURE.md"
   - "ACCESS_BOUNDARIES.md"
-  - "REVIEW_QUEUE.md"
+  - "RELEASES.md"
   - "PUBLISH_CHECKLIST.md"
-  - "PUBLISH_BATCH_*.md"
