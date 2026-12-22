@@ -1,6 +1,6 @@
 ---
 title: "The Water of Life: a Golden Document"
-status: for Ana's review
+status: standing
 updated: 2026-12-22
 serves:
   - water.mother-spirit.com: every page
@@ -16,8 +16,7 @@ serves:
 One of the Golden Documents (see `golden/README.md`). What the archive is
 called, where it lives, who keeps it, what it promises and how it invites are
 all held here. When one of these changes, it changes here first, then in every
-place named beside it. The wording is given as it stands on the pages today;
-where the pages disagree, section 9 says so.
+place named beside it.
 
 This file is public. Submissions, drafts and email addresses never enter it.
 
@@ -37,7 +36,8 @@ This file is public. Submissions, drafts and email addresses never enter it.
 
 ### What it is
 
-**In full.** *Appears: Mother Spirit home; the repository README.*
+**In full.** *Appears: Mother Spirit home; the repository README; the archive's
+description in search results and link previews.*
 
 > A cooperative archive of firsthand accounts of auto-urine practice, in the
 > lineage of John W. Armstrong's 1944 book. Each account is retold with light
@@ -53,8 +53,9 @@ changes at the root, a new one is written beside it.
 
 **Its picture.** The watercolour of the glass, the water and the Moon's arc on
 the archive's home; the small round picture `water-of-life.webp` on
-anaseahawk.com and Mother Spirit, the same file on both. The archive has no
-logo yet, and Ana's emblem is not it.
+anaseahawk.com and Mother Spirit, the same file on both. A shared archive link
+shows the watercolour, cut to size as `site/static/images/og.jpg`. The archive
+has no logo yet, and Ana's emblem is not it.
 
 ## 2. Where it lives
 
@@ -81,16 +82,20 @@ logo yet, and Ana's emblem is not it.
 Founded by Ana Seahawk on 29 August 2026. Since 8 November 2026 it has been
 held by Mother Spirit.
 
-**The line.** *Appears: the archive's home and privacy page; shorter in the README.*
+**The line.** *Appears: the archive's home (twice), privacy page and Support
+page; the README; Mother Spirit's home.*
 
-> The Water of Life is a cooperative archive, maintained by Ana Seahawk with
-> the support of Fiona Gardner and Megan Macdonald.
+> Kept by Ana Seahawk, with Fiona Gardner and Megan Macdonald, and held by
+> Mother Spirit.
+
+It may open with "The Water of Life is" or "a cooperative archive". The names
+stay in this order.
 
 **The footer of every archive page.**
 
 > The Water of Life — a cooperative observational archive, held by Mother Spirit
 
-The names link to anaseahawk.com, fionagardner.org and expansionhealing.ca.
+On the archive, the names link to anaseahawk.com, fionagardner.org and expansionhealing.ca.
 It is Mac**d**onald, with a small d.
 
 ## 4. What it promises
@@ -162,7 +167,28 @@ observation template and Cal.com; the conversation guide follows them.*
 > **The Water of Life** · free · 30 minutes · Have an observation from your own
 > auto-urine practice? Tell it for the cooperative archive.
 
-**The buttons on Mother Spirit:** Read the observations · Share an observation.
+**The buttons on Mother Spirit:** Read the observations · Share an
+account. An account is what a person brings; an observation is what the archive
+publishes.
+
+**The Cal.com description**, in full:
+
+> Something noticed in your own auto-urine practice can be told here, in
+> your own words. Nothing to prepare. Three questions begin it:
+>
+> **What did you do? What did you notice? What else was happening?**
+>
+> The conversation can become part of **The Water of Life**, a cooperative
+> archive of firsthand accounts. With your consent it is recorded, then
+> retold with light editing, in your own voice. You read it before it is
+> published. Once published, it stays in the archive. A name appears only if
+> you give one, and comes off the site on request. The recording is deleted
+> once the account is published.
+>
+> For those 18 or older.
+>
+> To read the archive, or to write a few sentences instead:
+> https://water.mother-spirit.com/
 
 ## 7. Giving
 
@@ -191,61 +217,8 @@ for her work as a whole, and stay off the archive.
 **The quick check**, from the Aether folder. It should find nothing:
 
 ```bash
-grep -rnE "github\.io/the-water-of-life|Megan Mc[Dd]onald|Megan MacDonald|minimal editing" Components/the-water-of-life Components/mother-spirit-webpage/docs Components/website/index.html Components/website/Shivambu Components/website/conversations .agents/skills/water-of-life ../water-of-life-keeping ../womens-shivambu-circle/index.html
+grep -rnE "github\.io/the-water-of-life|Megan Mc[Dd]onald|Megan MacDonald|minimal editing|What else was changing|Share an observation|maintained by Ana" Components/the-water-of-life Components/mother-spirit-webpage/docs Components/website/index.html Components/website/Shivambu Components/website/conversations .agents/skills/water-of-life ../water-of-life-keeping ../womens-shivambu-circle/index.html
 ```
-
-## 9. Where the pages disagree
-
-Found on 22 December 2026. Nothing below has been changed on a page; each has a
-suggestion for Ana to take, change or leave.
-
-1. **Who keeps it is told three ways.** The archive's home says "maintained by
-   Ana Seahawk with the support of Fiona Gardner and Megan Macdonald". Mother
-   Spirit says "Kept by Ana Seahawk, Megan Macdonald and Fiona Gardner". The
-   archive's Support page says "No organization. Just me, the work…", from
-   before Mother Spirit held it.
-   *Suggestion:* one line everywhere: **"Kept by Ana Seahawk, with Fiona Gardner
-   and Megan Macdonald, and held by Mother Spirit."** The Support page is then
-   rewritten around it.
-2. **The Cal.com page is from before 7 November.** It gives the first address,
-   calls the archive "a public, collective record", and leaves out the
-   retelling, that an account stays, and the recording.
-   *Suggestion:* this description:
-
-   > Something noticed in your own auto-urine practice can be told here, in
-   > your own words. Nothing to prepare. Three questions begin it:
-   >
-   > What did you do? What did you notice? What else was happening?
-   >
-   > The conversation can become part of The Water of Life, a cooperative
-   > archive of firsthand accounts. With your consent it is recorded, then
-   > retold with light editing, in your own voice. You read it before it is
-   > published. Once published, it stays in the archive. A name appears only if
-   > you give one, and comes off the site on request. The recording is deleted
-   > once the account is published.
-   >
-   > For those 18 or older.
-   >
-   > To read the archive, or to write a few sentences instead:
-   > https://water.mother-spirit.com/
-
-3. **"Share an account" and "Share an observation".** The archive says the
-   first, Mother Spirit's button the second.
-   *Suggestion:* **Share an account** everywhere. An account is what a person
-   brings; an observation is what the archive publishes.
-4. **The description shown in search results** is still "A collective field
-   record of lived observations from people engaged with auto-urine practice."
-   *Suggestion:* the full description from section 1.
-5. **No link preview.** A shared archive link shows no picture.
-   *Suggestion:* the home watercolour, with the name and the full description.
-6. **The third question has two endings.** "What else was happening?" on Cal.com
-   and at the top of the home page; "What else was changing?" lower on the home
-   page, on Share an account and in the template.
-   *Suggestion:* **happening**, which is also the heading inside the form and
-   every observation.
-7. **When a recording is deleted.** The Founding Document says once the story
-   is retold; the privacy page says once it is published.
-   *Suggestion:* the privacy page's order, since it is the promise people read.
 
 ---
 
@@ -264,3 +237,9 @@ suggestion for Ana to take, change or leave.
   repository beside it. The older folder in Aether is replaced by a link to the
   home, the second and third copies of the Founding Document are gone, and the
   templates now carry the November terms. This Golden Document is made.
+- **22 Dec 2026.** Ana's yes to seven changes, made the same day: one line for
+  who keeps it, with the Support page rewritten around it; a new Cal.com
+  description; "Share an account" on every button; the full description in
+  search results; a picture on shared links; "What else was happening?"
+  everywhere; and a recording deleted once its account is published. The terms
+  themselves did not change, so the privacy page keeps its November date.
