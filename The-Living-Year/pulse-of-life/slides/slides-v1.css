@@ -155,3 +155,9 @@ body.present .slide.on {
 .l-series .k-learn { color: #6a4f9a; }
 .l-series .k-share { color: #a4466a; }
 .slide .sky-moon { width: .92em; height: .92em; vertical-align: -0.12em; color: var(--gold); }
+.slide .dl-under { font-size: 40px; margin-top: 10px; }
+
+/* Scroll mode: each slide fills the window; the wheel steps one slide at a time */
+html:has(body.slides:not(.present):not(.png)) { scroll-snap-type: y mandatory; }
+body.slides:not(.present):not(.png) .deck { padding: 12px 16px; gap: 12px; }
+body.slides:not(.present):not(.png) .slide { scroll-snap-align: center; }
