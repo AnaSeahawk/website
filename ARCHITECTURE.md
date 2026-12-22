@@ -1,43 +1,129 @@
 # Architecture
 
-## Purpose
-Public-facing archive for Ana Seahawk.
+The map of anaseahawk.com. Last made true on 22 December 2026.
 
-## Lanes
-- `index.html`: Home on three doors (Gather: The Living Year · Read: The Writing · Talk: Conversations), the Soli Lunar Guide sign-up, sister sites.
-- `README.md`: repository index.
-- `About/`: The Life Behind the Work, with Foundations linked beneath it.
-- `Shivambu/`: reader entry for introductory writing, workshops, private conversations and the Sovereign Biophysics research archive.
-- `Ways-of-Living/`: The Body as Home and Home & Habitat, including Urbaculture, A Room for Living, and Place Readings under `Ways-of-Living/home-and-habitat/`. The Shivambu introduction retains its original address here and returns to the Shivambu entry.
-- `Writing/`: the writing in rooms, each with one piece to begin with. `Map/` now forwards here.
-- `Ayurveda/`: Āyurveda, a room of two works. `index.html` is the doorway; `pathways.html` is The Language of Life (the introduction and five pathways, each pathway at its own address) with its drawings in `assets/`; `the-art-of-making-space/` holds The Art of Making Space (an introduction and seven essays) with its drawings in its own `assets/`. Built from the private drafts in the-vessel (`in-development/ayurveda/site/build.py --release`, then `in-development/making-space/site/build.py --release`); change the drafts there, then rebuild, never these pages by hand.
-- `conversations/`: one-to-one conversations, subjects and booking. `work-with-ana/` and `Consultations/` forward here, anchors kept.
-- `Foundations/`: existing lineage article, reached through About; its address is preserved. Other source material remains subject to review.
-- `The-Living-Year/`: the year, its calendar, the Circles in the seasons, the True Time Circle (`keeping-the-year/`) and the guide. The whole Soli Lunar Guide is at `guide/`: its words in `guide/guide.md`, its drawings and tables in `guide/parts/`, rendered in the site's own style by `tools/soli-lunar-guide/build.py`; `guide-v1.css` draws only the parts and the A5 print. Circle pages live beneath it (`shivambu-beginning/`, `somatic-awareness/`); their old `work-with-ana/` addresses forward. The True Calendar is at `true-calendar/`, built from `tools/true-calendar/` (`build.py`), the same source as its claude.ai artifact; its first address, `timeless-calendar/`, forwards.
-- `The-Vessel/`: legacy companion archive retained at its existing paths; removed from homepage and Map navigation. This release opens only the reviewed story under About.
-- `archive/`: draft generated living-map pilot. It uses metadata to show entries chronologically and by thread without moving the source files or replacing the reader paths.
-- `ACCESS_BOUNDARIES.md`: operational meaning of `public`, `community`, and
-  `private` before publishing or paid-access work.
+The menu on every page: **The Living Year · Writing · Conversations & Circles ·
+The Sanctuary · About**. Group gatherings are Circles; one-to-ones are
+conversations. Wording that repeats across pages and sites is kept in
+`golden/`, and changes there first.
+
+## The rooms
+
+| Room | Holds | Reached from |
+|---|---|---|
+| `index.html` | Home: the doors, the guide sign-up, sister sites, giving | |
+| `The-Living-Year/` | The year, its guide, calendar and journal, and the Circles. See below | menu |
+| `Writing/` | The writing in rooms, each with one piece to begin with | menu |
+| `conversations/` | One-to-one conversations, Circles and booking; *A Website of One's Own* | menu |
+| `The-Sanctuary/` | The Sanctuary, and *El Santuario* in `es/` | menu |
+| `About/` | The Life Behind the Work | menu |
+| `Shivambu/` | The doorway to Śivāmbu | home, Writing |
+| `Ayurveda/` | The doorway; `pathways.html` and the five pathways of *The Language of Life*; `the-art-of-making-space/`; `the-art-of-inhabiting/` with Somatic Awareness | home, Writing |
+| `Urbaculture/` | Living with What Is Here, A Room for Living, Place Readings, Home as a Relationship, Eco Enzyme & Homemade Vinegar | home, Writing |
+| `sovereign-biophysics-distillation/` | The research archive. See below | Śivāmbu, Writing |
+| `Foundations/` | *Freedom Is Love* | About, Writing |
+| `Ways-of-Living/` | One living page, *Beginning with the Body's Own Waters*, at its first address. Everything else here forwards | Śivāmbu, Writing |
+| `privacy/` | Privacy | the footer |
+
+### The Living Year
+
+| Folder | Page |
+|---|---|
+| `guide/` | A Soli Lunar Guide |
+| `true-calendar/` | The True Calendar |
+| `journal/` | The Soli Lunar Journal |
+| `phoenix/` | The Phoenix |
+| `from-plant-to-body/` | From Plant to Body, the series |
+| `pulse-of-life/` | The Pulse of Life, held 21 December 2026, with its slides |
+| `keeping-the-year/` | True Time, a Circle |
+| `living-waters/` | The Living Waters, a Circle |
+| `shivambu-beginning/` | First Waters, a Circle |
+| `somatic-awareness/` | Edges and Play, a Circle |
+
+### Sovereign Biophysics
+
+`index.html` opens the chapters in `00-orientation/`, then Method
+(`10-method/`), Experiments (`20-experiments/`), Analysis (`30-analysis/`),
+Synthesis (`40-synthesis/`) and the `Dictionary/`. Only the designed HTML pages
+are served. The Markdown beside them is source, and opens to readers when a
+piece has been reviewed and given its page.
+
+## Pages built from a source
+
+Change the source and rebuild. Never edit these pages by hand.
+
+| Pages | Source | Build |
+|---|---|---|
+| `Ayurveda/`, the doorway and *The Language of Life* | the-vessel `in-development/ayurveda/drafts/` | the-vessel `in-development/ayurveda/site/build.py --release` |
+| `Ayurveda/the-art-of-making-space/` | the-vessel `in-development/making-space/drafts/` | the-vessel `in-development/making-space/site/build.py --release`, after the one above |
+| `The-Living-Year/guide/` | `guide/guide.md`, with drawings and tables in `guide/parts/` | `tools/soli-lunar-guide/build.py` |
+| `The-Living-Year/true-calendar/` | `tools/true-calendar/` | `tools/true-calendar/build.py` |
+| `The-Living-Year/pulse-of-life/` | `pulse-of-life/programme.md` and `parts/` | `tools/pulse-of-life/build.py`; `journal_entry.py` then made it a held entry |
+| `The-Living-Year/from-plant-to-body/` | the-vessel `in-development/sky-calendar-2027/` | `series_page.py` in the same folder |
+| `The-Sanctuary/` | the-vessel `in-development/sanctuary/proposal/` | `tools/sanctuary/build.py` |
+
+## Forwarding addresses
+
+Kept so that old links arrive.
+
+| Address | Goes to |
+|---|---|
+| `Map/` | `/Writing/` |
+| `work-with-ana/`, `Consultations/` | `/conversations/` |
+| `work-with-ana/shivambu-beginning/`, `work-with-ana/somatic-awareness/` | the same Circles under `/The-Living-Year/` |
+| `The-Living-Year/timeless-calendar/` | `/The-Living-Year/true-calendar/` |
+| `Ways-of-Living/` and `home-and-habitat/` | `/Urbaculture/` |
+| `Ways-of-Living/the-body-as-home/somatic-awareness.html` | `/Ayurveda/the-art-of-inhabiting/somatic-awareness.html` |
+| `Foundations/` and `freedom-is-love-lineage-of-record.html` | `Foundations/freedom-is-love.html` |
+| `sovereign-biophysics-distillation/00-orientation/manifesto-clear-mirror.html` | *The Jar Held to the Light*, at its Clear Mirror |
+| `give/` | the giving section on home |
+
+## In the repository, not served
+
+`_config.yml` keeps these off the site. The repository is public, so anyone can
+still read them on GitHub.
+
+- `golden/`: the Golden Documents.
+- `tools/`, `tests/`: the builders and the navigation checks.
+- `The-Vessel/`: the earlier companion archive, once called The Living Record.
 - `Relationship/`: plant relationship notes.
-- `sovereign-biophysics-distillation/`: bounded research layer.
-- `tools/`: local helpers for generated website indexes and archive views.
+- `living-ferments/`: ferment notes and photographs.
+- `archive/`: the generated-archive pilot of June, built by
+  `tools/build_archive_views`.
 
-## Public/Private Split
-- Public repo keeps bounded summaries and orientation.
-- Sensitive operational detail is migrated to private repo: `the-vessel`.
+The last four are resting. Their place is to be decided with Ana.
+
+## Shared styles and scripts
+
+- `styles.css`, `shape-v1.css` (doors, thresholds, seasons), and the
+  `theme-*` files for light and dark.
+- `site-menu-v1.css`, `navigation-v2.css`, `navigation-v2.js`: the menu. On a
+  phone it opens with a button and closes with Escape; the links still work
+  without JavaScript.
+- `sky-v1.js`: writes today's Sun and Moon into any `[data-sky]` element, from
+  a Swiss Ephemeris table that runs to April 2028.
+- `circle-turn-v2.js`: the drawing of the open seat, where hands go up and the
+  ring turns to bring each one to speak. `circle-turn-v1.js`, with a single
+  hand, serves the earlier Circle drawings.
+- `sources-v1.css`, `sources-v1.js`: the sources drop-down, which opens itself
+  when a link points inside it.
+
+## Public and private
+
+- The public site carries bounded summaries and finished pieces. Sensitive and
+  operational detail lives in the private repository, `the-vessel`.
 - Frontmatter visibility is not access control; see `ACCESS_BOUNDARIES.md`.
-- Public navigation is **The Living Year / Writing / Conversations / About**. Group gatherings are Circles; one-to-ones are conversations. `sky-v1.js` writes today's Sun and Moon into any `[data-sky]` element from a Swiss Ephemeris table running to April 2028; `shape-v1.css` holds the doors, threshold and season styles. The private source container remains The Vessel.
-- `site-menu-v1.css`, `navigation-v2.css` and `navigation-v2.js` provide the shared menu. The mobile menu opens with a button, closes with Escape, and leaves links available when JavaScript is disabled.
 
-## Workflow
-1. Draft and clean.
-2. Add metadata (`status`, `visibility`, `claim_tier`).
-3. Validate with `PUBLISH_CHECKLIST.md`.
-4. Update `REVIEW_QUEUE.md`.
-5. Publish in small batches.
+## How a page is published
+
+1. Draft, and set `status`, `visibility` and `claim_tier`.
+2. Check the wording that repeats against `golden/`.
+3. Go through `PUBLISH_CHECKLIST.md`.
+4. Preview, and publish with Ana's approval.
+5. Record the release, and check the live page.
 
 ## Guardrails
-- No medical claims.
-- No instruction-like operational detail in public lane.
-- Preserve raw data context and chronology.
-- Keep generated views subordinate to the source entries and reader paths.
+
+- No medical claims, and no instruction-like operational detail.
+- Raw data keeps its context and its dates.
+- A new room gets its line here on the day it opens.
