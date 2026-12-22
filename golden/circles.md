@@ -165,6 +165,14 @@ on each Circle's page, or for a group's own Circle, those who asked for it.
 and as time allows. It is never booked. Questions are welcome in the chat as
 well, beginning with QUESTION so the host sees them.
 
+**The room.** Since 21 December 2026 an Interactive Learning Circle is held in
+StreamYard and streamed live on YouTube. Five seats sit with Ana in the
+studio, to speak (StreamYard's free plan holds six on screen): these are the
+seats booked on Cal.com, and each booking carries the studio link. Anyone may
+watch on YouTube without booking and write in the chat; the open seat is
+offered from the chat when a seat is free. The stream stays on YouTube. The
+slides are shared from StreamYard.
+
 ## 4. How a Sharing Circle is held
 
 *Appears: anaseahawk.com Conversations (`#held-sharing`); linked from Mother
@@ -257,10 +265,18 @@ alive by dāna, the gifts of those it nourishes.
 *Appears: anaseahawk.com Conversations; Mother Spirit Gatherings and Community
 Call; circle.mother-spirit.com "Before the circle"; every Cal.com description.*
 
+**A Sharing Circle** (Google Meet, not streamed):
+
 Every Circle is recorded: to learn to hold the circle better, and to cut short
 clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
 is seen and heard; no other voice or face is ever part of it. Everyone can speak
 freely.
+
+**An Interactive Learning Circle** (StreamYard, live on YouTube):
+
+Streamed live on YouTube, and kept there. Those who take one of the five seats
+are seen and heard in the stream; those watching are not, unless they write in
+the chat. Anyone who would rather not be seen can watch and write instead.
 
 ---
 
@@ -426,6 +442,12 @@ in the Golden Document still to be made: **A Series in Circles**.
   numbered hands rising at any moment, taken in order, without end. The
   held section is open on the page, not a drop-down. Every Circle is
   recorded, watched back to learn, never shared; only Ana in clips.
+- **21 Dec 2026.** After the Pulse of Life (Google Meet: slides awkward to
+  share, people hard to leave out of the recording) and the call with Fiona
+  streamed from StreamYard to YouTube days before: Interactive Learning
+  Circles move to StreamYard, live on YouTube, five booked seats to speak with
+  Ana, anyone watching. Sharing Circles stay in Google Meet, recorded, not
+  streamed. From Plant to Body registration paused until this is set.
 - **19 Dec 2026, later.** Paid Seats: limited, non-refundable and
   non-transferable (Ana: like a cinema ticket; the seat could have gone to
   someone else). The recording line goes wherever a Circle is booked. Kind and
