@@ -166,10 +166,15 @@ and as time allows. It is never booked. Questions are welcome in the chat as
 well, beginning with QUESTION so the host sees them.
 
 **The room.** Since 21 December 2026 an Interactive Learning Circle is held in
-StreamYard and streamed live on YouTube. Five seats sit with Ana in the
-studio, to speak (StreamYard's free plan holds six on screen): these are the
-seats booked on Cal.com, and each booking carries the studio link. Anyone may
-watch on YouTube without booking and write in the chat; the open seat is
+StreamYard and streamed live on YouTube. The stream is unlisted, on Ana Seahawk's YouTube
+channel. Two seats, both Free to Book: **Speak**, five seats with Ana in the
+studio (StreamYard's free plan holds six on screen), booked on the main
+Cal.com account, each booking carrying the studio link; **Watch**, the live
+stream with its chat, booked on the second account (display name Ana Seahawk;
+`hideOrganizerEmail` on), each booking carrying the unlisted link. The chat is
+seen by everyone watching. The replay stays for those who booked: a week later
+the movement's Sharing Circle follows, and anyone who missed the live has time
+to watch it first; the open seat is
 offered from the chat when a seat is free. The stream stays on YouTube and
 becomes part of the record, and of what is shared from it. The slides are
 shared from StreamYard. In the Overture Ana names how to speak unseen: camera
