@@ -46,9 +46,8 @@ length never change from page to page; only the line may.
 
 ## 2. What is free
 
-- **The Water of Life** · free · 30 minutes · "Have an observation from your own
-  auto-urine practice? Tell it for the cooperative archive." Book ↗
-  cal.com/anaseahawk/the-water-of-life-a-conversation
+- **The Water of Life** · free · 30 minutes · Book ↗. The row's wording and its
+  Cal.com description live in `golden/water-of-life.md`, sections 6 and 9.
 - **A free 15-minute call** begins two things: a Circle for a group, and A
   Website of One's Own. It is arranged **by email only** (the "Write to Ana"
   button opens an email; without scripts the page shows "write to anaseahawk
