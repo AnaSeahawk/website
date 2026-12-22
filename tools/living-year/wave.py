@@ -25,15 +25,15 @@ ELEMENTS = ["fire", "earth", "air", "water"]
 # The Circles of this Sun-year: (start in UT, title, kind, page)
 CIRCLES = [
     ("2026-12-21T20:30Z", "The Pulse of Life", "learn", "/The-Living-Year/pulse-of-life/"),
-    ("2026-12-30T18:00Z", "A Page at the Turn", "learn", "/The-Living-Year/from-plant-to-body/#c-2026-12-30"),
-    ("2027-01-07T19:00Z", "One Page Under the New Moon", "share", "/The-Living-Year/from-plant-to-body/#c-2027-01-07"),
-    ("2027-01-15T19:00Z", "The Women Before Us", "learn", "/The-Living-Year/from-plant-to-body/#c-2027-01-15"),
-    ("2027-01-23T18:00Z", "What Was Handed Down", "share", "/The-Living-Year/from-plant-to-body/#c-2027-01-23"),
-    ("2027-01-29T18:00Z", "Plant Waters", "learn", "/The-Living-Year/from-plant-to-body/#c-2027-01-29"),
-    ("2027-02-06T18:00Z", "What the Jar Holds", "share", "/The-Living-Year/from-plant-to-body/#c-2027-02-06"),
-    ("2027-02-19T19:00Z", "The Living Waters", "learn", "/The-Living-Year/from-plant-to-body/#c-2027-02-19"),
-    ("2027-02-26T18:00Z", "A Long Tide", "share", "/The-Living-Year/from-plant-to-body/#c-2027-02-26"),
-    ("2027-03-04T18:00Z", "What Returns", "share", "/The-Living-Year/from-plant-to-body/#c-2027-03-04"),
+    ("2026-12-30T16:30Z", "A Page at the Turn", "learn", "/The-Living-Year/from-plant-to-body/#c-2026-12-30"),
+    ("2027-01-07T16:30Z", "One Page Under the New Moon", "share", "/The-Living-Year/from-plant-to-body/#c-2027-01-07"),
+    ("2027-01-15T16:30Z", "The Women Before Us", "learn", "/The-Living-Year/from-plant-to-body/#c-2027-01-15"),
+    ("2027-01-23T16:30Z", "What Was Handed Down", "share", "/The-Living-Year/from-plant-to-body/#c-2027-01-23"),
+    ("2027-01-29T16:30Z", "Plant Waters", "learn", "/The-Living-Year/from-plant-to-body/#c-2027-01-29"),
+    ("2027-02-06T16:30Z", "What the Jar Holds", "share", "/The-Living-Year/from-plant-to-body/#c-2027-02-06"),
+    ("2027-02-19T16:30Z", "The Living Waters", "learn", "/The-Living-Year/from-plant-to-body/#c-2027-02-19"),
+    ("2027-02-26T16:30Z", "A Long Tide", "share", "/The-Living-Year/from-plant-to-body/#c-2027-02-26"),
+    ("2027-03-04T16:30Z", "What Returns", "share", "/The-Living-Year/from-plant-to-body/#c-2027-03-04"),
 ]
 SERIES = ("From Plant to Body", "/The-Living-Year/from-plant-to-body/", 1)  # index of its first Circle
 

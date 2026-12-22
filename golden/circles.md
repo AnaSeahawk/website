@@ -166,9 +166,10 @@ and as time allows. It is never booked. Questions are welcome in the chat as
 well, beginning with QUESTION so the host sees them.
 
 **The room.** Since 21 December 2026 an Interactive Learning Circle is held in
-StreamYard and streamed live on YouTube. The stream is unlisted, on Ana Seahawk's YouTube
-channel. Two seats, both Free to Book: **Speak**, five seats with Ana in the
-studio (StreamYard's free plan holds six on screen), booked on the main
+StreamYard and streamed live on YouTube. The stream is unlisted, on the Mother Spirit YouTube
+channel (since 22 December 2026). Two seats, both Free to Book: **Speak**, the
+seats left in the studio once the hosts are on it (StreamYard's free plan
+holds six on screen; with Ana, Fiona and Megan hosting, three), booked on the main
 Cal.com account, each booking carrying the studio link; **Watch**, the live
 stream with its chat, booked on the second account (display name Ana Seahawk;
 `hideOrganizerEmail` on), each booking carrying the unlisted link. The chat is
@@ -284,7 +285,7 @@ freely.
 Streamed live on YouTube, and kept there; the stream, and clips cut from it,
 may be shared. Those on the stage are seen and heard in it; those watching are
 not, unless they write in the chat. Anyone who would rather speak without being
-seen can turn off their camera, or say so in the chat and Ana takes them off
+seen can turn off their camera, or say so in the chat and a host takes them off
 the stage. This is said aloud in the Overture, before the first act.
 
 ---
@@ -493,6 +494,10 @@ in the Golden Document still to be made: **A Series in Circles**.
   numbered hands rising at any moment, taken in order, without end. The
   held section is open on the page, not a drop-down. Every Circle is
   recorded, watched back to learn, never shared; only Ana in clips.
+- **22 Dec 2026.** From Plant to Body is held by three: Ana, Fiona and Megan
+  host every Circle, in StreamYard and in Meet. Three Speak seats are left of
+  the six on screen. Every Circle of the series starts at 16:30 UT (10:30 CST).
+  The streams move to the Mother Spirit YouTube channel.
 - **21 Dec 2026.** After the Pulse of Life (Google Meet: slides awkward to
   share, people hard to leave out of the recording) and the call with Fiona
   streamed from StreamYard to YouTube days before: Interactive Learning
