@@ -16,6 +16,12 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · The Today line carries the zodiac of the lunation.** After the Sun,
+the Moon and the phase comes the lunation's own sign, as in the guide and the
+True Calendar: 180º gibbous · 30º ♍︎. Ana asked for the Moon's zodiac position;
+she chose to have it live before the first Circle on 30 December, where guests
+copy their date line from this line. The lines beside other dates are unchanged.
+
 **23 Dec · Names & Doorways.** Each place has one name, one line and one
 picture wherever its door appears. The From Plant to Body card now stands on
 Śivāmbu and Sovereign Biophysics too: a series goes to the room it is about.

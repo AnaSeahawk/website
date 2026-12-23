@@ -104,6 +104,8 @@ The last four are resting. Their place is to be decided with Ana.
   without JavaScript.
 - `sky-v1.js`: writes today's Sun and Moon into any `[data-sky]` element, from
   a Swiss Ephemeris table that runs to April 2028.
+  Today's line ends with the sign of the lunation, counted from the Sun on to
+  the Moon; the lines beside other dates don't carry it.
 - `circle-turn-v2.js`: the drawing of the open seat, where hands go up and the
   ring turns to bring each one to speak. `circle-turn-v1.js`, with a single
   hand, serves the earlier Circle drawings.

@@ -56,9 +56,9 @@
   /* The line itself: the Sun, the Moon and the lunation, each kept whole, so
      a narrow screen wraps the line between them. The dots that divide them
      are drawn by shape-v1.css. */
-  function fill(box, sky) {
+  function fill(box, sky, withSign) {
     var sun = sky.sun, moon = sky.moon, e = (moon - sun + 360) % 360, p = phase(e);
-    var words = 'Sun ' + place(sun) + ' · Moon ' + place(moon) + ' · the lunation ' + lunDeg(e) + ', ' + p;
+    var words = 'Sun ' + place(sun) + ' · Moon ' + place(moon) + ' · the lunation ' + lunDeg(e) + ', ' + p + (withSign ? ', ' + place(e) + ' of the lunation' : '');
     var shown = span('sky-glyphs');
     shown.setAttribute('aria-hidden', 'true');
     function part() { var s = span('sky-part'); shown.appendChild(s); return s; }
@@ -71,6 +71,13 @@
     moonPart.appendChild(span('sky-g', glyph(moon)));
     lunPart.appendChild(moonIcon(e));
     lunPart.appendChild(document.createTextNode(' ' + lunDeg(e) + ' ' + p));
+    /* Today's line also carries the zodiac of the lunation: the twelve signs
+       counted from the Sun on to the Moon, as the True Calendar reads them. */
+    if (withSign) {
+      var signPart = part();
+      signPart.appendChild(document.createTextNode(deg(e) + ' '));
+      signPart.appendChild(span('sky-g', glyph(e)));
+    }
     box.textContent = '';
     box.appendChild(span('visually-hidden', words));
     box.appendChild(shown);
@@ -89,7 +96,7 @@
   /* Today, at the top of the page. */
   var now = skyAt(Date.now());
   if (now) document.querySelectorAll('[data-sky]').forEach(function (el) {
-    fill(el.querySelector('[data-sky-text]'), now);
+    fill(el.querySelector('[data-sky-text]'), now, true);
     el.hidden = false;
   });
   /* Beside a calendar date: the sky at the moment it names. */

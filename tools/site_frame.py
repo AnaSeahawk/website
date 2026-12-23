@@ -21,7 +21,7 @@ SB = 'sovereign-biophysics-distillation/'
 STAMPS = {
     '/shape-v1.css': '20261223a',
     '/work-with-ana/work-with-ana-v1.css': '20261223a',
-    '/sky-v1.js': '20261223a',
+    '/sky-v1.js': '20261223b',
 }
 
 EMBLEM = ('/assets/ana-seahawk-share.jpg', 'A heart-shaped glass vessel marked with the letter A, a gold sphere at its centre and a rising thread of light ending in a star.')
