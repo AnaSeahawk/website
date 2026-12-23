@@ -21,6 +21,7 @@
 .map-review a { text-underline-offset: .22em; }
 .map-details summary { cursor: pointer; padding: .8rem 0; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+@media (max-width: 1000px) { .shell.site-footer { grid-template-columns: 1fr; } }
 .reading-shell { max-width: 760px; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
 #reading-room { scroll-margin-top: 1.5rem; }

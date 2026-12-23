@@ -44,7 +44,7 @@ These are names of things, so they are capitalised everywhere, on every site.
 - **Sharing Circle.** Gathers what each voice has lived. There is no presenting:
   the host or hosts open the circle, and experiences, questions and discoveries are
   shared in turn. About ninety minutes. The Community Call and the Women's
-  Shivambu Circle are Sharing Circles.
+  Śivāmbu Circle are Sharing Circles.
 - **Interactive Learning Circle.** Opens a subject. Between a welcome and a
   closing come three short acts of presenting, in pictures, each followed by an
   interval where the floor opens to conversation. About two hours. The Pulse of
@@ -89,7 +89,7 @@ Every card says three things, in this order:
 |---|---|
 | The Pulse of Life | The Living Year · Interactive Learning Circle · Free to Book |
 | Community Call | Community Call · Sharing Circle · Dāna |
-| Women's Shivambu Circle | Women's Shivambu Circle · Sharing Circle · Paid Seat |
+| Women's Śivāmbu Circle | Women's Śivāmbu Circle · Sharing Circle · Paid Seat |
 | Community Call, a learning month | Community Call · Interactive Learning Circle · Dāna |
 | A guest-presenter Circle | The Living Year · Interactive Learning Circle · Paid Seat |
 
@@ -189,7 +189,7 @@ off, or a word in the chat to be taken off the stage.
 ## 4. How a Sharing Circle is held
 
 *Appears: anaseahawk.com Conversations (`#held-sharing`); linked from Mother
-Spirit Gatherings. The flow was drawn from the Women's Shivambu Circle's public
+Spirit Gatherings. The flow was drawn from the Women's Śivāmbu Circle's public
 "Before the circle" page, which keeps its own fuller, Śivāmbu-specific version
 and its own first question ("What does this bring up? Not belief, not
 practice, just what is there").*
@@ -281,7 +281,7 @@ Cal.com description.*
 
 **The rule.** The line says "the hosts", with no names, so it stays true whoever
 is hosting. Who hosts is decided when each Circle is made, and that Circle's own
-page says who. Only the Women's Shivambu Circle names its three hosts.
+page says who. Only the Women's Śivāmbu Circle names its three hosts.
 
 **A Sharing Circle** (Google Meet, not streamed):
 
@@ -293,7 +293,7 @@ Conversations adds "Everyone can speak freely." On the page or booking of one
 single Circle (the Community Call, each Sharing Circle on Cal.com) it begins
 "Every Circle is recorded".
 
-The Women's Shivambu Circle, on "Before the Circle":
+The Women's Śivāmbu Circle, on "Before the Circle":
 
 Every Circle is recorded: to learn to hold the circle better, and to cut short
 clips of the hosts' own speaking. Recordings are never shared. In any clip only
@@ -448,7 +448,7 @@ the lunation.
    - the page leads onward to the Journal first.
    The Journal lists it, newest first: picture, kind, title, sky line, the day
    it was held. The Living Year's "Circles held" card leads to the Journal.
-   Mother Spirit and the Women's Shivambu Circle keep their own, shorter
+   Mother Spirit and the Women's Śivāmbu Circle keep their own, shorter
    Journals (`mother-spirit.com/gatherings/journal/`,
    `circle.mother-spirit.com/journal/`): each call or circle on the one page,
    with no page of its own. Each entry: "Gathered on <date>" (no hour), the
@@ -508,7 +508,9 @@ flask (`assets/from-plant-to-body/emblem*`).
    is gathered.
 
 **Booking.** The whole series opens for booking at once, when its Circles are
-written and the series is announced.
+written and the series is announced. Its card goes up the same day, on home, The
+Living Year, Conversations & Circles and the room of its subject
+(`names-and-doorways.md`, section 3).
 
 **After.** A series page is never taken down. When the series closes, its past
 Circles fold into a drop-down and the page joins the archive: The Living Year
@@ -528,7 +530,7 @@ in a Golden Document now in draft: **A Series in Circles**.
   Speak and Watch are named where a Learning Circle is explained; "never booked"
   is gone. Speak stays at three seats: "we're just learning... so we'll just
   leave it small." The recording line says "the hosts", because other hosts may
-  join; the Women's Shivambu Circle names Ana, Megan and Fiona. The series page
+  join; the Women's Śivāmbu Circle names Ana, Megan and Fiona. The series page
   carries the recording lines and the gift sentence. The home page and True Time
   no longer say the year opens in March: there is no beginning to wait for.
   Community Calls have 36 seats, Sharing Circles 27.

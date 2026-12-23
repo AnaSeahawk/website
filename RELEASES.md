@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · Names & Doorways.** Each place has one name, one line and one
+picture wherever its door appears. The From Plant to Body card now stands on
+Śivāmbu and Sovereign Biophysics too: a series goes to the room it is about.
+Soil Makers, The Peel Jar and Reading the Waters came off, and Urbaculture's
+Circles card with them. Single Circles lead back to The Living Year, and The
+Sanctuary leads home. The *Women's Śivāmbu Circle* is spelled with its marks on
+all three sites. The rules are in the new golden document of that name.
+
 **23 Dec · The Site Frame.** Every page now shows a picture, a title and a
 sentence when its link is shared: 57 of 60 showed none. Each room has its own
 picture, and Ana's emblem stands for the rest. The plainer Sovereign Biophysics

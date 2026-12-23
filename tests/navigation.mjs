@@ -95,7 +95,7 @@ try {
      assert.ok(await plate.isVisible());
      await plate.evaluate(img=>img.decode());
     }
-    const circle=page.getByRole('link',{name:'Women’s Shivambu Circle'});
+    const circle=page.getByRole('link',{name:'Women’s Śivāmbu Circle'});
     assert.equal(await circle.getAttribute('href'),'https://circle.mother-spirit.com/');
     await circle.scrollIntoViewIfNeeded();
     const circleFrame=circle.locator('.essay-circle__photo');

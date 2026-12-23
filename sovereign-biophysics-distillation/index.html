@@ -31,6 +31,61 @@
   <style>
     .book-kicker a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: .3em; }
     .book-kicker a:hover, .book-kicker a:focus-visible { text-decoration-color: currentColor; }
+    .door {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      min-width: 0;
+      padding: 1.8rem 1.7rem 1.6rem;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--door-accent);
+      text-decoration: none;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    a.door:hover,
+    a.door:focus-visible {
+      transform: translateY(-3px);
+      border-color: var(--door-accent);
+      box-shadow: var(--interactive-shadow);
+    }
+    .door--gather { --door-accent: var(--gold); }
+    .door__verb {
+      color: var(--door-accent);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .door h3 {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(1.9rem, 3vw, 2.4rem);
+      font-weight: 600;
+      line-height: 1.05;
+    }
+    .door p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; }
+    .door__next {
+      margin-top: auto !important;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--ink) !important;
+      font-size: 0.92rem !important;
+    }
+    .door__next span {
+      display: block;
+      color: var(--ink-soft);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+    #series { padding-block: clamp(2.5rem, 6vw, 4rem); }
+    .door { position: relative; }
+    .door :is(h3,.door__verb) { padding-right: 78px; }
+    .room-thumb { position: absolute; right: 1.45rem; top: 1.3rem; width: 68px; height: 68px; border-radius: 50%; object-fit: cover; }
+    @media (max-width: 40rem) { .room-thumb { width: 58px; height: 58px; } }
   </style>
 </head>
 <body>
@@ -162,6 +217,17 @@
           <a class="archive-room" href="40-synthesis/june-2026.html"><span class="room-mark">◎</span><h3>Synthesis</h3><p>Current State of the Work — June 2026.</p><span class="pending-label">Open&nbsp; →</span></a>
           <a class="archive-room" href="Dictionary/"><span class="room-mark">Aa</span><h3>Dictionary</h3><p>Working terms, beginning with spirit, essence and serum.</p><span class="pending-label">Open&nbsp; →</span></a>
         </div>
+      </div>
+    </section>
+    <section class="section" id="series">
+      <div class="shell">
+        <a class="door door--gather" href="/The-Living-Year/from-plant-to-body/">
+          <img class="room-thumb" src="/assets/from-plant-to-body/emblem-360.webp" width="360" height="360" loading="lazy" alt="">
+          <span class="door__verb">The Living Year</span>
+          <h3>From Plant to Body</h3>
+          <p>A series in Circles: five movements, held in nine Circles.</p>
+          <p class="door__next"><span>Free to Book</span>30 December to 4 March</p>
+        </a>
       </div>
     </section>
   </main>

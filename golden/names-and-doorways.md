@@ -1,6 +1,6 @@
 ---
 title: "Names & Doorways: a Golden Document"
-status: draft, for Ana's review
+status: working master
 updated: 2026-12-23
 serves:
   - anaseahawk.com: every page's title and gold top line, the cards on home and Writing, the Sister sites
@@ -57,19 +57,58 @@ link, then what this page is.
 
 | Page | Its gold line |
 |---|---|
-| A room in the menu | Living as Art · *a few words* |
+| A room in the menu | Living as Art · *a few words*, or the room's name |
 | A room inside The Writing | Writing · a room |
 | A piece in a room | *The room* · *what it is*: "Sovereign Biophysics · Chapter III", "Āyurveda · Pathway I" |
 | A page of The Living Year | The Living Year · *what it is* |
-| A single Circle | The Living Year · A Circle *(to decide)* |
+| A single Circle | The Living Year · A Circle |
 
 **Living as Art** is the name of home in this line.
 
 ## 3. Circles on a room's page
 
-*(To decide.)* A room may list the Circles that belong to it. Beside each stands
-its date, or "date to come". Never a quarter of the year: no Circle is promised
-to one ahead of time (`circles.md`, section 11).
+A room names a Circle only when it has a page of its own to lead to. Never
+a quarter of the year: no Circle is promised to one ahead of time (`circles.md`,
+section 11).
+Without a Circle to name, the *Conversations & Circles* card is enough: any
+subject can be taken up there, one to one or as a Circle.
+
+### When a series opens
+
+A series lives in The Living Year, and it is also about something. So its card
+goes in two kinds of place:
+
+- **Always:** home, The Living Year, and Conversations & Circles.
+- **The room of its subject:** the main page of whatever the series is about.
+  A series on soil would go to Urbaculture. One series may have two such rooms.
+
+The card is the same everywhere: the gold words *The Living Year*, the series'
+name and emblem, its one line, *Free to Book* or whichever kind of seat it has,
+and its first and last dates. It leads to the series' own page.
+
+The cards go up together on the day booking opens, and come down together when
+the series closes. The series' own page stays (`circles.md`, section 11).
+
+| Series | Its subject | Its rooms | Dates |
+|---|---|---|---|
+| From Plant to Body | Śivāmbu | Śivāmbu, Sovereign Biophysics | 30 December 2026 to 4 March 2027 |
+
+### Every doorway has its picture
+
+A small round picture stands on every card and beside every link in a list. A
+place keeps the same picture wherever its door appears, so it is recognised
+before a word is read.
+
+| Doorway | Its picture |
+|---|---|
+| Sovereign Biophysics | the compass star, `assets/writing/sovereign-biophysics-emblem.webp` |
+| Beginning with the Body's Own Waters | the silver bowl, `assets/writing/shelf/shiv-begin.webp` |
+| From Plant to Body | the rose in its flask, `assets/from-plant-to-body/emblem-360.webp` |
+| A conversation; Conversations & Circles | Ana seated, `assets/home/conversations-seated.webp` |
+| Women's Śivāmbu Circle | its three hosts, `assets/home/womens-circle.webp` |
+| The Water of Life | the glass of water, `assets/home/water-of-life.webp` |
+
+The chapters, essays and pathways keep theirs in `assets/writing/shelf/`.
 
 ## 4. The sister sites
 
@@ -77,22 +116,29 @@ to one ahead of time (`circles.md`, section 11).
 |---|---|
 | **Mother Spirit** | An open community finding inner peace through spirit. |
 | **The Water of Life** | A cooperative archive of observations. (`water-of-life.md`) |
-| **Women's Shivambu Circle** | A gathering for women, online. |
+| **Women's Śivāmbu Circle** | A gathering for women, online. |
 
-*Women's Shivambu Circle* keeps its plain spelling, as its name. Everywhere else
-Sanskrit words carry their marks: Śivāmbu, Āyurveda.
+Sanskrit words carry their marks: Śivāmbu, Āyurveda, and so *Women's Śivāmbu
+Circle*, on every site. Web addresses stay plain, so no link breaks.
 
 ---
-
-## To decide with Ana
-
-1. The gold line on single Circles.
-2. The quarters beside Circles on Śivāmbu and Urbaculture.
-3. "A path of heart" on About, "the path of Heart" everywhere else.
-4. *The Art of Self-Observation* has two second lines.
-5. *Home as a relationship*: capitals, and its doorway line.
 
 ## Decisions
 
 - **28 Nov 2026.** The order of the rooms in The Writing.
 - **6 Dec 2026.** The gold line leads one step back on every page.
+- **23 Dec 2026.** Every single Circle's gold line is "The Living Year · A
+  Circle", and The Sanctuary's is "Living as Art · The Sanctuary".
+- **23 Dec 2026.** Soil Makers, The Peel Jar and Reading the Waters come off
+  Śivāmbu and Urbaculture. Urbaculture's Circles card goes. Śivāmbu keeps the
+  Women's Śivāmbu Circle, and From Plant to Body has a card of its own.
+- **23 Dec 2026.** When a series opens, its card also goes to the main page of
+  the room it is about, and comes down when the series closes.
+- **23 Dec 2026.** Every doorway carries its picture, the same one everywhere.
+- **23 Dec 2026.** "What matters most is the path of Heart" is one sentence, the
+  same everywhere. *The Art of Self-Observation* is "Cultivating the eye of the
+  alchemist" wherever it is named. *Home as a Relationship* has its capital.
+  Its card keeps "a fist to the chest": the fist opens the story, and the hand
+  at the heart closes it.
+- **23 Dec 2026.** The Women's Śivāmbu Circle is written with its marks
+  everywhere: anaseahawk.com, Mother Spirit and the Circle's own site.
