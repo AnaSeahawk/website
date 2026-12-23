@@ -16,6 +16,12 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · Mother Spirit's front page.** The card for From Plant to Body now
+stands on the front page, below the founding members, as well as on Gatherings.
+The moving picture of the Open Circle and its legend are folded away there: they
+open from the line "Every gathering is an Open Circle." On Gatherings the circle
+stays open.
+
 **23 Dec · Sharing Circles stay in Google Meet.** The five Sharing Circles of
 From Plant to Body were paused for part of the morning, while a move to
 StreamYard was weighed, and are open again as before: Google Meet, 27 seats.

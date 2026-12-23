@@ -129,7 +129,8 @@ hands go up one by one at random moments, in livelier and quieter spells, up to
 seven at once. Each carries its place in line; 1 is next. The circle turns the
 nearer way to bring number 1 into the open seat; it speaks and goes back, and
 the rest move up. It runs without end. Still for anyone who prefers reduced
-motion.
+motion. On the Mother Spirit home it is folded away with its legend, and opens
+from "See the circle turn" (23 Dec 2026).
 
 **Alt text:** An Open Circle seen from above: around the subject at the centre,
 the hosts with one seat left open beside them, and the circle all around. Hands
