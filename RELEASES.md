@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · The eight phases, redrawn.** In the circle the gibbous and the full
+Moon looked the same, because each Moon was drawn in the middle of its slice.
+Each now stands on the line where its phase begins, as the list beside it and
+the True Calendar already had it. Changed in the Soli Lunar Guide, its A5 PDF,
+the Pulse of Life page and its slides. The Pulse page carries edits made by hand
+after the Circle: change it directly, since `tools/pulse-of-life/build.py` would
+bring back the page as it was before.
+
 **22 Dec · True Time, two pictures.** The guide's two pages pictured on True
 Time (how the date is found, the worksheet) were from the November edition,
 with season names and "Train time". They now show the guide as it stands: the
