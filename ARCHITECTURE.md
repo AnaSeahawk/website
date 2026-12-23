@@ -95,6 +95,8 @@ The last four are resting. Their place is to be decided with Ana.
 
 ## Shared styles and scripts
 
+- `tools/site_frame.py`: keeps the shared frame (link previews, addresses, style
+  stamps) the same on every page. The rules are in `golden/site-frame.md`.
 - `styles.css`, `shape-v1.css` (doors, thresholds, seasons), and the
   `theme-*` files for light and dark.
 - `site-menu-v1.css`, `navigation-v2.css`, `navigation-v2.js`: the menu. On a

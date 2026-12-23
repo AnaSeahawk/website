@@ -1,6 +1,6 @@
 ---
 title: "Site Frame: a Golden Document"
-status: draft, for Ana's review
+status: working master
 updated: 2026-12-23
 serves:
   - anaseahawk.com: all 60 full pages
@@ -45,8 +45,9 @@ room, from the room to Writing, from Writing to home. Its words belong to Names
 *Heart* has a capital. Beside it, the emblem. Below it, the same five names as
 the menu, with Home first. The home page leaves out that row.
 
-**Sovereign Biophysics and Freedom Is Love** close with a line of their own,
-such as "The history is not the only door." *(To decide: keep these.)*
+**Chapters keep their own last line.** Most of Sovereign Biophysics, and
+Freedom Is Love, close with a line written for that page, such as "The hands
+remain in the work." A page there without one closes with the path of Heart.
 
 **Privacy** is on every page.
 
@@ -54,7 +55,8 @@ such as "The history is not the only door." *(To decide: keep these.)*
 
 > The page · its room, when that helps · Ana Seahawk
 
-*(To decide: five Sovereign Biophysics pages leave out Ana's name.)*
+Ana's name is always there, last, because search results show this line too.
+Only the home page puts it first.
 
 ## 5. When a link is shared
 
@@ -65,7 +67,8 @@ A shared link shows a picture, a title and a sentence.
 - **The picture** is wide, 1200 by 630, and never carries a date, a price or the
   name of one event.
 
-*(To decide.)* **One picture for each room**, shared by every page in it:
+**One picture for each room**, shared by every page in it, so people know where a
+link leads before they open it:
 
 | Room | Picture |
 |---|---|
@@ -73,46 +76,43 @@ A shared link shows a picture, a title and a sentence.
 | The Living Year, its guide, calendar and Circles | The Living Year roundel |
 | From Plant to Body | The Wild rose, its own emblem |
 | Sovereign Biophysics | Its gold and silver emblem |
-| Śivāmbu | The egg of waters |
+| Śivāmbu, and *Beginning with the Body's Own Waters* | The egg of waters |
 | Urbaculture | The Urbaculture roundel |
 | Āyurveda | Ana's emblem, until it has one of its own |
-| The Sanctuary | Its own photograph, as now |
+| The Sanctuary | Its painting of the vine dome |
+
+A new room gets its picture when it opens.
 
 ## 6. Behind the page
 
-For the agents.
+For the agents. `python3 tools/site_frame.py` sets the link preview, the true
+address, the theme colour and the style stamps on every page; `--check` only says
+what differs. Run it after making a page, and after any builder has rewritten one.
 
 - The menu: `/site-menu-v1.css`, `/navigation-v2.css`, `/navigation-v2.js`.
   The theme: `/theme-system-v1.css`, `theme-init-v1.js` (in the head),
   `theme-v1.js`. Shapes and movement: `/shape-v1.css`, `/motion-v1.css`.
 - A shared style file carries the same stamp (`?v=…`) on every page. When the
-  file changes, the stamp changes everywhere on the same day; otherwise a
-  returning visitor may see the old styling.
+  file changes, its stamp changes in `tools/site_frame.py`, which carries it to
+  every page; otherwise a returning visitor may see the old styling.
 - The small tab picture: `/assets/ana-seahawk-emblem.jpg`. Theme colour
   `#eee9dd`. Every page names its language and its one true address
   (`rel="canonical"`).
 - Link previews: `og:type`, `og:site_name`, `og:url`, `og:title`,
   `og:description`, `og:image` with its width, height and alt text, and
-  `twitter:card` as `summary_large_image`. Home is the model. Pictures live in
-  `/assets/share/`.
+  `twitter:card` as `summary_large_image`. The room pictures live in
+  `/assets/share/`; the emblem is `/assets/ana-seahawk-share.jpg`.
 - Pages that only forward to another address have no frame.
 
 ---
 
-## What does not match yet
-
-Counted on 23 December 2026, over 60 full pages.
-
-- **Link previews:** 3 pages have a picture; 57 do not.
-- **Privacy:** missing from two footers, *Agni* and *June 2026*.
-- **Theme colour:** missing from those two and *The Phoenix*.
-- **True address:** 12 pages name it; 48 do not.
-- **Stamps:** `shape-v1.css` carries eight different ones.
-
-This list goes when the work is done.
-
 ## Decisions
 
+- **23 Dec 2026.** One picture for each room. Ana: people know where
+  they are going, and those who return to the site will recognise the room before
+  they get there. Chapters keep their own closing lines: "we'll
+  have a variation." Ana's name ends every tab title. All 60 pages brought into
+  step the same day.
 - **6 Dec 2026.** Ana's emblem is the picture for the home page's link.
 - **22 Dec 2026.** Link pictures stay general, never one event's poster (Ana, for
   Mother Spirit).

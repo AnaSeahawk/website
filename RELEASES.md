@@ -16,6 +16,13 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · The Site Frame.** Every page now shows a picture, a title and a
+sentence when its link is shared: 57 of 60 showed none. Each room has its own
+picture, and Ana's emblem stands for the rest. The plainer Sovereign Biophysics
+pages close with the path of Heart; chapters keep their own lines. *Agni* and
+*June 2026* have a footer, with Privacy. Ana's name ends every tab title. The
+rules are in the new golden document, Site Frame.
+
 **23 Dec · Circle wording brought into step.** Ana went through six points one
 by one. Conversations and Mother Spirit's Gatherings now give each kind of
 Circle its own recording line, and explain Speak and Watch for a Learning

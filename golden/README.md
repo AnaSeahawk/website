@@ -14,7 +14,7 @@ excludes it).
 | [Circles](circles.md) | The names, the Open Circle, how each kind is held, seats, the recording line, Cal.com descriptions, making and retiring a Circle. Across anaseahawk.com, mother-spirit.com and circle.mother-spirit.com. |
 | [Offers & Giving](offers-and-giving.md) | One-to-one prices, what is free, the Talk card, the gift sentence and its links, the PayPal page. |
 | [The Water of Life](water-of-life.md) | The archive's names, where it lives, who keeps it, its terms and consent line, its invitations and giving links. Across water.mother-spirit.com, mother-spirit.com, anaseahawk.com and Cal.com. |
-| [Site Frame](site-frame.md) *(draft)* | What every page of anaseahawk.com shares: the menu, the footer, the name in the tab, the picture that shows with a shared link. |
+| [Site Frame](site-frame.md) | What every page of anaseahawk.com shares: the menu, the footer, the name in the tab, the picture that shows with a shared link. |
 | [Tending the Archive](tending-the-archive.md) | Where everything lives, what happens when work is finished, and what we do with strays. |
 
 Named, not yet made:
