@@ -1,9 +1,9 @@
 ---
 title: "Offers & Giving: a Golden Document"
 status: working master
-updated: 2026-12-19
+updated: 2026-12-23
 serves:
-  - anaseahawk.com: /conversations/ (booking), /conversations/a-website-of-ones-own.html, /Urbaculture/place-readings.html, the Talk card (home, About, Writing, Urbaculture, True Time), the three upcoming Circle pages, the gift lines (home, The Living Year, The Pulse of Life), /give/
+  - anaseahawk.com: /conversations/ (booking), /conversations/a-website-of-ones-own.html, /Urbaculture/place-readings.html, the Talk card (home, About, Writing, Urbaculture, True Time), /Shivambu/ (the Talk door), the three single Circle pages (The Living Waters, First Waters, Edges and Play), the gift lines (home, The Living Year, From Plant to Body, The Pulse of Life), /give/
   - Cal.com: the 20, 60 and 90-minute events and The Water of Life conversation
   - PayPal: the Donate page HVBD33KMXUEJY
 ---
@@ -41,13 +41,14 @@ length never change from page to page; only the line may.
   steps." 90 minutes · US$180 · "A working session, or a first lesson in tending."
 - Place Readings: 20 minutes · US$45 · "A first conversation about a listing, a
   room or a stay."
-- Upcoming Circle pages: "To take the subject alone, book a **90-minute
+- Śivāmbu, on its Talk door: "From 20 minutes · US$45".
+- The three single Circle pages: "To take the subject alone, book a **90-minute
   conversation** and name *<Circle>*."
 
 ## 2. What is free
 
 - **The Water of Life** · free · 30 minutes · Book ↗. The row's wording and its
-  Cal.com description live in `golden/water-of-life.md`, sections 6 and 9.
+  Cal.com description live in `golden/water-of-life.md`, section 6.
 - **A free 15-minute call** begins two things: a Circle for a group, and A
   Website of One's Own. It is arranged **by email only** (the "Write to Ana"
   button opens an email; without scripts the page shows "write to anaseahawk
@@ -56,8 +57,8 @@ length never change from page to page; only the line may.
 ## 3. A Circle for your group
 
 The wording lives in `golden/circles.md`, section 8. On Conversations it is
-the last row of the booking list, "free call", button **Write to Ana ↗**. On an
-upcoming Circle page it reads: "For a Circle of your own group, write to Ana."
+the last row of the booking list, "free call", button **Write to Ana ↗**. On a
+single Circle's page it reads: "For a Circle of your own group, write to Ana."
 with the button **A Circle for your group →**.
 
 ## 4. Conversations around a subject
@@ -98,9 +99,12 @@ second. Never a new label (such as "Joining") for the same card.
 
 It is for the work as a whole, never one Circle or one project. It stands on:
 - the home page, with the two buttons **Give by PayPal** and **Give by Wise**
-  (#give), after "Much of this work is offered freely.";
+  (#give), in home's own form: "Much of this work is offered freely. A gift
+  carries it along: once or monthly by PayPal, or once by Wise.";
 - The Living Year, in "The gift comes after";
-- The Pulse of Life, in both booking blocks, and its programme.md.
+- From Plant to Body, under "Free to Book, with the gift after";
+- The Pulse of Life, now held, and its programme.md;
+- every Free to Book description on Cal.com.
 
 Every gift link opens in a new tab. Wise has no monthly gift, so it is always
 "once by Wise".
@@ -123,7 +127,7 @@ Circle (US$7–23) and the Paid Seat terms live in `golden/circles.md`,
 section 5.
 
 **Mother Spirit** keeps its own Dāna wording and its own links ("Give via
-PayPal" to paypal.me/vivarium, "Give via Wise"), because the Donate page speaks
+PayPal" to paypal.com/paypalme/vivarium, "Give via Wise"), because the Donate page speaks
 for Ana's work, not the community's.
 
 ## 7. When a price or an offer changes
@@ -140,6 +144,9 @@ for Ana's work, not the community's.
 
 ## Decisions
 
+- **23 Dec 2026:** brought into step with the live pages. From Plant to Body now
+  carries the gift sentence. Prices checked: the same here, on the pages and on
+  Cal.com.
 - **Autumn 2026 (business plan):** introductory rates US$45 / 125 / 180 for 20 / 60 / 90 minutes.
 - **13 Dec 2026:** The Water of Life is its own free booking row.
 - **19 Dec 2026:** one gift sentence across the site; every gift link opens in

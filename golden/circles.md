@@ -1,10 +1,10 @@
 ---
 title: "Circles: a Golden Document"
 status: working master
-updated: 2026-12-20
+updated: 2026-12-23
 serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
-  - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/, /gatherings/open-circle/
+  - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/
   - circle.mother-spirit.com: home, /before/
   - anaseahawk.com: each series page, the first at /The-Living-Year/from-plant-to-body/
 ---
@@ -162,22 +162,26 @@ the floor opens to conversation.
 holds its flow. The presenters carry the acts, and a host may present too. All are named
 on each Circle's page, or for a group's own Circle, those who asked for it.
 
-**The open seat.** Raise a hand to be invited to speak in turn, one at a time
-and as time allows. It is never booked. Questions are welcome in the chat as
-well, beginning with QUESTION so the host sees them.
+**The open seat.** Two ways to take part, chosen when booking. **Speak** is one
+of a few seats in the studio with the hosts: raise a hand to be invited to
+speak, in turn. **Watch** is the live stream, with its chat open. Questions are
+welcome in the chat, beginning with QUESTION so the host sees them.
 
-**The room.** Since 21 December 2026 an Interactive Learning Circle is held in
+*(These words are also on Mother Spirit Gatherings.)*
+
+**The room** *(how it works behind the page; the series page has its own shorter
+form, "Two rooms")*. Since 21 December 2026 an Interactive Learning Circle is held in
 StreamYard and streamed live on YouTube. The stream is unlisted, on the Mother Spirit YouTube
 channel (since 22 December 2026). Two seats, both Free to Book: **Speak**, the
-seats left in the studio once the hosts are on it (StreamYard's free plan
-holds six on screen; with Ana, Fiona and Megan hosting, three), booked on the main
+three seats in the studio beside the hosts (Ana's StreamYard plan holds ten on
+screen, hosts included; three is a choice, kept small while Ana, Fiona and Megan
+learn how to hold a live stream), booked on the main
 Cal.com account, each booking carrying the studio link; **Watch**, the live
 stream with its chat, booked on the second account (display name Ana Seahawk;
 `hideOrganizerEmail` on), each booking carrying the unlisted link. The chat is
 seen by everyone watching. The replay stays for those who booked: a week later
 the movement's Sharing Circle follows, and anyone who missed the live has time
-to watch it first; the open seat is
-offered from the chat when a seat is free. The stream stays on YouTube and
+to watch it first. The stream stays on YouTube and
 becomes part of the record, and of what is shared from it. The slides are
 shared from StreamYard. In the Overture Ana names how to speak unseen: camera
 off, or a word in the chat to be taken off the stage.
@@ -272,20 +276,24 @@ alive by dāna, the gifts of those it nourishes.
 ## 6. The recording
 
 *Appears: anaseahawk.com Conversations; Mother Spirit Gatherings and Community
-Call; circle.mother-spirit.com "Before the circle"; every Cal.com description.*
+Call; circle.mother-spirit.com "Before the circle"; each series page; every
+Cal.com description.*
+
+**The rule.** The line says "the hosts", with no names, so it stays true whoever
+is hosting. Who hosts is decided when each Circle is made, and that Circle's own
+page says who. Only the Women's Shivambu Circle names its three hosts.
 
 **A Sharing Circle** (Google Meet, not streamed):
 
-Every Circle is recorded: to learn to hold the circle better, and to cut short
-clips of the hosts' own speaking. Recordings are never shared. In any clip only
-the hosts are seen and heard; no other voice or face is ever part of it.
-Everyone can speak freely.
+Every Sharing Circle is recorded: to learn to hold the circle better, and to cut
+short clips of the hosts' own speaking. Recordings are never shared. In any clip
+only the hosts are seen and heard; no other voice or face is ever part of it.
 
-This is the general line, on Conversations and Gatherings. A single Circle's own
-page or booking names its hosts instead. Where Ana hosts alone: "clips of Ana's
-own speaking" and "only Ana is seen and heard" (the Community Call, and
-circle.mother-spirit.com). For From Plant to Body (five Sharing Circles, on
-Cal.com since 22 Dec 2026):
+Conversations adds "Everyone can speak freely." On the page or booking of one
+single Circle (the Community Call, each Sharing Circle on Cal.com) it begins
+"Every Circle is recorded".
+
+The Women's Shivambu Circle, on "Before the Circle":
 
 Every Circle is recorded: to learn to hold the circle better, and to cut short
 clips of the hosts' own speaking. Recordings are never shared. In any clip only
@@ -294,11 +302,14 @@ it.
 
 **An Interactive Learning Circle** (StreamYard, live on YouTube):
 
-Streamed live on YouTube, and kept there; the stream, and clips cut from it,
-may be shared. Those on the stage are seen and heard in it; those watching are
+Every Interactive Learning Circle is streamed live on YouTube, and kept there;
+the stream, and clips cut from it, may be shared. Those on the stage are seen and heard in it; those watching are
 not, unless they write in the chat. Anyone who would rather speak without being
 seen can turn off their camera, or say so in the chat and a host takes them off
-the stage. This is said aloud in the Overture, before the first act.
+the stage.
+
+A booking begins "Streamed live on YouTube". It is said aloud in the Overture,
+before the first act.
 
 ---
 
@@ -360,10 +371,25 @@ How it is held: <link to #held-sharing or #held>
   Dāna. Offered in the spirit of dāna, the practice of generosity. Gifts are
   welcome, never required.
 
-Every Circle is recorded: to learn to hold the circle better, and to cut short
-clips of Ana's own speaking. Recordings are never shared. In any clip only Ana
-is seen and heard; no other voice or face is ever part of it.
-  (Held by several: the line in section 6 that names them.)
+<The room and the recording, one of:>
+  Sharing Circle:
+  Every Circle is recorded: to learn to hold the circle better, and to cut short
+  clips of the hosts' own speaking. Recordings are never shared. In any clip only
+  the hosts are seen and heard; no other voice or face is ever part of it.
+  Interactive Learning Circle, Speak (main account):
+  Speak · one of three seats with the hosts in the studio. The Circle is held in
+  StreamYard and streamed live, unlisted, on the Mother Spirit YouTube channel;
+  the studio link comes with this booking. Others watch the stream and write in
+  its chat, which everyone watching can see.
+  Streamed live on YouTube, and kept there; the stream, and clips cut from it,
+  may be shared. Those on the stage are seen and heard in it. To speak without
+  being seen, turn off the camera, or say so in the chat and a host takes you
+  off the stage; this is named at the start.
+  Interactive Learning Circle, Watch (second account):
+  Watch · the live stream on the Mother Spirit YouTube channel, unlisted; the
+  link comes with this booking and stays good afterwards. Write in the chat as
+  it happens: everyone watching can see it, and some questions are taken into
+  the Circle.
 
 Before the Circle: a quiet, private place; headphones with a built-in
 microphone. <Circle page link>
@@ -497,6 +523,15 @@ in a Golden Document now in draft: **A Series in Circles**.
 
 ## Decisions
 
+- **23 Dec 2026, later.** This document and the pages brought into step (Ana, going
+  through them one by one). Each kind of Circle has its own recording line.
+  Speak and Watch are named where a Learning Circle is explained; "never booked"
+  is gone. Speak stays at three seats: "we're just learning... so we'll just
+  leave it small." The recording line says "the hosts", because other hosts may
+  join; the Women's Shivambu Circle names Ana, Megan and Fiona. The series page
+  carries the recording lines and the gift sentence. The home page and True Time
+  no longer say the year opens in March: there is no beginning to wait for.
+  Community Calls have 36 seats, Sharing Circles 27.
 - **19 Dec 2026.** Two kinds of Circle, Sharing and Interactive Learning, held
   the same way. Names capitalised on every site. Card line: where · kind ·
   seat. Seats are Free to Book or Paid Seat; Dāna only for the Community Call.

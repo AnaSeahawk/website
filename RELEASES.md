@@ -16,6 +16,16 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · Circle wording brought into step.** Ana went through six points one
+by one. Conversations and Mother Spirit's Gatherings now give each kind of
+Circle its own recording line, and explain Speak and Watch for a Learning
+Circle; "never booked" is gone. The recording line says "the hosts" everywhere,
+because others may join; only the Women's Shivambu Circle names its three. From
+Plant to Body says its Sharing Circles are recorded, and carries the gift
+sentence. Home and True Time no longer say the year opens in March. The Living
+Waters says booking is open. Seven Cal.com descriptions match. The Circles and
+Offers & Giving golden documents are up to date with all of it.
+
 **23 Dec · Mother Spirit's front page.** The card for From Plant to Body now
 stands on the front page, below the founding members, as well as on Gatherings.
 The moving picture of the Open Circle and its legend are folded away there: they
