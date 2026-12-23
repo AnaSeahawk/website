@@ -1,6 +1,6 @@
 ---
 title: "Tending the Archive: a Golden Document"
-status: draft, for Ana's reading
+status: standing
 updated: 2026-12-22
 ---
 
@@ -110,3 +110,5 @@ Ana in a few lines:
 
 - **22 Dec 2026.** Made during the first full cleanup of the archive, at Ana's
   request: short, and readable by a person.
+- **22 Dec 2026.** Ana's yes: it is standing, and every agent follows it. The
+  `strays` folder is made in the Vessel.
