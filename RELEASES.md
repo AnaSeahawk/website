@@ -16,6 +16,12 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**22 Dec · True Time, two pictures.** The guide's two pages pictured on True
+Time (how the date is found, the worksheet) were from the November edition,
+with season names and "Train time". They now show the guide as it stands: the
+quarter is named by the sign that opens it. When the guide changes, its
+pictures change with it.
+
 **22 Dec · From Plant to Body and the Pulse, after the Circle.** The Pulse of
 Life becomes a held entry in the past tense, with its slides. From Plant to
 Body moves to 16:30 UT, with three hosts and three Speak seats. The recording
