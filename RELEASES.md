@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**23 Dec · Sharing Circles paused.** Ana is moving the five Sharing Circles of
+From Plant to Body from Google Meet to StreamYard. On the series page their
+buttons read "Registration reopens soon" and their room "By video". The four
+Learning Circles stay open.
+
 **23 Dec · The eight phases, redrawn.** In the circle the gibbous and the full
 Moon looked the same, because each Moon was drawn in the middle of its slice.
 Each now stands on the line where its phase begins, as the list beside it and

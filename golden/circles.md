@@ -506,6 +506,10 @@ in the Golden Document still to be made: **A Series in Circles**.
   numbered hands rising at any moment, taken in order, without end. The
   held section is open on the page, not a drop-down. Every Circle is
   recorded, watched back to learn, never shared; only Ana in clips.
+- **23 Dec 2026.** The Sharing Circles of From Plant to Body leave Google Meet
+  for StreamYard. Their registration is paused until the new room is set (how
+  many on screen, how a hand is raised, how it is recorded). Until then the
+  Sharing Circle wording above still names Google Meet.
 - **22 Dec 2026.** From Plant to Body is held by three: Ana, Fiona and Megan
   host every Circle, in StreamYard and in Meet. Three Speak seats are left of
   the six on screen. Every Circle of the series starts at 16:30 UT (10:30 CST).
