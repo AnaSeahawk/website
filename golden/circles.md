@@ -481,9 +481,8 @@ flask (`assets/from-plant-to-body/emblem*`).
    line on why its sky was chosen, naming what the sky does while the circle
    is gathered.
 
-**Booking.** The first pair opens together, when the series is announced; each
-later Circle opens at least a week ahead, its card saying "Booking opens a week
-ahead" until then.
+**Booking.** The whole series opens for booking at once, when its Circles are
+written and the series is announced.
 
 **After.** A series page is never taken down. When the series closes, its past
 Circles fold into a drop-down and the page joins the archive: The Living Year
@@ -492,7 +491,7 @@ series, any pair or any single Circle can be offered again, to one person as a
 conversation or to a group as a Circle of its own.
 
 The running record of the first series, and the steps for making the next, are
-in the Golden Document still to be made: **A Series in Circles**.
+in a Golden Document now in draft: **A Series in Circles**.
 
 ---
 
@@ -512,6 +511,8 @@ in the Golden Document still to be made: **A Series in Circles**.
   ten in the studio, hosts included, and ten is too few. Many may watch a
   Learning Circle live or afterwards, and the Sharing Circle that follows
   keeps room for them.
+- **23 Dec 2026.** Section 11 brought into step with Ana's decision of 20 Dec:
+  a series opens for booking all at once, not pair by pair.
 - **22 Dec 2026.** From Plant to Body is held by three: Ana, Fiona and Megan
   host every Circle, in StreamYard and in Meet. Three Speak seats are left of
   the six on screen. Every Circle of the series starts at 16:30 UT (10:30 CST).

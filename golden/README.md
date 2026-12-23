@@ -21,8 +21,8 @@ Named, not yet made:
   calendar to the storyboard. A story in movements, pairs that learn then
   share, one thread carried through, and the calendar and storyboard forms.
   Growing from the running record of From Plant to Body (Dec 2026 to Mar 2027),
-  in the-vessel `in-development/sky-calendar-2027/how-this-series-was-made.md`;
-  made after that round, ready for the next.
+  in the-vessel `in-development/from-plant-to-body/`. In draft there since 23 Dec 2026,
+  and it moves here once that round has been held.
 - **Names & Doorways**: each section's name and one-line description, the gold
   way-back line for each level, how home, the Writing shelf and the sister sites
   describe the same rooms.

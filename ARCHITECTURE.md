@@ -59,7 +59,7 @@ Change the source and rebuild. Never edit these pages by hand.
 | `The-Living-Year/guide/` | `guide/guide.md`, with drawings and tables in `guide/parts/` | `tools/soli-lunar-guide/build.py` |
 | `The-Living-Year/true-calendar/` | `tools/true-calendar/` | `tools/true-calendar/build.py` |
 | `The-Living-Year/pulse-of-life/` | `pulse-of-life/programme.md` and `parts/` | `tools/pulse-of-life/build.py`; `journal_entry.py` then made it a held entry |
-| `The-Living-Year/from-plant-to-body/` | the-vessel `in-development/sky-calendar-2027/` | `series_page.py` in the same folder |
+| `The-Living-Year/from-plant-to-body/` | the-vessel `in-development/from-plant-to-body/` | `website-page/series_page.py` in that folder |
 | `The-Sanctuary/` | the-vessel `in-development/sanctuary/proposal/` | `tools/sanctuary/build.py` |
 
 ## Forwarding addresses
