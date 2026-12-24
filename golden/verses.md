@@ -49,17 +49,17 @@ source.
 
 ## 3. Waiting for Ana
 
-**Three verses are told in two ways.** The first of each pair is suggested for
+**Two verses are told in two ways.** The first of each pair is suggested for
 every page, together with its close version.
 
 | Verse | Suggested everywhere | Also on the site now |
 |---|---|---|
-| **Caraka, Sūtrasthāna 25.46** | Through measure and season, preparation and place, the body, its doṣas and its qualities, each thing shows itself now one way, now another. *(three pages)* | Measure and hour, the way of making, the ground, the body, the doṣas, the qualities: as these differ, each thing shows itself, this way and that. *(The Spoken Word)* |
 | **Caraka, Sūtrasthāna 1.42** | Body, senses, mind and self, joined together: this is life. Its other names are the one that holds, the living, the ever-moving and the continuing. *(The Classical Foundations)* | The joining of body, senses, mind and self: this is life. It is called that which holds, that which lives, that which ever moves, that which binds on. *(The Art of Being in Relationship)* |
 | **Caraka, Śārīrasthāna 1.99** | To take the passing for the lasting, or harm for good, is understanding gone astray. Understanding sees evenly. *(The Classical Foundations)* | A view fixed unevenly on what lasts and what passes, what helps and what harms: that is understanding slipping. Understanding sees evenly. *(The Art of Being in Relationship)* |
 
-**Four small repairs**, ready to make:
+**Five small repairs**, ready to make:
 
+- *The Spoken Word* takes the chosen English for 25.46, with its close version.
 - *The Conditions of Transformation*: the drop-down for 25.46 never opened, and
   stray marks (`:::`) show on the page. It becomes a proper drop-down.
 - *The Classical Foundations*, passage 4: the second line of the IAST begins one
@@ -1401,3 +1401,5 @@ change goes into the draft as well as the page.
 - **3 Dec 2026.** Verses may fold into a drop-down. No recordings yet: text and
   metre only.
 - **24 Dec 2026.** Ana: "Maybe this needs a golden document."
+- **24 Dec 2026.** Caraka, Sūtrasthāna 25.46 keeps one English on every page:
+  "Through measure and season, preparation and place…" Ana chose it.
