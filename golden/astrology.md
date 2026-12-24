@@ -132,8 +132,6 @@ after. So a Circle names its sky, and never counts the minutes to it.
 
 ## 9. Still to settle
 
-- **The five rings** in the first Circle call the third ring *a month*, from new
-  Moon to new Moon. By section 2 it would be *a lunation*. Waiting for Ana.
 - **The guide** says a degree of the Sun "gives the day". Whether it should say *a
   day and a night* there too is for Ana to say. The page is live, so it is
   previewed first.
@@ -146,3 +144,6 @@ after. So a Circle names its sky, and never counts the minutes to it.
   a degree is not only a day but a day and a night; and the day is a local
   phenomenon. The guide already had the month. The slides had it wrong, and were
   corrected.
+- **24 Dec 2026.** The five rings of the first Circle follow section 2: a day and
+  night, a week, a lunation, a quarter, a year. The month is a sign, so the months
+  are the twelve signs in the year's ring.
