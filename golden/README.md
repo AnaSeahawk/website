@@ -17,6 +17,7 @@ excludes it).
 | [Site Frame](site-frame.md) | What every page of anaseahawk.com shares: the menu, the footer, the name in the tab, the picture that shows with a shared link. |
 | [Names & Doorways](names-and-doorways.md) | What each room is called, the one line that describes it, the gold line that leads back, how the sister sites are named. |
 | [Astrology](astrology.md) | Why time is kept this way, what each part of the date line keeps, one sky and a local day, the one zodiac, the year as a wave, the lunation and its phases, how circles are drawn, the words used, and where each thing is said. Draft since 24 Dec 2026. |
+| [The Verses](verses.md) | Every classical verse, once and whole: the script, how to sing it, its English, the close meaning, and where it stands. Across anaseahawk.com and mother-spirit.com. Draft since 24 Dec 2026. |
 | [Tending the Archive](tending-the-archive.md) | Where everything lives, what happens when work is finished, and what we do with strays. |
 
 Named, not yet made:
@@ -26,8 +27,6 @@ Named, not yet made:
   Growing from the running record of From Plant to Body (Dec 2026 to Mar 2027),
   in the-vessel `in-development/from-plant-to-body/`. In draft there since 23 Dec 2026,
   and it moves here once that round has been held.
-- **The Verses**: every Sanskrit verse on the site, in IAST and Devanāgarī, its
-  English, and where it appears.
 
 Already doing this work in its own place: **How to Read This Archive**
 (/sovereign-biophysics-distillation/00-orientation/how-to-read-this.html), for
