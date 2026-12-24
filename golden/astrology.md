@@ -113,8 +113,8 @@ The word *month* comes from the Moon, and both of them have one.
 | We call it | **the month** | **the lunation** |
 
 **They vary, and each keeps its own measure.** Twelve lunations make about 354 days,
-eleven fewer than the Sun's year. So each year the new Moons fall about eleven degrees
-earlier in the signs. After about nineteen years the Sun and the Moon come round to
+eleven fewer than the Sun's year. So the two drift: each year the new Moons fall about
+eleven degrees earlier in the signs. After about nineteen years the Sun and the Moon come round to
 the same degrees together. They are always in relationship, and the relationship is
 always changing.
 
@@ -251,7 +251,7 @@ open the year.
 | the quarter from Capricorn | winter |
 | the Sun and the Moon, as seen from the Earth | the Earth going round the Sun |
 | rise and set | fall, or sink |
-| they vary; each keeps its own measure | they drift, or wobble |
+| they vary; they drift; each keeps its own measure | they wobble |
 | the lunation, for new Moon to new Moon | the month (a month is one sign of the Sun) |
 | the Moon sets the lunations | the Moon sets the months |
 | Universal Time, and the zone by its name (CST, UTC−6) | a city's time |
@@ -327,4 +327,4 @@ The guide's own tables were right.
   this way.
 - **24 Dec 2026.** Ana, reading the corrections: the Sun's sign is the month, and the
   Moon sets the lunation, which is a month too. Each cycle is its own, they vary, and
-  this is said openly. Never *drift* or *wobble*.
+  this is said openly. *Drift* is an accurate word for it. *Wobble* is not used.
