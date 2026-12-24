@@ -49,17 +49,18 @@ source.
 
 ## 3. Waiting for Ana
 
-**Two verses are told in two ways.** The first of each pair is suggested for
-every page, together with its close version.
+**One verse is told in two ways.** The first is suggested for every page,
+together with its close version.
 
 | Verse | Suggested everywhere | Also on the site now |
 |---|---|---|
-| **Caraka, Sūtrasthāna 1.42** | Body, senses, mind and self, joined together: this is life. Its other names are the one that holds, the living, the ever-moving and the continuing. *(The Classical Foundations)* | The joining of body, senses, mind and self: this is life. It is called that which holds, that which lives, that which ever moves, that which binds on. *(The Art of Being in Relationship)* |
 | **Caraka, Śārīrasthāna 1.99** | To take the passing for the lasting, or harm for good, is understanding gone astray. Understanding sees evenly. *(The Classical Foundations)* | A view fixed unevenly on what lasts and what passes, what helps and what harms: that is understanding slipping. Understanding sees evenly. *(The Art of Being in Relationship)* |
 
-**Five small repairs**, ready to make:
+**Six small repairs**, ready to make:
 
 - *The Spoken Word* takes the chosen English for 25.46, with its close version.
+- *The Art of Being in Relationship* takes the chosen English for 1.42, with its
+  close version.
 - *The Conditions of Transformation*: the drop-down for 25.46 never opened, and
   stray marks (`:::`) show on the page. It becomes a proper drop-down.
 - *The Classical Foundations*, passage 4: the second line of the IAST begins one
@@ -1403,3 +1404,5 @@ change goes into the draft as well as the page.
 - **24 Dec 2026.** Ana: "Maybe this needs a golden document."
 - **24 Dec 2026.** Caraka, Sūtrasthāna 25.46 keeps one English on every page:
   "Through measure and season, preparation and place…" Ana chose it.
+- **24 Dec 2026.** Caraka, Sūtrasthāna 1.42 keeps one English on every page:
+  "Body, senses, mind and self, joined together: this is life…" Ana chose it.
