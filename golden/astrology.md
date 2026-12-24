@@ -307,7 +307,6 @@ when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
 
 - **New Moon or new Moon.** The website mostly writes New Moon and Full Moon, and in
   some places new Moon or new moon. One way would be better.
-- **The Phoenix** still speaks of 19 December 2026 as a day to come.
 
 ## Decisions
 
@@ -333,3 +332,5 @@ when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
   Waters, The Living Year and The True Calendar now say what this document says.
 - **24 Dec 2026.** Ana: the sky lines on the Circles' cards are loosened. "We don't
   have to be so accurate."
+- **24 Dec 2026.** The Phoenix turns 19 December 2026 to the past and names the next
+  passage, 6 May 2027.
