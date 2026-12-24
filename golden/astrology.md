@@ -3,7 +3,7 @@ title: "Astrology: a Golden Document"
 status: draft for Ana's review
 updated: 2026-12-24
 serves:
-  - anaseahawk.com: A Soli Lunar Guide, The True Calendar, the Today line, the date lines on every Circle
+  - anaseahawk.com: The Living Year, A Soli Lunar Guide, True Time, The True Calendar, The Phoenix, the Today line, the date lines on every Circle, the labels and records of the waters
   - the Circles: storyboards, picture boards, slides, labels, and the letters
 ---
 
@@ -12,7 +12,35 @@ serves:
 One of the Golden Documents (see `golden/README.md`). How the Sun and the Moon
 keep time in Ana's work, and the words used for it. Most of it is already said in
 *A Soli Lunar Guide*; it is gathered here so that a slide, a letter and a page
-never say it two ways.
+never say it two ways. Section 11 lists where each thing is said on the website.
+
+---
+
+## Why we keep time this way
+
+**A calendar date depends on an agreement. The sky does not.** Calendars have been
+reformed, renamed and moved by whole days. The Sun and the Moon were there before
+them, and every calendar was first counted from the two of them. A page that
+carries its sky can be found again by any later reader, whatever calendar they use.
+
+**It is a way of taking part.** To write the line, someone has to look up first.
+A year kept this way is a year noticed: where the Sun stands, how much light the
+Moon has, what the day is doing.
+
+**It is how the old makers worked.** They marked the season of a work by the Sun,
+and gathered by the Moon. A jar, a page and a Circle dated this way belong to the
+same count.
+
+The website's own words for it, to be used again rather than rewritten:
+
+| The words | Where they stand |
+|---|---|
+| An invitation to inhabit time. | The Living Year |
+| Time, a living rhythm we take part in. | A Soli Lunar Guide, its first line |
+| The sky is our timekeeper. | A Soli Lunar Guide, its last line |
+| The calendar names it. The sky locates it. | True Time |
+| Together they mark a day that any later reader can find again in the sky. | True Time |
+| The calendar is the measure; the sky is the thing measured. | The Pulse of Life |
 
 ---
 
@@ -31,6 +59,10 @@ anyone's sunrise. It turns at one moment for the whole Earth, at any hour of the
 local day. In the first Circle of From Plant to Body it turns while everyone is
 gathered: ☉︎ 9º ♑︎ as it opens, ☉︎ 10º ♑︎ by the time the line is written.
 
+So a degree seldom matches one calendar date. On the day Ana was born the Sun was
+in 10º ♏︎, and that degree ran from 1:36 in the afternoon of 1 November to 1:35 in
+the afternoon of 2 November.
+
 From the guide, as it stands: "The zodiac says *when*, for everyone at once. The
 horizon says *what hour it is here*." And: "Clock time is a local agreement about
 the moment. The Sun and the Moon are the moment itself."
@@ -42,7 +74,7 @@ the moment. The Sun and the Moon are the moment itself."
 | On the line | What it is | What it keeps |
 |---|---|---|
 | 5920 | the year of the world | **the year** |
-| ☉︎ 10º | a degree of the Sun | **a day and a night**: one whole turning, sunrise to sunrise |
+| ☉︎ 10º | a degree of the Sun | **a day and a night**, whatever hour it begins |
 | ♑︎ | a sign of the Sun | **the month**: a twelfth of the year |
 | ☽︎ 9º ♎︎ | a degree of the Moon | **the hour**, to within about two hours |
 | 270º disseminating | the Moon's distance from the Sun | **the lunation**, and its phase |
@@ -61,8 +93,16 @@ Two lengths of time are read from the line, though neither has a mark of its own
 | a degree | a day and a night | about 2 hours |
 | a minute | about 24 minutes | about 2 minutes |
 
-The Sun says which day. The Moon says when within it. The pace is never quite
-even, so these are the middle of each.
+The Sun says which day. The Moon says when within it. The year of the world says
+which round it is.
+
+**The pace is never quite even.** The Sun is quickest in early January, when it is
+nearest the Earth, and slowest in early July. The Moon moves between about 12 and
+15 degrees a day, so its degree lasts from a little over an hour and a half to two
+hours. *About two hours* is right for speaking and writing.
+
+**What comes back.** The Sun returns to the same degree every year. The Sun and the
+Moon return to the same degrees together about every nineteen years.
 
 ## 4. One zodiac, the Sun's
 
@@ -71,6 +111,8 @@ even, so these are the middle of each.
 - The twelve signs divide it by twelve, and the decans by thirty-six. The
   nakṣatras divide the same circle by twenty-seven, from the same beginning.
 - Every position in Ana's work is given in this one zodiac.
+- The fixed stars move slowly forward through it, about 1º in 72 years. The signs
+  keep their places in the wave.
 
 **The signs**
 
@@ -80,7 +122,53 @@ even, so these are the middle of each.
 | **Fixed**, holds | ♌︎ Leo | ♉︎ Taurus | ♒︎ Aquarius | ♏︎ Scorpio |
 | **Mutable**, changes | ♐︎ Sagittarius | ♍︎ Virgo | ♊︎ Gemini | ♓︎ Pisces |
 
-## 5. Counting the degrees
+Each sign is thirty degrees. To place a day in the whole year, take where the sign
+before it ends and add the degree: 10º ♏︎ is 210 and 10, the 220th degree.
+
+## 5. The year as a wave
+
+Across the year the Sun travels north and south of the celestial equator, and that
+journey is a wave. It turns at four places.
+
+| The Sun enters | On the wave | The quarter it opens | Days | The work |
+|---|---|---|---|---|
+| ♈︎ Aries | crosses the equator, northbound | 1º–90º | 93 | albedo |
+| ♋︎ Cancer | furthest north, turns southbound | 91º–180º | 94 | citrinitas |
+| ♎︎ Libra | crosses the equator, southbound | 181º–270º | 90 | rubedo |
+| ♑︎ Capricorn | furthest south, turns northbound | 271º–360º | 89 | nigredo |
+
+- **The Living Year begins as the Sun enters Aries.** Each quarter opens in a
+  cardinal sign, holds steady in a fixed one, and turns toward the next in a
+  mutable one.
+- **It climbs quickly at the equator and slowly near its height:** 11½ degrees
+  through Aries, 8¾ through Taurus, 3¼ through Gemini. Every quarter takes the same
+  three steps, up or down.
+- **Solstice** means the Sun standing. The word may be explained once. The turn
+  itself is named by the sign.
+- **The figure of eight,** or analemma, is the same year marked at one clock hour
+  from one place. Its height is the wave. Its width is the difference between the
+  Sun's noon and the clock's.
+
+## 6. The day, in one place
+
+The zodiac needs no place. The day does. Four points make it:
+
+| The Sun | Where | On a chart |
+|---|---|---|
+| sunrise | the eastern horizon | the Ascendant |
+| solar noon | its highest | the Midheaven |
+| sunset | the western horizon | the Descendant |
+| solar midnight | its lowest, out of sight | the IC |
+
+The Moon and the planets cross the same four points at their own hours. Solar noon
+and the clock's noon are rarely the same moment: on the day Ana was born, in Unity,
+the Sun's noon came at 1:00 by the clock.
+
+**North and south of the equator** the signs and degrees are the same, and the light
+is not. As the Sun enters Capricorn the north has its longest night and the south
+its longest day. A page about the light says which.
+
+## 7. Counting the degrees
 
 - **Degrees are counted, first to thirtieth.** 1º is read "first". There is no
   zero, just as a month has no day zero.
@@ -89,9 +177,17 @@ even, so these are the middle of each.
 - **º** marks a counted degree. **°** marks a measured one.
 - **The year of the world** begins as the Sun enters Aries. From then to 31
   December it is the common year and 3894. From 1 January until Aries, it is the
-  common year and 3893.
+  common year and 3893. Before the common era, from Aries on, it is 3895 less the
+  year.
+- **The place** is written once at the front of a notebook, and again after a move.
+- **The order never changes:** the year, the Sun, the Moon, the lunation and its
+  phase. The line is not finished without the lunation (`circles.md`, section 10).
 
-## 6. The lunation
+**Read backward,** the line finds its moment again: the year, then the Sun's degree
+for the day and the night, then the Moon's degree for the two hours. A chart that
+gives the Moon to the minute finds the time to within about two minutes.
+
+## 8. The lunation
 
 A lunation runs from new Moon to new Moon, about 29½ days, measured from the Sun on
 to the Moon. It has eight phases.
@@ -112,7 +208,19 @@ Moon. It answers another question. The Moon's sign in the sky says where the Moo
 stands. The sign of the lunation says how far the Moon has come from the Sun. It
 closes the *Today* line on the website; a written date line stops at the phase.
 
-## 7. How it is drawn
+**Where it comes from.** Dane Rudhyar called this cycle soli-lunar: the Moon in
+relationship to the Sun, seen from the Earth. He divided it into eight phases, and
+began to read it as a zodiac of its own. The Soli Lunar Guide carries that beginning
+further, sign by sign. Its words for the twelve signs stay in the guide.
+
+**Eclipses** come at a new or a full Moon. The page names one where
+it falls.
+
+**Four turns in a lunation.** The new Moon, the first quarter, the full Moon and the
+last quarter open its Aries, Cancer, Libra and Capricorn, as the Sun's four turns
+open the year.
+
+## 9. How it is drawn
 
 - **Circles run counter-clockwise,** like a chart: Aries or the new Moon at the
   left, Cancer or the first quarter at the bottom, Libra or the full Moon at the
@@ -121,7 +229,7 @@ closes the *Today* line on the website; a written date line stops at the phase.
 - **A sign wears the colour of its element.** A quarter wears the colour of the
   sign that opens it.
 
-## 8. The words
+## 10. The words
 
 | Say | Rather than |
 |---|---|
@@ -129,16 +237,62 @@ closes the *Today* line on the website; a written date line stops at the phase.
 | the quarter from Capricorn | winter |
 | the Sun and the Moon, as seen from the Earth | the Earth going round the Sun |
 | rise and set | fall, or sink |
-| the lunation, for new Moon to new Moon | the month, when the Sun's month is meant |
+| the lunation, for new Moon to new Moon | the month (a month is one sign of the Sun) |
+| the Moon sets the lunations | the Moon sets the months |
 | Universal Time, and the zone by its name (CST, UTC−6) | a city's time |
 
 **A moment in the sky is felt for days.** A full Moon is felt before it comes and
-after. So a Circle names its sky, and never counts the minutes to it.
+after. So a Circle names its sky, and isn't timed to the minute of it.
 
-## 9. Still to settle
+## 11. Where it is said on the website
 
-- **The guide** says a degree of the Sun "gives the day". Five lines that say *a
-  day and a night* instead are in a preview for Ana, since 24 December.
+| Page | What it holds |
+|---|---|
+| The Living Year | the year as a wave, the quarters and new Moons with their times |
+| A Soli Lunar Guide | everything here at full length, with a worked example and a worksheet |
+| True Time | why a page is dated this way, and the Circle that teaches it |
+| The True Calendar | the wheel for any moment, in any year |
+| The Pulse of Life | the Sun entering Capricorn, a Circle held on 21 December 2026 |
+| From Plant to Body | the sky of each of the nine Circles |
+| The Phoenix | Ana's own practice: every 138º of the Sun from its place at birth |
+| Living Waters, and the records of the waters | jars and runs dated by the Sun and the Moon |
+| The *Today* line, on every page that carries it | the Sun, the Moon, the lunation, its phase and its sign |
+
+A Circle already held keeps its page as it was on the day.
+
+## 12. How it was checked
+
+On 24 December 2026 every page that speaks of the sky was read, and these were worked
+out afresh with the Swiss Ephemeris: the date lines of all nine Circles, the Pulse of
+Life and its planets, the birth chart in the guide, the four turns and the new Moons
+from March 2026 to March 2028, the points of the Phoenix, and the dates on the jars
+and the first two runs. All of them held, except the two marked *put right* below.
+The guide's own tables were right.
+
+## 13. Still to settle
+
+**In a preview for Ana since 24 December, not live:**
+
+- The guide says a degree of the Sun is a day. Five lines say *a day and a night*.
+- *Put right:* the guide's worked example gives 10º ♏︎ as "2 November". It ran from
+  the afternoon of the 1st to the afternoon of the 2nd.
+- *Put right:* the distilling on 19 March 2026. The Moon was in 5º ♈︎ from 10:53 to
+  12:35 UT. True Time and Living Waters say 10:59 to 12:44.
+- The guide says in one place that the Moon crosses 12 to 13 degrees a day, and in
+  another 12 to 15. It is 12 to 15.
+- The guide calls the Moon the hand of the month, and The Living Year says it sets
+  the months. Both become the lunation.
+- Three date lines, two in the guide and one on True Time, stop before the lunation.
+- The Living Year and The True Calendar each gain a few words on why.
+
+**For Ana to choose:**
+
+- **From Plant to Body** times some of its skies closely: "half an hour after the
+  Circle", "two hours after". The times are right. The question is whether the page
+  should be looser, since the moment is felt for days.
+- **New Moon or new Moon.** The website mostly writes New Moon and Full Moon, and in
+  some places new Moon or new moon. One way would be better.
+- **The Phoenix** still speaks of 19 December 2026 as a day to come.
 
 ## Decisions
 
@@ -151,3 +305,6 @@ after. So a Circle names its sky, and never counts the minutes to it.
 - **24 Dec 2026.** The five rings of the first Circle follow section 2: a day and
   night, a week, a lunation, a quarter, a year. The month is a sign, so the months
   are the twelve signs in the year's ring.
+- **24 Dec 2026.** Ana: the website already holds much of this, so the document is
+  filled from it, the website is checked against it, and both say why time is kept
+  this way.
