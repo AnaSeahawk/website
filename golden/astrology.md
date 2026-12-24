@@ -23,6 +23,16 @@ reformed, renamed and moved by whole days. The Sun and the Moon were there befor
 them, and calendars were first counted from the sky. A page that carries its sky can
 be found again by any later reader, whatever calendar they use.
 
+**A calendar can drift from the Sun. A date taken from the Sun cannot.** The Julian
+calendar, begun in Rome in 45 BC, had a year about eleven minutes longer than the Sun's.
+By the 1500s the equinox was falling around 11 March. In 1582 Pope Gregory XIII dropped ten
+days to bring the calendar back to the Sun, and the new one took his name. England held
+out until 1752. So one wedding in London in 1651 has two dates, 28 September in the Julian
+calendar and 8 October in the Gregorian, and one sky: ☉︎ 16º ♎︎. A calendar counts days, and
+has to be corrected when it strays. The Sun's degree isn't counted. It's read from where
+the Sun is, so there is nothing to correct. The number of the year is still a count, and an
+agreement.
+
 **The Sun and the Moon are not the only hands.** Others counted by Venus, and by the
 stars. The Maya count of 260 days meets Venus every 104 years: 146 rounds of the 260,
 65 rounds of Venus and 104 years of 365 days all come to 37,960 days. The meeting
@@ -326,6 +336,7 @@ checked separately, in published sources:
 
 | What is said | Where it is found |
 |---|---|
+| the Julian and Gregorian calendars, and the days dropped | the papal bull *Inter gravissimas*, 1582; the British Calendar (New Style) Act 1750 |
 | minutes and seconds came from the circle | Scientific American; Live Science |
 | 260 days, Venus and 104 years | the Venus table of the Dresden Codex |
 | the 260 as Venus's count, from a time when the Sun could not be seen | Jason Breshears and the scholars he draws on; the book still to be found |
@@ -385,3 +396,6 @@ counted from Aries.
   Breshears, who gathered it from other scholars. His name is given, and no book until
   she knows which one.
 - **24 Dec 2026.** Ana read these changes through, and they went live.
+- **24 Dec 2026.** Ana: there is another reason for writing the date this way. It does
+  away with the trouble between the Julian and Gregorian calendars. It is told here with
+  the wedding day of Thomas and Rebecca Vaughan, from the first Circle.
