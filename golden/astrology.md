@@ -165,6 +165,52 @@ always changing.
 - The fixed stars move slowly forward through it, about 1º in 72 years. The signs
   keep their places in the wave.
 
+### Tropical and sidereal
+
+*Tropical* means measured from the Sun's turning. *Sidereal* means measured from the
+fixed stars. In this work the signs are tropical, and the sidereal zodiac is held to be a
+confusion: useful notes, taken for the thing they pointed to.
+
+**How it came about.** Before there were tables and computers, it was hard to tell the
+Sun's degree on an ordinary day, or the Moon's. The bright stars along the path served as
+landmarks. The twelve equal signs appear in Babylon near the end of the
+400s BCE, and at that time the star pictures lay close to the signs, within about ten
+degrees. In the first centuries of the common era they matched. So a note that said *the
+Moon is by the Bull's eye* was good enough to work from. Then the stars moved on, one degree in
+about 72 years, and the notes were kept as if they had been the signs.
+
+**Why the signs can't be the stars**
+
+- **The signs are equal. The star pictures are not.** By the boundaries astronomers use
+  today, the Sun takes about 45 days to pass the stars of the Virgin and about 7 to pass the
+  Scorpion's. It also passes a thirteenth picture, the Serpent Bearer.
+- **The stars don't say where Aries begins.** No star marks its first degree. Those who
+  count from the stars have to choose a starting point, and they have chosen several:
+  Lahiri, Raman, Fagan and Bradley, and others, which do not agree.
+- **The Sun does say.** Aries begins where the Sun crosses the equator going north. If every
+  book were lost, a stick and its shadow would find it again within a year. What can be
+  found again can't be forgotten.
+- **The stars change their place on the wave.** Today the Scorpion's heart lies far to the
+  south, and the Bull's eye to the north. In 12,000 years they will have changed over:
+  the Scorpion's heart about 15º north, the Bull's eye about 25º south. The Sun will be
+  climbing when it meets the stars of the Scorpion. The names would say one thing, and
+  the light another.
+
+**What the old books say.** The two that each tradition leans on both give the signs to
+the Sun's turning.
+
+- **Ptolemy,** *Tetrabiblos*, second century: "The beginnings of the signs … are to be taken
+  from the equinoctial and tropical points." He adds that their natures come from nowhere
+  else, and that with any other beginning their equal spacing would be broken.
+- **The *Sūrya Siddhānta*,** chapter 14, verses 7 to 10: the two equinoxes and the two
+  solstices are set in the zodiac, with two more signs entered between each. From the Sun's
+  entrance into Capricorn, six months are its northern progress, and from Cancer, six
+  months its southern. The seasons are counted from there, two signs to each, and the
+  twelve signs from Aries are the months.
+
+**How it is used.** This is kept here for anyone who asks. The website and the Circles say
+what the signs are, and don't argue the point.
+
 **The signs**
 
 | | Fire | Earth | Air | Water |
@@ -341,14 +387,19 @@ checked separately, in published sources:
 | 260 days, Venus and 104 years | the Venus table of the Dresden Codex |
 | the 260 as Venus's count, from a time when the Sun could not be seen | Jason Breshears and the scholars he draws on; the book still to be found |
 | dew gathered under the Ram and the Bull | *Mutus Liber*, 1677, plate 4 |
+| the signs begin at the equinoxes and solstices | Ptolemy, *Tetrabiblos*, book 1, in J. M. Ashmand's translation (chapter 25 there); *Sūrya Siddhānta* 14.7–10, in Ebenezer Burgess's translation, 1860 |
+| the twelve equal signs, Babylon, near the end of the 400s BCE | general histories of the zodiac, which also say that places were first measured from bright stars near the path; a scholar's book still to be named |
+| 45 days in the Virgin, 7 in the Scorpion, and the Serpent Bearer | the constellation boundaries of the International Astronomical Union |
+| the stars in 12,000 years | worked out from the present places of Aldebaran and Antares, at 1º in about 72 years |
 | sowing and harvest by the Moon | The Old Farmer's Almanac |
 | women's cycles and the Moon's meet for a while, then part | Helfrich-Förster and others, *Science Advances*, 2021: the records of 22 women, some as long as 32 years |
 | the soli-lunar cycle and its eight phases | Dane Rudhyar, *The Lunation Cycle* |
 | the year of the world | Jason Breshears, Archaix |
 
 **Ana's own,** and not a matter for checking: the words for the phases, the stage of the
-work given to each quarter, the twelve signs of the lunation, and the nakṣatras
-counted from Aries.
+work given to each quarter, the twelve signs of the lunation, the nakṣatras
+counted from Aries, and the reading of the sidereal zodiac as field notes mistaken for
+the signs.
 
 ## 14. Still to settle
 
@@ -399,3 +450,5 @@ counted from Aries.
 - **24 Dec 2026.** Ana: there is another reason for writing the date this way. It does
   away with the trouble between the Julian and Gregorian calendars. It is told here with
   the wedding day of Thomas and Rebecca Vaughan, from the first Circle.
+- **24 Dec 2026.** Ana: the sidereal zodiac is a confusion, which took useful notes of the
+  fixed stars for the signs themselves. The reasons are given in section 5.
