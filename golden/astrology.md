@@ -295,28 +295,12 @@ On 24 December 2026 every page that speaks of the sky was read, and these were w
 out afresh with the Swiss Ephemeris: the date lines of all nine Circles, the Pulse of
 Life and its planets, the birth chart in the guide, the four turns and the new Moons
 from March 2026 to March 2028, the points of the Phoenix, and the dates on the jars
-and the first two runs. All of them held, except the two marked *put right* in section 14.
-The guide's own tables were right.
+and the first two runs. All of them held but two, put right
+the same day: 10º ♏︎ in the guide's worked example, which ran from the afternoon of
+1 November to the afternoon of 2 November 1974; and the distilling on 19 March 2026,
+when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
 
 ## 14. Still to settle
-
-**In a preview for Ana since 24 December, not live:**
-
-- The guide says a degree of the Sun is a day. Five lines say *a day and a night*.
-- *Put right:* the guide's worked example gives 10º ♏︎ as "2 November". It ran from
-  the afternoon of the 1st to the afternoon of the 2nd.
-- *Put right:* the distilling on 19 March 2026. The Moon was in 5º ♈︎ from 10:53 to
-  12:35 UT. True Time and Living Waters say 10:59 to 12:44.
-- The guide says in one place that the Moon crosses 12 to 13 degrees a day, and in
-  another 12 to 15. It is 12 to 15.
-- The guide calls the Moon the hand of the month, and The Living Year says it sets
-  the months. Both become the lunation.
-- Three date lines, two in the guide and one on True Time, stop before the lunation.
-- The Living Year and The True Calendar each gain a few words on why.
-- The guide gains two drawings of a place written out, and a short note on where the
-  words minute and second come from.
-- The guide's note on the two cycles says plainly how the Sun's month and the
-  lunation differ.
 
 **For Ana to choose:**
 
@@ -347,3 +331,5 @@ The guide's own tables were right.
 - **24 Dec 2026.** Ana: the degree, the minute and the second are drawn out in zeros,
   so nobody confuses them with the clock, and so people see where the clock's own
   minutes and seconds came from.
+- **24 Dec 2026.** Ana: put it all live. The guide, its A5 edition, True Time, Living
+  Waters, The Living Year and The True Calendar now say what this document says.

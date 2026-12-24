@@ -16,6 +16,18 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**24 Dec · One sky, said one way.** Every page that speaks of the sky was read
+against the new golden document for astrology, and the numbers were worked out
+again. In the Soli Lunar Guide a degree of the Sun is a day and a night; a place
+in the zodiac is drawn out in zeros, for the Sun and for the Moon, so its minutes
+and seconds aren't taken for the clock's; and two notes say how the Sun's month
+and the lunation drift, and that the circle had minutes and seconds before the
+clock did. The month is the Sun's sign, and the Moon sets the lunations: changed
+on The Living Year too. Every date line carries its lunation. Two times were put
+right: 10º ♏︎ in the worked example, and the distilling on True Time and Living
+Waters. The Living Year and The True Calendar each gained a sentence on why. The
+A5 edition was printed again (48 pages); the guide's email already points to it.
+
 **24 Dec · To watch again.** From Plant to Body says near the top that the
 replay of a Learning Circle stays for everyone who books, Speak or Watch, and
 that Sharing Circles have no replay. Ana chose one booking over asking studio
