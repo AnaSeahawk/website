@@ -106,7 +106,7 @@ Two lengths of time are read from the line, though neither has a mark of its own
 
 - **The quarter** is three signs. Aries, Cancer, Libra and Capricorn each open one.
   So Capricorn is a month, and also the month that opens a quarter.
-- **The week** is about a quarter of the lunation: each 90º is about seven days.
+- **The week** is about a quarter of the lunation: each 90° is about seven days.
 
 ## 3. Two hands on one clock
 
