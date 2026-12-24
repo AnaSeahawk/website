@@ -26,6 +26,11 @@ in Mexico and in Switzerland write the same line, whatever their clocks say.
 stands. Its hours are local too. When *day* means the whole turning, say *a day
 and a night*.
 
+**A degree of the Sun lasts as long as a day and a night,** but it doesn't wait for
+anyone's sunrise. It turns at one moment for the whole Earth, at any hour of the
+local day. In the first Circle of From Plant to Body it turns while everyone is
+gathered: ☉︎ 9º ♑︎ as it opens, ☉︎ 10º ♑︎ by the time the line is written.
+
 From the guide, as it stands: "The zodiac says *when*, for everyone at once. The
 horizon says *what hour it is here*." And: "Clock time is a local agreement about
 the moment. The Sun and the Moon are the moment itself."
@@ -132,9 +137,8 @@ after. So a Circle names its sky, and never counts the minutes to it.
 
 ## 9. Still to settle
 
-- **The guide** says a degree of the Sun "gives the day". Whether it should say *a
-  day and a night* there too is for Ana to say. The page is live, so it is
-  previewed first.
+- **The guide** says a degree of the Sun "gives the day". Five lines that say *a
+  day and a night* instead are in a preview for Ana, since 24 December.
 
 ## Decisions
 
