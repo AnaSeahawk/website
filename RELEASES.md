@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**24 Dec · Where the count comes from.** Four statements were traced to their sources
+with Ana. The Living Year, The True Calendar and True Time now say calendars were first
+counted from the sky, with Venus and the stars beside the Sun and the Moon. True Time
+adds the farmer's almanac, and the women who keep their own cycle beside the Moon's. In
+the guide a phrase stood in quotation marks as Rudhyar's; it wasn't found in his
+writing, so it is now said plainly. The A5 edition is printed again. The sources are in
+`golden/astrology.md`, section 13.
+
 **24 Dec · Capitals for the Moon.** New Moon and Full Moon take capitals across
 the site and in the guide's A5 edition, printed again. Quotations keep their own.
 

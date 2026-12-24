@@ -384,3 +384,4 @@ counted from Aries.
 - **24 Dec 2026.** Ana: the 260 is not told as her own reading. It comes from Jason
   Breshears, who gathered it from other scholars. His name is given, and no book until
   she knows which one.
+- **24 Dec 2026.** Ana read these changes through, and they went live.
