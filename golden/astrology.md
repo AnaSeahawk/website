@@ -12,7 +12,7 @@ serves:
 One of the Golden Documents (see `golden/README.md`). How the Sun and the Moon
 keep time in Ana's work, and the words used for it. Most of it is already said in
 *A Soli Lunar Guide*; it is gathered here so that a slide, a letter and a page
-never say it two ways. Section 11 lists where each thing is said on the website.
+never say it two ways. Section 12 lists where each thing is said on the website.
 
 ---
 
@@ -101,10 +101,24 @@ nearest the Earth, and slowest in early July. The Moon moves between about 12 an
 15 degrees a day, so its degree lasts from a little over an hour and a half to two
 hours. *About two hours* is right for speaking and writing.
 
-**What comes back.** The Sun returns to the same degree every year. The Sun and the
-Moon return to the same degrees together about every nineteen years.
+## 4. Two months, each its own
 
-## 4. One zodiac, the Sun's
+The word *month* comes from the Moon, and both of them have one.
+
+| | The Sun's month | The Moon's month |
+|---|---|---|
+| What it is | one sign, thirty degrees of the Sun's path | the lunation, from new Moon to new Moon |
+| How long | about 29½ days in Capricorn, about 31½ in Cancer | about 29.3 to 29.8 days, 29.53 on average |
+| In the year | twelve, exactly | twelve, and about eleven days over |
+| We call it | **the month** | **the lunation** |
+
+**They vary, and each keeps its own measure.** Twelve lunations make about 354 days,
+eleven fewer than the Sun's year. So each year the new Moons fall about eleven degrees
+earlier in the signs. After about nineteen years the Sun and the Moon come round to
+the same degrees together. They are always in relationship, and the relationship is
+always changing.
+
+## 5. One zodiac, the Sun's
 
 - The zodiac is the Sun's yearly path, as seen from the Earth. It begins at
   1º ♈︎, where the Sun crosses the celestial equator going north.
@@ -125,7 +139,7 @@ Moon return to the same degrees together about every nineteen years.
 Each sign is thirty degrees. To place a day in the whole year, take where the sign
 before it ends and add the degree: 10º ♏︎ is 210 and 10, the 220th degree.
 
-## 5. The year as a wave
+## 6. The year as a wave
 
 Across the year the Sun travels north and south of the celestial equator, and that
 journey is a wave. It turns at four places.
@@ -149,7 +163,7 @@ journey is a wave. It turns at four places.
   from one place. Its height is the wave. Its width is the difference between the
   Sun's noon and the clock's.
 
-## 6. The day, in one place
+## 7. The day, in one place
 
 The zodiac needs no place. The day does. Four points make it:
 
@@ -168,7 +182,7 @@ the Sun's noon came at 1:00 by the clock.
 is not. As the Sun enters Capricorn the north has its longest night and the south
 its longest day. A page about the light says which.
 
-## 7. Counting the degrees
+## 8. Counting the degrees
 
 - **Degrees are counted, first to thirtieth.** 1º is read "first". There is no
   zero, just as a month has no day zero.
@@ -187,7 +201,7 @@ its longest day. A page about the light says which.
 for the day and the night, then the Moon's degree for the two hours. A chart that
 gives the Moon to the minute finds the time to within about two minutes.
 
-## 8. The lunation
+## 9. The lunation
 
 A lunation runs from new Moon to new Moon, about 29½ days, measured from the Sun on
 to the Moon. It has eight phases.
@@ -220,7 +234,7 @@ it falls.
 last quarter open its Aries, Cancer, Libra and Capricorn, as the Sun's four turns
 open the year.
 
-## 9. How it is drawn
+## 10. How it is drawn
 
 - **Circles run counter-clockwise,** like a chart: Aries or the new Moon at the
   left, Cancer or the first quarter at the bottom, Libra or the full Moon at the
@@ -229,7 +243,7 @@ open the year.
 - **A sign wears the colour of its element.** A quarter wears the colour of the
   sign that opens it.
 
-## 10. The words
+## 11. The words
 
 | Say | Rather than |
 |---|---|
@@ -237,6 +251,7 @@ open the year.
 | the quarter from Capricorn | winter |
 | the Sun and the Moon, as seen from the Earth | the Earth going round the Sun |
 | rise and set | fall, or sink |
+| they vary; each keeps its own measure | they drift, or wobble |
 | the lunation, for new Moon to new Moon | the month (a month is one sign of the Sun) |
 | the Moon sets the lunations | the Moon sets the months |
 | Universal Time, and the zone by its name (CST, UTC−6) | a city's time |
@@ -244,7 +259,7 @@ open the year.
 **A moment in the sky is felt for days.** A full Moon is felt before it comes and
 after. So a Circle names its sky, and isn't timed to the minute of it.
 
-## 11. Where it is said on the website
+## 12. Where it is said on the website
 
 | Page | What it holds |
 |---|---|
@@ -260,16 +275,16 @@ after. So a Circle names its sky, and isn't timed to the minute of it.
 
 A Circle already held keeps its page as it was on the day.
 
-## 12. How it was checked
+## 13. How it was checked
 
 On 24 December 2026 every page that speaks of the sky was read, and these were worked
 out afresh with the Swiss Ephemeris: the date lines of all nine Circles, the Pulse of
 Life and its planets, the birth chart in the guide, the four turns and the new Moons
 from March 2026 to March 2028, the points of the Phoenix, and the dates on the jars
-and the first two runs. All of them held, except the two marked *put right* below.
+and the first two runs. All of them held, except the two marked *put right* in section 14.
 The guide's own tables were right.
 
-## 13. Still to settle
+## 14. Still to settle
 
 **In a preview for Ana since 24 December, not live:**
 
@@ -284,6 +299,8 @@ The guide's own tables were right.
   the months. Both become the lunation.
 - Three date lines, two in the guide and one on True Time, stop before the lunation.
 - The Living Year and The True Calendar each gain a few words on why.
+- The guide's note on the two cycles says plainly how the Sun's month and the
+  lunation differ.
 
 **For Ana to choose:**
 
@@ -308,3 +325,6 @@ The guide's own tables were right.
 - **24 Dec 2026.** Ana: the website already holds much of this, so the document is
   filled from it, the website is checked against it, and both say why time is kept
   this way.
+- **24 Dec 2026.** Ana, reading the corrections: the Sun's sign is the month, and the
+  Moon sets the lunation, which is a month too. Each cycle is its own, they vary, and
+  this is said openly. Never *drift* or *wobble*.
