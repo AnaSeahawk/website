@@ -203,16 +203,24 @@ The Sun and the Moon together are one clock with two hands: the Sun the slow han
 
 The Sun goes once round the zodiac in a year, so its position says where the moment sits in the year.
 
+[[part: the-suns-place-written-out]]
+
 1.  **Its sign** gives the month and the quarter: which part of the wave, how long the light, whether the days lengthen or shorten.
-2.  **Its degree** gives a day and a night. The Sun moves about one degree from one sunrise to the next, so each degree is one day and night of the year. 1º ♑︎ is the first day of the quarter from Capricorn, whatever the calendar calls it.
-3.  **Its minute** gives about 24 minutes of it. Sixty minutes make the degree, and sixty times 24 minutes make the day and night.
-4.  **Its second** gives about 24 seconds.
+2.  **Its degree** gives a day and a night. The Sun moves about one degree from one sunrise to the next. 1º ♑︎ opens the quarter from Capricorn, whatever the calendar calls that day.
+3.  **Its minute** is one sixtieth of the degree, so it gives about 24 minutes by the clock. All sixty together make the day and the night.
+4.  **Its second** is one sixtieth of that minute, so it gives about 24 seconds by the clock.
+
+::: aside
+**The circle had them first.** The minute and the second belonged to the sky before they belonged to the clock. The astronomers of Babylon counted in sixties. In the second century Ptolemy divided each degree of the circle into sixty parts, and each of those into sixty again. In Latin the first became *pars minuta prima*, the first small part: the minute. The next became *pars minuta secunda*, the second small part: the second. Centuries later the hour was divided in the same way, and took the same names. A watch still carries the measure of the circle.
+:::
 
 Read to the second, the Sun alone is a whole clock: the day, the part of the day, the half-minute. A slow one, its finer marks hard to see by eye.
 
 ### ☽︎ The Moon, the hand of the lunation and of the hours
 
 The Moon goes round the same zodiac in about 27⅓ days, some thirteen times faster than the Sun. Its distance from the Sun says where the moment sits in the lunation, and its own degrees divide each day far more finely.
+
+[[part: the-moons-place-written-out]]
 
 1.  **Its sign** gives about two and a quarter days.
 2.  **Its degree** gives about two hours. The Moon crosses 12 to 15 degrees each day, so its degrees divide the day much as the old double hours did.

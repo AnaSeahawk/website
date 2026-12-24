@@ -242,3 +242,14 @@
 /* the Moon's own light and shadow keep their colours in either theme */
 .guide-part .mn-d, .guide-text .mn-d { fill: #3d3428; }
 .guide-part .mn-l, .guide-text .mn-l { fill: #f6f0e2; }
+
+/* A place in the zodiac written out: each mark, its name, how far it counts, how long one lasts. */
+.place-written .pw { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 40rem; margin: 0 auto; }
+.place-written .pw-c { display: flex; flex-direction: column; align-items: center; text-align: center; padding: .2rem .35rem .3rem; border-left: 1px solid var(--line); }
+.place-written .pw-c:first-child { border-left: 0; }
+.place-written .pw-n { font-family: var(--display); font-size: clamp(2.3rem, 11vw, 4.2rem); line-height: 1.15; font-variant-numeric: lining-nums tabular-nums; }
+.place-written .pw-c b { font-weight: 600; }
+.place-written .pw-r { font-size: .85em; opacity: .75; }
+.place-written .pw-t { margin-top: .35rem; line-height: 1.3; }
+@media (max-width: 560px) { .place-written .pw-c { padding-inline: .2rem; font-size: .9rem; } }
+@media print { .place-written { break-inside: avoid; } .place-written .pw-n { font-size: 26pt; } }
