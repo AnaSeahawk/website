@@ -271,7 +271,8 @@ open the year.
 | Universal Time, and the zone by its name (CST, UTC−6) | a city's time |
 
 **A moment in the sky is felt for days.** A full Moon is felt before it comes and
-after. So a Circle names its sky, and isn't timed to the minute of it.
+after. So a Circle names its sky, and isn't timed to the minute of it. Its card says
+"the Libra Moon comes to her last quarter", not "half an hour after the Circle".
 
 ## 12. Where it is said on the website
 
@@ -304,9 +305,6 @@ when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
 
 **For Ana to choose:**
 
-- **From Plant to Body** times some of its skies closely: "half an hour after the
-  Circle", "two hours after". The times are right. The question is whether the page
-  should be looser, since the moment is felt for days.
 - **New Moon or new Moon.** The website mostly writes New Moon and Full Moon, and in
   some places new Moon or new moon. One way would be better.
 - **The Phoenix** still speaks of 19 December 2026 as a day to come.
@@ -333,3 +331,5 @@ when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
   minutes and seconds came from.
 - **24 Dec 2026.** Ana: put it all live. The guide, its A5 edition, True Time, Living
   Waters, The Living Year and The True Calendar now say what this document says.
+- **24 Dec 2026.** Ana: the sky lines on the Circles' cards are loosened. "We don't
+  have to be so accurate."

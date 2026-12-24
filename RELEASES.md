@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**24 Dec · Looser skies on From Plant to Body.** Six of the nine "The sky" lines
+no longer count the time between the Circle and the moment in the sky, since a
+moment is felt for days. Ana: "We don't have to be so accurate." The Circle times
+are unchanged.
+
 **24 Dec · One sky, said one way.** Every page that speaks of the sky was read
 against the new golden document for astrology, and the numbers were worked out
 again. In the Soli Lunar Guide a degree of the Sun is a day and a night; a place
