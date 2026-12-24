@@ -162,7 +162,7 @@ always changing.
 - The twelve signs divide it by twelve, and the decans by thirty-six. The
   nakṣatras divide the same circle by twenty-seven, from the same beginning.
 - Every position in Ana's work is given in this one zodiac.
-- The fixed stars move slowly forward through it, about 1º in 72 years. The signs
+- The fixed stars move slowly forward through it, about 1° in 72 years. The signs
   keep their places in the wave.
 
 ### Tropical and sidereal
@@ -192,7 +192,7 @@ about 72 years, and the notes were kept as if they had been the signs.
   found again can't be forgotten.
 - **The stars change their place on the wave.** Today the Scorpion's heart lies far to the
   south, and the Bull's eye to the north. In 12,000 years they will have changed over:
-  the Scorpion's heart about 15º north, the Bull's eye about 25º south. The Sun will be
+  the Scorpion's heart about 15° north, the Bull's eye about 25° south. The Sun will be
   climbing when it meets the stars of the Scorpion. The names would say one thing, and
   the light another.
 
@@ -365,7 +365,7 @@ after. So a Circle names its sky, and isn't timed to the minute of it. Its card 
 | The True Calendar | the wheel for any moment, in any year |
 | The Pulse of Life | the Sun entering Capricorn, a Circle held on 21 December 2026 |
 | From Plant to Body | the sky of each of the nine Circles |
-| The Phoenix | Ana's own practice: every 138º of the Sun from its place at birth |
+| The Phoenix | Ana's own practice: every 138° of the Sun from its place at birth |
 | Living Waters, and the records of the waters | jars and runs dated by the Sun and the Moon |
 | The *Today* line, on every page that carries it | the Sun, the Moon, the lunation, its phase and its sign |
 
@@ -395,7 +395,7 @@ checked separately, in published sources:
 | the signs begin at the equinoxes and solstices | Ptolemy, *Tetrabiblos*, book 1, in J. M. Ashmand's translation (chapter 25 there); *Sūrya Siddhānta* 14.7–10, in Ebenezer Burgess's translation, 1860 |
 | the twelve equal signs, Babylon, near the end of the 400s BCE | general histories of the zodiac, which also say that places were first measured from bright stars near the path; a scholar's book still to be named |
 | 45 days in the Virgin, 7 in the Scorpion, and the Serpent Bearer | the constellation boundaries of the International Astronomical Union |
-| the stars in 12,000 years | worked out from the present places of Aldebaran and Antares, at 1º in about 72 years |
+| the stars in 12,000 years | worked out from the present places of Aldebaran and Antares, at 1° in about 72 years |
 | sowing and harvest by the Moon | The Old Farmer's Almanac |
 | women's cycles and the Moon's meet for a while, then part | Helfrich-Förster and others, *Science Advances*, 2021: the records of 22 women, some as long as 32 years |
 | the soli-lunar cycle and its eight phases | Dane Rudhyar, *The Lunation Cycle* |
