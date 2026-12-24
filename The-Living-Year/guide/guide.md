@@ -46,7 +46,7 @@ The days differ a little too. The Sun moves a little faster through the signs ne
 Mark the Sun from the same place at the same clock hour through a whole year, and it draws a tall figure of eight.
 
 1.  **The height comes from the angle.** It is the wave of page one, seen in the sky: highest as the Sun enters Cancer, lowest as it enters Capricorn.
-2.  **The width comes from the clock.** The Sun keeps uneven time against the clock, arriving at its noon place up to about sixteen minutes early or late through the year. At a fixed clock hour it drifts east or west, and the line opens into loops.
+2.  **The width comes from the clock.** The Sun keeps uneven time against the clock, arriving at its noon place up to about sixteen minutes early or late through the year. At a fixed clock hour it stands a little east or west, and the line opens into loops.
 3.  **One loop is larger.** The Sun is nearest the Earth in early January and moves fastest through the zodiac then, so the loop through Capricorn is wide and the loop through Cancer small.
 
 Around midday the figure stands upright along the meridian; at other hours it leans, and near sunrise and sunset it lies over on its side. South of the equator it is the same figure seen facing north, so it appears the other way up, the wide Capricorn loop at the top.
