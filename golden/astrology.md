@@ -20,16 +20,29 @@ never say it two ways. Section 12 lists where each thing is said on the website.
 
 **A calendar date depends on an agreement. The sky does not.** Calendars have been
 reformed, renamed and moved by whole days. The Sun and the Moon were there before
-them, and every calendar was first counted from the two of them. A page that
-carries its sky can be found again by any later reader, whatever calendar they use.
+them, and calendars were first counted from the sky. A page that carries its sky can
+be found again by any later reader, whatever calendar they use.
+
+**The Sun and the Moon are not the only hands.** Others counted by Venus, and by the
+stars. The Maya count of 260 days meets Venus every 104 years: 146 rounds of the 260,
+65 rounds of Venus and 104 years of 365 days all come to 37,960 days. The meeting
+is in the Dresden Codex. Jason Breshears, bringing together the research of other
+scholars, reads the 260 as Venus's own count, from a time when the Sun could not be
+seen and the year was reckoned by the stars.
 
 **It is a way of taking part.** To write the line, someone has to look up first.
 A year kept this way is a year noticed: where the Sun stands, how much light the
 Moon has, what the day is doing.
 
 **It is how the old makers worked.** They marked the season of a work by the Sun,
-and gathered by the Moon. A jar, a page and a Circle dated this way belong to the
+and gathered by the Moon. In the *Mutus Liber* of 1677 the dew is gathered in spring,
+under the Ram and the Bull. A jar, a page and a Circle dated this way belong to the
 same count.
+
+**It is still done.** The farmer's almanac, printed since 1792, gives the Moon for
+sowing and for harvest. Many women keep their own cycle beside the Moon's. The two
+refer to each other and they drift, and each is read in relation to the other. It is
+a way to follow what is happening in one's own life.
 
 The website's own words for it, to be used again rather than rewritten:
 
@@ -207,6 +220,11 @@ its longest day. A page about the light says which.
   December it is the common year and 3894. From 1 January until Aries, it is the
   common year and 3893. Before the common era, from Aries on, it is 3895 less the
   year.
+- **Where the count comes from.** It follows the chronology of Jason Breshears
+  (Archaix), who has written about it at length. Its anchor is the year 1080, which is
+  2815 BCE, and the rule above gives the same. Other counts called Anno Mundi begin in
+  other years; the Hebrew count begins in 3761 BCE. The Phoenix names him. The guide
+  does not, by Ana's choice.
 - **The place** is written once at the front of a notebook, and again after a move.
 - **The order never changes:** the year, the Sun, the Moon, the lunation and its
   phase. The line is not finished without the lunation (`circles.md`, section 10).
@@ -237,9 +255,10 @@ stands. The sign of the lunation says how far the Moon has come from the Sun. It
 closes the *Today* line on the website; a written date line stops at the phase.
 
 **Where it comes from.** Dane Rudhyar called this cycle soli-lunar: the Moon in
-relationship to the Sun, seen from the Earth. He divided it into eight phases, and
-began to read it as a zodiac of its own. The Soli Lunar Guide carries that beginning
-further, sign by sign. Its words for the twelve signs stay in the guide.
+relationship to the Sun, seen from the Earth. He divided it into eight phases. This
+work was started by him, and the guide stands under his influence. It carries the work
+further, into twelve signs. The twelve signs of the lunation, and the words for them,
+are the guide's own, and stay in the guide.
 
 **Eclipses** come at a New or a Full Moon. The page names one where
 it falls.
@@ -302,9 +321,31 @@ the same day: 10º ♏︎ in the guide's worked example, which ran from the afte
 1 November to the afternoon of 2 November 1974; and the distilling on 19 March 2026,
 when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
 
+The lengths and paces in sections 3 to 6 were worked out the same way. The history was
+checked separately, in published sources:
+
+| What is said | Where it is found |
+|---|---|
+| minutes and seconds came from the circle | Scientific American; Live Science |
+| 260 days, Venus and 104 years | the Venus table of the Dresden Codex |
+| the 260 as Venus's count, from a time when the Sun could not be seen | Jason Breshears and the scholars he draws on; the book still to be found |
+| dew gathered under the Ram and the Bull | *Mutus Liber*, 1677, plate 4 |
+| sowing and harvest by the Moon | The Old Farmer's Almanac |
+| women's cycles and the Moon's meet for a while, then part | Helfrich-Förster and others, *Science Advances*, 2021: the records of 22 women, some as long as 32 years |
+| the soli-lunar cycle and its eight phases | Dane Rudhyar, *The Lunation Cycle* |
+| the year of the world | Jason Breshears, Archaix |
+
+**Ana's own,** and not a matter for checking: the words for the phases, the stage of the
+work given to each quarter, the twelve signs of the lunation, and the nakṣatras
+counted from Aries.
+
 ## 14. Still to settle
 
-Nothing is waiting. Ana has yet to read this document through.
+- **The perfumer.** True Time says the perfumer watched the Moon for the gathering of
+  flowers. No source for it has been found yet.
+- **The book.** Which of Jason Breshears's books holds the 260 and Venus. Ana is looking
+  for her copies.
+- Ana has yet to read this document through.
 
 ## Decisions
 
@@ -334,3 +375,12 @@ Nothing is waiting. Ana has yet to read this document through.
   passage, 6 May 2027.
 - **24 Dec 2026.** Ana: New Moon and Full Moon take capitals everywhere. In the date
   line the phase stays small: *1º new*, *197º full*. Quotations keep their own.
+- **24 Dec 2026.** Ana, asked where four statements come from: the 260 days are Venus's,
+  on the cycle of 104 years; the Moon is still used in the farmer's almanac, and by women
+  who follow their cycle beside hers; the year of the world is Jason Breshears's; and the
+  work on the lunation was started by Rudhyar, and is his influence. "Every calendar was
+  first counted from the Sun and the Moon" becomes "Calendars were first counted from
+  the sky". The Pulse of Life was held on 21 December and keeps its words.
+- **24 Dec 2026.** Ana: the 260 is not told as her own reading. It comes from Jason
+  Breshears, who gathered it from other scholars. His name is given, and no book until
+  she knows which one.
