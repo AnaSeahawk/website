@@ -115,7 +115,7 @@ slide("15:06 · Act II", "The place in the year", "Counted from 1º ♈︎", "fi
       '<p class="under">☉︎ Seven signs before ♏︎, then 10 more: <b>220º</b>. ☽︎ Two signs before ♊︎, then 13 more: <b>73º</b>.</p>')
 slide("15:06 · Act II", "The phase of the Moon", "From the Sun on to the Moon", "pair",
       g("the-phase-of-the-moon") +
-      '<p class="side">73 − 220 = −147<br>−147 + 360 = <b>213º</b><br><br>A full Moon.</p>')
+      '<p class="side">73 − 220 = −147<br>−147 + 360 = <b>213º</b><br><br>A Full Moon.</p>')
 slide("15:06 · Act II", "The working", "Ana’s birthday, every step; the same steps for any birthday", "table",
       g("an-example-entry-2"))
 slide("15:06 · Act II", "The date line", "Ana’s birthday: the year, the Sun, the Moon, and the phase", "moment",

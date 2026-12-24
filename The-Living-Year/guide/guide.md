@@ -141,7 +141,7 @@ The year of the world 5921; the Sun in the 1st degree of Aries; the Moon in the 
 The same by numbers: Moon 73º, Sun 220º. 73 − 220 = −147. −147 + 360 = 213º.
 :::
 
-A new Moon is 1º ♈︎ of the lunation. By the eight phases, 213º is a full Moon. [→ the eight phases](#the-eight-phases)
+A New Moon is 1º ♈︎ of the lunation. By the eight phases, 213º is a Full Moon. [→ the eight phases](#the-eight-phases)
 
 > “The Moon has no phases, really. It is the light of the Moon which varies and has phases; it varies because it is the expression of the relationship between the Sun and Moon.”
 >
@@ -322,7 +322,7 @@ South of the equator a chart is drawn the same way, east on the left; there the 
 Any day can be written. A few stand at the turns of the year, and keep the journal in step with the sky.
 
 1.  **The four turns.** The Sun enters Aries, Cancer, Libra and Capricorn: the turns of the wave, and the first day of each quarter.
-2.  **The new Moon.** Sun and Moon in the same degree, 1º ♈︎ of the lunation. Each lunation begins here.
+2.  **The New Moon.** Sun and Moon in the same degree, 1º ♈︎ of the lunation. Each lunation begins here.
 3.  **The solar return.** Each year the Sun returns to the exact longitude it held at birth, to the degree and minute. That solar return is a personal new year, and a good day for an entry.
 
 ### From Capricorn · 5920
@@ -355,7 +355,7 @@ There is no first day to wait for. The year is already turning, and it is entere
 
 The Living Year continues at anaseahawk.com, in the Circles of each quarter.
 
-At each new Moon, a short letter follows this guide, with what the lunation brings.
+At each New Moon, a short letter follows this guide, with what the lunation brings.
 
 *The sky is our timekeeper.*
 

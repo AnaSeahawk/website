@@ -26,7 +26,7 @@ More terms are in the [Dictionary](../Dictionary/).
 
 ## A record
 
-A record opens with its date and its sky: the Sun and the Moon by degree and sign, and how far the Moon has moved from the Sun since the new Moon, with the name of the phase. Then come what went into the still, what came out, and what the meters read.
+A record opens with its date and its sky: the Sun and the Moon by degree and sign, and how far the Moon has moved from the Sun since the New Moon, with the name of the phase. Then come what went into the still, what came out, and what the meters read.
 
 - **pH.** Acid below 7, alkaline above.
 - **Conductivity.** How much is dissolved in the water, in µS/cm or mS/cm. 1 mS/cm is 1,000 µS/cm.

@@ -327,7 +327,7 @@ and the booking; dates are announced at least a week ahead.
 *(cards, each with its card line; every button reads "Details →" and leads to the Circle's own page, never straight to booking)*
 
 The Circles are kept in True Time, by the Sun and Moon. Between Circles: the
-free Soli Lunar Guide, and a letter at each new moon with the Circles ahead.
+free Soli Lunar Guide, and a letter at each New Moon with the Circles ahead.
 
 ---
 
@@ -427,7 +427,7 @@ the lunation.
 4. Its card where it belongs, with "Details →" to its page: anaseahawk.com
    Conversations "Circles ahead" (and The Living Year if it is one); Mother
    Spirit Gatherings and home if it belongs there.
-5. Announced at least a week ahead, here and in the new-moon letter.
+5. Announced at least a week ahead, here and in the New Moon letter.
 
 **When it has been held:**
 
@@ -469,7 +469,7 @@ the lunation.
 ## 11. Circles in series
 
 *Appears: each series page; The Living Year ("Circles in series"); the
-new-moon letter that announces a series.*
+New Moon letter that announces a series.*
 
 Circles come in **series**. A series follows what the sky offers: it begins
 when it is ready, and may open in one quarter of the Sun's year and close in

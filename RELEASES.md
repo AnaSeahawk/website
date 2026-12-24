@@ -16,6 +16,9 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**24 Dec · Capitals for the Moon.** New Moon and Full Moon take capitals across
+the site and in the guide's A5 edition, printed again. Quotations keep their own.
+
 **24 Dec · The Phoenix brought up to date.** Ana's 136th passage, 19 December
 2026, is now told in the past, and the next is named: 6 May 2027, at 16º Taurus.
 

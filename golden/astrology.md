@@ -121,13 +121,13 @@ The word *month* comes from the Moon, and both of them have one.
 
 | | The Sun's month | The Moon's month |
 |---|---|---|
-| What it is | one sign, thirty degrees of the Sun's path | the lunation, from new Moon to new Moon |
+| What it is | one sign, thirty degrees of the Sun's path | the lunation, from New Moon to New Moon |
 | How long | about 29½ days in Capricorn, about 31½ in Cancer | about 29.3 to 29.8 days, 29.53 on average |
 | In the year | twelve, exactly | twelve, and about eleven days over |
 | We call it | **the month** | **the lunation** |
 
 **They vary, and each keeps its own measure.** Twelve lunations make about 354 days,
-eleven fewer than the Sun's year. So the two drift: each year the new Moons fall about
+eleven fewer than the Sun's year. So the two drift: each year the New Moons fall about
 eleven degrees earlier in the signs. After about nineteen years the Sun and the Moon come round to
 the same degrees together. They are always in relationship, and the relationship is
 always changing.
@@ -217,7 +217,7 @@ gives the Moon to the minute finds the time to within about two minutes.
 
 ## 9. The lunation
 
-A lunation runs from new Moon to new Moon, about 29½ days, measured from the Sun on
+A lunation runs from New Moon to New Moon, about 29½ days, measured from the Sun on
 to the Moon. It has eight phases.
 
 | Phase | Degrees | Its word |
@@ -231,7 +231,7 @@ to the Moon. It has eight phases.
 | Last quarter | 271º–315º | reorientation |
 | Balsamic | 316º–360º | distillation |
 
-**The zodiac of the lunation** is the same twelve signs, begun again at each new
+**The zodiac of the lunation** is the same twelve signs, begun again at each New
 Moon. It answers another question. The Moon's sign in the sky says where the Moon
 stands. The sign of the lunation says how far the Moon has come from the Sun. It
 closes the *Today* line on the website; a written date line stops at the phase.
@@ -241,17 +241,17 @@ relationship to the Sun, seen from the Earth. He divided it into eight phases, a
 began to read it as a zodiac of its own. The Soli Lunar Guide carries that beginning
 further, sign by sign. Its words for the twelve signs stay in the guide.
 
-**Eclipses** come at a new or a full Moon. The page names one where
+**Eclipses** come at a New or a Full Moon. The page names one where
 it falls.
 
-**Four turns in a lunation.** The new Moon, the first quarter, the full Moon and the
+**Four turns in a lunation.** The New Moon, the first quarter, the Full Moon and the
 last quarter open its Aries, Cancer, Libra and Capricorn, as the Sun's four turns
 open the year.
 
 ## 10. How it is drawn
 
-- **Circles run counter-clockwise,** like a chart: Aries or the new Moon at the
-  left, Cancer or the first quarter at the bottom, Libra or the full Moon at the
+- **Circles run counter-clockwise,** like a chart: Aries or the New Moon at the
+  left, Cancer or the first quarter at the bottom, Libra or the Full Moon at the
   right, Capricorn or the last quarter at the top.
 - **Only the daily turning of the sky runs clockwise,** and the drawing says so.
 - **A sign wears the colour of its element.** A quarter wears the colour of the
@@ -266,11 +266,12 @@ open the year.
 | the Sun and the Moon, as seen from the Earth | the Earth going round the Sun |
 | rise and set | fall, or sink |
 | they vary; they drift; each keeps its own measure | they wobble |
-| the lunation, for new Moon to new Moon | the month (a month is one sign of the Sun) |
+| New Moon and Full Moon, with capitals; first quarter and last quarter without | new moon, new Moon |
+| the lunation, for New Moon to New Moon | the month (a month is one sign of the Sun) |
 | the Moon sets the lunations | the Moon sets the months |
 | Universal Time, and the zone by its name (CST, UTC−6) | a city's time |
 
-**A moment in the sky is felt for days.** A full Moon is felt before it comes and
+**A moment in the sky is felt for days.** A Full Moon is felt before it comes and
 after. So a Circle names its sky, and isn't timed to the minute of it. Its card says
 "the Libra Moon comes to her last quarter", not "half an hour after the Circle".
 
@@ -278,7 +279,7 @@ after. So a Circle names its sky, and isn't timed to the minute of it. Its card 
 
 | Page | What it holds |
 |---|---|
-| The Living Year | the year as a wave, the quarters and new Moons with their times |
+| The Living Year | the year as a wave, the quarters and New Moons with their times |
 | A Soli Lunar Guide | everything here at full length, with a worked example and a worksheet |
 | True Time | why a page is dated this way, and the Circle that teaches it |
 | The True Calendar | the wheel for any moment, in any year |
@@ -294,7 +295,7 @@ A Circle already held keeps its page as it was on the day.
 
 On 24 December 2026 every page that speaks of the sky was read, and these were worked
 out afresh with the Swiss Ephemeris: the date lines of all nine Circles, the Pulse of
-Life and its planets, the birth chart in the guide, the four turns and the new Moons
+Life and its planets, the birth chart in the guide, the four turns and the New Moons
 from March 2026 to March 2028, the points of the Phoenix, and the dates on the jars
 and the first two runs. All of them held but two, put right
 the same day: 10º ♏︎ in the guide's worked example, which ran from the afternoon of
@@ -303,10 +304,7 @@ when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
 
 ## 14. Still to settle
 
-**For Ana to choose:**
-
-- **New Moon or new Moon.** The website mostly writes New Moon and Full Moon, and in
-  some places new Moon or new moon. One way would be better.
+Nothing is waiting. Ana has yet to read this document through.
 
 ## Decisions
 
@@ -334,3 +332,5 @@ when the Moon was in 5º ♈︎ from 10:53 to 12:35 UT.
   have to be so accurate."
 - **24 Dec 2026.** The Phoenix turns 19 December 2026 to the past and names the next
   passage, 6 May 2027.
+- **24 Dec 2026.** Ana: New Moon and Full Moon take capitals everywhere. In the date
+  line the phase stays small: *1º new*, *197º full*. Quotations keep their own.

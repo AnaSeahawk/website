@@ -68,7 +68,7 @@ The *Ḍāmara Tantra* gives a beginning. The practitioner rises early, when thr
 
 It asked for willingness.
 
-My own beginning came on an April afternoon in Luang Prabang, two days after the new moon. The story is told in [*Beginning with the Body's Own Waters*](/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html).
+My own beginning came on an April afternoon in Luang Prabang, two days after the New Moon. The story is told in [*Beginning with the Body's Own Waters*](/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html).
 
 ## IV. Many Ways of Arriving
 

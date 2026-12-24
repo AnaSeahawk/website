@@ -1,5 +1,5 @@
 """The Living Year wave: the Sun's year as a wave, from Aries to Aries, with its
-new moons (each with the Sun's place) and the Circles pinned where the Sun
+New Moons (each with the Sun's place) and the Circles pinned where the Sun
 stands on their day.
 
 Run:  python3 tools/living-year/wave.py 5920
@@ -66,7 +66,7 @@ def Y(lon): return 210 - 120 * math.sin(math.radians(lon))
 
 
 def svg(d, am):
-    out = [f'<svg class="wave" viewBox="0 0 760 490" role="img" aria-label="The Sun\'s year {am}, from Aries in March 2026 to Aries in March 2027, drawn as a wave: the Sun travels north to Cancer, crosses the equator southbound at Libra, and reaches its furthest south at Capricorn. Twelve new moons are marked along it, each with the Sun\'s place, and the Circles of the year are pinned where the Sun stands on their day: The Pulse of Life as the Sun enters Capricorn, and the nine Circles of From Plant to Body from Capricorn into Pisces.">']
+    out = [f'<svg class="wave" viewBox="0 0 760 490" role="img" aria-label="The Sun\'s year {am}, from Aries in March 2026 to Aries in March 2027, drawn as a wave: the Sun travels north to Cancer, crosses the equator southbound at Libra, and reaches its furthest south at Capricorn. Twelve New Moons are marked along it, each with the Sun\'s place, and the Circles of the year are pinned where the Sun stands on their day: The Pulse of Life as the Sun enters Capricorn, and the nine Circles of From Plant to Body from Capricorn into Pisces.">']
     for i in range(12):
         a, b = i * 30, i * 30 + 30
         pts = [(X(l), Y(l)) for l in [a + k * 2 for k in range(16)]]
@@ -88,12 +88,12 @@ def svg(d, am):
         x, y = X(g), Y(g)
         y0, y1 = (min(y, 210) - 16 if g in (0, 180, 360) else min(y, 210) - 12), (max(y, 210) + 16 if g in (0, 180, 360) else max(y, 210) + 12)
         out.append(f'<line class="w-gate" x1="{x:.1f}" y1="{y0:.1f}" x2="{x:.1f}" y2="{y1:.1f}"/>')
-    # new moons, each with its date and the Sun's place
+    # New Moons, each with its date and the Sun's place
     for n in d["news"]:
         lon = n["sun"]
         x, y = X(lon), Y(lon)
         t = utc(n["t"])
-        tip = f'<title>New moon {t.day} {t.strftime("%B")} · {place(lon)}{" · " + n["ecl"] + " eclipse" if n["ecl"] else ""}</title>'
+        tip = f'<title>New Moon {t.day} {t.strftime("%B")} · {place(lon)}{" · " + n["ecl"] + " eclipse" if n["ecl"] else ""}</title>'
         if n["ecl"]:
             out.append(f'<circle class="v-ecl" cx="{x:.1f}" cy="{y:.1f}" r="9"/>')
         out.append(f'<circle class="v-moon" cx="{x:.1f}" cy="{y:.1f}" r="5.5">{tip}</circle>')
@@ -156,8 +156,8 @@ def table(d):
         rows.append(f'<tr><th scope="row">From {names[deg]}</th><td>{t.day} {t.strftime("%B %Y")}, {t.strftime("%H:%M")}'
                     f'<small>Sun enters {names[deg]}</small><span class="sky-line sky-at" data-sky-at="{t.strftime("%Y-%m-%dT%H:%M:%SZ")}" hidden></span></td><td>{cells}</td></tr>')
     t1 = utc(d["t1"])
-    return ('<details class="sources-fold">\n<summary>The quarters and new moons, in Universal Time</summary>\n<div class="sources-fold__body">\n'
-            '<div class="year-table-box"><table class="year-table">\n<thead><tr><th scope="col">Quarter</th><th scope="col">Opens</th><th scope="col">New moons</th></tr></thead>\n<tbody>\n'
+    return ('<details class="sources-fold">\n<summary>The quarters and New Moons, in Universal Time</summary>\n<div class="sources-fold__body">\n'
+            '<div class="year-table-box"><table class="year-table">\n<thead><tr><th scope="col">Quarter</th><th scope="col">Opens</th><th scope="col">New Moons</th></tr></thead>\n<tbody>\n'
             + "\n".join(rows) + "\n</tbody></table></div>\n"
             f'<p class="wave-caption">The Sun returns to Aries on {t1.day} {t1.strftime("%B %Y")}, at {t1.strftime("%H:%M")}. Dates and times are in Universal Time. Ana travels, and the Circles come from wherever the year finds her, so no single place sets the clock. Each Circle is listed in Universal Time and in the reader’s own time.</p>\n'
             "</div>\n</details>")
@@ -167,8 +167,8 @@ if __name__ == "__main__":
     am = int(sys.argv[1]) if len(sys.argv) > 1 else 5920
     d = ephem(am)
     print('<div class="wavebox">' + svg(d, am) + "</div>")
-    print('<p class="wave-key"><span><span class="km km-moon">●</span> New moon, with its date and the Sun’s place</span>'
-          '<span><span class="km km-ecl">◌</span> An eclipse at the new moon</span>'
+    print('<p class="wave-key"><span><span class="km km-moon">●</span> New Moon, with its date and the Sun’s place</span>'
+          '<span><span class="km km-ecl">◌</span> An eclipse at the New Moon</span>'
           '<span class="k-learn"><span class="km">◯</span> Interactive Learning Circle</span>'
           '<span class="k-share"><span class="km">◇</span> Sharing Circle</span>'
           '<span class="wave-key-el">A Circle’s dot wears the element of the Sun’s sign.</span></p>')
