@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**24 Dec · Where this year begins.** The Soli Lunar Guide no longer says that Anno Mundi
+begins in Aries, as if every count did. It says: *here* it begins when the Sun enters
+Aries. The A5 edition is printed again (48 pages). The reason is in
+`golden/astrology.md`, section 8.
+
 **24 Dec · Where the count comes from.** Four statements were traced to their sources
 with Ana. The Living Year, The True Calendar and True Time now say calendars were first
 counted from the sky, with Venus and the stars beside the Sun and the Moon. True Time

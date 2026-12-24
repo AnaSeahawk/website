@@ -74,7 +74,7 @@ Around midday the figure stands upright along the meridian; at other hours it le
 
 ### The year of the world
 
-Anno Mundi, the year of the world, begins when the Sun enters Aries and runs the full circle back to Aries.
+Anno Mundi is the year of the world. Here it begins when the Sun enters Aries, and runs the full circle back to Aries.
 
 ::: {.t .stack}
 | | |
