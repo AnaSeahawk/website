@@ -88,13 +88,13 @@ Anno Mundi, the year of the world, begins when the Sun enters Aries and runs the
 
 ### The date line
 
-At the head of each entry, one line: the year, the Sun, the Moon.
+At the head of each entry, one line: the year, the Sun, the Moon and the lunation.
 
 ::: dateline
-5921 · ☉︎ 1º ♈︎ – ☽︎ 9º ♍︎
+5921 · ☉︎ 1º ♈︎ – ☽︎ 9º ♍︎ · 159º gibbous
 :::
 
-The year of the world 5921; the Sun in the 1st degree of Aries; the Moon in the 9th degree of Virgo. The opening of the coming year, when the Sun enters Aries: 20 March 2027, 20:24 UT.
+The year of the world 5921; the Sun in the 1st degree of Aries; the Moon in the 9th degree of Virgo; the 159th degree of the lunation, gibbous. The opening of the coming year, when the Sun enters Aries: 20 March 2027, 20:24 UT.
 
 ::: {.t .glyphs}
 | | |
@@ -210,12 +210,12 @@ The Sun goes once round the zodiac in a year, so its position says where the mom
 
 Read to the second, the Sun alone is a whole clock: the day, the part of the day, the half-minute. A slow one, its finer marks hard to see by eye.
 
-### ☽︎ The Moon, the hand of the month and of the hours
+### ☽︎ The Moon, the hand of the lunation and of the hours
 
-The Moon goes round the same zodiac in about 27⅓ days, some thirteen times faster than the Sun. Its position says where the moment sits in the month, and divides each day far more finely.
+The Moon goes round the same zodiac in about 27⅓ days, some thirteen times faster than the Sun. Its distance from the Sun says where the moment sits in the lunation, and its own degrees divide each day far more finely.
 
 1.  **Its sign** gives about two and a quarter days.
-2.  **Its degree** gives about two hours. The Moon crosses 12 to 13 degrees each day, so its degrees divide the day much as the old double hours did.
+2.  **Its degree** gives about two hours. The Moon crosses 12 to 15 degrees each day, so its degrees divide the day much as the old double hours did.
 3.  **Its minute** gives about two minutes.
 4.  **Its second** gives about two seconds.
 
@@ -241,7 +241,7 @@ The pace is never quite even. The Sun travels fastest in early January, when it 
 ### As the Sun enters Capricorn
 
 ::: dateline
-5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎
+5920 · ☉︎ 1º ♑︎ – ☽︎ 30º ♉︎ · 150º gibbous
 :::
 
 21 December 2026. The Sun reaches 0°00′00″ Capricorn, its first instant in the sign: 1º ♑︎. The Moon stands at 29°00′01″ Taurus, one second into its last degree: 30º ♉︎. From the Sun on to the Moon is 149°00′01″, the 150th degree of the lunation: 150º, gibbous. [→ the eight phases](#the-eight-phases)
@@ -274,7 +274,7 @@ Most charts give positions to the minute, so the Moon returns a birth time to wi
 | Given | The moment |
 |:--|:--|
 | 5868 | 1974 |
-| ☉︎ 10º ♏︎ | 2 November |
+| ☉︎ 10º ♏︎ | 1:36 pm on 1 November to 1:35 pm on 2 November |
 | ☽︎ 13º ♊︎ | 9:36 to 11:21 am |
 | ☉︎ 9°52′ ♏︎ | 10:23 to 10:47 am |
 | ☽︎ 12°32′ ♊︎ | 10:32 to 10:34 am |
