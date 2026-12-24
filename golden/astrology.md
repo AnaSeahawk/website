@@ -93,6 +93,20 @@ Two lengths of time are read from the line, though neither has a mark of its own
 | a degree | a day and a night | about 2 hours |
 | a minute | about 24 minutes | about 2 minutes |
 
+**Written out,** a place in the zodiac looks like this, as a chart gives it at the
+first instant of Capricorn: 00° 00′ 00″ ♑︎. The degree counts from 00 to 29, the
+minute and the second from 00 to 59. The guide shows it as a drawing, one for the
+Sun and one for the Moon, because these are easily taken for the minutes and seconds
+of a clock. They are parts of a degree, not of an hour.
+
+**The circle had them first.** The astronomers of Babylon counted in sixties.
+Ptolemy, in the second century, divided the degree into sixty and into sixty again.
+In Latin these were the *pars minuta prima*, the first small part, and the *pars
+minuta secunda*, the second small part. Centuries later the hour was divided the same
+way and took the same names. (Scientific American, "Why is a minute divided into 60
+seconds, an hour into 60 minutes, yet there are only 24 hours in a day?"; Live
+Science, "Keeping Time: Why 60 Minutes?")
+
 The Sun says which day. The Moon says when within it. The year of the world says
 which round it is.
 
@@ -299,6 +313,8 @@ The guide's own tables were right.
   the months. Both become the lunation.
 - Three date lines, two in the guide and one on True Time, stop before the lunation.
 - The Living Year and The True Calendar each gain a few words on why.
+- The guide gains two drawings of a place written out, and a short note on where the
+  words minute and second come from.
 - The guide's note on the two cycles says plainly how the Sun's month and the
   lunation differ.
 
@@ -328,3 +344,6 @@ The guide's own tables were right.
 - **24 Dec 2026.** Ana, reading the corrections: the Sun's sign is the month, and the
   Moon sets the lunation, which is a month too. Each cycle is its own, they vary, and
   this is said openly. *Drift* is an accurate word for it. *Wobble* is not used.
+- **24 Dec 2026.** Ana: the degree, the minute and the second are drawn out in zeros,
+  so nobody confuses them with the clock, and so people see where the clock's own
+  minutes and seconds came from.
