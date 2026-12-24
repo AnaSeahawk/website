@@ -55,7 +55,7 @@ Around midday the figure stands upright along the meridian; at other hours it le
 
 ### The date
 
-1.  **The Sun.** Its sign and degree. The year begins at 1º ♈︎. The Sun moves about one degree a day and stands in each degree once a year, so its degree names the day.
+1.  **The Sun.** Its sign and degree. The year begins at 1º ♈︎. The Sun moves about one degree in a day and a night, and stands in each degree once a year, so its degree names the day.
 2.  **The Moon.** Its sign and degree, then its phase. The Moon moves about thirteen degrees a day, one degree in about two hours, so its degree settles the day and holds the hour. The phase follows from the Sun and Moon together. [→ degrees, minutes and seconds](#one-clock-two-hands)
 3.  **The year.** Anno Mundi, the common year, or both. It names which passage of the Sun through that degree is meant. [→ the year of the world](#the-year-and-the-date-line)
 4.  **The place.** Latitude and longitude. Written once, and again after a move. The sky gives one moment for the whole Earth; the place turns it into a local day and hour.
@@ -204,8 +204,8 @@ The Sun and the Moon together are one clock with two hands: the Sun the slow han
 The Sun goes once round the zodiac in a year, so its position says where the moment sits in the year.
 
 1.  **Its sign** gives the month and the quarter: which part of the wave, how long the light, whether the days lengthen or shorten.
-2.  **Its degree** gives the day. The Sun moves about one degree a day, so each degree is one day of the year. 1º ♑︎ is the first day of the quarter from Capricorn, whatever the calendar calls it.
-3.  **Its minute** gives about 24 minutes of that day. Sixty minutes make the degree, and sixty times 24 minutes make the day.
+2.  **Its degree** gives a day and a night. The Sun moves about one degree from one sunrise to the next, so each degree is one day and night of the year. 1º ♑︎ is the first day of the quarter from Capricorn, whatever the calendar calls it.
+3.  **Its minute** gives about 24 minutes of it. Sixty minutes make the degree, and sixty times 24 minutes make the day and night.
 4.  **Its second** gives about 24 seconds.
 
 Read to the second, the Sun alone is a whole clock: the day, the part of the day, the half-minute. A slow one, its finer marks hard to see by eye.
@@ -223,7 +223,7 @@ The Moon goes round the same zodiac in about 27⅓ days, some thirteen times fas
 | | ☉︎ The Sun | ☽︎ The Moon |
 |:--|:--|:--|
 | a sign · 30° | a month | about 2¼ days |
-| a degree · 1° | a day | about 2 hours |
+| a degree · 1° | a day and a night | about 2 hours |
 | a minute · 1′ | about 24 minutes | about 2 minutes |
 | a second · 1″ | about 24 seconds | about 2 seconds |
 :::
@@ -234,7 +234,7 @@ The pace is never quite even. The Sun travels fastest in early January, when it 
 
 ### What they give together
 
-1.  **The Sun says which day; the Moon says when within it.** One Sun degree lasts a day, and in that day the Moon crosses about a dozen of its own: each one a stretch of two hours inside the Sun’s day.
+1.  **The Sun says which day; the Moon says when within it.** One Sun degree lasts a day and a night, and in that time the Moon crosses about a dozen of its own: each one a stretch of about two hours.
 2.  **The distance between them is the lunation.** The Moon less the Sun gives the phase. Neither hand gives it alone; it is their relationship. [→ the eight phases](#the-eight-phases)
 3.  **The year of the world settles which round it is.** The same Sun degree comes back every year. The same Sun degree with the same Moon degree comes back together only about every nineteen years. The year at the head of the date line names which return this is.
 
