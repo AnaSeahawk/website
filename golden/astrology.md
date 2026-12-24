@@ -452,3 +452,6 @@ the signs.
   the wedding day of Thomas and Rebecca Vaughan, from the first Circle.
 - **24 Dec 2026.** Ana: the sidereal zodiac is a confusion, which took useful notes of the
   fixed stars for the signs themselves. The reasons are given in section 5.
+- **24 Dec 2026.** Ana: the first Circle now has three rings, the day and night, the
+  lunation and the year, because each can be seen in the sky. The week can't, and the
+  quarter is already in the year.
