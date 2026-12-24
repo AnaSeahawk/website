@@ -281,6 +281,11 @@ its longest day. A page about the light says which.
   2815 BCE, and the rule above gives the same. Other counts called Anno Mundi begin in
   other years; the Hebrew count begins in 3761 BCE. The Phoenix names him. The guide
   does not, by Ana's choice.
+- **Why it begins in Aries.** That is where the Sun's own circle begins. It is the way
+  this archive keeps the count, and it isn't true of every Anno Mundi: the Hebrew year
+  begins in the autumn, and the Byzantine year began on 1 September. So it is said as
+  *this year begins when the Sun enters Aries*, never *Anno Mundi begins in Aries*. In
+  2027 that is 20 March, and the year becomes 5921.
 - **The place** is written once at the front of a notebook, and again after a move.
 - **The order never changes:** the year, the Sun, the Moon, the lunation and its
   phase. The line is not finished without the lunation (`circles.md`, section 10).
@@ -394,12 +399,13 @@ checked separately, in published sources:
 | sowing and harvest by the Moon | The Old Farmer's Almanac |
 | women's cycles and the Moon's meet for a while, then part | Helfrich-Förster and others, *Science Advances*, 2021: the records of 22 women, some as long as 32 years |
 | the soli-lunar cycle and its eight phases | Dane Rudhyar, *The Lunation Cycle* |
-| the year of the world | Jason Breshears, Archaix |
+| the year of the world | Jason Breshears, Archaix. A list of his from 31 January 2025, quoted in Trance Blackman's article *Calendars*, gives 2025 as 5919: 2025 and 3894 |
+| the first days of the Hebrew and Byzantine years | general histories of Anno Mundi |
 
 **Ana's own,** and not a matter for checking: the words for the phases, the stage of the
 work given to each quarter, the twelve signs of the lunation, the nakṣatras
-counted from Aries, and the reading of the sidereal zodiac as field notes mistaken for
-the signs.
+counted from Aries, the beginning of the year of the world at Aries, and the reading of
+the sidereal zodiac as field notes mistaken for the signs.
 
 ## 14. Still to settle
 
@@ -407,6 +413,9 @@ the signs.
   flowers. No source for it has been found yet.
 - **The book.** Which of Jason Breshears's books holds the 260 and Venus. Ana is looking
   for her copies.
+- **The year at Aries.** Whether Jason Breshears begins his count there too. No line of
+  his own has been found that says so, and the list above gave 5919 while it was still
+  January.
 - Ana has yet to read this document through.
 
 ## Decisions
@@ -455,3 +464,6 @@ the signs.
 - **24 Dec 2026.** Ana: the first Circle now has three rings, the day and night, the
   lunation and the year, because each can be seen in the sky. The week can't, and the
   quarter is already in the year.
+- **24 Dec 2026.** Ana asked whether the year of the world really begins in Aries. The
+  number was found in Jason Breshears's own list. The beginning at Aries is this
+  archive's way of keeping it, and section 8 now says so.
