@@ -24,7 +24,7 @@ The Living Year offers a timeless way of keeping a journal — one that records 
 [[part: the-year-drawn-as-a-wave]]
 
 ::: aside
-**Two linked cycles.** The tropical solar year lasts about 365.24 days. The New Moon–to–New Moon cycle lasts about 29.53 days, which gives about 12.37 lunations in a solar year. Their starting points do not meet in a fixed arrangement. Both cycles recur while the relationship between them keeps changing, a continuing dance.
+**Two cycles, each its own.** The Sun's month is one sign of its path. It lasts about 29½ days in Capricorn, where the Sun moves quickest, and about 31½ in Cancer. The Moon's month is the lunation, from New Moon to New Moon: 29.53 days on average, a few hours longer or shorter each time. Each keeps its own measure. Twelve lunations make about 354 days, eleven fewer than the Sun's year of 365.24, so each year the New Moons fall about eleven degrees earlier in the signs. After nineteen years the Sun and the Moon come round together again. They are always in relationship, and the relationship is always changing, a continuing dance.
 :::
 
 ## One quarter, closer
