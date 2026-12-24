@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**24 Dec · To watch again.** From Plant to Body says near the top that the
+replay of a Learning Circle stays for everyone who books, Speak or Watch, and
+that Sharing Circles have no replay. Ana chose one booking over asking studio
+guests to book Watch as well.
+
 **23 Dec · The Today line carries the zodiac of the lunation.** After the Sun,
 the Moon and the phase comes the lunation's own sign, as in the guide and the
 True Calendar: 180º gibbous · 30º ♍︎. Ana asked for the Moon's zodiac position;

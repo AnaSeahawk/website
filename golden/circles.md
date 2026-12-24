@@ -1,7 +1,7 @@
 ---
 title: "Circles: a Golden Document"
 status: working master
-updated: 2026-12-23
+updated: 2026-12-24
 serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
   - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/
@@ -181,7 +181,9 @@ stream with its chat, booked on the second account (display name Ana Seahawk;
 `hideOrganizerEmail` on), each booking carrying the unlisted link. The chat is
 seen by everyone watching. The replay stays for those who booked: a week later
 the movement's Sharing Circle follows, and anyone who missed the live has time
-to watch it first. The stream stays on YouTube and
+to watch it first. A Speak booking carries the replay link too (24 December 2026), in the
+guest's calendar invite and never in the public description, with a word to keep
+it closed during the Circle, because its sound would echo. The stream stays on YouTube and
 becomes part of the record, and of what is shared from it. The slides are
 shared from StreamYard. In the Overture Ana names how to speak unseen: camera
 off, or a word in the chat to be taken off the stage.
@@ -379,7 +381,8 @@ How it is held: <link to #held-sharing or #held>
   Interactive Learning Circle, Speak (main account):
   Speak · one of three seats with the hosts in the studio. The Circle is held in
   StreamYard and streamed live, unlisted, on the Mother Spirit YouTube channel;
-  the studio link comes with this booking. Others watch the stream and write in
+  the studio link comes with this booking, and so does the replay link. Others
+  watch the stream and write in
   its chat, which everyone watching can see.
   Streamed live on YouTube, and kept there; the stream, and clips cut from it,
   may be shared. Those on the stage are seen and heard in it. To speak without
@@ -525,6 +528,9 @@ in a Golden Document now in draft: **A Series in Circles**.
 
 ## Decisions
 
+- **24 Dec 2026.** The replay link goes to everyone who books a Learning Circle,
+  Speak and Watch alike, so no one needs to book both. The series page says so
+  near the top, under "To watch again", and says Sharing Circles have no replay.
 - **23 Dec 2026, later.** This document and the pages brought into step (Ana, going
   through them one by one). Each kind of Circle has its own recording line.
   Speak and Watch are named where a Learning Circle is explained; "never booked"
