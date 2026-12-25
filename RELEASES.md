@@ -16,6 +16,13 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**25 Dec · One English for each verse.** Three Caraka verses were told in two ways; Ana
+chose one for each, and it now stands on every page (*The Spoken Word*, *The Art of Being
+in Relationship*, *The Classical Foundations*). *The Art of Being in Relationship* gains
+its missing close versions. In *The Conditions of Transformation* the verse opens as a
+drop-down, and the stray marks are gone. Two line joins are mended. Every verse is in
+`golden/verses.md`, and `tools/verses.py` finds all 70 the same on every page.
+
 **25 Dec · Rome's fullers.** The Sanctuary, in English and Spanish, no longer says that
 the fullers set out jars to gather urine. Nothing found shows that they did (Miko Flohr,
 *Fulling*). It says they washed cloth with aged urine, and that Vespasian put a tax on

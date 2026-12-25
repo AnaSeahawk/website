@@ -1,7 +1,7 @@
 ---
 title: "The Verses: a Golden Document"
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 serves:
   - anaseahawk.com: every classical verse, in Āyurveda, the essays, Sovereign Biophysics, The Living Year and home
   - mother-spirit.com: the verses on home and About
@@ -49,23 +49,7 @@ source.
 
 ## 3. Waiting for Ana
 
-**Repairs to the pages**, ready to make:
-
-- *The Spoken Word* takes the chosen English for 25.46, with its close version.
-- *The Art of Being in Relationship* takes the chosen English for 1.42, with its
-  close version.
-- *The Classical Foundations* takes the chosen English for 1.99, with its close
-  version.
-- *The Conditions of Transformation*: the drop-down for 25.46 never opened, and
-  stray marks (`:::`) show on the page. It becomes a proper drop-down.
-- *The Classical Foundations*, passage 4: the second line of the IAST begins one
-  word late. It breaks after *śarīrendriyasattvātma-*, where the voice does.
-- *The Art of Being in Relationship*, Ṛgveda 10.18.3: the script and the IAST
-  join the first two lines differently. The script follows the IAST.
-
-**Five close versions** are missing in *The Art of Being in Relationship*. They
-are offered below, each marked. (1.42 has one already, in *The Classical
-Foundations*.)
+Nothing now. Each verse has one English on every page.
 
 ## 4. The verses that return
 
@@ -1403,3 +1387,6 @@ change goes into the draft as well as the page.
 - **25 Dec 2026.** Caraka, Śārīrasthāna 1.99 keeps one English on every page:
   "A view fixed unevenly on what lasts and what passes…" Ana chose it. Its close
   version keeps the uneven and the even too.
+- **25 Dec 2026.** Five close versions, made from the Sanskrit, join *The Art of
+  Being in Relationship*: Ṛgveda 10.16.3, 10.18.3 and 10.191.4, Gītā 2.11, and
+  Caraka, Sūtrasthāna 7.28. Ana saw them in the preview: "Make them live."
