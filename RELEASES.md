@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**25 Dec · Rome's fullers.** The Sanctuary, in English and Spanish, no longer says that
+the fullers set out jars to gather urine. Nothing found shows that they did (Miko Flohr,
+*Fulling*). It says they washed cloth with aged urine, and that Vespasian put a tax on
+urine. The same line is corrected in the source of the Amaroli Protocols, which is not
+served. Only that sentence was changed, by hand, in the two pages. `tools/sanctuary/build.py`
+is older than they are: after it, `tools/site_frame.py` puts the link preview back, but the
+Privacy link in the footer has to be put back by hand.
+
 **24 Dec · Where this year begins.** The Soli Lunar Guide no longer says that Anno Mundi
 begins in Aries, as if every count did. It says: *here* it begins when the Sun enters
 Aries. The A5 edition is printed again (48 pages). The reason is in

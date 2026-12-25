@@ -99,7 +99,7 @@ External orientations are understood as extensions of the same field. Fresh or a
 The practice does not end at the body. Aged, syphoned material has documented historical application in household and agricultural contexts. The ammonia produced during fermentation is the active agent — a natural solvent, disinfectant, and cleaner that predates synthetic alternatives by millennia.
 
 **Laundry**
-Aged shivambu used as a laundry agent is among the oldest recorded applications. The Romans collected aged urine in public vessels specifically for use in fulling and laundering cloth — the ammonia lifts oils and soiling from fabric without damaging fibre. This practice continued through medieval Europe and across many other traditions. The application is straightforward: aged, syphoned material used directly in the wash.
+Aged shivambu used as a laundry agent is among the oldest recorded applications. Roman fullers used aged urine, along with fuller's earth, to clean and finish cloth — the ammonia lifts oils and soiling from fabric without damaging fibre. This practice continued through medieval Europe and across many other traditions. The application is straightforward: aged, syphoned material used directly in the wash.
 
 **General Cleaning**
 Windows, surfaces, and general household cleaning. The same solvent properties that make it effective in laundry make it effective here. No dilution formula is offered — this is a practice of direct observation and adjustment.
