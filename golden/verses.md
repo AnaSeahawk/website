@@ -105,7 +105,7 @@ Foundations*.)
 >
 > Let the eye go to the sun, the breath to the wind. Go to sky and to earth, as is right. Or go to the waters, if your place is there. Take root among the plants with your limbs.
 
-*Close to the Sanskrit:* Let the eye go to the sun, the breath (*ātmā*) to the wind; go to heaven and to earth according to *dharma*. Or go to the waters, if that is good for you there. Stand firm among the plants with your limbs. *(offered 24 Dec, not on the page yet)*
+*Close to the Sanskrit:* Let the eye go to the sun, the breath (*ātmā*) to the wind; go to heaven and to earth according to *dharma*. Or go to the waters, if that is good for you there. Stand firm among the plants with your limbs.
 
 **Where:** [The Art of Being in Relationship](/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html)
 
@@ -123,7 +123,7 @@ Foundations*.)
 >
 > These living ones have turned back from the dead. Our calling to the gods today has been blessed. We have gone forward to dance and to laughter, carrying our life further on.
 
-*Close to the Sanskrit:* These living ones have turned away from the dead; our calling to the gods has been auspicious today. We have gone forward to dancing and to laughter, taking on a longer, further-reaching life. *(offered 24 Dec, not on the page yet)*
+*Close to the Sanskrit:* These living ones have turned away from the dead; our calling to the gods has been auspicious today. We have gone forward to dancing and to laughter, taking on a longer, further-reaching life.
 
 **Where:** [The Art of Being in Relationship](/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html)
 
@@ -159,7 +159,7 @@ The last verse of the Ṛgveda.
 >
 > Common be your intention, common your hearts, common your mind, that you may be well together.
 
-*Close to the Sanskrit:* Common be your resolve, common your hearts; let your mind be common, so that it may go well with you together. *(offered 24 Dec, not on the page yet)*
+*Close to the Sanskrit:* Common be your resolve, common your hearts; let your mind be common, so that it may go well with you together.
 
 **Where:** [The Art of Being in Relationship](/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html)
 
@@ -210,7 +210,7 @@ In prose, of the rivers.
 >
 > You grieve for those who need no grief, and still you speak words of wisdom. The wise grieve neither for those whose breath has gone nor for those whose breath remains.
 
-*Close to the Sanskrit:* You have grieved for those who are not to be grieved for, and you speak words of wisdom. The learned do not grieve for those whose breath has gone, nor for those whose breath has not gone. *(offered 24 Dec, not on the page yet)*
+*Close to the Sanskrit:* You have grieved for those who are not to be grieved for, and you speak words of wisdom. The learned do not grieve for those whose breath has gone, nor for those whose breath has not gone.
 
 **Where:** [The Art of Being in Relationship](/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html)
 
@@ -591,7 +591,7 @@ Passage 20 · in prose.
 >
 > Of speech that is harsh or too much, betraying or untrue, or out of its time, hold back the urge once it has risen.
 
-*Close to the Sanskrit:* One should hold back the risen urge toward speech that is harsh or excessive, that betrays, that is untrue, or that is untimely. *(offered 24 Dec, not on the page yet)*
+*Close to the Sanskrit:* One should hold back the risen urge toward speech that is harsh or excessive, that betrays, that is untrue, or that is untimely.
 
 **Where:** [The Art of Being in Relationship](/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html)
 
