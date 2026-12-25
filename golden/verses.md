@@ -1390,3 +1390,5 @@ change goes into the draft as well as the page.
 - **25 Dec 2026.** Five close versions, made from the Sanskrit, join *The Art of
   Being in Relationship*: Ṛgveda 10.16.3, 10.18.3 and 10.191.4, Gītā 2.11, and
   Caraka, Sūtrasthāna 7.28. Ana saw them in the preview: "Make them live."
+- **25 Dec 2026.** Ana's yes: it is standing. A verse changes here first, then on
+  every page where it stands.
