@@ -1,6 +1,6 @@
 ---
 title: "The Verses: a Golden Document"
-status: draft
+status: standing
 updated: 2026-12-25
 serves:
   - anaseahawk.com: every classical verse, in Āyurveda, the essays, Sovereign Biophysics, The Living Year and home
