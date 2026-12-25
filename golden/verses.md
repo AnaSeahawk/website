@@ -49,26 +49,19 @@ source.
 
 ## 3. Waiting for Ana
 
-**One verse is told in two ways.** The first is suggested for every page,
-together with its close version.
-
-| Verse | Suggested everywhere | Also on the site now |
-|---|---|---|
-| **Caraka, Śārīrasthāna 1.99** | To take the passing for the lasting, or harm for good, is understanding gone astray. Understanding sees evenly. *(The Classical Foundations)* | A view fixed unevenly on what lasts and what passes, what helps and what harms: that is understanding slipping. Understanding sees evenly. *(The Art of Being in Relationship)* |
-
-**Six small repairs**, ready to make:
+**Repairs to the pages**, ready to make:
 
 - *The Spoken Word* takes the chosen English for 25.46, with its close version.
 - *The Art of Being in Relationship* takes the chosen English for 1.42, with its
   close version.
+- *The Classical Foundations* takes the chosen English for 1.99, with its close
+  version.
 - *The Conditions of Transformation*: the drop-down for 25.46 never opened, and
   stray marks (`:::`) show on the page. It becomes a proper drop-down.
 - *The Classical Foundations*, passage 4: the second line of the IAST begins one
   word late. It breaks after *śarīrendriyasattvātma-*, where the voice does.
 - *The Art of Being in Relationship*, Ṛgveda 10.18.3: the script and the IAST
   join the first two lines differently. The script follows the IAST.
-- *Somatic Awareness* gives Suśruta's verse on health as 15.41. Every other page
-  says 15.44, after the 1931 edition.
 
 **Five close versions** are missing in *The Art of Being in Relationship*. They
 are offered below, each marked. (1.42 has one already, in *The Classical
@@ -909,9 +902,9 @@ Passage 29.
 > *jñeyaḥ sa buddhivibhraṃśaḥ*  
 > *samaṃ buddhir hi paśyati ||*
 >
-> To take the passing for the lasting, or harm for good, is understanding gone astray. Understanding sees evenly.
+> A view fixed unevenly on what lasts and what passes, what helps and what harms: that is understanding slipping. Understanding sees evenly.
 
-*Close to the Sanskrit:* A wrong conviction about the eternal and the non-eternal, the wholesome and the unwholesome, is to be known as derangement of the intellect, for the intellect sees things evenly.
+*Close to the Sanskrit:* Uneven attachment regarding the permanent and the impermanent, the wholesome and the unwholesome, is to be known as the derangement of understanding, for understanding sees evenly.
 
 **Where:** [The Art of Being in Relationship](/Ayurveda/the-art-of-making-space/the-art-of-being-in-relationship.html) · [The Classical Foundations](/Ayurveda/the-classical-foundations.html)
 
@@ -973,7 +966,8 @@ Passage 32.
 
 #### Sūtrasthāna 15.44 · Svastha
 
-Passage 8 · 15.41 or 15.48 in some editions.
+Passage 8 · 15.44 in the 1931 edition, 15.41 or 15.48 in others. *Somatic
+Awareness* says 15.41, rightly: that is the number in the edition it links to.
 
 > समदोषः समाग्निश्च समधातुमलक्रियः ।  
 > प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते ॥
@@ -1406,3 +1400,6 @@ change goes into the draft as well as the page.
   "Through measure and season, preparation and place…" Ana chose it.
 - **24 Dec 2026.** Caraka, Sūtrasthāna 1.42 keeps one English on every page:
   "Body, senses, mind and self, joined together: this is life…" Ana chose it.
+- **25 Dec 2026.** Caraka, Śārīrasthāna 1.99 keeps one English on every page:
+  "A view fixed unevenly on what lasts and what passes…" Ana chose it. Its close
+  version keeps the uneven and the even too.
