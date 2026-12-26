@@ -473,7 +473,7 @@ New Moon letter that announces a series.*
 
 Circles come in **series**. A series follows what the sky offers: it begins
 when it is ready, and may open in one quarter of the Sun's year and close in
-the next. The quarters stay part of true time, never shelves the Circles sit
+the next. The quarters stay part of True Time, never shelves the Circles sit
 on, and no Circle is promised to a quarter ahead of time.
 
 **Its shape.** A series is made of movements. A movement is usually a pair: an
