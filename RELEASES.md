@@ -16,6 +16,13 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**26 Dec · The Soli Lunar Guide has a version number.** It now says *Version 3 ·
+24 December 2026* under its title, with the Sun and Moon of that day, on the page and on
+the cover of the A5 edition (printed again, 48 pages). Its words are unchanged. Versions 1
+and 2 are counted back to 5 and 15 December. A whole number marks something added or a
+change in meaning; a small mend takes a point number. The rule is in
+`tools/soli-lunar-guide/README.md`.
+
 **25 Dec · One English for each verse.** Three Caraka verses were told in two ways; Ana
 chose one for each, and it now stands on every page (*The Spoken Word*, *The Art of Being
 in Relationship*, *The Classical Foundations*). *The Art of Being in Relationship* gains

@@ -1,6 +1,9 @@
 ---
 title: A Soli Lunar Guide
 deck: Any notebook, dated by the Sun and the Moon.
+version: 3
+version-date: 24 December 2026
+version-at: 2026-12-24T21:24:00Z
 description: "The Living Year, A Soli Lunar Guide: how to date any notebook by the Sun and the Moon. The whole guide, free to read."
 ---
 

@@ -78,7 +78,7 @@ page = f"""<!doctype html>
   <link rel="stylesheet" href="/The-Living-Year/circle-hero-v1.css">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261224a">
+  <link rel="stylesheet" href="/The-Living-Year/guide/guide-v1.css?v=20261226a">
   <style>
     .guide-mark {{ width: min(15rem, 60vw); height: auto; display: block; margin: 0 auto; }}
     .guide-after .formkit-form {{ width: 100% !important; max-width: none !important; margin: 1.1rem 0 0 !important; padding: 0 !important; background: transparent !important; border: 0 !important; }}
@@ -117,6 +117,8 @@ page = f"""<!doctype html>
           <p class="eyebrow"><a href="/The-Living-Year/">The Living Year</a> · The guide</p>
           <h1><span class="editorial-line">{html.escape(words[0])}</span><span class="editorial-line">{html.escape(words[1])}</span></h1>
           <p class="hero-deck"><span class="editorial-line">{html.escape(deck)}</span></p>
+          <p class="guide-version"><b>Version {html.escape(meta["version"])}</b> · {html.escape(meta["version-date"])}</p>
+          <p class="sky-line sky-at" data-sky-at="{html.escape(meta["version-at"])}" hidden></p>
         </div>
         <figure class="work-photo">
           <img class="guide-mark" src="/assets/living-year-roundel-360.webp" srcset="/assets/living-year-roundel-360.webp 351w, /assets/living-year-roundel.webp 703w" sizes="15rem" width="351" height="360" alt="">
@@ -165,7 +167,7 @@ page = f"""<!doctype html>
   <footer class="shell site-footer">
     <div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div>
       <p class="closing">What matters most is the path of Heart.</p>
-      <p>© Ana Seahawk</p>
+      <p>© Ana Seahawk · <a href="/privacy/">Privacy</a></p>
     </div></div>
     <nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/The-Sanctuary/">The Sanctuary</a><a href="/About/">About</a></nav>
   </footer>
