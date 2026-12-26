@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**26 Dec · The Sanctuary has no newsletter of its own.** Its box said "To hear when it
+begins" and promised a letter. It now says *To stay in touch* and offers Ana's New Moon
+letter, in English and Spanish: people follow The Sanctuary on the site, and whoever leaves
+an email there is in touch with everything Ana does. Addresses go to Kit's "Ana Seahawk"
+box, whose confirmation email has words of its own and leads home, and no longer to the
+Google Form. The privacy page says what The Sanctuary keeps. The box runs on
+`letters-signup-v1.js`, which speaks to Kit only when someone signs up.
+
 **26 Dec · A phase takes its name a little early.** *Today* and The True Calendar now name
 a phase when the Moon is within two degrees of it, about four hours before. The degree is
 unchanged. Ana's reason: on the morning of the first Circle the Moon is coming to her last

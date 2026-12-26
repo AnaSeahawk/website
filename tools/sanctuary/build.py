@@ -72,6 +72,7 @@ for srcname, dest, lang, title, url, skip, desc in PAGES:
     </header>
     {body}
     <footer class="shell site-footer"><div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div><p class="closing">What matters most is the path of Heart.</p><p>© Ana Seahawk</p></div></div><nav aria-label="Footer">{FOOT}</nav></footer>
+    <script src="/letters-signup-v1.js" defer></script>
     <script src="/theme-v1.js" defer></script>
     <script src="/navigation-v2.js" defer></script>
     </body></html>
