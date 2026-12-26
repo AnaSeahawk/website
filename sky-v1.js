@@ -18,9 +18,11 @@
   function place(lon) { return deg(lon) + ' ' + SIGNS[Math.floor(lon / 30)]; }
   function glyph(lon) { return GLYPHS[Math.floor(lon / 30)] + '\uFE0E'; }
   /* The eight phases of the Soli Lunar Guide, 45 degrees each, counted from
-     the Sun on to the Moon; the lunation degree is ordinal like the rest. */
+     the Sun on to the Moon; the lunation degree is ordinal like the rest. A
+     phase is felt before it is exact, so its name comes in two degrees early,
+     about four hours, and the degree stays as it is. */
   var PHASES = ['new', 'crescent', 'first quarter', 'gibbous', 'full', 'disseminating', 'last quarter', 'balsamic'];
-  function phase(e) { return PHASES[Math.min(7, Math.floor(e / 45))]; }
+  function phase(e) { return PHASES[Math.floor((e + 2) / 45) % 8]; }
   function lunDeg(e) { return Math.min(360, Math.floor(e) + 1) + 'º'; }
   /* The Moon as it looks tonight: lit on the right while waxing. */
   function moonIcon(e) {

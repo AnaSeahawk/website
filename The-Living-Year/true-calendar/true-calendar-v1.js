@@ -134,7 +134,7 @@ const place = l => ord(l) + ' <span class="g">' + GL[sg(l)] + '</span>';
 const amin = l => two(Math.floor((wrap(l) % 1) * 60)) + '′';
 const lunDeg = e => Math.min(360, Math.floor(e) + 1) + 'º';
 const lunSign = e => { const v = Math.min(359.999, wrap(e)); return [Math.floor(v % 30) + 1 + 'º', GL[Math.floor(v / 30)]]; };
-const phase = e => PH[Math.min(7, Math.floor(wrap(e) / 45))];
+const phase = e => PH[Math.floor(wrap(e + 2) / 45) % 8]; // a phase takes its name two degrees early, as in sky-v1.js
 const ptc = (c, l, r) => [c - r * Math.cos(l * RAD), c + r * Math.sin(l * RAD)];
 const pt = (l, r) => ptc(C, l, r);
 const two = n => String(n).padStart(2, '0');

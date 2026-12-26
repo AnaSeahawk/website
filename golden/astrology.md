@@ -92,7 +92,7 @@ the moment. The Sun and the Moon are the moment itself."
 
 ## 2. What the date line keeps
 
-5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · 270º disseminating
+5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · 270º last quarter
 
 | On the line | What it is | What it keeps |
 |---|---|---|
@@ -100,7 +100,7 @@ the moment. The Sun and the Moon are the moment itself."
 | ☉︎ 10º | a degree of the Sun | **a day and a night**, whatever hour it begins |
 | ♑︎ | a sign of the Sun | **the month**: a twelfth of the year |
 | ☽︎ 9º ♎︎ | a degree of the Moon | **the hour**, to within about two hours |
-| 270º disseminating | the Moon's distance from the Sun | **the lunation**, and its phase |
+| 270º last quarter | the Moon's distance from the Sun | **the lunation**, and its phase |
 
 Two lengths of time are read from the line, though neither has a mark of its own:
 
@@ -310,6 +310,11 @@ to the Moon. It has eight phases.
 | Last quarter | 271º–315º | reorientation |
 | Balsamic | 316º–360º | distillation |
 
+**A phase takes its name a little early.** The Moon is felt at her last quarter before
+she is exactly there. So the date line changes the name two degrees before the phase
+opens, about four hours: 269º and 270º are already *last quarter*. The degree itself
+stays exact. The table above gives the count.
+
 **The zodiac of the lunation** is the same twelve signs, begun again at each New
 Moon. It answers another question. The Moon's sign in the sky says where the Moon
 stands. The sign of the lunation says how far the Moon has come from the Sun. It
@@ -467,3 +472,6 @@ the sidereal zodiac as field notes mistaken for the signs.
 - **24 Dec 2026.** Ana asked whether the year of the world really begins in Aries. The
   number was found in Jason Breshears's own list. The beginning at Aries is this
   archive's way of keeping it, and section 8 now says so.
+- **26 Dec 2026.** Ana, on the first Circle: we are entering the last quarter, "it's more
+  that than the other", and it is better written that way in a journal. The date line now
+  names a phase two degrees before it opens, in *Today* and in The True Calendar.

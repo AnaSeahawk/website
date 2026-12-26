@@ -16,6 +16,12 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**26 Dec · A phase takes its name a little early.** *Today* and The True Calendar now name
+a phase when the Moon is within two degrees of it, about four hours before. The degree is
+unchanged. Ana's reason: on the morning of the first Circle the Moon is coming to her last
+quarter, and it is better written that way in a journal. The series page says *269º last
+quarter* for 30 December. The rule is in `golden/astrology.md`, section 9.
+
 **26 Dec · The Soli Lunar Guide has a version number.** It now says *Version 3 ·
 24 December 2026* under its title, with the Sun and Moon of that day, on the page and on
 the cover of the A5 edition (printed again, 48 pages). Its words are unchanged. Versions 1

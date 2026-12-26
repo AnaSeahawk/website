@@ -407,7 +407,7 @@ same on its page, its card, its slides, its letter and its Journal entry, in
 this order: the year of the world, the Sun, the Moon, and the lunation (its
 degree and the name of its phase):
 
-    5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · ◐ 270º disseminating
+    5920 · ☉︎ 10º ♑︎ – ☽︎ 9º ♎︎ · ◐ 270º last quarter
 
 The ◐ stands for the Moon's icon, drawn as the home page's sky line draws it
 (`moonIcon` in `sky-v1.js`): the Moon as it looks at that lunation, lit on
