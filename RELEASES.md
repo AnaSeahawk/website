@@ -16,6 +16,15 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**26 Dec · The Soli Lunar Guide, version 4: The Zodiac of the Lunation.** One wheel now
+holds the twelve signs of the lunation, a mark for every degree, and the eight phases as a
+ring with their Moons. It stands in *The twelve signs of the lunation*, in place of the
+plain wheel. The circle in *The eight phases* is gone and its words stay (Ana). Ana's
+reason for the signs: a phase is wide, and at 265º the Moon is nearly at her last quarter,
+though the phase still says *disseminating*. 25º ♐︎ says it closely, in the same way the
+Sun and the Moon are recorded. The A5 edition is printed again, 47 pages. The wheel is
+drawn by `tools/soli-lunar-guide/lunation_wheel.py`.
+
 **26 Dec · From Plant to Body: sign up for everything at once.** People kept asking how
 to sign up. Two large buttons near the top now book every date from one name and one
 email: *Watch all four*, with the replay link, and *A seat in all five*, the Sharing

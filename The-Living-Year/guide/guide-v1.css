@@ -258,3 +258,11 @@
 .place-written .pw-t { margin-top: .35rem; line-height: 1.3; }
 @media (max-width: 560px) { .place-written .pw-c { padding-inline: .2rem; font-size: .9rem; } }
 @media print { .place-written { break-inside: avoid; } .place-written .pw-n { font-size: 26pt; } }
+
+/* print: the wheel with its caption on one page, its twelve lines on the next, the eight phases on one */
+@media print {
+  .guide-part .lunation-wheel svg { max-width: 112mm; }
+  .guide-part .lunation-wheel figcaption { font-size: 10.5pt; line-height: 1.45; }
+  .guide-part:has(.lunation-wheel) + ul { break-before: page; font-size: 12pt; line-height: 1.5; }
+  #the-eight-phases + p, #the-eight-phases + p + ul { font-size: 12pt; line-height: 1.5; }
+}

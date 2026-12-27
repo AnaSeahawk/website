@@ -1,9 +1,9 @@
 ---
 title: A Soli Lunar Guide
 deck: Any notebook, dated by the Sun and the Moon.
-version: 3
-version-date: 24 December 2026
-version-at: 2026-12-24T21:24:00Z
+version: 4
+version-date: 26 December 2026
+version-at: 2026-12-27T03:30:00Z
 description: "The Living Year, A Soli Lunar Guide: how to date any notebook by the Sun and the Moon. The whole guide, free to read."
 ---
 
@@ -171,7 +171,7 @@ A New Moon is 1º ♈︎ of the lunation. By the eight phases, 213º is a Full M
 
 ## The eight phases
 
-[[part: the-eight-phases]]
+The lunation as a circle, measured from the Sun on to the Moon: the outer ring of [the wheel above](#the-twelve-signs-of-the-lunation). The New Moon stands on the left; the light waxes through the lower half to the Full Moon on the right, and wanes through the upper half, returning to the New Moon. Each phase is 45º.
 
 - [[phase 1]] **New** · 1º–45º · the seed. A new impulse, felt before it is seen.
 - [[phase 2]] **Crescent** · 46º–90º · emergence. The impulse pushes out past what came before.

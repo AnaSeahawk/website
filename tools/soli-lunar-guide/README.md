@@ -5,7 +5,8 @@ The guide is Markdown, rendered into the site's own style.
 - Words: `The-Living-Year/guide/guide.md`. Change the guide here.
 - Drawings, the two forms and the season tables: `The-Living-Year/guide/parts/`,
   placed in the Markdown as `[[part: name]]`. `[[phase n]]` places a small Moon;
-  `[[contents]]` the list of pages.
+  `[[contents]]` the list of pages. `lunation_wheel.py` draws the Zodiac of the
+  Lunation. The Pulse of Life page and slides also use some of these parts.
 - Style: the site's own. `The-Living-Year/guide/guide-v1.css` only draws the
   parts, in the site's colours (season colours mean season), and sets the A5 print.
 
@@ -26,6 +27,8 @@ Each version is printed again and noted in `RELEASES.md`.
   birthday example read mark by mark.
 - **Version 3**, 24 December 2026: the two cycles that drift, the degree, minute
   and second written out, and where the year begins.
+- **Version 4**, 26 December 2026: the Zodiac of the Lunation, one wheel for the
+  twelve signs and the eight phases.
 
 ## Building it
 
