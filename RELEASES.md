@@ -16,12 +16,13 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec · Letters & Signup is a standing Golden Document**, `golden/letters-and-signup.md`.
+
 **27 Dec · The sign-up boxes, and a shorter privacy page.** The home page's box says that a
 letter comes at each New Moon, and the foot of the guide is two short sentences (Ana: "way
 too much reading"). Both answer on the page through `letters-signup-v1.js`, so Kit's own
 script is gone from the home page, the guide and Conversations, and nothing speaks to Kit
-on an ordinary visit. The privacy page is one line and three drop-downs. The part about
-Ana's private assistant is off it: how Ana runs the work is never public. On Mother Spirit
+on an ordinary visit. The privacy page is one line and three drop-downs. On Mother Spirit
 and the Women's Śivāmbu Circle, a privacy line folds away under the box, and the Women's
 Circle answers on the page. The guide's email from Kit has New Moon with its capitals.
 
