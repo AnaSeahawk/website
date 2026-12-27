@@ -16,6 +16,16 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · Śivāmbu, in a new order.** Ana: the Women's Śivāmbu Circle is a separate
+thing, on another website, with nothing scheduled, so it belongs low on the page. The
+reading comes first, then From Plant to Body as a feature, then a conversation and a
+Circle for your group, side by side; the Women's Circle is one line at the foot. The large
+Sovereign Biophysics card came off, since the page leads there twice already. At the end
+of *Beginning with the Body's Own Waters*, First Waters has a fuller card with its picture
+and subtitle. On First Waters, "Joining" and "No date yet" are gone: it is offered one to
+one or as a Circle for a group. Its gold line and its foot lead back to Śivāmbu, and the
+foot leads on to Chapter VI. The pages as they were are at commit `5c0ab28`.
+
 **27 Dec, later · The Living Waters, date first.** The page now opens with its Circle: Friday
 19 February 2027, its sky, the seats, and *Details and booking* leading to its card in From
 Plant to Body. That card has one new link back. Ana's opening, the two jars and their sky
