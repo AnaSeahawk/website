@@ -40,8 +40,8 @@
   const key = c => c.id + ' ' + email.value.trim().toLowerCase();
   const count = n => n === 1 ? 'this one' : 'all ' + number[n];
   const about = {
-    watch: 'The live stream and its chat, and the replay afterwards. An email comes for each date, with its link.',
-    share: 'In the circle itself, on Google Meet, with no replay. An email comes for each date, with its link. If a date no longer fits, the cancel link in its email lets the seat go to someone else.'
+    watch: 'Live on YouTube, with the chat open. An email comes for each date, and its link is also the replay link: watch live, or any time after.',
+    share: 'Live on Google Meet, in the circle itself, with no replay. An email comes for each date, with its link. If a date no longer fits, the cancel link in its email lets the seat go to someone else.'
   };
 
   buttons.forEach(b => {
