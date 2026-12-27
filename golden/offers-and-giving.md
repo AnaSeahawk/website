@@ -42,8 +42,11 @@ length never change from page to page; only the line may.
 - Place Readings: 20 minutes · US$45 · "A first conversation about a listing, a
   room or a stay."
 - Śivāmbu, on its Talk door: "From 20 minutes · US$45".
-- First Waters, and Edges and Play: "To take the subject alone, book a **90-minute
-  conversation** and name *<Circle>*."
+- Edges and Play: "To take the subject alone, book a **90-minute conversation** and
+  name *Edges and Play*."
+- First Waters: "*First Waters* can be a conversation of your own, or a Circle for
+  friends, a community or an organisation", over the two usual blocks. No date, seat
+  or price stands there.
 
 ## 2. What is free
 

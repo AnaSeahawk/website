@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="/navigation-v2.css">
   <link rel="stylesheet" href="/shape-v1.css?v=20261223a">
 <link rel="stylesheet" href="/motion-v1.css?v=3">
+  <style>.fw-book .threshold { margin: 1.2rem 0 0; }</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the Circle</a>
@@ -89,33 +90,18 @@
 
           <p class="workshop-closing">Room for every question.</p>
 
-          <div class="workshop-own">
-            <h3 class="workshop-group">Joining</h3>
-            <p>No date yet. When it comes, in a series of <a href="/The-Living-Year/#circles">The Living Year</a>, it is announced at least a week ahead, here and in the New Moon letter, with its seat: Free to Book or a Paid Seat.</p>
-            <p>To take the subject alone, book a <b>90-minute conversation</b> and name <i>First Waters</i>. For a Circle of your own group, write to Ana.</p>
-            <div class="workshop-actions">
-              <a class="booking-card__cta" href="/conversations/#book">Book a conversation&nbsp;→</a>
-              <a class="booking-card__cta js-write" data-u="anaseahawk" data-d="gmail.com" data-s="A Circle for our group: First Waters" hidden>A Circle for your group&nbsp;→</a>
-            </div>
-            <noscript><p>For a group, write to anaseahawk (at) gmail (dot) com.</p></noscript>
-          </div>
-
-          <div class="workshop-own workshop-own--read">
-            <h3 class="workshop-group">The story behind the Circle</h3><p><a href="/Shivambu/">Śivāmbu: the writing and research →</a></p>
-            <p>An interview, a moment of curiosity, and an experience that opened into years of practice and inquiry. <i>Beginning with the Body’s Own Waters</i> tells the story of how this became part of my life.</p>
-            <a class="booking-card__cta" href="/Ways-of-Living/the-body-as-home/beginning-with-the-bodys-own-waters.html">Read “Beginning with the Body’s Own Waters”&nbsp;→</a>
+          <div class="workshop-own fw-book">
+            <h3 class="workshop-group">One to one, or with your group</h3>
+            <p><i>First Waters</i> can be a conversation of your own, or a Circle for friends, a community or an organisation.</p>
+            <nav class="threshold" aria-label="Talk or gather">
+              <a class="t-talk" href="/conversations/#book"><span>Talk</span><b>One to one, in a conversation&nbsp;→</b></a>
+              <a class="t-gather" href="/conversations/#groups"><span>Gather</span><b>A Circle for your group&nbsp;→</b></a>
+            </nav>
           </div>
         </div>
       </div>
     </section>
-    <section class="chapter-section">
-      <div class="reading-shell">
-        <nav class="threshold" aria-label="Where next">
-          <a class="t-gather" href="/The-Living-Year/#circles"><span>Gather</span><b>All the Circles in The Living Year →</b></a>
-          <a class="t-talk" href="/conversations/#book"><span>Talk</span><b>The subject alone, in a conversation →</b></a>
-        </nav>
-      </div>
-    </section>
+    <section class="chapter-section"><div class="reading-shell"><nav class="reading-path" aria-label="Continue reading"><a href="/Shivambu/">← Śivāmbu</a><a href="/sovereign-biophysics-distillation/00-orientation/shivambu.html">Chapter VI · Śivāmbu →</a></nav></div></section>
   </main>
 
   <footer class="shell site-footer">
@@ -125,12 +111,6 @@
     </div></div>
     <nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/The-Sanctuary/">The Sanctuary</a><a href="/About/">About</a></nav>
   </footer>
-  <script>
-    document.querySelectorAll('.js-write').forEach(function (a) {
-      a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d + '?subject=' + encodeURIComponent(a.dataset.s);
-      a.hidden = false;
-    });
-  </script>
   <script src="/theme-v1.js" defer></script>
   <script src="/navigation-v2.js" defer></script>
 <script src="/sky-v1.js?v=20261226a" defer></script>
