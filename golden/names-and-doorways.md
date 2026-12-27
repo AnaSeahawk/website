@@ -106,6 +106,7 @@ before a word is read.
 | Sovereign Biophysics | the compass star, `assets/writing/sovereign-biophysics-emblem.webp` |
 | Beginning with the Body's Own Waters | the silver bowl, `assets/writing/shelf/shiv-begin.webp` |
 | From Plant to Body | the rose in its flask, `assets/from-plant-to-body/emblem-360.webp` |
+| The Soli Lunar Journal, Circles held | the Circle seen from above, `assets/conversations/circle-from-above-400.webp` |
 | A conversation; Conversations & Circles | Ana seated, `assets/home/conversations-seated.webp` |
 | Women's Śivāmbu Circle | its three hosts, `assets/home/womens-circle.webp` |
 | The Water of Life | the glass of water, `assets/home/water-of-life.webp` |
@@ -133,6 +134,10 @@ Circle*, on every site. Web addresses stay plain, so no link breaks.
   series now open and the two usual blocks: one to one, and a Circle for a group. The page
   is short, and each door appears once. It is
   no longer a Circle with dates of its own.
+- **27 Dec 2026.** The Living Year's front page is four doors, in this order: True Time,
+  the series now open, the Circles held, and the two usual blocks. The wave and the words
+  about the gift came off it (Ana): a reader meets the gift on the page of a Circle.
+  The Circles held wear the Circle seen from above, no longer the picture of one Circle.
 - **28 Nov 2026.** The order of the rooms in The Writing.
 - **6 Dec 2026.** The gold line leads one step back on every page.
 - **23 Dec 2026.** Every single Circle's gold line is "The Living Year · A

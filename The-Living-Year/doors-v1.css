@@ -1,17 +1,5 @@
-/* The small doors, the next-Circle card and the tool cards, shared by
+/* The True Time door, the series card and the tool cards, shared by
    The Living Year and True Time. */
-.ly-ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem 1.4rem;margin:2.2rem 0 0;padding-top:1.4rem;border-top:1px solid var(--line)}
-.ly-ways a{display:grid;grid-template-columns:3.6rem minmax(0,1fr);gap:.8rem;align-items:center;color:var(--ink);text-decoration:none}
-.ly-ways img{width:3.6rem;height:3.6rem;border-radius:50%;object-fit:cover}
-.ly-ways span{display:grid;gap:.1rem}
-.ly-ways b{font-family:var(--display);font-size:1.3rem;font-weight:600;line-height:1.1}
-.ly-ways small{color:var(--ink-soft);font-size:.86rem;line-height:1.35}
-.ly-ways a:hover b,.ly-ways a:focus-visible b{color:var(--gold)}
-.ly-next{display:grid;gap:.4rem;text-decoration:none;color:var(--ink)}
-.ly-next__day{font-weight:600}.ly-next__sky{color:var(--ink-soft);font-size:.95rem}
-.ly-next .btn-details{margin-top:.7rem;text-align:center}
-.ly-part{margin:1.6rem 0 .2rem;color:var(--ink-soft)}
-.ly-ways--four{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ly-phoenix-card{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.45rem 1.35rem;align-items:center;margin-top:1.75rem}
 .ly-phoenix-card img{grid-row:span 2;display:block;width:100%;height:auto}
 .ly-phoenix-card h2{align-self:end;margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);line-height:1.1}
@@ -27,4 +15,27 @@
   .ly-phoenix-card p{grid-column:1/-1}
 }
 .ly-guide-mark img{border:0;box-shadow:none;transform:none;margin:.2rem 0;width:5rem}
-@media (max-width:40rem){.ly-ways,.ly-ways--four{grid-template-columns:1fr}}
+.ly-phoenix-card h3{align-self:end;margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);line-height:1.1}
+/* A series, named and pictured */
+.tt-series { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.6rem; align-items: center; margin: 0; padding: 1.6rem; border: 1px solid var(--line); border-top: 3px solid var(--door-gather); border-radius: 6px; background: var(--surface-wash); color: var(--ink); text-decoration: none; }
+.tt-series:hover, .tt-series:focus-visible { box-shadow: var(--interactive-shadow); }
+.tt-series img { width: 100%; height: auto; }
+.tt-series__words { display: grid; gap: .4rem; }
+.tt-series__kind { color: var(--door-gather); font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.tt-series b { font-family: var(--display); font-size: clamp(1.9rem, 4vw, 2.5rem); font-weight: 600; line-height: 1.05; }
+.tt-series em { font-family: var(--display); font-size: 1.25rem; color: var(--ink-soft); }
+.tt-series__next { font-weight: 600; }
+.tt-series .btn-details { margin-top: .5rem; text-align: center; }
+@media (max-width: 58rem) { .tt-series { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1.2rem; align-items: start; padding: 1.3rem; } }
+@media (max-width: 40rem) { .tt-series { grid-template-columns: minmax(0, 1fr); padding: 1.2rem; } .tt-series img { width: 9rem; margin: 0 auto; } }
+/* The door to True Time */
+.ly-truetime{display:block;overflow:hidden;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;background:var(--surface-wash);color:var(--ink);text-decoration:none}
+.ly-truetime:hover,.ly-truetime:focus-visible{box-shadow:var(--interactive-shadow)}
+.ly-truetime img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 45%}
+.ly-truetime__words{display:grid;gap:.5rem;padding:1.5rem 1.6rem 1.6rem}
+.ly-truetime small{color:var(--gold);font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.ly-truetime h2{margin:0;font-family:var(--display);font-size:clamp(2.2rem,5vw,3rem);font-weight:600;line-height:1}
+.ly-truetime .btn-details{margin-top:.6rem;text-align:center}
+.ly-journal-card img{border-radius:50%}
+.ly-journal-card + .threshold{margin-top:3rem}
+@media (max-width:40rem){.ly-truetime img{aspect-ratio:16/10}.ly-truetime__words{padding:1.2rem}}

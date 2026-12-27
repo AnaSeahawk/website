@@ -364,7 +364,7 @@ after. So a Circle names its sky, and isn't timed to the minute of it. Its card 
 
 | Page | What it holds |
 |---|---|
-| The Living Year | the year as a wave, the quarters and New Moons with their times |
+| The Living Year | the Today line, and the door to True Time |
 | A Soli Lunar Guide | everything here at full length, with a worked example and a worksheet |
 | True Time | a short introduction to time, and the doors to the Guide, The True Calendar and The Phoenix |
 | The True Calendar | the wheel for any moment, in any year |

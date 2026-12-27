@@ -101,7 +101,6 @@ It is for the work as a whole, never one Circle or one project. It stands on:
 - the home page, with the two buttons **Give by PayPal** and **Give by Wise**
   (#give), in home's own form: "Much of this work is offered freely. A gift
   carries it along: once or monthly by PayPal, or once by Wise.";
-- The Living Year, in "The gift comes after";
 - From Plant to Body, under "Free to Book, with the gift after";
 - The Pulse of Life, now held, and its programme.md;
 - every Free to Book description on Cal.com.
