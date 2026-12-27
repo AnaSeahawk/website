@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · The Living Year's front page, pared down.** Four doors now: True Time,
+the series now open, the Circles held, and the two usual blocks. Ana: "clean this whole
+page up". The words about the gift came off, since a reader meets them on the page of a
+Circle; so did the wave, its sextant and the table of New Moons, and the New Moon letter
+card. The letter is still offered on the home page and at the foot of the Guide. "How
+giving works" on Conversations & Circles leads to the home page's gift buttons. The
+Circles held wear the Circle seen from above. The page as it was is at commit `6c1f158`.
+
 **27 Dec · The Living Year, and True Time as its introduction.** The first two pages of a
 reflow of the whole section. The Living Year now begins with the Circles ahead: the next
 one is named with its day and hour, and moves on by itself. The wave follows, then one
