@@ -530,7 +530,9 @@ Circle, so each is chosen on its own card. Every card keeps its own buttons. An
 email comes for each date, with its link and a way to let the seat go. When a date
 passes, the buttons count what is still to come ("Watch the three to come"). The
 dates live in `join-all-v1.js` beside the page: if a Circle moves, or its booking is
-made again, change it there too.
+made again, change it there too. The next Circle named on The Living Year and on True
+Time comes from `The-Living-Year/next-circle-v1.js`, which moves on by itself after each
+one: a changed date or title goes there as well.
 
 **After.** A series page is never taken down. When the series closes, its past
 Circles fold into a drop-down and the page joins the archive: The Living Year

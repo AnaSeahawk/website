@@ -366,7 +366,7 @@ after. So a Circle names its sky, and isn't timed to the minute of it. Its card 
 |---|---|
 | The Living Year | the year as a wave, the quarters and New Moons with their times |
 | A Soli Lunar Guide | everything here at full length, with a worked example and a worksheet |
-| True Time | why a page is dated this way, and the Circle that teaches it |
+| True Time | a short introduction to time, and the doors to the Guide, The True Calendar and The Phoenix |
 | The True Calendar | the wheel for any moment, in any year |
 | The Pulse of Life | the Sun entering Capricorn, a Circle held on 21 December 2026 |
 | From Plant to Body | the sky of each of the nine Circles |

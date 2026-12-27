@@ -16,6 +16,19 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec · The Living Year, and True Time as its introduction.** The first two pages of a
+reflow of the whole section. The Living Year now begins with the Circles ahead: the next
+one is named with its day and hour, and moves on by itself. The wave follows, then one
+door to True Time, the Circles held, and a card for the New Moon letter. The words about
+the gift are all kept, folded. True Time is no longer a Circle with four dates of its own.
+Ana: it is where people go to learn, "the intro and the index to the rest". It is a short
+opening, then the Guide, The True Calendar and The Phoenix, each once and each leading
+back to it, then From Plant to Body, a conversation, and a Circle for a group. Taken off
+True Time and not placed yet: Li with the ring dial, the wave from Ana's notebook, the
+lines on the old makers and on women's cycles, and the list of what the Circle held. The
+page as it was is at commit `6cb0887`. Still to come: The Living Waters, First Waters,
+Edges and Play, and The Phoenix. The Guide has its link preview back.
+
 **27 Dec · Letters & Signup is a standing Golden Document**, `golden/letters-and-signup.md`.
 
 **27 Dec · The sign-up boxes, and a shorter privacy page.** The home page's box says that a
