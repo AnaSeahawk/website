@@ -3,7 +3,7 @@ title: "Offers & Giving: a Golden Document"
 status: working master
 updated: 2026-12-23
 serves:
-  - anaseahawk.com: /conversations/ (booking), /conversations/a-website-of-ones-own.html, /Urbaculture/place-readings.html, the Talk card (home, About, Writing, Urbaculture), /Shivambu/ (the Talk door), the three single Circle pages (The Living Waters, First Waters, Edges and Play), the gift lines (home, The Living Year, From Plant to Body, The Pulse of Life), /give/
+  - anaseahawk.com: /conversations/ (booking), /conversations/a-website-of-ones-own.html, /Urbaculture/place-readings.html, the Talk card (home, About, Writing, Urbaculture), /Shivambu/ (the Talk door), two single Circle pages (First Waters, Edges and Play), the gift lines (home, The Living Year, From Plant to Body, The Pulse of Life), /give/
   - Cal.com: the 20, 60 and 90-minute events and The Water of Life conversation
   - PayPal: the Donate page HVBD33KMXUEJY
 ---
@@ -42,7 +42,7 @@ length never change from page to page; only the line may.
 - Place Readings: 20 minutes · US$45 · "A first conversation about a listing, a
   room or a stay."
 - Śivāmbu, on its Talk door: "From 20 minutes · US$45".
-- The three single Circle pages: "To take the subject alone, book a **90-minute
+- First Waters, and Edges and Play: "To take the subject alone, book a **90-minute
   conversation** and name *<Circle>*."
 
 ## 2. What is free

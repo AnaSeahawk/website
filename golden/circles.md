@@ -512,6 +512,12 @@ flask (`assets/from-plant-to-body/emblem*`).
    line on why its sky was chosen, naming what the sky does while the circle
    is gathered.
 
+**A Circle with a page of its own.** Its card in the series carries one link to that
+page, after its one line. The page puts the date, the sky, the kind and seat near the top, with
+*Details and booking →* back to the card, where the booking buttons are. It opens the
+subject and leaves the telling for the Circle. It closes with the two usual blocks. The
+Living Waters is the first made this way (27 December 2026).
+
 **Booking.** The whole series opens for booking at once, when its Circles are
 written and the series is announced. Its card goes up the same day, on home, The
 Living Year, Conversations & Circles and the room of its subject
