@@ -41,75 +41,81 @@ function zp(t) {
 const offAt = t => { const q = zp(t); return Date.UTC(q.y, q.m, q.d, q.h, q.mi) - Math.floor(t / 60000) * 60000; };
 function fromClock(y, m, d, h, mi) { const g = Date.UTC(y, m, d, h, mi); return g - offAt(g - offAt(g)); }
 const offName = o => zone === 'UTC' || o === 'GMT' || o === 'UTC' ? 'UTC' : o.replace(/^GMT/, 'UTC').replace('-', '−');
-/* the time zones, west to east, each named by the large cities that share its clock */
+/* the time zones, by country or region, each with the large cities that share its clock */
 const ZONES = {
-  'The Americas': [
-    ['Pacific/Honolulu', 'Honolulu'],
-    ['America/Anchorage', 'Anchorage'],
-    ['America/Los_Angeles', 'Los Angeles, San Francisco, Seattle (Pacific)'],
-    ['America/Vancouver', 'Vancouver'],
-    ['America/Phoenix', 'Phoenix'],
-    ['America/Denver', 'Denver, Salt Lake City (Mountain)'],
-    ['America/Edmonton', 'Calgary, Edmonton'],
-    ['America/Mexico_City', 'Mexico City, Oaxaca, Guadalajara'],
-    ['America/Costa_Rica', 'San José, Guatemala City, San Salvador'],
-    ['America/Chicago', 'Chicago, Dallas, New Orleans (Central)'],
-    ['America/Winnipeg', 'Winnipeg'],
-    ['America/Regina', 'Regina, Saskatoon (Canada)'],
-    ['America/Bogota', 'Bogotá, Lima, Quito, Panama City'],
-    ['America/New_York', 'New York, Miami, Atlanta (Eastern)'],
-    ['America/Toronto', 'Toronto, Montréal, Ottawa'],
-    ['America/Caracas', 'Caracas, La Paz, San Juan'],
-    ['America/Halifax', 'Halifax (Atlantic)'],
-    ['America/St_Johns', 'St. John’s, Newfoundland'],
-    ['America/Santiago', 'Santiago de Chile'],
-    ['America/Sao_Paulo', 'São Paulo, Rio de Janeiro, Buenos Aires, Montevideo']
+  'Canada': [
+    ['America/Vancouver', 'British Columbia (Vancouver, Victoria)'],
+    ['America/Whitehorse', 'Yukon (Whitehorse)'],
+    ['America/Edmonton', 'Alberta, Northwest Territories (Calgary, Edmonton, Yellowknife)'],
+    ['America/Regina', 'Saskatchewan (Regina, Saskatoon)'],
+    ['America/Winnipeg', 'Manitoba (Winnipeg)'],
+    ['America/Toronto', 'Ontario, Québec (Toronto, Ottawa, Montréal)'],
+    ['America/Halifax', 'Nova Scotia, New Brunswick (Halifax, Moncton)'],
+    ['America/St_Johns', 'Newfoundland (St. John’s)']
+  ],
+  'United States': [
+    ['Pacific/Honolulu', 'Hawaii (Honolulu)'],
+    ['America/Anchorage', 'Alaska (Anchorage)'],
+    ['America/Los_Angeles', 'Pacific Time (Los Angeles, San Francisco, Seattle)'],
+    ['America/Phoenix', 'Arizona (Phoenix, Tucson)'],
+    ['America/Denver', 'Mountain Time (Denver, Salt Lake City, Santa Fe)'],
+    ['America/Chicago', 'Central Time (Chicago, Dallas, New Orleans)'],
+    ['America/New_York', 'Eastern Time (New York, Miami, Atlanta)']
+  ],
+  'Mexico, Central and South America': [
+    ['America/Mexico_City', 'Mexico (Mexico City, Oaxaca, Guadalajara)'],
+    ['America/Costa_Rica', 'Costa Rica, Guatemala, El Salvador'],
+    ['America/Cancun', 'Quintana Roo (Cancún, Tulum)'],
+    ['America/Bogota', 'Colombia, Peru, Ecuador, Panama'],
+    ['America/Caracas', 'Venezuela, Bolivia, Puerto Rico'],
+    ['America/Santiago', 'Chile (Santiago)'],
+    ['America/Sao_Paulo', 'Brazil, Argentina, Uruguay (São Paulo, Buenos Aires)']
   ],
   'Europe and Africa': [
-    ['Atlantic/Reykjavik', 'Reykjavík, Accra, Dakar'],
-    ['Europe/London', 'London, Dublin, Edinburgh, Lisbon'],
-    ['Africa/Casablanca', 'Casablanca, Marrakesh'],
-    ['Africa/Lagos', 'Lagos, Algiers, Tunis, Kinshasa'],
-    ['Europe/Paris', 'Paris, Berlin, Madrid, Rome, Amsterdam, Stockholm'],
-    ['Africa/Johannesburg', 'Johannesburg, Cape Town, Harare'],
-    ['Africa/Cairo', 'Cairo'],
-    ['Europe/Athens', 'Athens, Helsinki, Bucharest, Kyiv'],
-    ['Africa/Nairobi', 'Nairobi, Addis Ababa, Kampala'],
-    ['Europe/Istanbul', 'Istanbul, Ankara'],
-    ['Europe/Moscow', 'Moscow, Saint Petersburg']
+    ['Atlantic/Reykjavik', 'Iceland, Ghana, Senegal'],
+    ['Europe/London', 'United Kingdom, Ireland, Portugal (London, Dublin, Lisbon)'],
+    ['Africa/Casablanca', 'Morocco (Casablanca, Marrakesh)'],
+    ['Africa/Lagos', 'Nigeria, Algeria, Tunisia (Lagos, Algiers, Tunis)'],
+    ['Europe/Paris', 'Central Europe (Paris, Berlin, Madrid, Rome, Stockholm)'],
+    ['Africa/Johannesburg', 'South Africa, Zimbabwe (Johannesburg, Cape Town, Harare)'],
+    ['Africa/Cairo', 'Egypt (Cairo)'],
+    ['Europe/Athens', 'Eastern Europe (Athens, Helsinki, Bucharest, Kyiv)'],
+    ['Africa/Nairobi', 'Kenya, Ethiopia, Uganda (Nairobi, Addis Ababa)'],
+    ['Europe/Istanbul', 'Türkiye (Istanbul, Ankara)'],
+    ['Europe/Moscow', 'Western Russia (Moscow, Saint Petersburg)']
   ],
   'Asia': [
-    ['Asia/Jerusalem', 'Jerusalem, Tel Aviv'],
-    ['Asia/Beirut', 'Beirut'],
-    ['Asia/Riyadh', 'Riyadh, Baghdad, Doha, Amman'],
-    ['Asia/Tehran', 'Tehran'],
-    ['Asia/Dubai', 'Dubai, Abu Dhabi, Muscat, Tbilisi'],
-    ['Asia/Kabul', 'Kabul'],
-    ['Asia/Karachi', 'Karachi, Lahore, Tashkent'],
-    ['Asia/Kolkata', 'Delhi, Mumbai, Bangalore, Kolkata, Colombo'],
-    ['Asia/Kathmandu', 'Kathmandu'],
-    ['Asia/Dhaka', 'Dhaka, Thimphu'],
-    ['Asia/Yangon', 'Yangon'],
-    ['Asia/Bangkok', 'Bangkok, Chiang Mai, Hanoi, Jakarta'],
-    ['Asia/Singapore', 'Singapore, Bali, Kuala Lumpur, Manila'],
-    ['Asia/Shanghai', 'Beijing, Shanghai, Hong Kong, Taipei'],
-    ['Asia/Tokyo', 'Tokyo, Kyoto, Seoul']
+    ['Asia/Jerusalem', 'Israel (Jerusalem, Tel Aviv)'],
+    ['Asia/Beirut', 'Lebanon (Beirut)'],
+    ['Asia/Riyadh', 'Saudi Arabia, Iraq, Qatar, Jordan'],
+    ['Asia/Tehran', 'Iran (Tehran)'],
+    ['Asia/Dubai', 'Emirates, Oman, Georgia (Dubai, Muscat, Tbilisi)'],
+    ['Asia/Kabul', 'Afghanistan (Kabul)'],
+    ['Asia/Karachi', 'Pakistan, Uzbekistan (Karachi, Lahore, Tashkent)'],
+    ['Asia/Kolkata', 'India, Sri Lanka (Delhi, Mumbai, Bangalore, Colombo)'],
+    ['Asia/Kathmandu', 'Nepal (Kathmandu)'],
+    ['Asia/Dhaka', 'Bangladesh, Bhutan (Dhaka, Thimphu)'],
+    ['Asia/Yangon', 'Myanmar (Yangon)'],
+    ['Asia/Bangkok', 'Thailand, Vietnam, Java (Bangkok, Hanoi, Jakarta)'],
+    ['Asia/Singapore', 'Singapore, Malaysia, Bali, Philippines'],
+    ['Asia/Shanghai', 'China, Hong Kong, Taiwan (Beijing, Shanghai, Taipei)'],
+    ['Asia/Tokyo', 'Japan, South Korea (Tokyo, Seoul)']
   ],
   'Australia and the Pacific': [
-    ['Australia/Perth', 'Perth'],
-    ['Australia/Darwin', 'Darwin'],
-    ['Australia/Brisbane', 'Brisbane, Gold Coast, Cairns'],
-    ['Australia/Adelaide', 'Adelaide'],
-    ['Australia/Sydney', 'Sydney, Melbourne, Hobart'],
-    ['Pacific/Noumea', 'Nouméa, Honiara'],
-    ['Pacific/Fiji', 'Suva, Fiji'],
-    ['Pacific/Auckland', 'Auckland, Wellington'],
-    ['Pacific/Apia', 'Apia, Samoa']
+    ['Australia/Perth', 'Western Australia (Perth)'],
+    ['Australia/Darwin', 'Northern Territory (Darwin)'],
+    ['Australia/Brisbane', 'Queensland (Brisbane, Cairns)'],
+    ['Australia/Adelaide', 'South Australia (Adelaide)'],
+    ['Australia/Sydney', 'New South Wales, Victoria, Tasmania (Sydney, Melbourne, Hobart)'],
+    ['Pacific/Noumea', 'New Caledonia, Solomon Islands'],
+    ['Pacific/Fiji', 'Fiji (Suva)'],
+    ['Pacific/Auckland', 'New Zealand (Auckland, Wellington)'],
+    ['Pacific/Apia', 'Samoa (Apia)']
   ]
 };
 const cityOf = z => z.split('/').pop().replace(/_/g, ' ');
 const CITIES = Object.fromEntries(Object.values(ZONES).flat());
-const placeName = z => z === 'UTC' ? 'Greenwich' : (CITIES[z] || cityOf(z)).replace(/ \((Pacific|Mountain|Central|Eastern|Atlantic|Canada)\)$/, '');
+const placeName = z => z === 'UTC' ? 'Greenwich' : CITIES[z] || cityOf(z);
 const hm = t => { const q = zp(t); return two(q.h) + ':' + two(q.mi); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 function day(t, withYear) { const q = zp(t); return WD[q.wd].slice(0, 3) + ' ' + q.d + ' ' + MON[q.m].slice(0, 3) + (withYear ? ' ' + q.y : ''); }
@@ -490,7 +496,7 @@ function placesFill() {
   /* a place chosen before this list was made shorter is kept */
   if (zone !== 'UTC' && zone !== here && !CITIES[zone]) h += opt(zone, cityOf(zone));
   for (const r in ZONES) h += `<optgroup label="${r}">` + ZONES[r].map(([z, c]) => opt(z, c)).join('') + '</optgroup>';
-  $('clockplace').innerHTML = h;
+  $('clockplace').innerHTML = $('markplace').innerHTML = h;
   $('clockplace').value = zone;
 }
 try { const z = localStorage.getItem('true-calendar-place'); if (z) { new Intl.DateTimeFormat('en', { timeZone: z }); zone = z; } } catch (e) { zone = 'UTC'; }
@@ -498,7 +504,7 @@ placesFill();
 $('clockplace').addEventListener('change', () => {
   zone = $('clockplace').value || 'UTC';
   try { localStorage.setItem('true-calendar-place', zone); } catch (e) { }
-  table(); marksDraw(); markZone(); drawMoment();
+  table(); marksDraw(); drawMoment();
 });
 function clockSet() {
   const dv = $('clockdate').value, tv = $('clockhm').value || '12:00';
@@ -511,15 +517,14 @@ $('clockform').addEventListener('change', ev => { if (ev.target !== $('clockplac
 $('clockform').addEventListener('submit', ev => { ev.preventDefault(); clockSet(); });
 $('mode-face').addEventListener('click', () => setMode(true));
 /* a day of one's own: an ordinary date in, the Sun's degree out. Without a time, the Sun at noon. */
-function markZone() {
-  $('markzone').hidden = !$('marktime').value;
-  $('markzone').textContent = `The time is read by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}, the time zone chosen under By the clock.`;
-}
+/* The place is asked only with a time, and it is the day's own: the clock above keeps its own zone. */
+function markZone() { $('markwhere').hidden = !$('marktime').value; }
+function fromClockIn(z, ...at) { const keep = zone; zone = z; try { return fromClock(...at); } finally { zone = keep; } }
 $('marktime').addEventListener('input', markZone);
 $('markform').addEventListener('submit', ev => {
   ev.preventDefault();
   const [y, m, d] = $('markdate').value.split('-').map(Number), [h, mi] = ($('marktime').value || '12:00').split(':').map(Number);
-  const t = y && m && d ? fromClock(y, m - 1, d, h, mi) : NaN;
+  const t = y && m && d ? fromClockIn($('markplace').value || zone, y, m - 1, d, h, mi) : NaN;
   if (!inRange(t)) { $('markdate').focus(); return; }
   marks.push({ name: $('markname').value.trim().slice(0, 40), deg: Math.floor(wrap(EPH.sun(t))) });
   marks.sort((a, b) => a.deg - b.deg);

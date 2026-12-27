@@ -18,7 +18,7 @@
           <form class="clockform" id="clockform">
             <label for="clockdate">Date<input id="clockdate" type="date" min="1806-03-21" max="2396-03-19"></label>
             <label for="clockhm">Time<input id="clockhm" type="time"></label>
-            <label for="clockplace" class="wide">Time zone, by its cities<select id="clockplace"></select></label>
+            <label for="clockplace" class="wide">Time zone<select id="clockplace"></select></label>
           </form>
           <p class="hint">The moment on the wheel, read by the clock of a time zone. Set a date and a time here to find them on the wheel. The Sun and the Moon stand in the same signs for everyone on Earth: the time zone sets only the clock.</p>
         </div>
@@ -54,9 +54,12 @@
           <label for="markname" class="wide">Name<input id="markname" type="text" maxlength="40" placeholder="A birthday" autocomplete="off"></label>
           <label for="markdate">Date<input id="markdate" type="date" min="1806-03-21" max="2396-03-19" required></label>
           <label for="marktime">Time, if known<input id="marktime" type="time"></label>
+          <div class="wide" id="markwhere" hidden>
+            <label for="markplace">Where it was<select id="markplace"></select></label>
+            <p class="hint">Look for the country, then the province, state or nearest large city. The town itself isn’t needed, only the clock it kept.</p>
+          </div>
           <button type="submit" id="markadd" class="wide">Add the star</button>
         </form>
-        <p class="hint" id="markzone" hidden></p>
         <ul class="marks" id="marks" aria-live="polite"></ul>
         <p class="hint" id="markkept" hidden>The stars stay on this device, and no one else sees them.</p>
       </div>
