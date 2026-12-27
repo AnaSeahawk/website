@@ -16,6 +16,15 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · The Living Waters, date first.** The page now opens with its Circle: Friday
+19 February 2027, its sky, the seats, and *Details and booking* leading to its card in From
+Plant to Body. That card has one new link back. Ana's opening, the two jars and their sky
+dates are kept. The waters go by Spirit, Essence and Serum; solar, lunar and Saturn only
+describe them. The six-part list of the story came off, so its discoveries wait for the
+Circle, and so did the line about booking 90 minutes on the subject. The slide pictures
+came off the site; two paintings from them stand without the slide words, and the
+originals are in the Vessel. The page as it was is at commit `3214f9b`.
+
 **27 Dec, later · The True Calendar, easier to use.** "Marks on the face" asked for a sign
 and a degree, which few people know of their own birthday. It is now *Keep a day of your
 own*: a name and an ordinary date, and the calendar finds the degree and sets a gold star
