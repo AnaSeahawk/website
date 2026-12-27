@@ -13,9 +13,10 @@ it was first called A Timeless Calendar, and the old address forwards here.
   reads the moment by the clock of a place, Greenwich (UTC) unless another is chosen, and takes a date
   and time to find on the wheel; the place is kept in `localStorage` as `true-calendar-place`. The list is `ZONES`: under 60
   time zones, by country or region with their large cities (Ana, 27 Dec 2026), the reader's own clock first. The
-  table and the marks follow it. "Keep a day of your own" takes a name and an ordinary date (a time, if
+  table follows it. "Keep a day of your own" takes a name and an ordinary date (a time, if
   known, with its own place from the same list; otherwise noon), finds the Sun's degree, and sets a gold star there; touching it in the list
-  shows that day on the wheel. The stars stay on the device, under their old key, `timeless-marks`.
+  shows that day on the wheel. Each star keeps the date as it was given, the Sun's exact place and the clock of its own place, so the
+  date reads back unchanged and the return is the Sun's own, by that clock, a day to either side at most (27 Dec 2026). The stars stay on the device, under their old key, `timeless-marks`.
   The year's New and Full Moons are folded at the foot (both Ana, 27 Dec 2026).
 - `calendar.css`: everything under `.tc`; the page around it gives `--paper`, `--ink`,
   `--ink-soft`, `--gold`, `--line`, `--display` and `--body`.

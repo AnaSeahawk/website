@@ -471,18 +471,30 @@ function table() {
   $('daysut').textContent = `Common dates and times by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}. Touch a row to read that day on the wheel.`;
 }
 
-/* marks on the face: degrees kept from year to year */
+/* marks on the face: degrees kept from year to year. A mark keeps the date it was given and the Sun's exact
+   place then, so the day reads as it was entered, and each year's return is the Sun's own, not the start of
+   its degree, which can fall the day before. Marks from before 27 Dec 2026 hold only a degree: its middle is used. */
+/* read by another place's clock, the clock above left as it is */
+function inZone(z, f) { const keep = zone; zone = z; try { return f(); } finally { zone = keep; } }
+const markSun = m => m.lon === undefined ? m.deg + 0.5 : m.lon;
+function markDay(m) { const [y, mo, d] = m.date.split('-').map(Number); return `${d} ${MON[mo - 1]} ${y}${m.time ? ', ' + m.time : ''}`; }
 function marksDraw() {
   const y = yearOf(cur);
   let s = '';
   for (const m of marks) { const l = m.deg + 0.5, [x, yy] = pt(l, 527); s += line(l, 296, 410, 'retl') + `<polygon class="ret" points="${star(x, yy, 11, 3.4)}"/>`; }
   $('retg').innerHTML = s;
-  $('marks').innerHTML = marks.map((m, i) => { const nm = esc(m.name || 'A day'); return `<li><button type="button" class="go" data-go="${midDeg(cur, m.deg)}"><span>✦ <b>${nm}</b> · <span class="g">${SUN}</span> ${place(m.deg + 0.5)}</span><span class="w">In ${y.am}, ${day(whenSun(y, m.deg), true)}. Show it on the wheel&nbsp;→</span></button><button type="button" data-i="${i}" aria-label="Remove ${nm}">×</button></li>`; }).join('');
+  $('marks').innerHTML = marks.map((m, i) => { const nm = esc(m.name || 'A day'); return `<li><button type="button" class="go" data-go="${whenSun(y, markSun(m))}"><span>✦ <b>${nm}</b> · <span class="g">${SUN}</span> ${place(m.deg + 0.5)}</span><span class="w">${m.date ? markDay(m) + '. ' : ''}In ${y.am} the Sun comes to it ${inZone(m.zone || zone, () => day(whenSun(y, markSun(m)), true))}. Show it on the wheel&nbsp;→</span></button><button type="button" data-i="${i}" aria-label="Remove ${nm}">×</button></li>`; }).join('');
   $('markkept').hidden = !marks.length;
 }
 /* marks keep the key they were first saved under, so none are lost */
 function marksSave() { try { localStorage.setItem('timeless-marks', JSON.stringify(marks)); } catch (e) { } }
-try { const v = JSON.parse(localStorage.getItem('timeless-marks') || '[]'); if (Array.isArray(v)) marks = v.filter(m => m && Number.isInteger(m.deg) && m.deg >= 0 && m.deg < 360).map(m => ({ name: String(m.name || '').slice(0, 40), deg: m.deg })); } catch (e) { }
+try { const v = JSON.parse(localStorage.getItem('timeless-marks') || '[]'); if (Array.isArray(v)) marks = v.filter(m => m && Number.isInteger(m.deg) && m.deg >= 0 && m.deg < 360).map(m => {
+  const k = { name: String(m.name || '').slice(0, 40), deg: m.deg };
+  if (typeof m.lon === 'number' && Math.floor(m.lon) === m.deg) k.lon = m.lon;
+  if (/^\d{4}-(0[1-9]|1[0-2])-\d\d$/.test(m.date)) { k.date = m.date; if (/^\d\d:\d\d$/.test(m.time)) k.time = m.time; }
+  if (typeof m.zone === 'string') try { new Intl.DateTimeFormat('en', { timeZone: m.zone }); k.zone = m.zone; } catch (e) { }
+  return k;
+}); } catch (e) { }
 
 function drawYear() {
   const y = yearOf(cur);
@@ -634,15 +646,16 @@ $('mode-face').addEventListener('click', () => setMode(true));
 /* a day of one's own: an ordinary date in, the Sun's degree out. Without a time, the Sun at noon. */
 /* The place is asked only with a time, and it is the day's own: the clock above keeps its own zone. */
 function markZone() { $('markwhere').hidden = !$('marktime').value; }
-function fromClockIn(z, ...at) { const keep = zone; zone = z; try { return fromClock(...at); } finally { zone = keep; } }
 $('marktime').addEventListener('input', markZone);
 $('markform').addEventListener('submit', ev => {
   ev.preventDefault();
   const [y, m, d] = $('markdate').value.split('-').map(Number), [h, mi] = ($('marktime').value || '12:00').split(':').map(Number);
-  const t = y && m && d ? fromClockIn($('markplace').value || zone, y, m - 1, d, h, mi) : NaN;
+  const z = $('markplace').value || zone, t = y && m && d ? inZone(z, () => fromClock(y, m - 1, d, h, mi)) : NaN;
   if (!inRange(t)) { $('markdate').focus(); return; }
-  marks.push({ name: $('markname').value.trim().slice(0, 40), deg: Math.floor(wrap(EPH.sun(t))) });
-  marks.sort((a, b) => a.deg - b.deg);
+  const lon = wrap(EPH.sun(t)), kept = { name: $('markname').value.trim().slice(0, 40), deg: Math.floor(lon), lon, date: $('markdate').value, zone: z };
+  if ($('marktime').value) kept.time = $('marktime').value.slice(0, 5);
+  marks.push(kept);
+  marks.sort((a, b) => markSun(a) - markSun(b));
   $('markform').reset(); markZone();
   marksSave(); marksDraw(); drawMoment();
 });

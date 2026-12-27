@@ -16,6 +16,13 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · The True Calendar keeps the date it is given.** Ana entered a birthday and
+the list answered with the day before. A star held only the Sun's degree, and showed the
+moment the Sun enters it. Now it keeps the date as given, the Sun's exact place, and the
+clock of its own place; the Sun's return is told beside the date, and can truly fall a day
+to either side. Stars added before this hold no date: remove and add them again. The page's
+template was also behind the live page (link preview, two file versions) and is level again.
+
 **27 Dec, later · Śivāmbu, in a new order.** Ana: the Women's Śivāmbu Circle is a separate
 thing, on another website, with nothing scheduled, so it belongs low on the page. The
 reading comes first, then From Plant to Body as a feature, then a conversation and a
