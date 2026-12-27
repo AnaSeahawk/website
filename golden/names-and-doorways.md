@@ -42,6 +42,7 @@ Each room leads on to the next in this order, and back to the one before.
 
 | Page | Its line |
 |---|---|
+| **True Time** | An introduction to time, by the Sun and the Moon. |
 | **A Soli Lunar Guide** | Any notebook, dated by the Sun and the Moon. |
 | **The True Calendar** | The year as the Sun and the Moon draw it. |
 | **The Soli Lunar Journal** | A record of the Circles, kept by the Sun and the Moon. |
@@ -61,6 +62,7 @@ link, then what this page is.
 | A room inside The Writing | Writing · a room |
 | A piece in a room | *The room* · *what it is*: "Sovereign Biophysics · Chapter III", "Āyurveda · Pathway I" |
 | A page of The Living Year | The Living Year · *what it is* |
+| A page inside True Time (the Guide, The True Calendar, The Phoenix) | True Time · *what it is* |
 | A single Circle | The Living Year · A Circle |
 
 **Living as Art** is the name of home in this line.
@@ -125,6 +127,10 @@ Circle*, on every site. Web addresses stay plain, so no link breaks.
 
 ## Decisions
 
+- **27 Dec 2026.** True Time is the introduction to time and the index to its tools
+  (Ana): the Guide, The True Calendar and The Phoenix are found there, and each
+  leads back to it. Anyone who wants a Circle for it can book one from there. It is
+  no longer a Circle with dates of its own.
 - **28 Nov 2026.** The order of the rooms in The Writing.
 - **6 Dec 2026.** The gold line leads one step back on every page.
 - **23 Dec 2026.** Every single Circle's gold line is "The Living Year · A

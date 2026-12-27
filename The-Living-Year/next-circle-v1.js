@@ -1,4 +1,4 @@
-// The next Circle, on The Living Year. The card moves on by itself when a Circle
+// The next Circle, on The Living Year and True Time. The card moves on by itself when a Circle
 // has begun, and leaves the page after the last. The words are those of the cards
 // on the series page: when a Circle changes there, change it here too.
 (() => {
@@ -17,7 +17,9 @@
     ["2027-02-26", "A Long Tide", "Friday 26 February · 10:30–12:00 CST · 16:30 UT", "5920 · ☉︎ 8º ♓︎ – ☽︎ 21º ♏︎ · 253º disseminating", "What the story stirred, a week later."],
     ["2027-03-04", "What Returns", "Thursday 4 March · 10:30–12:00 CST · 16:30 UT", "5920 · ☉︎ 14º ♓︎ – ☽︎ 3º ♒︎ · 319º balsamic", "Ten weeks of pages side by side, and what came back again and again."]
   ];
-  const next = circles.find(c => Date.parse(c[0] + 'T16:30:00Z') > Date.now());
+  // data-only on the card keeps it to the Circles named there (True Time).
+  const only = card.dataset && card.dataset.only;
+  const next = circles.find(c => (!only || only.includes(c[0])) && Date.parse(c[0] + 'T16:30:00Z') > Date.now());
   const part = document.querySelector('.ly-part');
   if (!next) { card.hidden = true; if (part) part.hidden = true; return; }
   card.href = series + '#c-' + next[0];

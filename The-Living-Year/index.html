@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="/site-menu-v1.css">
 <link rel="stylesheet" href="/navigation-v2.css">
   <link rel="stylesheet" href="/shape-v1.css?v=20261223a">
-  <link rel="stylesheet" href="/page-hero-pair-v1.css"><meta name="status" content="review"><meta name="visibility" content="public"><meta name="claim_tier" content="anumana"><link rel="stylesheet" href="/motion-v1.css?v=3"><link rel="stylesheet" href="/sources-v1.css"><style>
+  <link rel="stylesheet" href="/page-hero-pair-v1.css"><meta name="status" content="review"><meta name="visibility" content="public"><meta name="claim_tier" content="anumana"><link rel="stylesheet" href="/motion-v1.css?v=3"><link rel="stylesheet" href="/sources-v1.css"><link rel="stylesheet" href="/The-Living-Year/doors-v1.css"><style>
 .ly-glow{position:relative;display:inline-block;justify-self:center;isolation:isolate}
 .ly-glow::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:radial-gradient(closest-side,rgba(246,205,110,.55),rgba(246,205,110,.18) 60%,transparent);z-index:-1;animation:ly-halo 7s ease-in-out infinite}
 .ly-glow::after{content:"";position:absolute;left:30%;top:26%;width:40%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,250,225,.95),rgba(255,226,140,.4) 45%,transparent);mix-blend-mode:screen;pointer-events:none;animation:ly-star 7s ease-in-out infinite}
@@ -37,20 +37,6 @@
 @keyframes ly-star{0%,100%{opacity:.15;transform:scale(.8)}50%{opacity:.9;transform:scale(1.1)}}
 .now-card:has(.now-card__photo){display:grid;grid-template-columns:minmax(0,230px) 1fr;column-gap:1.5rem;row-gap:.45rem;align-items:start}
 .now-card__photo{grid-row:1/5;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;border-radius:2px}
-.ly-phoenix-card{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.45rem 1.35rem;align-items:center;margin-top:1.75rem}
-.ly-phoenix-card img{grid-row:span 2;display:block;width:100%;height:auto}
-.ly-phoenix-card h2{align-self:end;margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);line-height:1.1}
-.ly-phoenix-card p{align-self:start}
-.ly-guide-card{grid-template-columns:5.5rem minmax(0,1fr)}
-.ly-guide-card img{border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.12);transform:rotate(-2deg);margin:.3rem 0 .3rem .4rem;width:5rem}
-.ly-guide-card + .ly-phoenix-card{margin-top:1rem}
-.ly-calendar-card img{border:0;box-shadow:none;transform:none;border-radius:50%;margin:.2rem 0}
-@media (max-width:40rem){
-  .ly-phoenix-card{grid-template-columns:6rem minmax(0,1fr);gap:.65rem .8rem;padding:1rem}
-  .ly-phoenix-card img{grid-row:auto}
-  .ly-phoenix-card h2{align-self:center}
-  .ly-phoenix-card p{grid-column:1/-1}
-}
 .season h3{display:flex;align-items:center;gap:.6rem}.season h3 .ss{width:40px;height:40px}
 .circle-list .ss{width:22px;height:22px;vertical-align:-5px;margin-right:.35rem}
 .ly-mark-h2{display:flex;align-items:center;gap:.7rem}.ly-mark-h2 .ss{width:44px;height:44px}
@@ -65,7 +51,6 @@
 .ly-contents a span{color:var(--gold);font-size:.8em}.ly-contents a:hover,.ly-contents a:focus-visible{color:var(--gold);background:var(--paper)}
 #calendar,#circles,#keeping-the-year,#the-year-as-a-wave{scroll-margin-top:2rem}
 @media (max-width:40rem){.ly-contents{grid-template-columns:1fr}.ly-contents a:nth-child(even){border-left:0}.ly-contents a+a{border-top:1px solid var(--line)}}
-.ly-guide-mark img{border:0;box-shadow:none;transform:none;margin:.2rem 0;width:5rem}
 .ahead-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem;margin:1rem 0 1.4rem}
 .mini-event{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.9rem;align-items:center;padding:.7rem;border:1px solid var(--line);border-top:3px solid var(--door-gather);border-radius:6px;background:var(--surface-wash,transparent);color:var(--ink);text-decoration:none}
 .mini-event:hover,.mini-event:focus-visible{box-shadow:var(--interactive-shadow)}
@@ -76,22 +61,11 @@
 .mini-event .mini-event__kind{color:var(--door-gather);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 .mini-event .btn-details{padding:.28rem .8rem;margin-top:.35rem;font-size:.84rem}
 #guide .ly-phoenix-card:first-of-type{margin-top:1rem}
-.ly-ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem 1.4rem;margin:2.2rem 0 0;padding-top:1.4rem;border-top:1px solid var(--line)}
-.ly-ways a{display:grid;grid-template-columns:3.6rem minmax(0,1fr);gap:.8rem;align-items:center;color:var(--ink);text-decoration:none}
-.ly-ways img{width:3.6rem;height:3.6rem;border-radius:50%;object-fit:cover}
-.ly-ways span{display:grid;gap:.1rem}
-.ly-ways b{font-family:var(--display);font-size:1.3rem;font-weight:600;line-height:1.1}
-.ly-ways small{color:var(--ink-soft);font-size:.86rem;line-height:1.35}
-.ly-ways a:hover b,.ly-ways a:focus-visible b{color:var(--gold)}
-.ly-next{display:grid;gap:.4rem;text-decoration:none;color:var(--ink)}
-.ly-next__day{font-weight:600}.ly-next__sky{color:var(--ink-soft);font-size:.95rem}
-.ly-next .btn-details{margin-top:.7rem;text-align:center}
-.ly-part{margin:1.6rem 0 .2rem;color:var(--ink-soft)}
-.ly-tools-h{font-family:var(--display);font-size:1.8rem;font-weight:600;margin:2.8rem 0 1rem}
+.ly-door{margin-top:1.4rem}
 .ly-letter{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.6rem;align-items:center;margin-bottom:3rem}
 .ly-letter img{width:7rem;height:auto}.ly-letter h2{margin:0 0 .4rem;font-family:var(--display);font-size:clamp(1.6rem,3vw,2rem);font-weight:600;line-height:1.15}.ly-letter p{margin:0 0 1rem}
 #journal,#guide,#giving{scroll-margin-top:2rem}
-@media (max-width:40rem){.ly-ways{grid-template-columns:1fr}.ly-letter{grid-template-columns:4.5rem minmax(0,1fr);gap:1rem;align-items:start}.ly-letter img{width:4.5rem}}
+@media (max-width:40rem){.ly-letter{grid-template-columns:4.5rem minmax(0,1fr);gap:1rem;align-items:start}.ly-letter img{width:4.5rem}}
 </style></head>
 <body>
   <a class="skip-link" href="/The-Living-Year/#main">Skip to the page</a>
@@ -122,7 +96,7 @@
 <p>The Living Year is a gathering place for exploring the rhythms of the Sun and Moon, the living arts, and the relationships that unfold through conversation, observation and practice.</p>
 <nav class="ly-ways" aria-label="On this page">
 <a href="#calendar"><img src="/assets/from-plant-to-body/emblem-360.webp" width="360" height="360" alt=""><span><b>Circles ahead</b><small>By video, Free to Book</small></span></a>
-<a href="#keeping-the-year"><img src="/assets/living-year/ring-dial-and-nocturnal-700.webp" width="700" height="394" alt="" style="object-position:86% 50%"><span><b>True Time</b><small>A notebook dated by the sky</small></span></a>
+<a href="#keeping-the-year"><img src="/assets/living-year/ring-dial-and-nocturnal-700.webp" width="700" height="394" alt="" style="object-position:86% 50%"><span><b>True Time</b><small>An introduction, and the tools</small></span></a>
 <a href="#journal"><img src="/assets/pulse-of-life/cover.webp" width="900" height="900" alt=""><span><b>Circles held</b><small>Programmes and slides</small></span></a>
 </nav>
 </div></section>
@@ -280,31 +254,13 @@
 
 <section class="chapter-section" id="keeping-the-year"><div class="reading-shell">
 <h2 class="ly-mark-h2"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg>True Time</h2>
-<p>True Time is keeping the year: a notebook kept by the Sun’s year and the cycles of the Moon, as the old makers kept their work by the season and the Moon. The first page can be opened on any day, alone or in a Circle, with the Soli Lunar Guide in hand.</p>
+<p>An introduction to time, by the Sun and the Moon: the day, the lunation and the year, and how a page is dated by them. The Soli Lunar Guide, The True Calendar and The Phoenix are all there, free to read and use.</p>
 <p class="journal-line">The calendar names it. The sky locates it.</p>
-<p><a class="read-more" href="/The-Living-Year/keeping-the-year/">How a notebook is dated by the sky →</a></p>
 <figure class="story-figure">
 <img src="/assets/living-year/ring-dial-and-nocturnal.webp" srcset="/assets/living-year/ring-dial-and-nocturnal-700.webp 700w, /assets/living-year/ring-dial-and-nocturnal.webp 1400w" sizes="(max-width: 40rem) 100vw, 40rem" width="1400" height="787" alt="Two brass pocket instruments on grey wool: a star clock with a long pointer arm, and a ring sundial on a cord" loading="lazy">
 <figcaption>Two pocket instruments in brass. The ring dial reads the hour from the Sun and needs only the latitude. The nocturnal reads it from the stars at night. Both small enough to carry, and both kept by degrees, as the guide is.</figcaption>
 </figure>
-<h3 class="ly-tools-h" id="guide">Free to read and use</h3>
-<a class="now-card ly-phoenix-card ly-guide-card ly-guide-mark" href="/The-Living-Year/guide/" aria-labelledby="guide-card-title" aria-describedby="guide-card-intro">
-  <img src="/assets/living-year-roundel-360.webp" width="351" height="360" alt="" loading="lazy">
-  <h2 id="guide-card-title" class="now-card__go">The Soli Lunar Guide&nbsp;<span aria-hidden="true">→</span></h2>
-  <p id="guide-card-intro">How to date any notebook by the Sun and the Moon: where the Sun stands in its year, the phase of the Moon, and the place where the page was written. The whole guide, page by page, free to read.</p>
-</a>
-
-<a class="now-card ly-phoenix-card ly-guide-card ly-calendar-card" href="/The-Living-Year/true-calendar/" aria-labelledby="calendar-card-title" aria-describedby="calendar-card-intro">
-  <img src="/assets/living-year/true-calendar-card-v2.webp" width="320" height="320" alt="" loading="lazy">
-  <h2 id="calendar-card-title" class="now-card__go">The True Calendar&nbsp;<span aria-hidden="true">→</span></h2>
-  <p id="calendar-card-intro">The year as a wheel drawn by the Sun and the Moon: the day named by the Sun's degree, the lunation by the Moon's distance from the Sun. Move the Sun or the Moon and read the moment by the clock of any place. Any year, worked out in the page itself, so it never runs out.</p>
-</a>
-
-<a class="now-card ly-phoenix-card" href="/The-Living-Year/phoenix/" aria-labelledby="phoenix-card-title" aria-describedby="phoenix-card-intro">
-  <img src="/assets/living-year/phoenix-card-v1.webp" width="480" height="297" alt="" loading="lazy">
-  <h2 id="phoenix-card-title" class="now-card__go">The Phoenix <span aria-hidden="true">→</span></h2>
-  <p id="phoenix-card-intro">A personal timeline begins with the Sun’s position at birth. Each time the Sun moves another 138° along the zodiac, it marks a date to look back on what has changed.</p>
-</a>
+<p><a class="btn-details ly-door" href="/The-Living-Year/keeping-the-year/">Enter True Time →</a></p>
 </div></section>
 
 <section class="chapter-section" id="journal"><div class="reading-shell">

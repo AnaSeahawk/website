@@ -114,7 +114,7 @@ page = f"""<!doctype html>
       <div class="shell circle-hero">
         <div class="hero-copy">
           <p class="sky-line page-sky" data-sky hidden><b>Today</b> <span data-sky-text></span></p>
-          <p class="eyebrow"><a href="/The-Living-Year/">The Living Year</a> · The guide</p>
+          <p class="eyebrow"><a href="/The-Living-Year/keeping-the-year/">True Time</a> · The guide</p>
           <h1><span class="editorial-line">{html.escape(words[0])}</span><span class="editorial-line">{html.escape(words[1])}</span></h1>
           <p class="hero-deck"><span class="editorial-line">{html.escape(deck)}</span></p>
           <p class="guide-version"><b>Version {html.escape(meta["version"])}</b> · {html.escape(meta["version-date"])}</p>
@@ -157,7 +157,7 @@ page = f"""<!doctype html>
           </div>
         </form>
         <nav class="threshold" aria-label="Where next">
-          <a class="t-gather" href="/The-Living-Year/keeping-the-year/"><span>Gather</span><b>True Time, the Circle →</b></a>
+          <a class="t-gather" href="/The-Living-Year/keeping-the-year/"><span>Begin</span><b>True Time →</b></a>
           <a class="t-gather" href="/The-Living-Year/"><span>The year</span><b>The Living Year →</b></a>
         </nav>
       </div>
