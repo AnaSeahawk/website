@@ -2,6 +2,7 @@
 // someone signs up: nothing is loaded or sent on an ordinary visit.
 // Any <form data-letters> whose action is a Kit form, followed by a
 // [data-letters-note], works. Without scripts the form still posts to Kit.
+// data-letters-done on the form gives it a thank-you of its own.
 (() => {
   const KEY = '6LdkIV0UAAAAABtNVAAP99TC6f_18LiETnPK6ziX'; // Kit's public reCAPTCHA key
   const words = {
@@ -54,7 +55,7 @@
         const reply = await res.json();
         if (reply.status === 'success') {
           form.hidden = true;
-          tell(say.done);
+          tell(form.dataset.lettersDone || say.done);
         } else if (reply.status === 'quarantined' && /^https:\/\//.test(reply.url || '')) {
           tell(say.step);
           const a = document.createElement('a');

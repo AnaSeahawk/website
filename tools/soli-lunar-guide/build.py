@@ -89,6 +89,8 @@ page = f"""<!doctype html>
     .guide-after .formkit-submit {{ min-height: 48px !important; margin: 0 !important; padding: .65rem 1.2rem !important; color: var(--on-gold) !important; background: var(--gold-bright) !important; border: 0 !important; border-radius: 0 !important; font-family: var(--display) !important; font-size: 1rem !important; font-weight: 600 !important; cursor: pointer !important; }}
     .guide-after .formkit-spinner, .guide-after .formkit-guarantee, .guide-after .formkit-powered-by-convertkit-container {{ display: none !important; }}
     .guide-after .formkit-alert {{ margin: 0 0 .75rem !important; padding: 0 !important; list-style: none !important; font-size: .85rem !important; }}
+    .guide-after .letters-note {{ margin: 1.1rem 0 0; }}
+    .guide-after .threshold {{ margin-top: 1.6rem; }}
     @media (max-width: 40rem) {{ .guide-after .formkit-fields {{ grid-template-columns: 1fr !important; }} }}
   </style>
 </head>
@@ -135,27 +137,21 @@ page = f"""<!doctype html>
     <section class="chapter-section guide-after" id="receive">
       <div class="reading-shell">
         <h2>The guide to keep</h2>
-        <p>Leave an email, and the guide arrives as a welcome: one click in the first email confirms the address and opens the A5 edition, a PDF to print and keep, with a link back to this page. A letter follows at each New Moon, with word of new Circles and writing, and between New Moons a short note whenever a Circle or call is set at short notice. Unsubscribe at any time.</p>
-        <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-        <form action="https://app.kit.com/forms/10224590/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10224590" data-uid="78f97b8f73" data-format="inline" data-version="5" min-width="400 500 600 700 800">
-          <div data-style="clean">
-            <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-            <div data-element="fields" class="seva-fields formkit-fields">
-              <div class="formkit-field">
-                <label class="visually-hidden" for="field-email">Email address</label>
-                <input id="field-email" class="formkit-input" name="email_address" placeholder="your email" type="email" required="">
-              </div>
-              <div class="formkit-field">
-                <label class="visually-hidden" for="field-name">First name</label>
-                <input id="field-name" class="formkit-input" name="fields[first_name]" placeholder="first name" type="text">
-              </div>
-              <button data-element="submit" class="formkit-submit" type="submit">
-                <span class="formkit-spinner" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Receive the guide</span>
-              </button>
+        <p>The guide arrives by email, to print and keep. A letter follows at each New Moon.</p>
+        <form action="https://app.kit.com/forms/10224590/subscriptions" class="formkit-form" method="post" data-letters data-letters-done="Thank you. The guide is on its way: one click in the email opens it. If it hasn’t arrived in a few minutes, look in Promotions or Spam.">
+          <div class="formkit-fields">
+            <div class="formkit-field">
+              <label class="visually-hidden" for="field-email">Email address</label>
+              <input id="field-email" class="formkit-input" name="email_address" placeholder="your email" type="email" autocomplete="email" required>
             </div>
+            <div class="formkit-field">
+              <label class="visually-hidden" for="field-name">First name, optional</label>
+              <input id="field-name" class="formkit-input" name="fields[first_name]" placeholder="first name (optional)" type="text" autocomplete="given-name">
+            </div>
+            <button class="formkit-submit" type="submit">Receive the guide</button>
           </div>
         </form>
+        <p class="letters-note" data-letters-note aria-live="polite" hidden></p>
         <nav class="threshold" aria-label="Where next">
           <a class="t-gather" href="/The-Living-Year/keeping-the-year/"><span>Begin</span><b>True Time →</b></a>
           <a class="t-gather" href="/The-Living-Year/"><span>The year</span><b>The Living Year →</b></a>
@@ -174,6 +170,7 @@ page = f"""<!doctype html>
   <script src="/theme-v1.js" defer></script>
   <script src="/navigation-v2.js" defer></script>
   <script src="/sky-v1.js?v=20261201a" defer></script>
+  <script src="/letters-signup-v1.js?v=2" defer></script>
 </body>
 </html>
 """
