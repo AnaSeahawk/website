@@ -3,7 +3,7 @@ title: "Offers & Giving: a Golden Document"
 status: working master
 updated: 2026-12-23
 serves:
-  - anaseahawk.com: /conversations/ (booking), /conversations/a-website-of-ones-own.html, /Urbaculture/place-readings.html, the Talk card (home, About, Writing, Urbaculture, True Time), /Shivambu/ (the Talk door), the three single Circle pages (The Living Waters, First Waters, Edges and Play), the gift lines (home, The Living Year, From Plant to Body, The Pulse of Life), /give/
+  - anaseahawk.com: /conversations/ (booking), /conversations/a-website-of-ones-own.html, /Urbaculture/place-readings.html, the Talk card (home, About, Writing, Urbaculture), /Shivambu/ (the Talk door), the three single Circle pages (The Living Waters, First Waters, Edges and Play), the gift lines (home, The Living Year, From Plant to Body, The Pulse of Life), /give/
   - Cal.com: the 20, 60 and 90-minute events and The Water of Life conversation
   - PayPal: the Donate page HVBD33KMXUEJY
 ---
@@ -85,7 +85,7 @@ Two body lines are in use, by place:
 - After reading (About, Writing, Urbaculture): "Any subject here can be taken
   further: one to one, or as a Circle for your group, by video, wherever you
   are."
-- Standing alone (home, True Time): "Conversations one to one, and Circles
+- Standing alone (home): "Conversations one to one, and Circles
   around one subject, by video, wherever you are."
 
 A new section page takes the first; a page that is itself a door takes the

@@ -1,13 +1,13 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The Living Year: a year kept by the Sun and the Moon, opening when the Sun enters Aries in March 2027. Circles in each quarter, and the Soli Lunar Guide.">
+  <meta name="description" content="The Living Year: Circles by video, True Time for keeping a notebook by the Sun and the Moon, and the Soli Lunar Guide, free to read.">
   <!-- link preview -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ana Seahawk">
   <meta property="og:url" content="https://anaseahawk.com/The-Living-Year/">
   <meta property="og:title" content="The Living Year">
-  <meta property="og:description" content="The Living Year: a year kept by the Sun and the Moon, opening when the Sun enters Aries in March 2027. Circles in each quarter, and the Soli Lunar Guide.">
+  <meta property="og:description" content="The Living Year: Circles by video, True Time for keeping a notebook by the Sun and the Moon, and the Soli Lunar Guide, free to read.">
   <meta property="og:image" content="https://anaseahawk.com/assets/share/the-living-year.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="/site-menu-v1.css">
 <link rel="stylesheet" href="/navigation-v2.css">
   <link rel="stylesheet" href="/shape-v1.css?v=20261223a">
-  <link rel="stylesheet" href="/page-hero-pair-v1.css"><meta name="status" content="review"><meta name="visibility" content="public"><meta name="claim_tier" content="anumana"><link rel="stylesheet" href="/motion-v1.css?v=3"><link rel="stylesheet" href="/sources-v1.css"><style>
+  <link rel="stylesheet" href="/page-hero-pair-v1.css"><meta name="status" content="review"><meta name="visibility" content="public"><meta name="claim_tier" content="anumana"><link rel="stylesheet" href="/motion-v1.css?v=3"><link rel="stylesheet" href="/sources-v1.css"><link rel="stylesheet" href="/The-Living-Year/doors-v1.css"><style>
 .ly-glow{position:relative;display:inline-block;justify-self:center;isolation:isolate}
 .ly-glow::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:radial-gradient(closest-side,rgba(246,205,110,.55),rgba(246,205,110,.18) 60%,transparent);z-index:-1;animation:ly-halo 7s ease-in-out infinite}
 .ly-glow::after{content:"";position:absolute;left:30%;top:26%;width:40%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,250,225,.95),rgba(255,226,140,.4) 45%,transparent);mix-blend-mode:screen;pointer-events:none;animation:ly-star 7s ease-in-out infinite}
@@ -37,20 +37,6 @@
 @keyframes ly-star{0%,100%{opacity:.15;transform:scale(.8)}50%{opacity:.9;transform:scale(1.1)}}
 .now-card:has(.now-card__photo){display:grid;grid-template-columns:minmax(0,230px) 1fr;column-gap:1.5rem;row-gap:.45rem;align-items:start}
 .now-card__photo{grid-row:1/5;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;border-radius:2px}
-.ly-phoenix-card{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.45rem 1.35rem;align-items:center;margin-top:1.75rem}
-.ly-phoenix-card img{grid-row:span 2;display:block;width:100%;height:auto}
-.ly-phoenix-card h2{align-self:end;margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);line-height:1.1}
-.ly-phoenix-card p{align-self:start}
-.ly-guide-card{grid-template-columns:5.5rem minmax(0,1fr)}
-.ly-guide-card img{border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.12);transform:rotate(-2deg);margin:.3rem 0 .3rem .4rem;width:5rem}
-.ly-guide-card + .ly-phoenix-card{margin-top:1rem}
-.ly-calendar-card img{border:0;box-shadow:none;transform:none;border-radius:50%;margin:.2rem 0}
-@media (max-width:40rem){
-  .ly-phoenix-card{grid-template-columns:6rem minmax(0,1fr);gap:.65rem .8rem;padding:1rem}
-  .ly-phoenix-card img{grid-row:auto}
-  .ly-phoenix-card h2{align-self:center}
-  .ly-phoenix-card p{grid-column:1/-1}
-}
 .season h3{display:flex;align-items:center;gap:.6rem}.season h3 .ss{width:40px;height:40px}
 .circle-list .ss{width:22px;height:22px;vertical-align:-5px;margin-right:.35rem}
 .ly-mark-h2{display:flex;align-items:center;gap:.7rem}.ly-mark-h2 .ss{width:44px;height:44px}
@@ -65,7 +51,6 @@
 .ly-contents a span{color:var(--gold);font-size:.8em}.ly-contents a:hover,.ly-contents a:focus-visible{color:var(--gold);background:var(--paper)}
 #calendar,#circles,#keeping-the-year,#the-year-as-a-wave{scroll-margin-top:2rem}
 @media (max-width:40rem){.ly-contents{grid-template-columns:1fr}.ly-contents a:nth-child(even){border-left:0}.ly-contents a+a{border-top:1px solid var(--line)}}
-.ly-guide-mark img{border:0;box-shadow:none;transform:none;margin:.2rem 0;width:5rem}
 .ahead-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem;margin:1rem 0 1.4rem}
 .mini-event{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.9rem;align-items:center;padding:.7rem;border:1px solid var(--line);border-top:3px solid var(--door-gather);border-radius:6px;background:var(--surface-wash,transparent);color:var(--ink);text-decoration:none}
 .mini-event:hover,.mini-event:focus-visible{box-shadow:var(--interactive-shadow)}
@@ -76,6 +61,11 @@
 .mini-event .mini-event__kind{color:var(--door-gather);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 .mini-event .btn-details{padding:.28rem .8rem;margin-top:.35rem;font-size:.84rem}
 #guide .ly-phoenix-card:first-of-type{margin-top:1rem}
+.ly-door{margin-top:1.4rem}
+.ly-letter{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.6rem;align-items:center;margin-bottom:3rem}
+.ly-letter img{width:7rem;height:auto}.ly-letter h2{margin:0 0 .4rem;font-family:var(--display);font-size:clamp(1.6rem,3vw,2rem);font-weight:600;line-height:1.15}.ly-letter p{margin:0 0 1rem}
+#journal,#guide,#giving{scroll-margin-top:2rem}
+@media (max-width:40rem){.ly-letter{grid-template-columns:4.5rem minmax(0,1fr);gap:1rem;align-items:start}.ly-letter img{width:4.5rem}}
 </style></head>
 <body>
   <a class="skip-link" href="/The-Living-Year/#main">Skip to the page</a>
@@ -102,17 +92,50 @@
 <p class="hero-deck">An invitation to inhabit time.</p>
 </div><span class="ly-glow"><img class="ly-roundel" src="/assets/living-year-roundel.webp" srcset="/assets/living-year-roundel-360.webp 351w, /assets/living-year-roundel.webp 703w" sizes="(max-width: 40rem) 8.5rem, 17rem" width="703" height="720" alt="The Living Year: the Sun as an eight-pointed star, cradled by the crescent Moon, within the four quarters of the year"></span></div></header>
 
-<section class="chapter-section"><div class="reading-shell">
-<p>The Living Year is a gathering place for exploring the rhythms of the Sun and Moon, the living arts, and the relationships that unfold through conversation, observation and practice. The Sun sets the year, its four quarters and its twelve months. The Moon sets the lunations. Calendars were first counted from the sky.</p>
+<section class="chapter-section ly-open"><div class="reading-shell">
+<p>The Living Year is a gathering place for exploring the rhythms of the Sun and Moon, the living arts, and the relationships that unfold through conversation, observation and practice.</p>
+<nav class="ly-ways" aria-label="On this page">
+<a href="#calendar"><img src="/assets/from-plant-to-body/emblem-360.webp" width="360" height="360" alt=""><span><b>Circles ahead</b><small>By video, Free to Book</small></span></a>
+<a href="#keeping-the-year"><img src="/assets/living-year/ring-dial-and-nocturnal-700.webp" width="700" height="394" alt="" style="object-position:86% 50%"><span><b>True Time</b><small>An introduction, and the tools</small></span></a>
+<a href="#journal"><img src="/assets/pulse-of-life/cover.webp" width="900" height="900" alt=""><span><b>Circles held</b><small>Programmes and slides</small></span></a>
+</nav>
+</div></section>
+
+<section class="chapter-section" id="calendar"><div class="reading-shell">
+<span id="circles"></span>
+<h2>Circles ahead</h2>
+<a class="now-card ly-next" id="next-circle" href="/The-Living-Year/from-plant-to-body/#c-2026-12-30">
+  <span class="now-card__when">The next Circle</span>
+  <b data-next="name">A Page at the Turn</b>
+  <span class="ly-next__day" data-next="day">Wednesday 30 December · 10:30–12:30 CST · 16:30 UT</span>
+  <span class="ly-next__sky" data-next="sky">5920 · ☉︎ 9º ♑︎ – ☽︎ 8º ♎︎ · 269º last quarter</span>
+  <p data-next="line">Opening a journal the way the alchemists kept theirs, each page dated by the sky.</p>
+  <i class="btn-details">Details and booking →</i>
+</a>
+<p class="ly-part">It belongs to a series:</p>
+<div class="ahead-list">
+<a class="mini-event" href="/The-Living-Year/from-plant-to-body/"><img src="/assets/from-plant-to-body/emblem-360.webp" width="360" height="360" loading="lazy" alt=""><span><small class="mini-event__kind">The Living Year · A series in Circles · Free to Book</small><b>From Plant to Body</b><small>Five movements, held in nine Circles · 30 December to 4 March · all nine open now</small><i class="btn-details">Details →</i></span></a>
+</div>
+<p class="wave-caption">A Circle comes when it is ready, and each stands on its own: come to one, to two, or to any. Every Circle is announced at least one week ahead, here and in the New Moon letter.</p>
+<details class="sources-fold" id="giving">
+<summary>Free to Book, and the gift comes after</summary>
+<div class="sources-fold__body">
+<p>Many Circles are Free to Book, and the gift comes after. The suggested gift is US$7–23, lighter for a Sharing Circle, fuller for an Interactive Learning Circle. Any amount is welcome, and the choice belongs to each person. No one is turned away.</p>
+<p>Some Circles have a Paid Seat, at a set price, often when a guest presenter joins. Each Circle’s page says which, before booking.</p>
+<p>There is no beginning to wait for. The Living Year begins with whichever Circle comes first, and the one after is simply the next. Each is announced by letter as it nears.</p>
+<p>A gift carries this work along: once or monthly by <a href="https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY" target="_blank" rel="noopener">PayPal</a>, or once by <a href="https://wise.com/pay/me/joannel78" target="_blank" rel="noopener">Wise</a>.</p>
+<p class="wave-caption">These gifts are how this work is lived: the teaching, the travel, the rooms it is made in. This way of giving is new, and may change as it finds its form.</p>
+</div>
+</details>
 </div></section>
 
 <section class="chapter-section" id="the-year-as-a-wave"><div class="reading-shell">
-<span id="circles"></span>
 <h2>The year as a wave</h2>
 <figure class="ly-sextant">
 <img src="/assets/living-year/sextant-golden-520.webp" srcset="/assets/living-year/sextant-golden-520.webp 520w, /assets/living-year/sextant-golden.webp 1027w" sizes="(max-width: 40rem) 100vw, 16rem" width="1027" height="635" alt="A brass sextant lying in its open wooden case, with its eyepieces and telescope beside it" loading="lazy">
 <figcaption>A brass sextant of the 1890s. At sea it took the Sun’s height at noon: one point on the wave.</figcaption>
 </figure>
+<p>Calendars were first counted from the sky. The Sun sets the year, its four quarters and its twelve months. The Moon sets the lunations.</p>
 <p>The Sun travels north from Aries and reaches its furthest north as it enters Cancer. It crosses the equator at Libra, reaches its furthest south at Capricorn, and turns north again. Across the year, that journey is a wave.</p>
 <p>The black dots are the New Moons. The rings and diamonds are the Circles, each set on the day it is held.</p>
 <div class="wavebox"><svg class="wave" viewBox="0 0 760 490" role="img" aria-label="The Sun's year 5920, from Aries in March 2026 to Aries in March 2027, drawn as a wave: the Sun travels north to Cancer, crosses the equator southbound at Libra, and reaches its furthest south at Capricorn. Twelve New Moons are marked along it, each with the Sun's place, and the Circles of the year are pinned where the Sun stands on their day: The Pulse of Life as the Sun enters Capricorn, and the nine Circles of From Plant to Body from Capricorn into Pisces.">
@@ -227,15 +250,17 @@
 <p class="wave-caption">The Sun returns to Aries on 20 March 2027, at 20:24. Dates and times are in Universal Time. Ana travels, and the Circles come from wherever the year finds her, so no single place sets the clock. Each Circle is listed in Universal Time and in the reader’s own time.</p>
 </div>
 </details>
-
 </div></section>
 
-<section class="chapter-section"><div class="reading-shell">
-<h2 id="calendar">On the calendar</h2>
-<div class="ahead-list">
-<a class="mini-event" href="/The-Living-Year/from-plant-to-body/"><img src="/assets/from-plant-to-body/emblem-360.webp" width="360" height="360" loading="lazy" alt=""><span><small class="mini-event__kind">The Living Year · A series in Circles · Free to Book</small><b>From Plant to Body</b><small>Five movements, held in nine Circles · 30 December to 4 March · all nine open now</small><i class="btn-details">Details →</i></span></a>
-</div>
-<p class="wave-caption">A Circle comes when it is ready. Every Circle is announced at least one week ahead, here and in the New Moon letter.</p>
+<section class="chapter-section" id="keeping-the-year"><div class="reading-shell">
+<h2 class="ly-mark-h2"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg>True Time</h2>
+<p>An introduction to time, by the Sun and the Moon: the day, the lunation and the year, and how a page is dated by them. The Soli Lunar Guide, The True Calendar and The Phoenix are all there, free to read and use.</p>
+<p class="journal-line">The calendar names it. The sky locates it.</p>
+<figure class="story-figure">
+<img src="/assets/living-year/ring-dial-and-nocturnal.webp" srcset="/assets/living-year/ring-dial-and-nocturnal-700.webp 700w, /assets/living-year/ring-dial-and-nocturnal.webp 1400w" sizes="(max-width: 40rem) 100vw, 40rem" width="1400" height="787" alt="Two brass pocket instruments on grey wool: a star clock with a long pointer arm, and a ring sundial on a cord" loading="lazy">
+<figcaption>Two pocket instruments in brass. The ring dial reads the hour from the Sun and needs only the latitude. The nocturnal reads it from the stars at night. Both small enough to carry, and both kept by degrees, as the guide is.</figcaption>
+</figure>
+<p><a class="btn-details ly-door" href="/The-Living-Year/keeping-the-year/">Enter True Time →</a></p>
 </div></section>
 
 <section class="chapter-section" id="journal"><div class="reading-shell">
@@ -247,50 +272,13 @@
 </a>
 </div></section>
 
-<section class="chapter-section" id="keeping-the-year"><div class="reading-shell">
-<h2 class="ly-mark-h2"><svg class="ss ss--year" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="2" style="fill:currentColor;stroke:none;opacity:.5"/><g class="ss-orbit"><circle class="ss-dot" cx="24" cy="8" r="4.5"/></g></svg>True Time</h2>
-<p>True Time is keeping the year: a notebook kept by the Sun’s year and the cycles of the Moon, as the old makers kept their work by the season and the Moon, with the Soli Lunar Guide in hand. It opens the series From Plant to Body, in its first movement.</p>
-<p class="journal-line">The calendar names it. The sky locates it.</p>
-<p><a class="read-more" href="/The-Living-Year/from-plant-to-body/#c-2026-12-30">The first movement: The Sky as Conductor →</a></p>
-<figure class="story-figure">
-<img src="/assets/living-year/ring-dial-and-nocturnal.webp" srcset="/assets/living-year/ring-dial-and-nocturnal-700.webp 700w, /assets/living-year/ring-dial-and-nocturnal.webp 1400w" sizes="(max-width: 40rem) 100vw, 40rem" width="1400" height="787" alt="Two brass pocket instruments on grey wool: a star clock with a long pointer arm, and a ring sundial on a cord" loading="lazy">
-<figcaption>Two pocket instruments in brass. The ring dial reads the hour from the Sun and needs only the latitude. The nocturnal reads it from the stars at night. Both small enough to carry, and both kept by degrees, as the guide is.</figcaption>
-</figure>
-</div></section>
-
-<section class="chapter-section" id="giving"><div class="reading-shell">
-<h2>The gift comes after</h2>
-<p>Many Circles are Free to Book, and the gift comes after. The suggested gift is US$7–23, lighter for a Sharing Circle, fuller for an Interactive Learning Circle. Any amount is welcome, and the choice belongs to each person. No one is turned away.</p>
-<p>Some Circles have a Paid Seat, at a set price, often when a guest presenter joins. Each Circle’s page says which, before booking.</p>
-<p>There is no beginning to wait for. The Living Year begins with whichever Circle comes first, and the one after is simply the next. Each is announced by letter as it nears.</p>
-<p>A gift carries this work along: once or monthly by <a href="https://www.paypal.com/donate/?hosted_button_id=HVBD33KMXUEJY" target="_blank" rel="noopener">PayPal</a>, or once by <a href="https://wise.com/pay/me/joannel78" target="_blank" rel="noopener">Wise</a>.</p>
-<p class="wave-caption">These gifts are how this work is lived: the teaching, the travel, the rooms it is made in. This way of giving is new, and may change as it finds its form.</p>
-</div></section>
-
-<section class="chapter-section" id="guide"><div class="reading-shell">
-<h2>Free to read and use</h2>
-<a class="now-card ly-phoenix-card ly-guide-card ly-guide-mark" href="/The-Living-Year/guide/" aria-labelledby="guide-card-title" aria-describedby="guide-card-intro">
-  <img src="/assets/living-year-roundel-360.webp" width="351" height="360" alt="" loading="lazy">
-  <h2 id="guide-card-title" class="now-card__go">The Soli Lunar Guide&nbsp;<span aria-hidden="true">→</span></h2>
-  <p id="guide-card-intro">How to date any notebook by the Sun and the Moon: where the Sun stands in its year, the phase of the Moon, and the place where the page was written. The whole guide, page by page, free to read.</p>
-</a>
-
-<a class="now-card ly-phoenix-card ly-guide-card ly-calendar-card" href="/The-Living-Year/true-calendar/" aria-labelledby="calendar-card-title" aria-describedby="calendar-card-intro">
-  <img src="/assets/living-year/true-calendar-card-v2.webp" width="320" height="320" alt="" loading="lazy">
-  <h2 id="calendar-card-title" class="now-card__go">The True Calendar&nbsp;<span aria-hidden="true">→</span></h2>
-  <p id="calendar-card-intro">The year as a wheel drawn by the Sun and the Moon: the day named by the Sun's degree, the lunation by the Moon's distance from the Sun. Move the Sun or the Moon and read the moment by the clock of any place. Any year, worked out in the page itself, so it never runs out.</p>
-</a>
-
-<a class="now-card ly-phoenix-card" href="/The-Living-Year/phoenix/" aria-labelledby="phoenix-card-title" aria-describedby="phoenix-card-intro">
-  <img src="/assets/living-year/phoenix-card-v1.webp" width="480" height="297" alt="" loading="lazy">
-  <h2 id="phoenix-card-title" class="now-card__go">The Phoenix <span aria-hidden="true">→</span></h2>
-  <p id="phoenix-card-intro">A personal timeline begins with the Sun’s position at birth. Each time the Sun moves another 138° along the zodiac, it marks a date to look back on what has changed.</p>
-</a>
-
-<p class="wave-caption"><a href="/The-Living-Year/guide/#receive">Receive the guide as an A5 edition by email →</a></p>
-</div></section>
-
 <section class="chapter-section"><div class="reading-shell">
+<div class="ly-letter">
+<img src="/assets/living-year-roundel-360.webp" width="351" height="360" alt="" loading="lazy">
+<div><h2>A letter at each New Moon</h2>
+<p>What the lunation brings, with new Circles and writing. The Soli Lunar Guide comes first, by email, to print and keep.</p>
+<a class="btn-register" href="/The-Living-Year/guide/#receive">Receive the letter →</a></div>
+</div>
 <nav class="threshold" aria-label="Where next">
 <a class="t-talk" href="/conversations/"><span>Talk</span><b>A subject alone, in a conversation →</b></a>
 <a class="t-read" href="/Writing/"><span>Read</span><b>The Writing →</b></a>
@@ -302,4 +290,5 @@
   <script src="/theme-v1.js" defer=""></script>
   <script src="/navigation-v2.js" defer=""></script>
   <script src="/sky-v1.js?v=20261226a" defer=""></script>
+  <script src="/The-Living-Year/next-circle-v1.js" defer=""></script>
 </body></html>

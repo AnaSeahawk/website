@@ -42,7 +42,8 @@ The Sanctuary has no letter of its own. Its news is seen on the site.
 "announced at least a week ahead, here and in the New Moon letter".
 
 **Where the letters are spoken of:** the guide ("At each New Moon, a short letter
-follows this guide, with what the lunation brings"); The Living Year; First
+follows this guide, with what the lunation brings"); The Living Year (its card "A letter
+at each New Moon" leads to the box at the foot of the guide); First
 Waters; Edges and Play; Conversations ("a letter at each New Moon with the Circles
 ahead"); the Community Call ("Later dates come by letter and are posted here as
 they approach").
