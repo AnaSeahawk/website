@@ -79,6 +79,7 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc #lunwheel .lbig{font-family:var(--display);font-weight:500;font-size:66px;fill:var(--ink);font-variant-numeric:lining-nums}
 .tc #lunwheel .lsign{font-size:16px;fill:var(--ink)}
 .tc #lunwheel .lphase{font-family:var(--display);font-style:italic;font-size:25px;fill:var(--ink)}
+.tc #lunwheel .lword{font-family:var(--display);font-size:19px;fill:var(--soft)}
 .tc .qsep{stroke:var(--ink);stroke-width:1.2;opacity:.6}
 .tc .ph{opacity:.42}
 .tc .ph.on{opacity:1}

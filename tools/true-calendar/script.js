@@ -7,6 +7,7 @@ const SUN = '☉︎', MOON = '☽︎';
 /* each sign in the colour of its element: fire, earth, air, water, three times round */
 const ELEM = ['fi','ea','ai','wa'];
 const PH = ['new','crescent','first quarter','gibbous','full','disseminating','last quarter','balsamic'];
+const PW = ['the seed','emergence','action','ripening','illumination','sharing','reorientation','distillation']; // a word for each phase, as in the guide
 const MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WD = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 
@@ -19,6 +20,7 @@ const place = l => ord(l) + ' <span class="g">' + GL[sg(l)] + '</span>';
 const amin = l => two(Math.floor((wrap(l) % 1) * 60)) + '′';
 const lunDeg = e => Math.min(360, Math.floor(e) + 1) + 'º';
 const lunSign = e => { const v = Math.min(359.999, wrap(e)); return [Math.floor(v % 30) + 1 + 'º', GL[Math.floor(v / 30)]]; };
+const phaseWord = e => PW[Math.floor(wrap(e + 2) / 45) % 8];
 const phase = e => PH[Math.floor(wrap(e + 2) / 45) % 8]; // a phase takes its name two degrees early, as in sky-v1.js
 const ptc = (c, l, r) => [c - r * Math.cos(l * RAD), c + r * Math.sin(l * RAD)];
 const pt = (l, r) => ptc(C, l, r);
@@ -317,15 +319,15 @@ function dayCard(t, sun, moon, e) {
 
 /* this lunation, drawn on its own circle and told in solar dates */
 function lunCard(t, e, L) {
-  const [ld, lg] = lunSign(e), [sx, sy] = ptc(LC, 0, 140), [mx, my] = ptc(LC, e, 140), k = Math.min(7, Math.floor(e / 45));
+  const [ld, lg] = lunSign(e), [sx, sy] = ptc(LC, 0, 140), [mx, my] = ptc(LC, e, 140), k = Math.floor(wrap(e + 2) / 45) % 8; // the ring sits on the phase that is named
   const ls = Math.min(11, Math.floor(e / 30));
   $('lunback').innerHTML = `<path class="lunhi" d="${sectorc(LC, 30 * ls, 30 * ls + 30, 170, 205)}"/>`;
   for (let i = 0; i < 12; i++) $('lg' + i).classList.toggle('on', i === ls);
   let s = `<path class="lun" d="${arcc(LC, 0, e, 140)}"/>` + sunDisc(sx, sy, 10) + moonIcon(mx, my, 14, e);
   const [px, py] = ptc(LC, 45 * k + 22.5, 106);
   s += `<circle class="phon" cx="${n1(px)}" cy="${n1(py)}" r="14"/>`;
-  s += txt(LC, 158, 'sun to moon', 'lcap') + txt(LC, 202, lunDeg(e), 'lbig');
-  s += `<text class="lsign" x="${LC}" y="${248}">${ld} <tspan class="g">${lg}</tspan> ${SIGNS[ls]}</text>` + txt(LC, 276, phase(e), 'lphase');
+  s += txt(LC, 148, 'sun to moon', 'lcap') + txt(LC, 190, lunDeg(e), 'lbig');
+  s += `<text class="lsign" x="${LC}" y="${234}">${ld} <tspan class="g">${lg}</tspan> ${SIGNS[ls]}</text>` + txt(LC, 260, phase(e), 'lphase') + txt(LC, 283, phaseWord(e), 'lword');
   $('lunlive').innerHTML = s;
   for (let i = 0; i < 8; i++) $('ph' + i).classList.toggle('on', i === k);
   const rows = [[L.t0, 0, 'New Moon', 'the lunation begins'], [L.tf, 180, 'Full Moon', ''], [L.t1, 0, 'New Moon', 'the next begins']];
