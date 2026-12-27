@@ -16,6 +16,16 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · The True Calendar, easier to use.** "Marks on the face" asked for a sign
+and a degree, which few people know of their own birthday. It is now *Keep a day of your
+own*: a name and an ordinary date, and the calendar finds the degree and sets a gold star
+there. With a time it asks where it was. Touching a day in the list shows it on the wheel,
+and the page says that the stars stay on the visitor's own device. Stars kept before are
+still there. The list of over 400 places is now under 60 time zones, by country and
+province or region with their large cities, the visitor's own clock first (Ana could not
+find a Saskatchewan town). "Days worth an entry" is a drop-down, *The New and Full Moons*
+of the year on the wheel.
+
 **27 Dec, later · The Living Year's front page, pared down.** Four doors now: True Time,
 the series now open, the Circles held, and the two usual blocks. Ana: "clean this whole
 page up". The words about the gift came off, since a reader meets them on the page of a
