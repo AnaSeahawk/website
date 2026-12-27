@@ -1,7 +1,7 @@
 ---
 title: "Circles: a Golden Document"
 status: working master
-updated: 2026-12-24
+updated: 2026-12-26
 serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
   - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/
@@ -515,6 +515,23 @@ written and the series is announced. Its card goes up the same day, on home, The
 Living Year, Conversations & Circles and the room of its subject
 (`names-and-doorways.md`, section 3).
 
+**Signing up for the whole series.** Near the top of the page, under the dates,
+two large buttons book every date at once, from one name and one email:
+
+> **Sign up for the whole series**
+> Give a name and email once, and every date is booked. Free to Book, with the gift after.
+>
+> **Watch all four** · the Interactive Learning Circles, live on YouTube · *With the replay link, to watch later*
+>
+> **A seat in all five** · the Sharing Circles, live on Google Meet · *Held in the moment, no replay*
+
+The Speak seats are never booked together: there are only three in each Learning
+Circle, so each is chosen on its own card. Every card keeps its own buttons. An
+email comes for each date, with its link and a way to let the seat go. When a date
+passes, the buttons count what is still to come ("Watch the three to come"). The
+dates live in `join-all-v1.js` beside the page: if a Circle moves, or its booking is
+made again, change it there too.
+
 **After.** A series page is never taken down. When the series closes, its past
 Circles fold into a drop-down and the page joins the archive: The Living Year
 keeps its own journal on the site, and each series builds on the last. Any
@@ -528,6 +545,10 @@ in a Golden Document now in draft: **A Series in Circles**.
 
 ## Decisions
 
+- **26 Dec 2026.** Two buttons sign up for the whole series at once, because people
+  kept asking how: one for the four live streams, one for a seat in all five Sharing
+  Circles. The Speak seats stay one at a time (Ana). Each button says whether there is
+  a replay (section 11).
 - **24 Dec 2026.** The replay link goes to everyone who books a Learning Circle,
   Speak and Watch alike, so no one needs to book both. The series page says so
   near the top, under "To watch again", and says Sharing Circles have no replay.

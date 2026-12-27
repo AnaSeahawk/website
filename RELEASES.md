@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**26 Dec · From Plant to Body: sign up for everything at once.** People kept asking how
+to sign up. Two large buttons near the top now book every date from one name and one
+email: *Watch all four*, with the replay link, and *A seat in all five*, the Sharing
+Circles, with no replay. The Speak seats stay one at a time, on the cards (Ana). The
+cards' own sign-up links had been showing as plain underlined text; they are buttons
+again. The page books through Cal.com directly, with no key, and only when someone
+presses Book. Words in `golden/circles.md`, section 11; dates in `join-all-v1.js`.
+
 **26 Dec · The Sanctuary has no newsletter of its own.** Its box said "To hear when it
 begins" and promised a letter. It now says *To stay in touch* and offers Ana's New Moon
 letter, in English and Spanish: people follow The Sanctuary on the site, and whoever leaves
