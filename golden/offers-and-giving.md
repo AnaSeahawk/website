@@ -60,9 +60,11 @@ length never change from page to page; only the line may.
 ## 3. A Circle for your group
 
 The wording lives in `golden/circles.md`, section 8. On Conversations it is
-the last row of the booking list, "free call", button **Write to Ana ↗**. On a
-single Circle's page it reads: "For a Circle of your own group, write to Ana."
-with the button **A Circle for your group →**.
+the last row of the booking list, "free call", button **Write to Ana ↗**. On
+Edges and Play it reads: "For a Circle of your own group, write to Ana."
+with the button **A Circle for your group →**. Everywhere else the usual block of that
+name leads to that row (`/conversations/#groups`); on Śivāmbu it is a card that says
+"Begins with a free 15-minute call".
 
 ## 4. Conversations around a subject
 
