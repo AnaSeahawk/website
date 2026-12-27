@@ -12,7 +12,10 @@ it was first called A Timeless Calendar, and the old address forwards here.
   moves the Sun (a day a degree) or the Moon (about two hours a degree). Below the wheel, "By the clock"
   reads the moment by the clock of a place, Greenwich (UTC) unless another is chosen, and takes a date
   and time to find on the wheel; the place is kept in `localStorage` as `true-calendar-place`, and the
-  table and the marks follow it. Marks keep their old key, `timeless-marks`.
+  table and the marks follow it. "Keep a day of your own" takes a name and an ordinary date (a time, if
+  known; otherwise noon), finds the Sun's degree, and sets a gold star there; touching it in the list
+  shows that day on the wheel. The stars stay on the device, under their old key, `timeless-marks`.
+  The year's New and Full Moons are folded at the foot (both Ana, 27 Dec 2026).
 - `calendar.css`: everything under `.tc`; the page around it gives `--paper`, `--ink`,
   `--ink-soft`, `--gold`, `--line`, `--display` and `--body`.
 - `body.html`: the calendar. `site.html` and `artifact.html` hold it.

@@ -235,7 +235,7 @@ function dayCard(t, sun, moon, e) {
   const ev = [];
   for (const g of y.gates) if (g.deg === d) ev.push(`The Sun enters ${SIGNS[g.deg / 30]}${g.deg === 0 ? ', and ' + y.am + ' begins' : ''}.`);
   for (const p of y.phases) if (Math.floor(p.sun) === d) ev.push(`${['New Moon', 'First quarter', 'Full Moon', 'Last quarter'][p.k]}${p.ecl ? ', ' + eclipse(p.ecl, p.k === 2) : ''}, the Moon at <span class="g">${MOON}</span> ${place(p.moon)}.`);
-  for (const m of marks) if (m.deg === d) ev.push(`✦ ${esc(m.name || 'A mark')}.`);
+  for (const m of marks) if (m.deg === d) ev.push(`✦ ${esc(m.name || 'A day of your own')}.`);
   $('dayev').innerHTML = ev.map(x => `<li>${x}</li>`).join('');
   $('dayev').hidden = !ev.length;
   $('backnow').hidden = held === null;
@@ -261,7 +261,7 @@ function lunCard(t, e, L) {
   }).join('');
 }
 
-/* the year's days worth an entry */
+/* the year's New and Full Moons, and the Sun entering the four signs */
 function table() {
   const y = yearOf(cur), rows = [], tn = Date.now();
   for (const g of y.gates) rows.push({ t: g.t, what: g.deg === 0 ? `The Sun enters Aries · ${y.am} begins` : `The Sun enters ${SIGNS[g.deg / 30]}`, sun: g.deg, moon: EPH.moon(g.t), gate: true });
@@ -278,7 +278,7 @@ function table() {
     const e = wrap(r.moon - r.sun), lun = r.gate ? `<span class="t">the lunation ${lunDeg(e)}, ${phase(e)}</span>` : '';
     return `<tr class="${cls}" data-t="${r.end ? '' : r.t}"><td class="nb">${place(r.sun)}</td><td>${r.what}</td><td class="nb">${place(r.moon)}${lun}</td><td class="cd"><span class="nb">${q.d} ${MON[q.m].slice(0, 3)}${show ? ' ' + yr : ''}</span><span class="t">${hm(r.t)}</span></td></tr>`;
   }).join('');
-  $('daystitle').textContent = 'Days worth an entry · ' + y.am;
+  $('daystitle').textContent = `The New and Full Moons of ${y.am}`;
   $('daysut').textContent = `Common dates and times by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}. Touch a row to read that day on the wheel.`;
 }
 
@@ -288,7 +288,8 @@ function marksDraw() {
   let s = '';
   for (const m of marks) { const l = m.deg + 0.5, [x, yy] = pt(l, 527); s += line(l, 296, 410, 'retl') + `<polygon class="ret" points="${star(x, yy, 11, 3.4)}"/>`; }
   $('retg').innerHTML = s;
-  $('marks').innerHTML = marks.map((m, i) => { const t = whenSun(y, m.deg); return `<li><span>✦ <b>${esc(m.name || 'A mark')}</b> · ${place(m.deg + 0.5)} <span class="w">· in ${y.am}, ${day(t, true)}</span></span><button type="button" data-i="${i}" aria-label="Remove ${esc(m.name || 'this mark')}">×</button></li>`; }).join('');
+  $('marks').innerHTML = marks.map((m, i) => { const nm = esc(m.name || 'A day'); return `<li><button type="button" class="go" data-go="${midDeg(cur, m.deg)}"><span>✦ <b>${nm}</b> · <span class="g">${SUN}</span> ${place(m.deg + 0.5)}</span><span class="w">In ${y.am}, ${day(whenSun(y, m.deg), true)}. Show it on the wheel&nbsp;→</span></button><button type="button" data-i="${i}" aria-label="Remove ${nm}">×</button></li>`; }).join('');
+  $('markkept').hidden = !marks.length;
 }
 /* marks keep the key they were first saved under, so none are lost */
 function marksSave() { try { localStorage.setItem('timeless-marks', JSON.stringify(marks)); } catch (e) { } }
@@ -428,7 +429,7 @@ placesFill();
 $('clockplace').addEventListener('change', () => {
   zone = $('clockplace').value || 'UTC';
   try { localStorage.setItem('true-calendar-place', zone); } catch (e) { }
-  table(); marksDraw(); drawMoment();
+  table(); marksDraw(); markZone(); drawMoment();
 });
 function clockSet() {
   const dv = $('clockdate').value, tv = $('clockhm').value || '12:00';
@@ -440,17 +441,27 @@ function clockSet() {
 $('clockform').addEventListener('change', ev => { if (ev.target !== $('clockplace')) clockSet(); });
 $('clockform').addEventListener('submit', ev => { ev.preventDefault(); clockSet(); });
 $('mode-face').addEventListener('click', () => setMode(true));
-$('marksign').innerHTML = SIGNS.map((n, i) => `<option value="${i}">${GL[i]} ${n}</option>`).join('');
+/* a day of one's own: an ordinary date in, the Sun's degree out. Without a time, the Sun at noon. */
+function markZone() {
+  $('markzone').hidden = !$('marktime').value;
+  $('markzone').textContent = `The time is read by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}, the place chosen under By the clock.`;
+}
+$('marktime').addEventListener('input', markZone);
 $('markform').addEventListener('submit', ev => {
   ev.preventDefault();
-  const d = parseInt($('markdeg').value, 10);
-  if (!(d >= 1 && d <= 30)) { $('markdeg').focus(); return; }
-  marks.push({ name: $('markname').value.trim().slice(0, 40), deg: +$('marksign').value * 30 + d - 1 });
+  const [y, m, d] = $('markdate').value.split('-').map(Number), [h, mi] = ($('marktime').value || '12:00').split(':').map(Number);
+  const t = y && m && d ? fromClock(y, m - 1, d, h, mi) : NaN;
+  if (!inRange(t)) { $('markdate').focus(); return; }
+  marks.push({ name: $('markname').value.trim().slice(0, 40), deg: Math.floor(wrap(EPH.sun(t))) });
   marks.sort((a, b) => a.deg - b.deg);
-  $('markname').value = '';
+  $('markform').reset(); markZone();
   marksSave(); marksDraw(); drawMoment();
 });
-$('marks').addEventListener('click', ev => { const b = ev.target.closest('button[data-i]'); if (!b) return; marks.splice(+b.dataset.i, 1); marksSave(); marksDraw(); drawMoment(); });
+$('marks').addEventListener('click', ev => {
+  const go = ev.target.closest('button[data-go]'), b = ev.target.closest('button[data-i]');
+  if (go) { hold(+go.dataset.go); svg.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+  if (b) { marks.splice(+b.dataset.i, 1); marksSave(); marksDraw(); drawMoment(); }
+});
 
 $('movehint').textContent = HINT.sun;
 const ro = new ResizeObserver(() => svg.classList.toggle('small', svg.clientWidth < 540));

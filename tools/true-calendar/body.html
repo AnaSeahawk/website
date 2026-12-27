@@ -48,15 +48,17 @@
         <button type="button" id="mode-face" aria-pressed="false">The face alone</button>
       </div>
       <div class="card">
-        <h2>Marks on the face</h2>
-        <p class="hint" style="margin:0 0 10px">A birthday, a planting, a day kept each year: each is a degree of the Sun, so it keeps its place every year.</p>
+        <h2>Keep a day of your own</h2>
+        <p class="hint" style="margin:0 0 10px">A birthday, a planting, a day to remember. Give its date, and a gold star marks where the Sun stood. The Sun comes back to the star once a year.</p>
         <form class="ret-form" id="markform">
-          <label for="markname" class="wide">Name<input id="markname" type="text" maxlength="40" placeholder="A solar return" autocomplete="off"></label>
-          <label for="marksign">Sign<select id="marksign"></select></label>
-          <label for="markdeg">Degree<input id="markdeg" type="number" min="1" max="30" inputmode="numeric" value="1"></label>
-          <button type="submit" id="markadd">Add</button>
+          <label for="markname" class="wide">Name<input id="markname" type="text" maxlength="40" placeholder="A birthday" autocomplete="off"></label>
+          <label for="markdate">Date<input id="markdate" type="date" min="1806-03-21" max="2396-03-19" required></label>
+          <label for="marktime">Time, if known<input id="marktime" type="time"></label>
+          <button type="submit" id="markadd" class="wide">Add the star</button>
         </form>
-        <ul class="marks" id="marks"></ul>
+        <p class="hint" id="markzone" hidden></p>
+        <ul class="marks" id="marks" aria-live="polite"></ul>
+        <p class="hint" id="markkept" hidden>The stars stay on this device, and no one else sees them.</p>
       </div>
     </aside>
   </div>
@@ -82,18 +84,20 @@
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="var(--ink)" stroke-width="1" opacity=".6"/><path d="M3 15A12 12 0 0 0 23.5 23.5" fill="none" stroke="var(--gold)" stroke-width="2.4"/><circle cx="3" cy="15" r="3" fill="var(--gold)"/><circle cx="23.5" cy="23.5" r="3.4" fill="var(--moon)" stroke="var(--ink)"/></svg>
           <div><b>This lunation.</b> The lunation ring held still, the Sun always at the left: the twelve signs begun again at the New Moon, 1º <span class="g">♈︎</span> of the lunation. The first quarter falls at the bottom, the Full Moon at the right, the last quarter at the top, and the eight phases sit inside, as in the guide.</div></li>
       </ul>
-      <h2 class="sec" style="margin-top:36px">What stays, what turns</h2>
+    </div>
+    <div>
+      <h2 class="sec">What stays, what turns</h2>
       <div class="prose">
         <p>The face stays. The signs and their degrees never move, and the Sun keeps its degrees year after year: a solar date such as 19º <span class="g">♐︎</span> comes round every year.</p>
         <p>The Moon keeps its own count. Step to another year and the Sun stays on the day's degree while the Moon stands elsewhere: the solar date returns, the lunation moves on, its New Moons falling about eleven degrees of the Sun earlier each year. After nineteen years the two come round together within half a degree, and the Moon ring of 5921 returns in 5940.</p>
         <p>Only the ring of the Moon's light belongs to one year, and it is filled in here for whichever year is asked; the lunation ring inside it belongs to the day. The Sun and the Moon are worked out in the page itself, from the solar and lunar theory of the almanacs, for any year from 5700 to 6290, so nothing runs out.</p>
         <p>Printed as the face alone, the wheel is a base to fill in by hand: the year at the centre, each New and Full Moon drawn in as it comes, every day read as a date line, the year, the Sun, the Moon and the lunation, the way <a href="__GUIDE__">A Soli Lunar Guide</a> dates a notebook.</p>
       </div>
-    </div>
-    <div>
-      <h2 class="sec" id="daystitle">Days worth an entry</h2>
+      <details class="fold">
+        <summary id="daystitle">The New and Full Moons of the year</summary>
       <div class="scroll"><table id="days"><thead><tr><th><span class="g">☉︎</span> Sun</th><th>The day</th><th><span class="g">☽︎</span> Moon</th><th>Common date</th></tr></thead><tbody></tbody></table></div>
       <p class="ut" id="daysut">Touch a row to read that day on the wheel.</p>
+      </details>
     </div>
   </div>
 </section>
