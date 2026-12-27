@@ -17,15 +17,12 @@
     ["2027-02-26", "A Long Tide", "Friday 26 February · 10:30–12:00 CST · 16:30 UT", "5920 · ☉︎ 8º ♓︎ – ☽︎ 21º ♏︎ · 253º disseminating", "What the story stirred, a week later."],
     ["2027-03-04", "What Returns", "Thursday 4 March · 10:30–12:00 CST · 16:30 UT", "5920 · ☉︎ 14º ♓︎ – ☽︎ 3º ♒︎ · 319º balsamic", "Ten weeks of pages side by side, and what came back again and again."]
   ];
-  // data-only on the card keeps it to the Circles named there (True Time).
-  const only = card.dataset && card.dataset.only;
-  const next = circles.find(c => (!only || only.includes(c[0])) && Date.parse(c[0] + 'T16:30:00Z') > Date.now());
-  // On True Time the card is one door among four: it names the next Circle in a
-  // line, and afterwards opens onto booking a time.
+  const next = circles.find(c => Date.parse(c[0] + 'T16:30:00Z') > Date.now());
+  // On True Time the card is the whole series, and only its line about the next
+  // Circle moves on.
   if (card.dataset && 'nextCircle' in card.dataset) {
-    const d = card.dataset, text = card.querySelector('[data-next="when"]');
-    if (next) { card.href = series + '#c-' + next[0]; text.textContent = d.lead + next[1] + ', ' + next[2].split(' · ')[0] + '.'; }
-    else { card.href = d.after; text.textContent = d.afterText; card.querySelector('img').src = d.afterImg; }
+    const line = card.querySelector('[data-next="when"]');
+    if (next) line.textContent = 'Next: ' + next[1] + ' · ' + next[2]; else line.hidden = true;
     return;
   }
   const part = document.querySelector('.ly-part');

@@ -36,7 +36,18 @@
   <style>
     .ky-line { font-family: var(--display); font-size: clamp(1.5rem, 4vw, 2rem); text-align: center; margin: 1.6rem 0 .4rem; letter-spacing: .02em; }
     .ky-line + p { text-align: center; font-style: italic; color: var(--ink-soft); margin-top: 0; }
-    .tt-index { margin: 3rem 0; }
+    .tt-series { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.6rem; align-items: center; margin: 0 0 3rem; padding: 1.6rem; border: 1px solid var(--line); border-top: 3px solid var(--door-gather); border-radius: 6px; background: var(--surface-wash); color: var(--ink); text-decoration: none; }
+    .tt-series:hover, .tt-series:focus-visible { box-shadow: var(--interactive-shadow); }
+    .tt-series img { width: 100%; height: auto; }
+    .tt-series__words { display: grid; gap: .4rem; }
+    .tt-series__kind { color: var(--door-gather); font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    .tt-series b { font-family: var(--display); font-size: clamp(1.9rem, 4vw, 2.5rem); font-weight: 600; line-height: 1.05; }
+    .tt-series em { font-family: var(--display); font-size: 1.25rem; color: var(--ink-soft); }
+    .tt-series__next { font-weight: 600; }
+    .tt-series .btn-details { margin-top: .5rem; text-align: center; }
+    @media (max-width: 40rem) { .tt-series { grid-template-columns: minmax(0, 1fr); padding: 1.2rem; } .tt-series img { width: 9rem; margin: 0 auto; } }
+    .reading-column > .threshold { margin-top: 1.8rem; }
+    .tt-index { margin: 3rem 0 1.6rem; }
     .tt-index .now-card { margin-top: 1rem; }
     .tt-index .now-card h2, .tt-index .now-card p { margin: 0; }
     .tt-index img { width: 5rem; height: 5rem; object-fit: cover; border-radius: 50%; }
@@ -103,14 +114,25 @@
             <h2 id="phoenix-t" class="now-card__go">The Phoenix&nbsp;<span aria-hidden="true">→</span></h2>
             <p id="phoenix-p">A life, counted from the Sun’s place at birth. Every 138° marks a date to look back on what has changed.</p>
           </a>
-          <a class="now-card ly-phoenix-card ly-guide-card ly-guide-mark" data-next-circle data-only="2026-12-30 2027-01-07" data-lead="Opening a first page together, by video. Next: " data-after="/conversations/#book" data-after-text="Opening a first page together, by video: one to one, or in a Circle for a group." data-after-img="/assets/home/conversations-seated.webp" href="/The-Living-Year/from-plant-to-body/#c-2026-12-30" aria-labelledby="circle-t" aria-describedby="circle-p">
-            <img src="/assets/from-plant-to-body/emblem-360.webp" width="360" height="360" alt="" loading="lazy">
-            <h2 id="circle-t" class="now-card__go">A Circle&nbsp;<span aria-hidden="true">→</span></h2>
-            <p id="circle-p" data-next="when">Opening a first page together, by video. Next: A Page at the Turn, Wednesday 30 December.</p>
-          </a>
           </div>
 
+          <a class="tt-series" href="/The-Living-Year/from-plant-to-body/" data-next-circle>
+            <img src="/assets/from-plant-to-body/emblem.webp" srcset="/assets/from-plant-to-body/emblem-360.webp 360w, /assets/from-plant-to-body/emblem.webp 900w" sizes="11rem" width="360" height="360" alt="From Plant to Body: a wild rose rooted in luminous amber water inside a clear flask" loading="lazy">
+            <span class="tt-series__words">
+              <small class="tt-series__kind">The Living Year · A series in Circles · Free to Book</small>
+              <b>From Plant to Body</b>
+              <em>Five Alchemical Movements</em>
+              <span>Nine Circles by video, 30 December to 4 March. The sky opens the series, then the women who knew the fire, the plant in its jar, and the body’s own waters.</span>
+              <span class="tt-series__next" data-next="when">Next: A Page at the Turn · Wednesday 30 December · 10:30–12:30 CST · 16:30 UT</span>
+              <i class="btn-details">Details and booking →</i>
+            </span>
+          </a>
+
           <p class="workshop-closing">The sky is our timekeeper.</p>
+          <nav class="threshold" aria-label="Where next">
+            <a class="t-talk" href="/conversations/#book"><span>Talk</span><b>One to one, in a conversation →</b></a>
+            <a class="t-gather" href="/conversations/#groups"><span>Gather</span><b>A Circle for your group →</b></a>
+          </nav>
         </div>
       </div>
     </section>

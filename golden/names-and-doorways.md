@@ -129,7 +129,8 @@ Circle*, on every site. Web addresses stay plain, so no link breaks.
 
 - **27 Dec 2026.** True Time is the introduction to time and the index to its tools
   (Ana): the Guide, The True Calendar and The Phoenix are found there, and each
-  leads back to it. Anyone who wants a Circle for it can book one from there. The page
+  leads back to it. Below them stand the card of the
+  series now open and the two usual blocks: one to one, and a Circle for a group. The page
   is short, and each door appears once. It is
   no longer a Circle with dates of its own.
 - **28 Nov 2026.** The order of the rooms in The Writing.
