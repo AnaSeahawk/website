@@ -2,7 +2,7 @@
 // has begun, and leaves the page after the last. The words are those of the cards
 // on the series page: when a Circle changes there, change it here too.
 (() => {
-  const card = document.getElementById('next-circle');
+  const card = document.getElementById('next-circle') || document.querySelector('[data-next-circle]');
   if (!card) return;
   const series = '/The-Living-Year/from-plant-to-body/';
   // date, name, day and hour, date line, its one line. Every Circle begins at 16:30 UT.
@@ -20,6 +20,14 @@
   // data-only on the card keeps it to the Circles named there (True Time).
   const only = card.dataset && card.dataset.only;
   const next = circles.find(c => (!only || only.includes(c[0])) && Date.parse(c[0] + 'T16:30:00Z') > Date.now());
+  // On True Time the card is one door among four: it names the next Circle in a
+  // line, and afterwards opens onto booking a time.
+  if (card.dataset && 'nextCircle' in card.dataset) {
+    const d = card.dataset, text = card.querySelector('[data-next="when"]');
+    if (next) { card.href = series + '#c-' + next[0]; text.textContent = d.lead + next[1] + ', ' + next[2].split(' · ')[0] + '.'; }
+    else { card.href = d.after; text.textContent = d.afterText; card.querySelector('img').src = d.afterImg; }
+    return;
+  }
   const part = document.querySelector('.ly-part');
   if (!next) { card.hidden = true; if (part) part.hidden = true; return; }
   card.href = series + '#c-' + next[0];
