@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · A star opens its own day.** Ana: a birthday should open in the year it was
+given, not in the present one. Adding a star, or touching it, now turns the wheel to that very
+day and year, read by the clock of its own place. The Sun's return this year is a second line
+under it, and *Back to now* brings back the present and the reader's own clock.
+
 **27 Dec, later · The True Calendar keeps the date it is given.** Ana entered a birthday and
 the list answered with the day before. A star held only the Sun's degree, and showed the
 moment the Sun enters it. Now it keeps the date as given, the Sun's exact place, and the
