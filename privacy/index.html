@@ -27,6 +27,16 @@
   <link rel="stylesheet" href="/site-menu-v1.css">
 <link rel="stylesheet" href="/navigation-v2.css">
   <link rel="stylesheet" href="/shape-v1.css?v=20261223a"><meta name="status" content="published"><meta name="visibility" content="public"><meta name="claim_tier" content="yukti"><link rel="stylesheet" href="/motion-v1.css?v=3">
+  <style>
+    .story-prose details { border-bottom: 1px solid var(--line); }
+    .story-prose details:first-of-type { margin-top: 1.6rem; border-top: 1px solid var(--line); }
+    .story-prose summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: .5rem 0; font-family: var(--display); font-size: 1.4rem; cursor: pointer; list-style: none; }
+    .story-prose summary::-webkit-details-marker { display: none; }
+    .story-prose summary::after { content: "+"; color: var(--gold); }
+    .story-prose details[open] summary::after { content: "−"; }
+    .story-prose details p { margin: 0 0 1.1rem; }
+    .story-prose .ask { margin-top: 1.6rem; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="/privacy/#main">Skip to the page</a>
@@ -47,15 +57,11 @@
 
   <main id="main"><header class="chapter-hero page-hero"><div class="shell"><div class="hero-copy"><p class="eyebrow"><a href="/">Living as Art</a> · Privacy</p><h1>Privacy</h1></div></div></header>
 <section class="chapter-section"><div class="reading-shell"><article class="story-prose">
-<p>Reading this site needs no account. There is no tracking and no advertising.</p>
-<h2>Letters</h2>
-<p>An email address given in a sign-up form goes to Kit, the service that sends the letters, and is used for those letters alone. When someone signs up, a check against robots, made by Google, runs with the form. Every letter carries a link to leave.</p>
-<h2>Bookings</h2>
-<p>Circles and conversations are booked through Cal.com and paid through PayPal. Each keeps what a booking needs, under its own privacy terms.</p>
-<h2>The Sanctuary</h2>
-<p>Taps are counted without a name. A word left there, with any name or email address given, is kept in a private Google Form, so that it can be answered.</p>
-<h2>Questions</h2>
-<p><a href="mailto:letters@anaseahawk.com">letters@anaseahawk.com</a></p>
+<p>No account, no tracking, no advertising.</p>
+<details><summary>Letters</summary><p>An email address goes to Kit, which sends the letters, and is used for nothing else. A check against robots, made by Google, runs at sign-up. Every letter carries a link to leave.</p></details>
+<details><summary>Bookings</summary><p>Booked through Cal.com and paid through PayPal, each under its own privacy terms.</p></details>
+<details><summary>The Sanctuary</summary><p>Taps are counted without a name. Words left there, with any name or email given, are kept in a private Google Form, to be answered.</p></details>
+<p class="ask"><a href="mailto:letters@anaseahawk.com">letters@anaseahawk.com</a></p>
 </article></div></section></main>
 
   <footer class="shell site-footer"><div class="footer-heart"><span class="emblem-live footer-emblem" aria-hidden="true"><img src="/assets/home/emblem-480.webp" width="480" height="480" alt=""><span class="emblem-live__heart"></span><span class="emblem-live__rise"></span><span class="emblem-live__star"></span></span><div><p class="closing">What matters most is the path of Heart.</p><p>© Ana Seahawk</p></div></div><nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/The-Sanctuary/">The Sanctuary</a><a href="/About/">About</a></nav></footer>
