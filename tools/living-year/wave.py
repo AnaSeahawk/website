@@ -3,6 +3,8 @@ New Moons (each with the Sun's place) and the Circles pinned where the Sun
 stands on their day.
 
 Run:  python3 tools/living-year/wave.py 5920
+(The wave came off The Living Year on 27 December 2026; this still draws it when a page
+needs one.)
 It prints the <div class="wavebox">…</div> and the quarters-and-new-moons fold,
 for The-Living-Year/index.html. The Sun and Moon come from
 tools/true-calendar/ephem.js, the site's own ephemeris.

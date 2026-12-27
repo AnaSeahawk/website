@@ -242,7 +242,9 @@ non-transferable. Each Circle's card and page say which, before booking. *How gi
 
 ### The gift comes after
 
-*Appears: anaseahawk.com The Living Year (`#giving`).*
+*Kept here in full. It stood on The Living Year until 27 December 2026. The seats on
+Conversations & Circles and "Free to Book, with the gift after" on From Plant to Body
+carry it now, in fewer words.*
 
 Many Circles are Free to Book, and the gift comes after. The suggested gift is
 US$7–23, lighter for a Sharing Circle, fuller for an Interactive Learning
