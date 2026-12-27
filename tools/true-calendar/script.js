@@ -41,7 +41,75 @@ function zp(t) {
 const offAt = t => { const q = zp(t); return Date.UTC(q.y, q.m, q.d, q.h, q.mi) - Math.floor(t / 60000) * 60000; };
 function fromClock(y, m, d, h, mi) { const g = Date.UTC(y, m, d, h, mi); return g - offAt(g - offAt(g)); }
 const offName = o => zone === 'UTC' || o === 'GMT' || o === 'UTC' ? 'UTC' : o.replace(/^GMT/, 'UTC').replace('-', '−');
-const placeName = z => z === 'UTC' ? 'Greenwich' : z.split('/').pop().replace(/_/g, ' ');
+/* the time zones, west to east, each named by the large cities that share its clock */
+const ZONES = {
+  'The Americas': [
+    ['Pacific/Honolulu', 'Honolulu'],
+    ['America/Anchorage', 'Anchorage'],
+    ['America/Los_Angeles', 'Los Angeles, San Francisco, Seattle (Pacific)'],
+    ['America/Vancouver', 'Vancouver'],
+    ['America/Phoenix', 'Phoenix'],
+    ['America/Denver', 'Denver, Salt Lake City (Mountain)'],
+    ['America/Edmonton', 'Calgary, Edmonton'],
+    ['America/Mexico_City', 'Mexico City, Oaxaca, Guadalajara'],
+    ['America/Costa_Rica', 'San José, Guatemala City, San Salvador'],
+    ['America/Chicago', 'Chicago, Dallas, New Orleans (Central)'],
+    ['America/Winnipeg', 'Winnipeg'],
+    ['America/Regina', 'Regina, Saskatoon (Canada)'],
+    ['America/Bogota', 'Bogotá, Lima, Quito, Panama City'],
+    ['America/New_York', 'New York, Miami, Atlanta (Eastern)'],
+    ['America/Toronto', 'Toronto, Montréal, Ottawa'],
+    ['America/Caracas', 'Caracas, La Paz, San Juan'],
+    ['America/Halifax', 'Halifax (Atlantic)'],
+    ['America/St_Johns', 'St. John’s, Newfoundland'],
+    ['America/Santiago', 'Santiago de Chile'],
+    ['America/Sao_Paulo', 'São Paulo, Rio de Janeiro, Buenos Aires, Montevideo']
+  ],
+  'Europe and Africa': [
+    ['Atlantic/Reykjavik', 'Reykjavík, Accra, Dakar'],
+    ['Europe/London', 'London, Dublin, Edinburgh, Lisbon'],
+    ['Africa/Casablanca', 'Casablanca, Marrakesh'],
+    ['Africa/Lagos', 'Lagos, Algiers, Tunis, Kinshasa'],
+    ['Europe/Paris', 'Paris, Berlin, Madrid, Rome, Amsterdam, Stockholm'],
+    ['Africa/Johannesburg', 'Johannesburg, Cape Town, Harare'],
+    ['Africa/Cairo', 'Cairo'],
+    ['Europe/Athens', 'Athens, Helsinki, Bucharest, Kyiv'],
+    ['Africa/Nairobi', 'Nairobi, Addis Ababa, Kampala'],
+    ['Europe/Istanbul', 'Istanbul, Ankara'],
+    ['Europe/Moscow', 'Moscow, Saint Petersburg']
+  ],
+  'Asia': [
+    ['Asia/Jerusalem', 'Jerusalem, Tel Aviv'],
+    ['Asia/Beirut', 'Beirut'],
+    ['Asia/Riyadh', 'Riyadh, Baghdad, Doha, Amman'],
+    ['Asia/Tehran', 'Tehran'],
+    ['Asia/Dubai', 'Dubai, Abu Dhabi, Muscat, Tbilisi'],
+    ['Asia/Kabul', 'Kabul'],
+    ['Asia/Karachi', 'Karachi, Lahore, Tashkent'],
+    ['Asia/Kolkata', 'Delhi, Mumbai, Bangalore, Kolkata, Colombo'],
+    ['Asia/Kathmandu', 'Kathmandu'],
+    ['Asia/Dhaka', 'Dhaka, Thimphu'],
+    ['Asia/Yangon', 'Yangon'],
+    ['Asia/Bangkok', 'Bangkok, Chiang Mai, Hanoi, Jakarta'],
+    ['Asia/Singapore', 'Singapore, Bali, Kuala Lumpur, Manila'],
+    ['Asia/Shanghai', 'Beijing, Shanghai, Hong Kong, Taipei'],
+    ['Asia/Tokyo', 'Tokyo, Kyoto, Seoul']
+  ],
+  'Australia and the Pacific': [
+    ['Australia/Perth', 'Perth'],
+    ['Australia/Darwin', 'Darwin'],
+    ['Australia/Brisbane', 'Brisbane, Gold Coast, Cairns'],
+    ['Australia/Adelaide', 'Adelaide'],
+    ['Australia/Sydney', 'Sydney, Melbourne, Hobart'],
+    ['Pacific/Noumea', 'Nouméa, Honiara'],
+    ['Pacific/Fiji', 'Suva, Fiji'],
+    ['Pacific/Auckland', 'Auckland, Wellington'],
+    ['Pacific/Apia', 'Apia, Samoa']
+  ]
+};
+const cityOf = z => z.split('/').pop().replace(/_/g, ' ');
+const CITIES = Object.fromEntries(Object.values(ZONES).flat());
+const placeName = z => z === 'UTC' ? 'Greenwich' : (CITIES[z] || cityOf(z)).replace(/ \((Pacific|Mountain|Central|Eastern|Atlantic|Canada)\)$/, '');
 const hm = t => { const q = zp(t); return two(q.h) + ':' + two(q.mi); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 function day(t, withYear) { const q = zp(t); return WD[q.wd].slice(0, 3) + ' ' + q.d + ' ' + MON[q.m].slice(0, 3) + (withYear ? ' ' + q.y : ''); }
@@ -413,14 +481,15 @@ $('move-moon').addEventListener('click', () => setMove('moon'));
 /* the place whose clock reads the moment: kept from visit to visit */
 function placesFill() {
   const here = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { return ''; } })();
-  let zs = [];
-  try { zs = Intl.supportedValuesOf('timeZone'); } catch (e) { zs = ['Africa/Cairo', 'Africa/Johannesburg', 'America/Bogota', 'America/Los_Angeles', 'America/Mexico_City', 'America/New_York', 'America/Sao_Paulo', 'Asia/Bangkok', 'Asia/Kolkata', 'Asia/Tokyo', 'Australia/Perth', 'Australia/Sydney', 'Europe/Berlin', 'Europe/London', 'Europe/Paris', 'Pacific/Auckland']; }
-  for (const z of [here, zone]) if (z && z !== 'UTC' && !zs.includes(z)) zs.push(z);
-  const groups = {};
-  for (const z of zs) { const r = z.split('/')[0]; if (!z.includes('/') || r === 'Etc') continue; (groups[r] = groups[r] || []).push(z); }
-  let h = '<option value="UTC">Greenwich · Universal Time</option>';
-  if (here && here !== 'UTC') h += `<option value="${esc(here)}">Here · ${esc(placeName(here))}</option>`;
-  for (const r of Object.keys(groups).sort()) h += `<optgroup label="${esc(r)}">` + groups[r].sort((a, b) => placeName(a).localeCompare(placeName(b))).map(z => `<option value="${esc(z)}">${esc(placeName(z))}</option>`).join('') + '</optgroup>';
+  /* the clock's distance from Universal Time today; empty where the browser does not know the zone */
+  const now = z => { try { return new Intl.DateTimeFormat('en-GB', { timeZone: z, timeZoneName: 'shortOffset' }).formatToParts(new Date()).find(x => x.type === 'timeZoneName').value.replace(/^(GMT|UTC)/, 'UTC').replace('-', '−'); } catch (e) { return ''; } };
+  const opt = (z, name) => { const o = now(z); return o ? `<option value="${esc(z)}">${esc(name)} · ${o}</option>` : ''; };
+  let h = '';
+  if (here && here !== 'UTC') h += opt(here, 'My own clock, ' + cityOf(here));
+  h += '<option value="UTC">Greenwich · Universal Time</option>';
+  /* a place chosen before this list was made shorter is kept */
+  if (zone !== 'UTC' && zone !== here && !CITIES[zone]) h += opt(zone, cityOf(zone));
+  for (const r in ZONES) h += `<optgroup label="${r}">` + ZONES[r].map(([z, c]) => opt(z, c)).join('') + '</optgroup>';
   $('clockplace').innerHTML = h;
   $('clockplace').value = zone;
 }
@@ -444,7 +513,7 @@ $('mode-face').addEventListener('click', () => setMode(true));
 /* a day of one's own: an ordinary date in, the Sun's degree out. Without a time, the Sun at noon. */
 function markZone() {
   $('markzone').hidden = !$('marktime').value;
-  $('markzone').textContent = `The time is read by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}, the place chosen under By the clock.`;
+  $('markzone').textContent = `The time is read by the clock of ${zone === 'UTC' ? 'Greenwich, in Universal Time' : placeName(zone)}, the time zone chosen under By the clock.`;
 }
 $('marktime').addEventListener('input', markZone);
 $('markform').addEventListener('submit', ev => {
