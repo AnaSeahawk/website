@@ -1,0 +1,37 @@
+/* The two sign-up buttons for the whole series, and the cards' own buttons. */
+.programme-text .join{--watch:#6e4f69;--share:var(--oxblood,#7a2e2a);margin:2rem 0 2.4rem;padding:1.4rem 1.3rem 1.3rem;border:1px solid var(--line);border-top:4px solid var(--gold,#a77a1f);border-radius:.6rem;background:var(--surface-wash,transparent);text-align:center;scroll-margin-top:1rem}
+.programme-text .join h2{margin:0 0 .3rem;break-before:auto}
+.programme-text .join p{margin:0 0 1rem}
+.join-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:.9rem;margin:0 0 1rem}
+.join button{font:inherit;cursor:pointer}
+.join-go{display:grid;gap:.2rem;align-content:center;min-height:6.2rem;padding:1.1rem 1.2rem;border:2px solid transparent;border-radius:1.2rem;color:#fff;transition:box-shadow .2s,transform .2s}
+.join-go[hidden]{display:none}
+.join-go b{font-size:1.4rem;line-height:1.2;font-weight:600}.join-go span{font-size:.95rem;line-height:1.35}
+.join-go[data-join=watch],.join form[data-kind=watch] .join-send{background:var(--watch)}
+.join-go[data-join=share],.join form[data-kind=share] .join-send{background:var(--share)}
+.join-go:hover{box-shadow:var(--interactive-shadow);transform:translateY(-1px)}
+.join-go[aria-expanded=true]{border-color:var(--gold,#a77a1f)}
+.join button:focus-visible,.join input:focus-visible{outline:3px solid var(--gold,#a77a1f);outline-offset:2px}
+.join button:disabled{opacity:.6;cursor:progress;transform:none}
+.join form{text-align:left;margin:0 0 1rem;padding:1.1rem 1.1rem .4rem;border:1px solid var(--line);border-radius:.6rem;background:var(--paper)}
+.join form[hidden]{display:none}
+.programme-text .join-dates{list-style:none;margin:0 0 1rem;padding:0}
+.programme-text .join-dates li{display:grid;grid-template-columns:6.2rem 1fr auto;gap:.2rem .6rem;margin:0;padding:.35rem 0;border-bottom:1px solid var(--line)}
+.join-dates b{font-weight:500;color:var(--ink-soft)}.join-dates i{font-style:normal;font-size:.9rem;font-weight:600}
+.join-dates [data-state=sending] i{font-weight:400;color:var(--ink-soft)}
+.join-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:.8rem;margin:0 0 1rem}
+.join-fields label{display:grid;gap:.25rem;font-size:.95rem}
+.join-fields input{font:inherit;font-size:1.05rem;width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid var(--ink-soft);border-radius:.4rem;background:transparent;color:var(--ink)}
+.join-send{display:block;width:100%;min-height:3.2rem;margin:0 0 .8rem;padding:.7rem 1rem;border:0;border-radius:999px;color:#fff;font-weight:600}
+.join-send[hidden]{display:none}
+.programme-text .join-small{font-size:.88rem;color:var(--ink-soft);margin:0 0 .7rem}
+.programme-text .join-note{font-weight:500;margin:.2rem 0 1rem;scroll-margin:1.5rem}.join-note:empty{display:none}
+.join-next{margin-top:.7rem;padding:.5rem 1.1rem;border:1.5px solid var(--gold,#a77a1f);border-radius:999px;background:transparent;color:var(--ink)}
+.programme-text .join>p:last-child{margin-bottom:0}
+@media (max-width:34rem){.programme-text .join-dates li{grid-template-columns:1fr auto;gap:0 .6rem}.join-dates b{grid-column:1/-1;font-size:.9rem}}
+/* each card's own buttons: full width, one line each */
+.sc{display:flex;flex-direction:column}.programme-text .sc p.sc-book{display:grid;gap:.5rem;margin:auto 0 0;padding-top:.8rem}
+.programme-text .sc .ev-book{display:block;padding:.65rem 1rem;border-radius:999px;background:var(--oxblood,#7a2e2a);color:#fff;font-weight:600;text-align:center;text-decoration:none;line-height:1.3}
+.programme-text .sc .ev-book--listen{background:#6e4f69}
+.programme-text .sc .ev-book:hover,.programme-text .sc .ev-book:focus-visible{box-shadow:var(--interactive-shadow)}
+@media print{.programme-text .join,.programme-text .sc p.sc-book{display:none}}
