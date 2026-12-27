@@ -63,7 +63,7 @@ link, then what this page is.
 | A piece in a room | *The room* · *what it is*: "Sovereign Biophysics · Chapter III", "Āyurveda · Pathway I" |
 | A page of The Living Year | The Living Year · *what it is* |
 | A page inside True Time (the Guide, The True Calendar, The Phoenix) | True Time · *what it is* |
-| A single Circle | The Living Year · A Circle |
+| A single Circle | The Living Year · A Circle. First Waters, reached from the Śivāmbu room: Śivāmbu · A Circle |
 
 **Living as Art** is the name of home in this line.
 
@@ -138,6 +138,12 @@ Circle*, on every site. Web addresses stay plain, so no link breaks.
   the series now open, the Circles held, and the two usual blocks. The wave and the words
   about the gift came off it (Ana): a reader meets the gift on the page of a Circle.
   The Circles held wear the Circle seen from above, no longer the picture of one Circle.
+- **27 Dec 2026.** On Śivāmbu, what belongs to the room comes first: the reading, From Plant
+  to Body, a conversation, a Circle for your group. The Women's Śivāmbu Circle, on a
+  site of its own, is one quiet line at the foot (Ana). First Waters is reached from
+  *Beginning with the Body's Own Waters*, by a card with its picture and its subtitle, and
+  its foot leads back to Śivāmbu and on to Chapter VI. Its gold line is "Śivāmbu · A
+  Circle", since that is where a reader arrives from.
 - **28 Nov 2026.** The order of the rooms in The Writing.
 - **6 Dec 2026.** The gold line leads one step back on every page.
 - **23 Dec 2026.** Every single Circle's gold line is "The Living Year · A
