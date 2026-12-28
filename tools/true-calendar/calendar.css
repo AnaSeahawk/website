@@ -191,6 +191,125 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .card{padding:14px}}
 @media print{
   .book-masthead,.site-footer,.skip-link,.tc .panel,.tc .below,.tc .close-band,.tc-after{display:none!important}
+  .tc #spiralband,.tc #wheel #decanlit,.tc #wheel #selg{display:none}
   .tc .first{display:block}.tc .live,.tc .under{display:none}
   .tc #wheel{max-width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* the key to the signs, the decans, the phases, the spiral of days */
+/* decans on the wheel */
+.tc #wheel.decans #face .glyph,.tc #wheel.decans #face .sname{display:none}
+.tc #wheel:not(.decans) #decang,.tc #wheel:not(.decans) #decanlit{display:none}
+.tc #wheel .dglyph{font-family:var(--sym);font-size:38px}
+.tc #wheel .dsname{font-family:var(--display);font-size:18px;letter-spacing:.07em;font-variant:small-caps;fill:var(--soft)}
+.tc .fi-f{fill:var(--fi)}.tc .ea-f{fill:var(--ea)}.tc .ai-f{fill:var(--ai)}.tc .wa-f{fill:var(--wa)}
+.tc .dcell{stroke:var(--paper);stroke-width:2;fill-opacity:.17}
+.tc .dcell.alt{fill-opacity:.29}
+.tc #wheel .dnumr{font-size:17px;fill:var(--ink)}
+.tc #wheel .dlit{fill:var(--gold);stroke:var(--paper);stroke-width:2}
+.tc #wheel .dlitn{font-size:19px;font-weight:500;fill:var(--paper)}
+.tc #wheel.small .dnumr{font-size:21px}.tc #wheel.small .dlitn{font-size:23px;font-weight:600}.tc #wheel.small .dsname{font-size:21px}
+.tc #wheel.tiny .dnumr{font-size:28px}.tc #wheel.tiny .dlitn{font-size:30px}.tc #wheel.tiny .dsname{display:none}.tc #wheel.tiny .dglyph{font-size:46px}
+.tc .signlit{fill:none;stroke:var(--gold);stroke-width:5}
+/* the twelve signs */
+.tc .signs h2,.tc .phasekey h2{margin-bottom:8px}
+.tc .signgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.tc .signgrid button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;justify-items:center;align-content:start;gap:1px;padding:8px 2px 9px;border-radius:4px;text-align:center;border:2px solid transparent}
+.tc .signgrid .s{font:36px/1.15 var(--sym)}
+.tc .signgrid b{font:500 18px/1.15 var(--display)}
+.tc .signgrid small{font-size:12.5px;line-height:1.3;color:var(--soft)}
+.tc .card button.bg-fi{background:var(--fi-t)}.tc .card button.bg-ea{background:var(--ea-t)}.tc .card button.bg-ai{background:var(--ai-t)}.tc .card button.bg-wa{background:var(--wa-t)}
+.tc .c-fi{color:var(--fi)}.tc .c-ea{color:var(--ea)}.tc .c-ai{color:var(--ai)}.tc .c-wa{color:var(--wa)}
+.tc .signgrid button[aria-pressed=true]{border-color:var(--gold)}
+.tc .signgrid button:focus-visible,.tc .decanrow button:focus-visible,.tc .phaserows button:focus-visible,.tc .words button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tc .elements{display:flex;flex-wrap:wrap;gap:6px 24px;margin:12px 0 0!important;font-size:16px;color:var(--ink)}
+.tc .tri{width:19px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round;vertical-align:-2px}
+.tc .elements .tri{width:24px;height:22px;margin-right:8px;vertical-align:-5px}
+.tc .signgrid button{position:relative}
+.tc .signgrid .tri{position:absolute;top:8px;right:8px;width:16px;height:15px}
+.tc .signmore{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.tc .signmore h3{font:500 24px/1.2 var(--display);margin:0}
+.tc .signmore h3 .g{font-size:26px;margin-right:4px}
+.tc .decanrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:10px}
+.tc .decanrow button{all:unset;box-sizing:border-box;cursor:pointer;padding:8px 4px 9px;text-align:center;display:grid;gap:1px;border:2px solid transparent;border-radius:3px}
+.tc .decanrow b{font:500 23px/1.15 var(--display)}
+.tc .decanrow b .g{font-size:20px}
+.tc .decanrow small{font-size:13.5px;color:var(--soft);line-height:1.35}
+.tc .decanrow button.now{border-color:var(--gold)}
+.tc .sizes{display:grid;margin:0;padding:0!important;list-style:none}
+.tc .card ul.sizes{margin:4px 0 0}
+.tc .sizes li{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line)}
+.tc .sizes li:first-child{border-top:0}
+.tc .sizes .v{font:500 22px/1.2 var(--display);font-variant-numeric:lining-nums;white-space:nowrap}
+.tc .sizes .v .g{font-size:.86em}
+.tc .sizes .l{color:var(--soft);font-size:15px;text-align:right}
+/* the eight phases */
+.tc .phaserows{display:grid}
+.tc .phaserows button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;align-items:center;padding:6px 8px;border-top:1px solid var(--line);min-height:48px}
+.tc .phaserows button:hover{background:var(--paper)}
+.tc .phaserows button.on{background:color-mix(in srgb,var(--gold) 20%,transparent)}
+.tc .phaserows svg{width:36px;height:36px;display:block}
+.tc .phaserows b{font:500 21px/1.15 var(--display);display:block}
+.tc .phaserows small{color:var(--soft);font-size:14px}
+.tc .phaserows .r{font:500 20px/1 var(--display);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+/* the spiral of days */
+.tc .spiralgrid{display:grid;gap:clamp(20px,3vw,44px);align-items:start}
+@media(min-width:960px){.tc .spiralgrid{grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr)}}
+.tc .spiralhead{max-width:44rem;margin:0 0 clamp(14px,2vw,24px)}
+.tc .spiralhead p{margin:0;font-size:18px}
+.tc #spiral{display:block;width:100%;max-width:760px;height:auto;margin-inline:auto}
+.tc #spiral text{text-anchor:middle;dominant-baseline:central;font-family:var(--display);fill:var(--ink);font-variant-numeric:lining-nums}
+.tc #spiral .pn{font-size:45px;font-weight:500}
+.tc #spiral .pr{font-size:39px;fill:var(--soft)}
+.tc #spiral .rd{font-size:25px;fill:var(--soft);text-anchor:start;paint-order:stroke;stroke:var(--paper);stroke-width:8px;stroke-linejoin:round}
+.tc #spiral.small .pn{font-size:56px}.tc #spiral.small .pr{font-size:49px}.tc #spiral.small .rd{display:none}
+.tc .spoke{stroke:var(--ink);stroke-width:1.4;opacity:.22}
+.tc .stick{stroke:var(--ink);stroke-width:1.6;opacity:.45}
+.tc .stick.m{stroke-width:2.6;opacity:.8}
+.tc .wind{fill:none;stroke:var(--ink);stroke-width:4;opacity:.78}
+.tc .wind.ahead{stroke-width:3;opacity:.4;stroke-dasharray:3 11;stroke-linecap:round}
+.tc .wedge{fill:var(--gold);fill-opacity:.24}
+.tc .page{cursor:pointer}
+.tc .page:focus-visible{outline:none}
+.tc .page circle.d{fill:var(--paper);stroke:var(--ink);stroke-width:3.4}
+.tc .page.gold circle.d{fill:var(--gold)}
+.tc .page circle.h{fill:var(--gold);fill-opacity:0}
+.tc .page.gold circle.h{fill-opacity:.24}
+.tc .page.sel circle.d,.tc .page:focus-visible circle.d{stroke:var(--gold);stroke-width:7}
+.tc .page.gold.sel circle.d,.tc .page.gold:focus-visible circle.d{stroke:var(--ink)}
+.tc .page.far circle.d{stroke-dasharray:5 5}
+.tc .nowmoon circle.a{fill:none;stroke:var(--gold);stroke-width:4}
+.tc .spiralbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:12px;text-align:center}
+.tc .spiralbar button{all:unset;cursor:pointer;min-height:44px;padding:0 12px;color:var(--gold);font-size:16px;border-radius:3px}
+.tc .spiralbar button:disabled{opacity:.3;cursor:default}
+.tc .spiralbar button:focus-visible{outline:2px solid var(--gold)}
+.tc .spiralbar span{font:500 20px/1.2 var(--display);font-variant-numeric:lining-nums}
+.tc .side{display:grid;gap:16px}
+.tc .words{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tc .words button{all:unset;cursor:pointer;min-height:44px;box-sizing:border-box;padding:8px 14px;border:1px solid var(--line);border-radius:22px;background:var(--paper);font-size:16px;line-height:1.5}
+.tc .words button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--paper)}
+.tc .tally{margin-top:12px!important}
+.tc .theday h3{font:500 26px/1.2 var(--display);margin:0}
+.tc .theday .top{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.tc .theday .top svg{width:44px;height:44px}
+.tc .theday .line{font:500 21px/1.35 var(--display);font-variant-numeric:lining-nums;margin-top:10px!important}
+.tc .theday .acts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px}
+.tc .theday .acts button{all:unset;cursor:pointer;color:var(--gold);min-height:44px;display:inline-flex;align-items:center;font-size:16px}
+.tc .theday .acts button:focus-visible{outline:2px solid var(--gold)}
+@media(max-width:600px){.tc .elements{justify-content:space-between;gap:6px 8px;font-size:15px}.tc .elements .tri{width:21px;height:19px;margin-right:6px;vertical-align:-4px}.tc .signgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.tc .sizes li{grid-template-columns:4.6em minmax(0,1fr) auto;gap:6px}}
+/* a day given by its sky */
+.tc .ret-form .modes button{height:auto;min-height:44px;display:grid;place-items:center;text-align:center;border-radius:0}
+.tc .ret-form .modes button[aria-pressed=true],.tc .ret-form .modes button[aria-pressed=true]:hover{background:var(--ink);color:var(--paper)}
+.tc .skyin{display:grid;gap:10px}
+.tc .skyin fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tc .skyin fieldset select{grid-column:1/-1}
+.tc .skyin .part{display:flex;align-items:center;gap:3px}
+.tc .skyin .part input{width:100%;min-width:0;appearance:textfield;-moz-appearance:textfield}
+.tc .skyin .part input::-webkit-inner-spin-button{display:none}
+.tc .skyin .part i{font-style:normal;color:var(--soft);width:.6em}
+.tc .skyin .reads{font-family:var(--text),var(--sym);color:var(--ink)}
+.tc .skyin legend{padding:0;margin-bottom:2px;font-size:15px;color:var(--soft)}
+.tc .skyin legend .g{font-size:18px;color:var(--gold)}
+.tc .skyin select{font-family:var(--text),var(--sym)}
+.tc .skyin .found p{margin:0;font-size:16px}
+.tc .ret-form .words button{height:auto;padding:8px 14px;border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);font-size:16px}
+.tc .ret-form .words button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--paper)}

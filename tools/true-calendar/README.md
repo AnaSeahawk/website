@@ -20,6 +20,15 @@ it was first called A Timeless Calendar, and the old address forwards here.
   27 Dec 2026). Each star keeps the date as it was given, the Sun's exact place and the clock of its own place, so the
   date reads back unchanged and the return is the Sun's own, by that clock, a day to either side at most (27 Dec 2026). The stars stay on the device, under their old key, `timeless-marks`.
   The year's New and Full Moons are folded at the foot (both Ana, 27 Dec 2026).
+- `parts.js` (live 28 Dec 2026, Ana's yes): the ring of the 36 decans on the wheel, which can be put away with *The 12 signs*;
+  the key to the twelve signs, with their elements by the alchemical triangles; one moment in four sizes of time; the eight
+  phases by picture, name and degrees, as in *Astrology*, section 9; and *What comes back*, the spiral of days. A day on the
+  spiral is also a gold star on the wheel: one list. The same word gathers the days, and where they gather most turns gold.
+  Night jasmine, a clear dream and rain are an example, and give way to the first day of one's own. Printed, only the wheel remains.
+- `sky.js` (the same day): a day found from its Sun and Moon, in both forms. The degree alone is enough, counted from 1, and gives
+  the time to within about two hours; with minutes it is written as a chart has it, from 0, and gives it to about two minutes, with
+  seconds to about one. Without a year, the days since 1900 with that sky are offered. If the degrees meet but the minutes don't, the
+  day is still offered. 330 random skies found their own moment. Such a star keeps `sky`, so its time reads "about".
 - `calendar.css`: everything under `.tc`; the page around it gives `--paper`, `--ink`,
   `--ink-soft`, `--gold`, `--line`, `--display` and `--body`.
 - `body.html`: the calendar. `site.html` and `artifact.html` hold it.

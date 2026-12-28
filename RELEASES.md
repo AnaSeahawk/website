@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec · The True Calendar: signs, decans, phases, and what comes back.** Ana, after trying the
+draft: "everything you've created here that I see, yes." The wheel now carries the 36 decans, and one
+button puts them away. Beside it are a key to the twelve signs with their elements, the eight
+phases with their degrees, and one moment in four sizes of time. Below it, *What comes back* lays
+days on a spiral of lunations, so what repeats can be seen. A day can be added by its date, or by
+its Sun and Moon, with minutes and seconds if they are known. Stars saved before stay as they were.
+An empty spiral to print, and a way to save a copy of the days, are not made yet.
+
 **27 Dec, later · From star to star, the year follows.** Ana: going between two stars, the
 year was stuck on the first. A gold star touched on the wheel now opens its own day and year,
 as it does in the list, and the Sun's return in the list is always the present year's.

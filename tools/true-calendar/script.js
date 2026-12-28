@@ -396,6 +396,7 @@ try { const v = JSON.parse(localStorage.getItem('timeless-marks') || '[]'); if (
   const k = { name: String(m.name || '').slice(0, 40), deg: m.deg };
   if (typeof m.lon === 'number' && Math.floor(m.lon) === m.deg) k.lon = m.lon;
   if (/^\d{4}-(0[1-9]|1[0-2])-\d\d$/.test(m.date)) { k.date = m.date; if (/^\d\d:\d\d$/.test(m.time)) k.time = m.time; }
+  if (m.sky) k.sky = m.sky === 'min' ? 'min' : true;
   if (typeof m.zone === 'string') try { new Intl.DateTimeFormat('en', { timeZone: m.zone }); k.zone = m.zone; } catch (e) { }
   return k;
 }); } catch (e) { }
@@ -597,6 +598,8 @@ $('marks').addEventListener('click', ev => {
 $('movehint').textContent = HINT.sun;
 const ro = new ResizeObserver(() => svg.classList.toggle('small', svg.clientWidth < 540));
 ro.observe(svg);
+__PARTS__
+
 toNow();
 setInterval(() => { if (mom.kind === 'now') setMoment(Date.now(), 'now'); }, 60000);
 }
