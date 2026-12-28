@@ -85,7 +85,7 @@ held by Mother Spirit.
 **The line.** *Appears: the archive's home (twice), privacy page and Support
 page; the README; Mother Spirit's home.*
 
-> Kept by Ana Seahawk, with Fiona Gardner and Megan Macdonald, and held by
+> Kept by Ana Seahawk, with Megan Macdonald and Fiona Gardner, and held by
 > Mother Spirit.
 
 It may open with "The Water of Life is" or "a cooperative archive". The names
@@ -127,7 +127,7 @@ read the same, word for word.*
 | The original | Not kept. The submission is deleted once the account is published. |
 | A recording | Deleted, with its transcript, once the account is retold and published. |
 | Email | Optional. Only for the mailing list of upcoming events. Never published, never connected to an account. |
-| Who sees a submission | The keepers: Ana, with Fiona and Megan supporting. |
+| Who sees a submission | The keepers: Ana, with Megan and Fiona supporting. |
 | Age | 18 or older. |
 | Tracking | None: no cookies, analytics or advertising. |
 | License | Not yet decided. No page promises one. |

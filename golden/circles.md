@@ -174,7 +174,7 @@ form, "Two rooms")*. Since 21 December 2026 an Interactive Learning Circle is he
 StreamYard and streamed live on YouTube. The stream is unlisted, on the Mother Spirit YouTube
 channel (since 22 December 2026). Two seats, both Free to Book: **Speak**, the
 three seats in the studio beside the hosts (Ana's StreamYard plan holds ten on
-screen, hosts included; three is a choice, kept small while Ana, Fiona and Megan
+screen, hosts included; three is a choice, kept small while Ana, Megan and Fiona
 learn how to hold a live stream), booked on the main
 Cal.com account, each booking carrying the studio link; **Watch**, the live
 stream with its chat, booked on the second account (display name Ana Seahawk;
@@ -587,7 +587,7 @@ in a Golden Document now in draft: **A Series in Circles**.
   keeps room for them.
 - **23 Dec 2026.** Section 11 brought into step with Ana's decision of 20 Dec:
   a series opens for booking all at once, not pair by pair.
-- **22 Dec 2026.** From Plant to Body is held by three: Ana, Fiona and Megan
+- **22 Dec 2026.** From Plant to Body is held by three: Ana, Megan and Fiona
   host every Circle, in StreamYard and in Meet. Three Speak seats are left of
   the six on screen. Every Circle of the series starts at 16:30 UT (10:30 CST).
   The streams move to the Mother Spirit YouTube channel.

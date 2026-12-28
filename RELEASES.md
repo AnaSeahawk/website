@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · One order of names.** Ana: "Ana, Megan and Fiona ... always, everywhere." The
+three names now stand in that order on From Plant to Body, Mother Spirit, The Water of Life and
+every booking page. On Founding members, Megan now stands before Fiona, in the words and in the
+pictures. The Women's Śivāmbu Circle already had it so.
+
 **27 Dec, later · A word for each phase on the True Calendar.** Under the phase's name in *This
 lunation* now stands its word from the guide: *last quarter*, *reorientation*. The gold ring
 sits on the phase that is named. Before, it stayed on the phase just past during the last
