@@ -77,6 +77,7 @@ Kept so that old links arrive.
 | `Foundations/` and `freedom-is-love-lineage-of-record.html` | `Foundations/freedom-is-love.html` |
 | `sovereign-biophysics-distillation/00-orientation/manifesto-clear-mirror.html` | *The Jar Held to the Light*, at its Clear Mirror |
 | `give/` | the giving section on home |
+| `calendar/` | the True Calendar, `The-Living-Year/true-calendar/` |
 
 ## In the repository, not served
 

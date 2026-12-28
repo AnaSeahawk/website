@@ -16,6 +16,10 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · A short address for the True Calendar.** anaseahawk.com/calendar now opens the
+True Calendar, so that it can be said aloud in a Circle. Ana: "let's make the shortcut." It works
+as /give/ does, and no page looks any different.
+
 **28 Dec · The True Calendar: signs, decans, phases, and what comes back.** Ana, after trying the
 draft: "everything you've created here that I see, yes." The wheel now carries the 36 decans, and one
 button puts them away. Beside it are a key to the twelve signs with their elements, the eight
