@@ -34,6 +34,7 @@ Nearly all the clutter of 2026 came from the same five habits. Each has a rule.
 | **The library** | Books. Those free to share are on the public shelf, all others in Google Drive | Part public, part private |
 | **Google Drive** | Anything heavy: video, recordings, large pictures | Private |
 | **The Golden Documents** | Wording and ways that repeat | Public, though not on the website |
+| **The Vision** | How everything is made and said, one small drawing per idea. Only Ana changes it | Private |
 | **Aether** | The workshop: the agents' instructions and tools. Ana's writing does not live here | Public |
 
 A website is only the part that shows. The files behind it are public too, for
