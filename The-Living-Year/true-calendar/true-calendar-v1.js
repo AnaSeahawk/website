@@ -785,7 +785,7 @@ function phasesDraw(e) {
   $('phaserows').innerHTML = PHN.map((n, i) => `<button type="button" data-k="${i}" class="${i === k ? 'on' : ''}"><svg viewBox="0 0 40 40" aria-hidden="true">${moonIcon(20, 20, 17, 45 * i + (i ? 0 : .01))}</svg><span><b>${n}</b><small>${PHW[i]}</small></span><span class="r">${range(i)}</span></button>`).join('');
 }
 const atPhase = (L, k) => k === 0 ? L.t0 + 60000 : EPH.crossings(EPH.elong, 45 * k, L.t0 + (k * 3.7 - 3) * DAY, L.t0 + (k * 3.7 + 3) * DAY, DAY / 2)[0] + 60000;
-$('phaserows').addEventListener('click', ev => { const b = ev.target.closest('button[data-k]'); if (b) hold(atPhase(lunationOf(mom.t), +b.dataset.k), 'clock'); });
+$('phaserows').addEventListener('click', ev => { const b = ev.target.closest('button[data-k]'); if (b) { hold(atPhase(lunationOf(mom.t), +b.dataset.k), 'clock'); svg.scrollIntoView({ behavior: 'smooth', block: 'center' }); } });
 
 /* ---- the spiral ---- */
 let turns = 3, shift = 0, word = null, picked = null, own = false;

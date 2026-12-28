@@ -192,7 +192,7 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .card{padding:14px}}
 @media print{
   .book-masthead,.site-footer,.skip-link,.tc .panel,.tc .below,.tc .close-band,.tc-after{display:none!important}
-  .tc #heightband,.tc #spiralband,.tc #wheel #decanlit,.tc #wheel #selg{display:none}
+  .tc #heightband,.tc #spiralband,.tc #keyband,.tc #wheel #decanlit,.tc #wheel #selg{display:none}
   .tc .first{display:block}.tc .live,.tc .under{display:none}
   .tc #wheel{max-width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
@@ -342,3 +342,8 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc #htnow .v{font:500 25px/1.35 var(--display);font-variant-numeric:lining-nums;margin:0}
 .tc #htnow .v .g{color:var(--gold);font-size:.9em;margin-right:4px}
 .tc #htnow .v small{font:16px/1.3 var(--text);color:var(--soft)}
+/* the keys, together below the charts */
+.tc .keygrid{display:grid;gap:16px;align-items:start}
+.tc .keycol{display:grid;gap:16px;min-width:0}
+@media(min-width:960px){.tc .keygrid{grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr)}}
+.tc #spiralband{padding-top:0}

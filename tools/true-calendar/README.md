@@ -33,6 +33,9 @@ it was first called A Timeless Calendar, and the old address forwards here.
   and by the Moon's 18½ years, with the common year under each year of the world (Ana). A touch on the year takes the wheel to that
   day; a kept day shows its Sun as a star, and its own Moon above or below. The Moon's latitude is Meeus' (ch. 47, table B). Against
   NASA's: the Sun within 2″ and the Moon within 8″ from 2015 to 2035, both within 2′ from 1810 to 2390. Not printed.
+- The order (Ana, 28 Dec 2026): the charts together, then what explains them. The wheel, *What comes back*, *North and south*,
+  then *The signs and the phases* (the signs, the four sizes of time, the phases), then *Reading the wheel*. A touch on a phase
+  brings the wheel into view; a touch on a sign stays, so its words can be read. Only the wheel is printed.
 - The first and the last day: 21 March 1806 and 19 March 2397, 5700 to 6290 whole. The date boxes hold them, and *By the clock*
   says them when a date falls outside. A year still being typed moves nothing. The year box takes a common year too: 1974 goes to 5868.
 - `calendar.css`: everything under `.tc`; the page around it gives `--paper`, `--ink`,

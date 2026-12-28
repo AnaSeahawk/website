@@ -15,21 +15,6 @@
           <button type="button" id="decans-off" aria-pressed="false">The 12 signs</button>
           <button type="button" id="decans-on" aria-pressed="true">With the 36 decans</button>
         </div>
-        <div class="card signs">
-          <h2>The twelve signs</h2>
-          <div class="signgrid" id="signgrid"></div>
-          <p class="elements" id="elements"></p>
-          <div class="signmore" aria-live="polite">
-            <h3 id="signname"></h3>
-            <p id="signtext"></p>
-            <div class="decanrow" id="decanrow"></div>
-            <p class="hint">A sign is thirty degrees. A decan is ten, a third of a sign. Touch one, and the Sun goes there.</p>
-          </div>
-        </div>
-        <div class="card">
-          <h2>One moment, four sizes of time</h2>
-          <ul class="sizes" id="sizes"></ul>
-        </div>
         <div class="card clock">
           <h2>By the clock</h2>
           <p class="clockday" id="clockday"></p>
@@ -63,11 +48,6 @@
         <svg id="lunwheel" viewBox="0 0 440 440" role="img" aria-label="The lunation circle: the twelve signs begun again at the New Moon, at the left, running counter-clockwise; the first quarter at the bottom, the Full Moon at the right, the last quarter at the top. The Sun stands at the left; the Moon at its angle from the Sun, with the gold arc between them."><g id="lunback"></g><g id="lunface"></g><g id="lunlive"></g></svg>
         <ul class="lunev" id="lunev"></ul>
       </div>
-      <div class="card phasekey">
-        <h2>The eight phases of the Moon</h2>
-        <div class="phaserows" id="phaserows"></div>
-        <p class="hint" style="margin-top:10px">The degrees count from the Sun on to the Moon, 1º at the New Moon and 181º at the Full. A phase is already felt, and named, about two degrees before it opens. Touch one, and the wheel goes there in this lunation.</p>
-      </div>
       <div class="modes" role="group" aria-label="What the wheel shows">
         <button type="button" id="mode-year" aria-pressed="true">The year filled in</button>
         <button type="button" id="mode-face" aria-pressed="false">The face alone</button>
@@ -93,23 +73,6 @@
   </div>
 </section>
 
-<section class="band deep" id="heightband">
-  <div class="wrap">
-    <div class="spiralhead">
-      <h2 class="sec">North and south</h2>
-      <p>While they go round the wheel, the Sun and the Moon also climb north of the equator and come down south of it. The Sun does this once in a year, the Moon in about 27 days.</p>
-    </div>
-    <div class="modes" role="group" aria-label="How much time to see">
-      <button type="button" id="ht-year" aria-pressed="true">The year</button>
-      <button type="button" id="ht-long" aria-pressed="false">The Moon’s 18½ years</button>
-    </div>
-    <svg id="heights" role="img" aria-label="The heights of the Sun and the Moon, north above the equator and south below it"></svg>
-    <div class="heightcards">
-      <div class="card" id="htnow" aria-live="polite"></div>
-      <div class="card"><h2 id="httitle"></h2><p id="httext"></p><p class="hint" id="hthint"></p></div>
-    </div>
-  </div>
-</section>
 <section class="band" id="spiralband">
   <div class="wrap">
     <div class="spiralhead">
@@ -145,6 +108,56 @@
           </form>
           <p class="hint">The same word each time gathers the days together. They are the same days as the gold stars on the wheel, and they stay on this device.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band deep" id="heightband">
+  <div class="wrap">
+    <div class="spiralhead">
+      <h2 class="sec">North and south</h2>
+      <p>While they go round the wheel, the Sun and the Moon also climb north of the equator and come down south of it. The Sun does this once in a year, the Moon in about 27 days.</p>
+    </div>
+    <div class="modes" role="group" aria-label="How much time to see">
+      <button type="button" id="ht-year" aria-pressed="true">The year</button>
+      <button type="button" id="ht-long" aria-pressed="false">The Moon’s 18½ years</button>
+    </div>
+    <svg id="heights" role="img" aria-label="The heights of the Sun and the Moon, north above the equator and south below it"></svg>
+    <div class="heightcards">
+      <div class="card" id="htnow" aria-live="polite"></div>
+      <div class="card"><h2 id="httitle"></h2><p id="httext"></p><p class="hint" id="hthint"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="keyband">
+  <div class="wrap">
+    <h2 class="sec">The signs and the phases</h2>
+    <div class="keygrid">
+      <div class="keycol">
+        <div class="card signs">
+          <h2>The twelve signs</h2>
+          <div class="signgrid" id="signgrid"></div>
+          <p class="elements" id="elements"></p>
+          <div class="signmore" aria-live="polite">
+            <h3 id="signname"></h3>
+            <p id="signtext"></p>
+            <div class="decanrow" id="decanrow"></div>
+            <p class="hint">A sign is thirty degrees. A decan is ten, a third of a sign. Touch one, and the Sun goes there.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h2>One moment, four sizes of time</h2>
+          <ul class="sizes" id="sizes"></ul>
+        </div>
+      </div>
+      <div class="keycol">
+      <div class="card phasekey">
+        <h2>The eight phases of the Moon</h2>
+        <div class="phaserows" id="phaserows"></div>
+        <p class="hint" style="margin-top:10px">The degrees count from the Sun on to the Moon, 1º at the New Moon and 181º at the Full. A phase is already felt, and named, about two degrees before it opens. Touch one, and the wheel goes there in this lunation.</p>
+      </div>
       </div>
     </div>
   </div>

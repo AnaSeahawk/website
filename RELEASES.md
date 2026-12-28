@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · The charts of the True Calendar together.** Ana asked for the charts to stand closer, and
+after seeing the draft: "I think this layout is better." The wheel comes first, then *What comes back*, then
+*North and south*. The twelve signs, the four sizes of time and the eight phases follow them, under one new
+heading, *The signs and the phases*. Nothing was rewritten. A touch on a phase now brings the wheel back into view.
+
 **28 Dec, later · From Plant to Body: how many emails will come.** Ana weighed one button for the whole
 series, since each date comes in its own email, and chose: "Keep the 2 buttons and say the number of emails
 more clearly." The form now says the number just before Book and again after, and it counts down by itself
