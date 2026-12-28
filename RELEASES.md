@@ -16,6 +16,10 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · One day, both places.** A day added to the True Calendar has always shown as a star on
+the wheel and a dot on the spiral, from either form. Ana keeps it so, "so that people don't have to enter it
+twice to see the moon." The star form now says it too.
+
 **28 Dec, later · North and south on the True Calendar.** Ana, after trying the draft: "Put both live."
 A new part under the wheel draws how far north and south of the equator the Sun and the Moon stand,
 through one year and through the Moon's 18½ years, with the common year under each year of the world.
