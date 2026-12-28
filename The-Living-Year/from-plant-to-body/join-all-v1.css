@@ -35,3 +35,6 @@
 .programme-text .sc .ev-book--listen{background:#6e4f69}
 .programme-text .sc .ev-book:hover,.programme-text .sc .ev-book:focus-visible{box-shadow:var(--interactive-shadow)}
 @media print{.programme-text .join,.programme-text .sc p.sc-book{display:none}}
+
+/* how many emails will come, said just before Book */
+.programme-text .join .join-mail{margin:.9rem 0 .7rem;font-size:1.05rem;font-weight:600}

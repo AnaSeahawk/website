@@ -33,6 +33,9 @@
   const send = form.querySelector('.join-send');
   const note = box.querySelector('.join-note');
   const name = form.elements.name, email = form.elements.email;
+  const mail = document.createElement('p'); // how many emails will come, said before Book is pressed
+  mail.className = 'join-mail';
+  send.before(mail);
   const buttons = [...box.querySelectorAll('[data-join]')];
   const held = new Map(); // "event email" -> what came back
   let kind, busy = false;
@@ -40,8 +43,8 @@
   const key = c => c.id + ' ' + email.value.trim().toLowerCase();
   const count = n => n === 1 ? 'this one' : 'all ' + number[n];
   const about = {
-    watch: 'Live on YouTube, with the chat open. An email comes for each date, and its link is also the replay link: watch live, or any time after.',
-    share: 'Live on Google Meet, in the circle itself, with no replay. An email comes for each date, with its link. If a date no longer fits, the cancel link in its email lets the seat go to someone else.'
+    watch: 'Live on YouTube, with the chat open. Each link is also the replay link: watch live, or any time after.',
+    share: 'Live on Google Meet, in the circle itself, with no replay. If a date no longer fits, the cancel link in its email lets the seat go to someone else.'
   };
 
   buttons.forEach(b => {
@@ -80,7 +83,9 @@
       return li;
     }));
     const left = open(kind).filter(wanting);
-    send.hidden = !left.length;
+    send.hidden = mail.hidden = !left.length;
+    mail.textContent = !left.length ? '' : left.length === 1 ? '1 email will come. It holds the link, so keep it.'
+      : left.length + ' emails will come, one for each date. Each one holds its own link, so keep them all.';
     send.textContent = left.length === open(kind).length ? 'Book ' + count(left.length) : 'Try again';
   }
   const wanting = c => ![ 'booked', 'already', 'full' ].includes(held.get(key(c)));
@@ -138,7 +143,10 @@
     if (fine.length === now.length) {
       said.push(now.length === 1 ? 'Booked.' : 'All ' + number[now.length] + ' are booked.');
     } else if (fine.length) said.push(fine.length + ' of ' + now.length + ' booked.');
-    if (got(['booked']).length) said.push(' An email is on its way for each one, with its link. Please look in the spam folder too.');
+    const sent = got(['booked']).length;
+    if (sent) said.push(sent === 1
+      ? ' Look for 1 email, and in the spam folder too. Adding it to a calendar keeps its link on the right day.'
+      : ' Look for ' + sent + ' emails, and in the spam folder too. Adding each one to a calendar keeps its link on the right day.');
     if (full.length) said.push(' ', ...names(full), full.length === 1 ? ' is full.' : ' are full.');
     if (failed.length) said.push(' ', ...names(failed), ' did not go through. Try again, or book from ' + (failed.length === 1 ? 'its' : 'their') + ' own page.');
     tell(...said);

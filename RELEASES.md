@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · From Plant to Body: how many emails will come.** Ana weighed one button for the whole
+series, since each date comes in its own email, and chose: "Keep the 2 buttons and say the number of emails
+more clearly." The form now says the number just before Book and again after, and it counts down by itself
+as dates pass.
+
 **28 Dec, later · From Plant to Body: joining late brings the earlier replays.** Ana asked what
 someone receives who books the whole series after the first Circle, and chose: "Yes, include them."
 A booking for any later Circle now carries the replay links of the Learning Circles before it, in
