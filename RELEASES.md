@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · From Plant to Body: joining late brings the earlier replays.** Ana asked what
+someone receives who books the whole series after the first Circle, and chose: "Yes, include them."
+A booking for any later Circle now carries the replay links of the Learning Circles before it, in
+the calendar invite attached to its email, and the page says so under *To watch again*.
+
 **28 Dec, later · One day, both places.** A day added to the True Calendar has always shown as a star on
 the wheel and a dot on the spiral, from either form. Ana keeps it so, "so that people don't have to enter it
 twice to see the moon." The star form now says it too.

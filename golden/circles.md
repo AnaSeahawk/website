@@ -1,7 +1,7 @@
 ---
 title: "Circles: a Golden Document"
 status: working master
-updated: 2026-12-26
+updated: 2026-12-28
 serves:
   - anaseahawk.com: /conversations/ (Circles), /The-Living-Year/ (gift section, cards), /The-Living-Year/pulse-of-life/
   - mother-spirit.com: home, /gatherings/ (kinds and seats explained), /gatherings/community-call/
@@ -183,7 +183,9 @@ seen by everyone watching. The replay stays for those who booked: a week later
 the movement's Sharing Circle follows, and anyone who missed the live has time
 to watch it first. A Speak booking carries the replay link too (24 December 2026), in the
 guest's calendar invite and never in the public description, with a word to keep
-it closed during the Circle, because its sound would echo. The stream stays on YouTube and
+it closed during the Circle, because its sound would echo. Every booking for a later Circle
+of a series, of either kind, carries the replay links of the Learning Circles before it
+(28 December 2026), in the same calendar invite. The stream stays on YouTube and
 becomes part of the record, and of what is shared from it. The slides are
 shared from StreamYard. In the Overture Ana names how to speak unseen: camera
 off, or a word in the chat to be taken off the stage.
@@ -555,6 +557,9 @@ in a Golden Document now in draft: **A Series in Circles**.
 
 ## Decisions
 
+- **28 Dec 2026.** Joining a series late still brings the earlier replays (Ana). They come in
+  the calendar invite attached to the booking email, not in the email's own text, and never in
+  the public description. The series page says so under "To watch again".
 - **26 Dec 2026.** Two buttons sign up for the whole series at once, because people
   kept asking how: one for the four live streams, one for a seat in all five Sharing
   Circles. The Speak seats stay one at a time (Ana). Each button says whether there is
