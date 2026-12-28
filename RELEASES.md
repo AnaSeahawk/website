@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · A word for each phase on the True Calendar.** Under the phase's name in *This
+lunation* now stands its word from the guide: *last quarter*, *reorientation*. The gold ring
+sits on the phase that is named. Before, it stayed on the phase just past during the last
+2 degrees, where the name already moves on, because a phase is felt before it is exact.
+
 **27 Dec, later · A star opens its own day.** Ana: a birthday should open in the year it was
 given, not in the present one. Adding a star, or touching it, now turns the wheel to that very
 day and year, read by the clock of its own place. The Sun's return this year is a second line
