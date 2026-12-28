@@ -35,10 +35,11 @@
           <p class="clockday" id="clockday"></p>
           <p class="clocktime"><span id="clocktime"></span> <small id="clockzone"></small></p>
           <form class="clockform" id="clockform">
-            <label for="clockdate">Date<input id="clockdate" type="date" min="1806-03-21" max="2396-03-19"></label>
+            <label for="clockdate">Date<input id="clockdate" type="date" min="1806-03-21" max="2397-03-19"></label>
             <label for="clockhm">Time<input id="clockhm" type="time"></label>
             <label for="clockplace" class="wide">Time zone<select id="clockplace"></select></label>
           </form>
+          <p id="clocknote" aria-live="polite"></p>
           <p class="hint">The moment on the wheel, read by the clock of a time zone. Set a date and a time here to find them on the wheel. The Sun and the Moon stand in the same signs for everyone on Earth: the time zone sets only the clock.</p>
         </div>
       </div>
@@ -76,7 +77,7 @@
         <p class="hint" style="margin:0 0 10px">A birthday, a planting, a day to remember. Give its date, and a gold star marks where the Sun stood. The Sun comes back to the star once a year.</p>
         <form class="ret-form" id="markform">
           <label for="markname" class="wide">Name<input id="markname" type="text" maxlength="40" placeholder="A birthday" autocomplete="off"></label>
-          <label for="markdate">Date<input id="markdate" type="date" min="1806-03-21" max="2396-03-19" required></label>
+          <label for="markdate">Date<input id="markdate" type="date" min="1806-03-21" max="2397-03-19" required></label>
           <label for="marktime">Time, if known<input id="marktime" type="time"></label>
           <div class="wide" id="markwhere" hidden>
             <label for="markplace">Where it was<select id="markplace"></select></label>
@@ -91,6 +92,23 @@
   </div>
 </section>
 
+<section class="band deep" id="heightband">
+  <div class="wrap">
+    <div class="spiralhead">
+      <h2 class="sec">North and south</h2>
+      <p>While they go round the wheel, the Sun and the Moon also climb north of the equator and come down south of it. The Sun does this once in a year, the Moon in about 27 days.</p>
+    </div>
+    <div class="modes" role="group" aria-label="How much time to see">
+      <button type="button" id="ht-year" aria-pressed="true">The year</button>
+      <button type="button" id="ht-long" aria-pressed="false">The Moon’s 18½ years</button>
+    </div>
+    <svg id="heights" role="img" aria-label="The heights of the Sun and the Moon, north above the equator and south below it"></svg>
+    <div class="heightcards">
+      <div class="card" id="htnow" aria-live="polite"></div>
+      <div class="card"><h2 id="httitle"></h2><p id="httext"></p><p class="hint" id="hthint"></p></div>
+    </div>
+  </div>
+</section>
 <section class="band" id="spiralband">
   <div class="wrap">
     <div class="spiralhead">
@@ -119,7 +137,7 @@
           <form class="ret-form" id="spform">
             <label for="spname" class="wide">What it was, in a word or two<input id="spname" type="text" maxlength="40" list="spnames" placeholder="A dream" autocomplete="off" required></label>
             <datalist id="spnames"></datalist>
-            <label for="spdate">Date<input id="spdate" type="date" min="1806-03-21" max="2396-03-19" required></label>
+            <label for="spdate">Date<input id="spdate" type="date" min="1806-03-21" max="2397-03-19" required></label>
             <label for="sptime">Time, if known<input id="sptime" type="time"></label>
             <div class="wide" id="spwhere" hidden><label for="spplace">Where it was<select id="spplace"></select></label></div>
             <button type="submit" class="wide">Add the dot</button>

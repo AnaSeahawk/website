@@ -524,7 +524,7 @@ $('lunev').addEventListener('click', ev => { const b = ev.target.closest('button
 $('backnow').addEventListener('click', toNow);
 $('prev').addEventListener('click', () => toYear(cur - 1));
 $('next').addEventListener('click', () => toYear(cur + 1));
-$('yearin').addEventListener('change', () => { const v = parseInt($('yearin').value, 10); if (v >= FIRST && v <= LAST) toYear(v); else $('yearin').value = cur; });
+$('yearin').addEventListener('change', () => { let v = parseInt($('yearin').value, 10); if (v >= 1806 && v <= 2396) v += 3894; if (v >= FIRST && v <= LAST) toYear(v); else $('yearin').value = cur; });
 $('mode-year').addEventListener('click', () => setMode(false));
 const HINT = {
   sun: 'Touch a degree and the Sun goes there, or take hold of the Sun and drag it round: a day for each degree, the Moon running on about thirteen degrees a day. Dragged past Aries, it carries on into the next year.',
@@ -561,15 +561,18 @@ $('clockplace').addEventListener('change', () => {
   try { localStorage.setItem('true-calendar-place', zone); } catch (e) { }
   table(); marksDraw(); drawMoment();
 });
-function clockSet() {
+function clockSet(done) {
   const dv = $('clockdate').value, tv = $('clockhm').value || '12:00';
   const [y, m, d] = dv.split('-').map(Number), [h, mi] = tv.split(':').map(Number);
+  $('clocknote').textContent = '';
   if (!(y && m && d) || isNaN(h) || isNaN(mi)) return;
-  const t = fromClock(y, m - 1, d, h, mi);
-  if (inRange(t)) hold(t, 'clock');
+  if (y < 1000 && !done) return;  // a year still being typed
+  const t = y < 1000 ? NaN : fromClock(y, m - 1, d, h, mi);
+  if (inRange(t)) hold(t, 'clock'); else $('clocknote').textContent = 'The calendar knows the days from 21 March 1806 to 19 March 2397.';
 }
 $('clockform').addEventListener('change', ev => { if (ev.target !== $('clockplace')) clockSet(); });
-$('clockform').addEventListener('submit', ev => { ev.preventDefault(); clockSet(); });
+$('clockform').addEventListener('submit', ev => { ev.preventDefault(); clockSet(true); });
+$('clockdate').addEventListener('blur', () => { if (parseInt($('clockdate').value, 10) < 1000) clockSet(true); });
 $('mode-face').addEventListener('click', () => setMode(true));
 /* a day of one's own: an ordinary date in, the Sun's degree out. Without a time, the Sun at noon. */
 /* The place is asked only with a time, and it is the day's own. */

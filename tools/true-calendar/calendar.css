@@ -128,6 +128,7 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc form.clockform{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,8rem);gap:8px;margin-top:12px}
 .tc form.clockform label{display:grid;gap:2px;font-size:14px;color:var(--soft)}
 .tc form.clockform .wide{grid-column:1/-1}
+.tc #clocknote{margin:8px 0 0;color:var(--gold)}.tc #clocknote:empty{margin:0}
 .tc .clock .hint{margin-top:10px}
 .tc .marks{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
 .tc .card .marks{padding:0}
@@ -191,7 +192,7 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .card{padding:14px}}
 @media print{
   .book-masthead,.site-footer,.skip-link,.tc .panel,.tc .below,.tc .close-band,.tc-after{display:none!important}
-  .tc #spiralband,.tc #wheel #decanlit,.tc #wheel #selg{display:none}
+  .tc #heightband,.tc #spiralband,.tc #wheel #decanlit,.tc #wheel #selg{display:none}
   .tc .first{display:block}.tc .live,.tc .under{display:none}
   .tc #wheel{max-width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
@@ -313,3 +314,31 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .skyin .found p{margin:0;font-size:16px}
 .tc .ret-form .words button{height:auto;padding:8px 14px;border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);font-size:16px}
 .tc .ret-form .words button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--paper)}
+/* the heights of the Sun and the Moon */
+.tc #heights{display:block;width:100%;margin-top:14px;font-family:var(--display);font-variant-numeric:lining-nums;touch-action:pan-y}
+.tc #heights.year{cursor:pointer}
+.tc #heights text{fill:var(--soft);font-size:15px;dominant-baseline:central}
+.tc #heights .hg{font-family:var(--sym);font-size:22px;text-anchor:middle}
+.tc #heights .ham{fill:var(--ink);font-size:17px}
+.tc #heights .hce{fill:var(--soft);font-size:15px}
+.tc #heights .hname{font-size:17px;fill:var(--ink)}
+.tc #heights .hcol{fill-opacity:.55}
+.tc #heights .hcol.fi{fill:var(--fi-t)}.tc #heights .hcol.ea{fill:var(--ea-t)}.tc #heights .hcol.ai{fill:var(--ai-t)}.tc #heights .hcol.wa{fill:var(--wa-t)}
+.tc #heights .hline{stroke:var(--ink);stroke-width:1;opacity:.18}
+.tc #heights .heq{stroke:var(--ink);stroke-width:1.5;opacity:.7}
+.tc #heights .hsunmax{stroke:var(--gold);stroke-width:1.4;stroke-dasharray:3 6;stroke-linecap:round}
+.tc #heights .hmoon{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round;opacity:.62}
+.tc #heights .hsun{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.tc #heights .hreach{fill:var(--ink);fill-opacity:.13;stroke:var(--ink);stroke-opacity:.6;stroke-width:1.5}
+.tc #heights .hsunband{fill:var(--gold);fill-opacity:.2}
+.tc #heights .hnow{stroke:var(--gold);stroke-width:1.6}
+.tc #heights .hlevel{stroke:var(--gold);stroke-width:1.2;opacity:.65}
+.tc #heights .hstem{stroke:var(--gold);stroke-width:1.2;stroke-dasharray:2 4}
+.tc #heights .hstar{fill:var(--gold);stroke:var(--deep);stroke-width:1.5}
+.tc #heights .hlab{paint-order:stroke;stroke:var(--deep);stroke-width:5px;stroke-linejoin:round;fill:var(--ink)}
+.tc .heightcards{display:grid;gap:16px;margin-top:16px}
+@media(min-width:800px){.tc .heightcards{grid-template-columns:1fr 1fr}}
+.tc #heightband .card{background:var(--paper)}
+.tc #htnow .v{font:500 25px/1.35 var(--display);font-variant-numeric:lining-nums;margin:0}
+.tc #htnow .v .g{color:var(--gold);font-size:.9em;margin-right:4px}
+.tc #htnow .v small{font:16px/1.3 var(--text);color:var(--soft)}

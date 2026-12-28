@@ -16,6 +16,14 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · North and south on the True Calendar.** Ana, after trying the draft: "Put both live."
+A new part under the wheel draws how far north and south of the equator the Sun and the Moon stand,
+through one year and through the Moon's 18½ years, with the common year under each year of the world.
+Only the Sun and the Moon, for simplicity; the planets, with Rāhu and Ketu, are still being talked about.
+With it, *By the clock* now answers when a date lies outside the calendar's years instead of stopping on
+another year, and the year at the top can be typed as 1974 as well as 5868. The date boxes now
+reach the true last day, 19 March 2397; they had stopped a year too soon.
+
 **28 Dec, later · A short address for the True Calendar.** anaseahawk.com/calendar now opens the
 True Calendar, so that it can be said aloud in a Circle. Ana: "let's make the shortcut." It works
 as /give/ does, and no page looks any different.

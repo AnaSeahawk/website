@@ -29,6 +29,12 @@ it was first called A Timeless Calendar, and the old address forwards here.
   the time to within about two hours; with minutes it is written as a chart has it, from 0, and gives it to about two minutes, with
   seconds to about one. Without a year, the days since 1900 with that sky are offered. If the degrees meet but the minutes don't, the
   day is still offered. 330 random skies found their own moment. Such a star keeps `sky`, so its time reads "about".
+- `dec.js` and `heights.js` (live 28 Dec 2026, Ana's yes): *North and south*, the declinations of the Sun and the Moon, by the year
+  and by the Moon's 18½ years, with the common year under each year of the world (Ana). A touch on the year takes the wheel to that
+  day; a kept day shows its Sun as a star, and its own Moon above or below. The Moon's latitude is Meeus' (ch. 47, table B). Against
+  NASA's: the Sun within 2″ and the Moon within 8″ from 2015 to 2035, both within 2′ from 1810 to 2390. Not printed.
+- The first and the last day: 21 March 1806 and 19 March 2397, 5700 to 6290 whole. The date boxes hold them, and *By the clock*
+  says them when a date falls outside. A year still being typed moves nothing. The year box takes a common year too: 1974 goes to 5868.
 - `calendar.css`: everything under `.tc`; the page around it gives `--paper`, `--ink`,
   `--ink-soft`, `--gold`, `--line`, `--display` and `--body`.
 - `body.html`: the calendar. `site.html` and `artifact.html` hold it.

@@ -55,7 +55,7 @@ function skyForm(form, id, done) {
     found = []; chosen = -1; fine = false; out.innerHTML = '';
     const s = given('s'), m = given('m'), y = f('y').value === '' ? NaN : +f('y').value;
     if (!s || !m || !isNaN(y) && !Number.isInteger(y)) return;
-    if (!isNaN(y)) { const world = y >= FIRST; if (world ? y > LAST : y < 1807 || y > 2395) { out.innerHTML = '<p>The calendar knows the years from 1807 to 2395, or 5700 to 6290.</p>'; return; } }
+    if (!isNaN(y)) { const world = y >= FIRST; if (world ? y > LAST : y < 1807 || y > 2396) { out.innerHTML = '<p>The calendar knows the years from 1807 to 2396, or 5700 to 6290.</p>'; return; } }
     fine = m.fine;
     let near = false;
     found = days(s, m, y);

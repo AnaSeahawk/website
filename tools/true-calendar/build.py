@@ -5,6 +5,7 @@
 
 ephem.js works out the Sun and the Moon; script.js draws the wheel and reads the day;
 parts.js adds the key to the signs, the decans, the phases and the spiral of days; sky.js finds a day from its Sun and Moon;
+dec.js works out how far north or south they stand; heights.js draws it;
 calendar.css styles everything under .tc; body.html is the calendar itself;
 site.html and artifact.html are the two pages that hold it.
 """
@@ -15,7 +16,7 @@ from pathlib import Path
 here = Path(__file__).resolve().parent
 site = here.parent.parent
 eph = (here / 'ephem.js').read_text().replace("if (typeof module !== 'undefined') module.exports = EPH;\n", '')
-script = (here / 'script.js').read_text().replace('__EPHEM__', eph.strip()).replace('__PARTS__', (here / 'parts.js').read_text() + (here / 'sky.js').read_text()).strip() + '\n'
+script = (here / 'script.js').read_text().replace('__EPHEM__', eph.strip()).replace('__PARTS__', ''.join((here / f).read_text() for f in ('parts.js', 'sky.js', 'dec.js', 'heights.js'))).strip() + '\n'
 css = (here / 'calendar.css').read_text()
 body = (here / 'body.html').read_text()
 v = hashlib.sha256((css + script).encode()).hexdigest()[:10]  # changes whenever the calendar does, so no stale copy is served
