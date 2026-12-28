@@ -373,14 +373,15 @@ function markTime(m) {
 }
 function markDay(m) { const [y, mo, d] = m.date.split('-').map(Number); return `${d} ${MON[mo - 1]} ${y}${m.time ? ', ' + m.time : ''}`; }
 function marksDraw() {
-  const y = yearOf(cur);
   let s = '';
   for (const m of marks) { const l = m.deg + 0.5, [x, yy] = pt(l, 527); s += line(l, 296, 410, 'retl') + `<polygon class="ret" points="${star(x, yy, 11, 3.4)}"/>`; }
   $('retg').innerHTML = s;
-  /* the day itself first; under it the Sun's return, in the year on the wheel, or this year when the wheel is on the day's own */
+  /* the day itself first; under it the Sun's return, always in the present year,
+     whatever year the wheel is on, so going from star to star never carries a year along */
+  const ry = yearOf(amOf(Date.now()));
   $('marks').innerHTML = marks.map((m, i) => {
     const nm = esc(m.name || 'A day'), head = `✦ <b>${nm}</b> · <span class="g">${SUN}</span> ${place(markSun(m))}`;
-    const own = markTime(m), am = isNaN(own) ? 0 : amOf(own), ry = am === cur ? yearOf(amOf(Date.now())) : y, back = whenSun(ry, markSun(m));
+    const own = markTime(m), am = isNaN(own) ? 0 : amOf(own), back = whenSun(ry, markSun(m));
     const on = inZone(m.zone || zone, () => day(back, true));
     const lines = am
       ? `<button type="button" class="go" data-own="${i}"><span>${head}</span><span class="w">${markDay(m)}. Show that day&nbsp;→</span></button>` + (ry.am === am ? '' : `<button type="button" class="go" data-go="${back}"><span class="w">The Sun’s return in ${ry.am}: ${on}&nbsp;→</span></button>`)
@@ -422,7 +423,9 @@ function setZone(z) {
 }
 function showMark(m) {
   setZone(m.zone || zone);
-  hold(markTime(m), m.time ? 'clock' : 'held');
+  const own = markTime(m);
+  if (isNaN(own)) hold(whenSun(yearOf(amOf(Date.now())), markSun(m))); /* no date kept: the Sun's return in the present year */
+  else hold(own, m.time ? 'clock' : 'held');
   svg.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 const toNow = () => { setZone(home); held = null; setMoment(Date.now(), 'now'); };
@@ -448,6 +451,12 @@ function pointAt(ev) {
   return { l: wrap(Math.atan2(q.y - C, C - q.x) / RAD), r: Math.hypot(q.x - C, q.y - C) };
 }
 function degreeAt(ev) { const a = pointAt(ev); return a.r < 280 || a.r > 548 ? null : Math.floor(a.l) % 360; }
+/* the gold star under the pointer, on the rim: touched, it opens its own day and year */
+function starAt(ev) {
+  const a = pointAt(ev); if (a.r < 502 || a.r > 552) return null;
+  const off = m => Math.abs(((a.l - m.deg - 0.5 + 540) % 360) - 180);
+  return marks.filter(m => off(m) < 2.5).sort((p, q) => off(p) - off(q))[0] || null;
+}
 /* the one that moves can be taken hold of along its line, and dragged */
 function onMover(ev) {
   const a = pointAt(ev); if (a.r < 200 || a.r > 552) return false;
@@ -480,7 +489,7 @@ const midDeg = (am, d) => whenSun(yearOf(am), d + 0.5);
 const moveTo = (c, near) => move === 'moon' ? whenMoon(c + 0.5, near) : midDeg(cur, c);
 svg.addEventListener('pointermove', ev => {
   if (drag) { dragTo(ev); return; }
-  if (ev.pointerType === 'mouse') svg.classList.toggle('grab', onMover(ev));
+  if (ev.pointerType === 'mouse') { svg.classList.toggle('grab', onMover(ev)); svg.classList.toggle('onstar', !!starAt(ev)); }
   if (held !== null || ev.pointerType !== 'mouse') return;
   const c = degreeAt(ev);
   if (c === null) { if (mom.kind === 'hover') toNow(); return; }
@@ -489,6 +498,7 @@ svg.addEventListener('pointermove', ev => {
 svg.addEventListener('pointerleave', ev => { if (held === null && mom.kind === 'hover') toNow(); });
 svg.addEventListener('click', ev => {
   if (dragged) { dragged = false; return; }
+  const kept = starAt(ev); if (kept) { showMark(kept); return; }
   const c = degreeAt(ev); if (c === null) return;
   if (held !== null && degOf(held) === c) { toNow(); return; }
   const t = moveTo(c, held === null ? Date.now() : held);

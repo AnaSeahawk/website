@@ -16,6 +16,10 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**27 Dec, later · From star to star, the year follows.** Ana: going between two stars, the
+year was stuck on the first. A gold star touched on the wheel now opens its own day and year,
+as it does in the list, and the Sun's return in the list is always the present year's.
+
 **27 Dec, later · One order of names.** Ana: "Ana, Megan and Fiona ... always, everywhere." The
 three names now stand in that order on From Plant to Body, Mother Spirit, The Water of Life and
 every booking page. On Founding members, Megan now stands before Fiona, in the words and in the
