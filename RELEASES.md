@@ -16,6 +16,11 @@ repeats across pages is in `golden/`.
 
 ## December 2026
 
+**28 Dec, later · People & Hosts is standing.** One place now holds who the people are and how they
+are named together: `golden/people-and-hosts.md`. On Founding members, Ana's paragraph begins with Āyurveda,
+Śivāmbu, yoga and astrology, Li's begins with the senior software engineer, and Ana's line is
+"Living as Art", with a capital A.
+
 **28 Dec, later · The charts of the True Calendar together.** Ana asked for the charts to stand closer, and
 after seeing the draft: "I think this layout is better." The wheel comes first, then *What comes back*, then
 *North and south*. The twelve signs, the four sizes of time and the eight phases follow them, under one new

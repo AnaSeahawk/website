@@ -20,6 +20,7 @@ excludes it).
 | [Astrology](astrology.md) | Why time is kept this way, what each part of the date line keeps, one sky and a local day, the one zodiac, the year as a wave, the lunation and its phases, how circles are drawn, the words used, and where each thing is said. Draft since 24 Dec 2026. |
 | [The Verses](verses.md) | Every classical verse, once and whole: the script, how to sing it, its English, the close meaning, and where it stands. Across anaseahawk.com and mother-spirit.com. Standing since 25 Dec 2026. |
 | [Letters & Signup](letters-and-signup.md) | The sign-up boxes, what they answer, the emails that ask to confirm, how a letter is made and sent, the privacy words. Across anaseahawk.com, mother-spirit.com, circle.mother-spirit.com and Kit. Standing since 27 Dec 2026. |
+| [People & Hosts](people-and-hosts.md) | Who the people are, the line and paragraph for each, the order of the names, when to say hosted by, held by or kept by, and how someone new is brought in. Across mother-spirit.com, circle.mother-spirit.com, water.mother-spirit.com, anaseahawk.com and Cal.com. Standing since 28 Dec 2026. |
 | [Tending the Archive](tending-the-archive.md) | Where everything lives, what happens when work is finished, and what we do with strays. |
 
 Named, not yet made:
