@@ -108,6 +108,16 @@ a.door:focus-visible {
   text-transform: uppercase;
 }
 
+/* Talk and Gather: the same two cards on every page (tools/talk-and-gather.html) */
+.talk-gather { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.chapter-section > .talk-gather:first-child { margin-top: 0; }
+.talk-gather .door { position: relative; }
+.talk-gather .door :is(h3, .door__verb) { padding-right: 78px; }
+.talk-gather .door__verb svg { width: 1.7em; height: 1.7em; margin-right: 0.45rem; vertical-align: middle; }
+.talk-gather__pic { position: absolute; top: 1.3rem; right: 1.45rem; width: 68px; height: 68px; border-radius: 50%; object-fit: cover; }
+@media (max-width: 860px) { .talk-gather { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 40rem) { .talk-gather__pic { width: 58px; height: 58px; } }
+
 /* The gift at the door */
 .gift {
   display: grid;

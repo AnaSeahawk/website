@@ -37,5 +37,4 @@
 .ly-truetime h2{margin:0;font-family:var(--display);font-size:clamp(2.2rem,5vw,3rem);font-weight:600;line-height:1}
 .ly-truetime .btn-details{margin-top:.6rem;text-align:center}
 .ly-journal-card img{border-radius:50%}
-.ly-journal-card + .threshold{margin-top:3rem}
 @media (max-width:40rem){.ly-truetime img{aspect-ratio:16/10}.ly-truetime__words{padding:1.2rem}}

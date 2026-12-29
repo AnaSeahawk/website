@@ -4,7 +4,8 @@
     python3 tools/site_frame.py --check    only say which pages differ (exit 1 if any)
 
 Run it after making a page, and after any builder has rewritten one. It sets the
-link preview, the page's true address, the theme colour and the style stamps. It
+link preview, the page's true address, the theme colour and the style stamps, and
+writes the Talk and Gather cards from tools/talk-and-gather.html. It
 does not write menus or footers; it reports a page that lacks the Privacy link.
 """
 import html
@@ -19,7 +20,7 @@ SB = 'sovereign-biophysics-distillation/'
 
 # When one of these files changes, change its stamp here and run this again.
 STAMPS = {
-    '/shape-v1.css': '20261223a',
+    '/shape-v1.css': '20261227a',
     '/work-with-ana/work-with-ana-v1.css': '20261223a',
     '/sky-v1.js': '20261226a',
 }
@@ -35,6 +36,9 @@ ROOMS = [
     ('Urbaculture/', '/assets/share/urbaculture.jpg', 'A round emblem of a city garden: the Sun, a compost box, greens, a wren and a rain barrel.'),
     (SB, '/assets/share/sovereign-biophysics.jpg', 'A gold and silver serpent holding its tail, with a gold star and a silver crescent Moon inside the circle.'),
 ]
+# The two cards, Talk and Gather, from one source. A page holds the two comments,
+# and whatever stands between them is written from this file.
+CARDS = '<!-- talk and gather -->\n' + (ROOT / 'tools/talk-and-gather.html').read_text(encoding='utf-8') + '<!-- /talk and gather -->'
 SKIP = ('tools/', 'tests/', 'archive/')
 
 
@@ -100,6 +104,7 @@ def main():
     for f, s in pages():
         total += 1
         n = framed(f, s)
+        n = re.sub(r'(?s)<!-- talk and gather -->.*?<!-- /talk and gather -->', lambda m: CARDS, n)
         if '/privacy/' not in n and f != 'privacy/index.html':
             print('no Privacy link:', f)
         if n != s:

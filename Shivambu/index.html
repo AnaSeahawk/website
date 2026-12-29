@@ -25,15 +25,12 @@
   <link rel="stylesheet" href="/sovereign-biophysics-distillation/editorial-copy-v1.css">
     <link rel="stylesheet" href="/site-menu-v1.css">
 <link rel="stylesheet" href="/navigation-v2.css">
-  <link rel="stylesheet" href="/shape-v1.css?v=20261223a"><meta name="status" content="published"><meta name="visibility" content="public"><meta name="claim_tier" content="yukti"><link rel="stylesheet" href="/motion-v1.css?v=3"><link rel="stylesheet" href="/The-Living-Year/doors-v1.css?v=2">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261227a"><meta name="status" content="published"><meta name="visibility" content="public"><meta name="claim_tier" content="yukti"><link rel="stylesheet" href="/motion-v1.css?v=3"><link rel="stylesheet" href="/The-Living-Year/doors-v1.css?v=2">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500&display=swap">
   <style>
     .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: .4rem; }
     .word-line [lang="sa"] { font: 400 1.7rem/1.4 "Noto Serif Devanagari", serif; color: var(--gold); }
     .word-line em { font-size: 1.3rem; }
-    .door__verb svg { width: 1.7em; height: 1.7em; vertical-align: middle; margin-right: .45rem; }
-    .door { position: relative; }
-    .door:has(.room-thumb) :is(h3,.door__verb) { padding-right: 78px; }
     .lamp--pic { display: grid; grid-template-columns: 4.5rem minmax(0,1fr); column-gap: 1rem; align-items: center; }
     .lamp--pic img { grid-row: 1/4; width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; border: 2px solid var(--room-accent, var(--gold)); background: #fff; }
     .lamp--pic > span, .lamp--pic > b, .lamp--pic > p { grid-column: 2; }
@@ -44,16 +41,9 @@
     .shelf img { width: 3rem; height: 3rem; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); background: #fff; }
     .shelf b { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--room-accent, var(--gold)); text-underline-offset: .2em; }
     .shelf a:hover b, .shelf a:focus-visible b { color: var(--room-accent, var(--gold)); }
-    .door { position: relative; }
-    .door__pic { position: absolute; top: 1.2rem; right: 1.2rem; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--door-accent); }
-    .door--talk :is(h3,.door__verb) { padding-right: 72px; }
     @media (max-width: 40rem) { .lamp--pic { grid-template-columns: 3.6rem minmax(0,1fr); } .lamp--pic img { width: 3.6rem; height: 3.6rem; } }
-    .room-thumb { position: absolute; right: 1.45rem; top: 1.3rem; width: 68px; height: 68px; border-radius: 50%; object-fit: cover; }
-    @media (max-width: 40rem) { .room-thumb { width: 58px; height: 58px; } }
-    #explore-shivambu { grid-template-columns: repeat(2, minmax(0,1fr)); }
-    @media (max-width: 860px) { #explore-shivambu { grid-template-columns: minmax(0,1fr); } }
     #series { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
-    .room-page #explore-shivambu { margin-top: 1.4rem; }
+    .room-page .talk-gather { margin-top: 1.4rem; }
     .shelf--sister { margin: 0 0 1.6rem; padding: 0; list-style: none; }
   </style>
 </head>
@@ -114,22 +104,24 @@
         </span>
       </a>
       </div>
-      <div class="shell doors" id="explore-shivambu">
-        <a class="door door--talk" href="/conversations/#subjects">
-          <img class="room-thumb" src="/assets/home/conversations-seated.webp" width="228" height="228" loading="lazy" alt="">
-          <span class="door__verb"><svg aria-hidden='true' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 4.5h12v8.5H8.5L5 16v-3H3z'/><path d='M17.5 8.5H21V17h-1.5v3l-3.5-3h-5v-1.5'/></svg>Talk</span>
-          <h3>A conversation</h3>
-          <p>A question of your own, or any subject here, one to one by video.</p>
-          <p class="door__next"><span>From</span>20 minutes · US$45</p>
-        </a>
-        <a class="door door--gather" href="/conversations/#groups">
-          <img class="room-thumb" src="/assets/conversations/group-circle.webp" width="480" height="240" loading="lazy" alt="">
-          <span class="door__verb"><svg aria-hidden='true' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='2.6' fill='currentColor'/><circle cx='12' cy='3.5' r='1.8'/><circle cx='19.4' cy='7.8' r='1.8'/><circle cx='19.4' cy='16.2' r='1.8'/><circle cx='12' cy='20.5' r='1.8'/><circle cx='4.6' cy='16.2' r='1.8'/><circle cx='4.6' cy='7.8' r='1.8'/></svg>Gather</span>
-          <h3>A Circle for your group</h3>
-          <p>Friends, a community or an organisation, around any subject here.</p>
-          <p class="door__next"><span>Begins with</span>a free 15-minute call</p>
-        </a>
-      </div>
+<!-- talk and gather -->
+<div class="shell doors talk-gather">
+  <a class="door door--talk" href="/conversations/#book">
+    <img class="talk-gather__pic" src="/assets/home/conversations-seated.webp" width="228" height="228" loading="lazy" alt="">
+    <span class="door__verb"><svg aria-hidden='true' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 4.5h12v8.5H8.5L5 16v-3H3z'/><path d='M17.5 8.5H21V17h-1.5v3l-3.5-3h-5v-1.5'/></svg>Talk</span>
+    <h3>A conversation</h3>
+    <p>A question of your own, or any subject here, one to one by video.</p>
+    <p class="door__next"><span>From</span>20 minutes · US$45</p>
+  </a>
+  <a class="door door--gather" href="/conversations/#groups">
+    <img class="talk-gather__pic" src="/assets/conversations/group-circle.webp" width="480" height="240" loading="lazy" alt="">
+    <span class="door__verb"><svg aria-hidden='true' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='2.6' fill='currentColor'/><circle cx='12' cy='3.5' r='1.8'/><circle cx='19.4' cy='7.8' r='1.8'/><circle cx='19.4' cy='16.2' r='1.8'/><circle cx='12' cy='20.5' r='1.8'/><circle cx='4.6' cy='16.2' r='1.8'/><circle cx='4.6' cy='7.8' r='1.8'/></svg>Gather</span>
+    <h3>A Circle for your group</h3>
+    <p>Friends, a community or an organisation, around any subject here.</p>
+    <p class="door__next"><span>Begins with</span>a free 15-minute call</p>
+  </a>
+</div>
+<!-- /talk and gather -->
     </section>
 
     <section class="chapter-section">

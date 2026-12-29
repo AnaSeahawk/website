@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="/work-with-ana/work-with-ana-v1.css?v=20261223a">
   <link rel="stylesheet" href="/site-menu-v1.css">
   <link rel="stylesheet" href="/navigation-v2.css">
-  <link rel="stylesheet" href="/shape-v1.css?v=20261223a">
+  <link rel="stylesheet" href="/shape-v1.css?v=20261227a">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <style>
     .circle-intro { display: grid; align-items: center; gap: 1.5rem; }
@@ -103,17 +103,6 @@
 
           <p class="workshop-closing">An invitation to become more familiar with your body—and more playful in the spaces you call home.</p>
 
-          <div class="workshop-own">
-            <h3 class="workshop-group">Joining</h3>
-            <p>No date yet. When it comes, in a series of <a href="/The-Living-Year/#circles">The Living Year</a>, it is announced at least a week ahead, here and in the New Moon letter, with its seat: Free to Book or a Paid Seat.</p>
-            <p>To take the subject alone, book a <b>90-minute conversation</b> and name <i>Edges and Play</i>. For a Circle of your own group, write to Ana.</p>
-            <div class="workshop-actions">
-              <a class="booking-card__cta" href="/conversations/#book">Book a conversation&nbsp; →</a>
-              <a class="booking-card__cta js-write" data-u="anaseahawk" data-d="gmail.com" data-s="A Circle for our group: Edges and Play" hidden>A Circle for your group&nbsp; →</a>
-            </div>
-            <noscript><p>For a group, write to anaseahawk (at) gmail (dot) com.</p></noscript>
-          </div>
-
           <div class="workshop-own workshop-own--read" id="the-writing-behind-it">
             <img src="/assets/somatic-awareness/floor-cloth-v1.webp" width="800" height="800" loading="lazy" alt="A hand draws a cloth across the floor, tracing an arc of amber light.">
             <div>
@@ -125,14 +114,24 @@
         </div>
       </div>
     </section>
-    <section class="chapter-section">
-      <div class="reading-shell">
-        <nav class="threshold" aria-label="Where next">
-          <a class="t-gather" href="/The-Living-Year/#circles"><span>Gather</span><b>All the Circles in The Living Year →</b></a>
-          <a class="t-talk" href="/conversations/#book"><span>Talk</span><b>The subject alone, in a conversation →</b></a>
-        </nav>
-      </div>
-    </section>
+    <section class="chapter-section"><!-- talk and gather -->
+<div class="shell doors talk-gather">
+  <a class="door door--talk" href="/conversations/#book">
+    <img class="talk-gather__pic" src="/assets/home/conversations-seated.webp" width="228" height="228" loading="lazy" alt="">
+    <span class="door__verb"><svg aria-hidden='true' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 4.5h12v8.5H8.5L5 16v-3H3z'/><path d='M17.5 8.5H21V17h-1.5v3l-3.5-3h-5v-1.5'/></svg>Talk</span>
+    <h3>A conversation</h3>
+    <p>A question of your own, or any subject here, one to one by video.</p>
+    <p class="door__next"><span>From</span>20 minutes · US$45</p>
+  </a>
+  <a class="door door--gather" href="/conversations/#groups">
+    <img class="talk-gather__pic" src="/assets/conversations/group-circle.webp" width="480" height="240" loading="lazy" alt="">
+    <span class="door__verb"><svg aria-hidden='true' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='2.6' fill='currentColor'/><circle cx='12' cy='3.5' r='1.8'/><circle cx='19.4' cy='7.8' r='1.8'/><circle cx='19.4' cy='16.2' r='1.8'/><circle cx='12' cy='20.5' r='1.8'/><circle cx='4.6' cy='16.2' r='1.8'/><circle cx='4.6' cy='7.8' r='1.8'/></svg>Gather</span>
+    <h3>A Circle for your group</h3>
+    <p>Friends, a community or an organisation, around any subject here.</p>
+    <p class="door__next"><span>Begins with</span>a free 15-minute call</p>
+  </a>
+</div>
+<!-- /talk and gather --></section>
   </main>
 
   <footer class="shell site-footer">
@@ -142,12 +141,6 @@
     </div></div>
     <nav aria-label="Footer"><a href="/">Home</a><a href="/The-Living-Year/">The Living Year</a><a href="/Writing/">Writing</a><a href="/conversations/">Conversations &amp; Circles</a><a href="/The-Sanctuary/">The Sanctuary</a><a href="/About/">About</a></nav>
   </footer>
-  <script>
-    document.querySelectorAll('.js-write').forEach(function (a) {
-      a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d + '?subject=' + encodeURIComponent(a.dataset.s);
-      a.hidden = false;
-    });
-  </script>
   <script src="/theme-v1.js" defer></script>
   <script src="/navigation-v2.js" defer></script>
 <script src="/sky-v1.js?v=20261226a" defer></script>
