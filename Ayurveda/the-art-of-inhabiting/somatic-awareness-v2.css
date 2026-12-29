@@ -247,11 +247,7 @@
 #somatic-awareness-study .ref:hover { text-decoration: underline; }
 #somatic-awareness-study .source-notes ol { margin-block: .2rem .85rem; padding-inline-start: 1.4rem; }
 #somatic-awareness-study .source-notes .related-reading { color: var(--muted-ink); padding-bottom: .6rem; }
-#somatic-awareness-study .circle-note { margin-block: .5rem 1.15rem; }
-#somatic-awareness-study .circle-note h2 { font-size: 1.45rem; }
-#somatic-awareness-study .circle-note p {
-  font: 400 1rem/1.55 var(--body);
-}
+#somatic-awareness-study .circle-card { margin-block: .5rem 2rem; color: var(--ink); font-size: 1.0625rem; }
 @media (max-width: 620px) {
   #somatic-awareness-study .frame { padding-inline: 1rem; }
   #somatic-awareness-study h2 { font-size: 2.75rem; }
