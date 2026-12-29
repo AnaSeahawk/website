@@ -19,7 +19,6 @@ repository without being served; the repository itself is public.
 | File | Holds |
 |---|---|
 | `ARCHITECTURE.md` | the map of the rooms, and which pages are built from a source |
-| `golden/` | the Golden Documents: one source for each wording that repeats |
 | `ACCESS_BOUNDARIES.md` | what public, community and private mean here |
 | `PUBLISH_CHECKLIST.md` | the look before each publish |
 | `RELEASES.md` | the release log: what went live, when, and what was decided |

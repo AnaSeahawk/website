@@ -4,8 +4,8 @@ The map of anaseahawk.com. Last made true on 22 December 2026.
 
 The menu on every page: **The Living Year · Writing · Conversations & Circles ·
 The Sanctuary · About**. Group gatherings are Circles; one-to-ones are
-conversations. Wording that repeats across pages and sites is kept in
-`golden/`, and changes there first.
+conversations. Wording that repeats across pages and sites is kept in the
+Golden Documents, which are private since 28 December 2026, and changes there first.
 
 ## The rooms
 
@@ -84,7 +84,6 @@ Kept so that old links arrive.
 `_config.yml` keeps these off the site. The repository is public, so anyone can
 still read them on GitHub.
 
-- `golden/`: the Golden Documents.
 - `tools/`, `tests/`: the builders and the navigation checks.
 - `The-Vessel/`: the earlier companion archive, once called The Living Record.
 - `Relationship/`: plant relationship notes.
@@ -97,7 +96,7 @@ The last four are resting. Their place is to be decided with Ana.
 ## Shared styles and scripts
 
 - `tools/site_frame.py`: keeps the shared frame (link previews, addresses, style
-  stamps) the same on every page. The rules are in `golden/site-frame.md`.
+  stamps) the same on every page. The rules are in the Golden Document *Site Frame*.
 - `styles.css`, `shape-v1.css` (doors, thresholds, seasons), and the
   `theme-*` files for light and dark.
 - `site-menu-v1.css`, `navigation-v2.css`, `navigation-v2.js`: the menu. On a
@@ -122,7 +121,7 @@ The last four are resting. Their place is to be decided with Ana.
 ## How a page is published
 
 1. Draft, and set `status`, `visibility` and `claim_tier`.
-2. Check the wording that repeats against `golden/`.
+2. Check the wording that repeats against the Golden Documents.
 3. Go through `PUBLISH_CHECKLIST.md`.
 4. Preview, and publish with Ana's approval.
 5. Add its entry to `RELEASES.md`, and check the live page.

@@ -11,7 +11,7 @@ Run this before each push to `main`.
 7. Confirm page fits intended lane: public, community, or private.
    See `ACCESS_BOUNDARIES.md`; frontmatter is not access control.
 8. Run `python3 tools/site_frame.py`, which keeps link previews and the shared
-   frame the same on every page (`golden/site-frame.md`).
+   frame the same on every page (the Golden Document *Site Frame*).
 9. Check spelling/typos in titles and key sections.
 10. Add the release's entry at the top of `RELEASES.md`.
 11. Commit with a clear message describing scope.

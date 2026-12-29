@@ -1,4 +1,4 @@
-"""Compare the verses on the pages with golden/verses.md, which holds their wording.
+"""Compare the verses on the pages with the Golden Document, The Verses, which holds their wording.
 
     python3 tools/verses.py    say what differs (exit 1 if anything does)
 
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SISTER = {'https://mother-spirit.com/': ROOT.parent / 'mother-spirit-webpage' / 'docs'}
-SKIP = ('archive/', 'node_modules/', '_site/', 'golden/')
+SKIP = ('archive/', 'node_modules/', '_site/')
 
 CONS = dict(zip('क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह'.split(),
                 'k kh g gh ṅ c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m y r l v ś ṣ s h'.split()))
@@ -43,7 +43,7 @@ def letters(text):
 
 
 def golden():
-    text = (ROOT / 'golden/verses.md').read_text().split('\n## 5. ')[1].split('\n## 6. ')[0]
+    text = (ROOT.parent / 'the-vessel/golden/verses.md').read_text().split('\n## 5. ')[1].split('\n## 6. ')[0]
     for book in text.split('\n### ')[1:]:
         for entry in book.split('\n#### ')[1:]:
             quote = re.search(r'(?:^>.*\n?)+', entry, re.M)[0]

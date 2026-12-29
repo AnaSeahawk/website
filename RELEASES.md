@@ -10,7 +10,8 @@ originals, with file lists, checks and Ana's words of approval, are in this
 repository's history, at commit `01f8414`.
 
 What is waiting for Ana is in the Vessel's queue, not here. Wording that
-repeats across pages is in `golden/`.
+repeats across pages is in the Golden Documents, which were moved out of this
+repository and made private on 28 December 2026.
 
 ---
 

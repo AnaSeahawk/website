@@ -1,4 +1,4 @@
-"""Keep the shared frame the same on every page. The wording is in golden/site-frame.md.
+"""Keep the shared frame the same on every page. The wording is in the Golden Document, Site Frame.
 
     python3 tools/site_frame.py            put it right
     python3 tools/site_frame.py --check    only say which pages differ (exit 1 if any)
@@ -35,7 +35,7 @@ ROOMS = [
     ('Urbaculture/', '/assets/share/urbaculture.jpg', 'A round emblem of a city garden: the Sun, a compost box, greens, a wren and a rain barrel.'),
     (SB, '/assets/share/sovereign-biophysics.jpg', 'A gold and silver serpent holding its tail, with a gold star and a silver crescent Moon inside the circle.'),
 ]
-SKIP = ('tools/', 'tests/', 'golden/', 'archive/')
+SKIP = ('tools/', 'tests/', 'archive/')
 
 
 def pages():
