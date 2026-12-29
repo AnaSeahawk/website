@@ -21,7 +21,6 @@ repository without being served; the repository itself is public.
 | `ARCHITECTURE.md` | the map of the rooms, and which pages are built from a source |
 | `ACCESS_BOUNDARIES.md` | what public, community and private mean here |
 | `PUBLISH_CHECKLIST.md` | the look before each publish |
-| `RELEASES.md` | the release log: what went live, when, and what was decided |
 
 Nothing is published without Ana's approval.
 

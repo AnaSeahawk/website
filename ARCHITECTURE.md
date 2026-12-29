@@ -124,7 +124,7 @@ The last four are resting. Their place is to be decided with Ana.
 2. Check the wording that repeats against the Golden Documents.
 3. Go through `PUBLISH_CHECKLIST.md`.
 4. Preview, and publish with Ana's approval.
-5. Add its entry to `RELEASES.md`, and check the live page.
+5. Add its entry to the release log, and check the live page.
 
 ## Guardrails
 

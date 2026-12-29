@@ -13,5 +13,5 @@ Run this before each push to `main`.
 8. Run `python3 tools/site_frame.py`, which keeps link previews and the shared
    frame the same on every page (the Golden Document *Site Frame*).
 9. Check spelling/typos in titles and key sections.
-10. Add the release's entry at the top of `RELEASES.md`.
+10. Add the release's entry at the top of the release log.
 11. Commit with a clear message describing scope.

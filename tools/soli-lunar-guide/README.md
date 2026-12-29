@@ -20,7 +20,7 @@ Universal Time, from which the page reads the sky).
 - Something added, or a change in meaning: the next whole number.
 - A small mend: a point number, 3.1.
 
-Each version is printed again and noted in `RELEASES.md`.
+Each version is printed again and noted in the release log.
 
 - **Version 1**, 5 December 2026: the whole guide, first on the site.
 - **Version 2**, 15 December 2026: the year's turns named by their signs, and the
