@@ -15,6 +15,16 @@
           <button type="button" id="decans-off" aria-pressed="false">The 12 signs</button>
           <button type="button" id="decans-on" aria-pressed="true">With the 36 decans</button>
         </div>
+        <div class="modes" role="group" aria-label="What else stands on the rim">
+          <button type="button" id="nodes-off" aria-pressed="true">The Sun and the Moon</button>
+          <button type="button" id="nodes-on" aria-pressed="false">With Rāhu and Ketu</button>
+        </div>
+        <div class="card nodecard" id="nodecard" hidden>
+          <h2>Rāhu and Ketu</h2>
+          <p class="nodeline" id="nodeline"></p>
+          <p>Two places in the sky, always across from each other, where the Moon’s path crosses the Sun’s. At Rāhu the Moon crosses going north, at Ketu going south. Little by little they move backwards through the signs, once round in about 18½ years.</p>
+          <p class="hint" id="nodenext"></p>
+        </div>
         <div class="card clock">
           <h2>By the clock</h2>
           <p class="clockday" id="clockday"></p>
@@ -86,6 +96,13 @@
         <div class="modes" role="group" aria-label="How many lunations" style="margin-top:12px">
           <button type="button" id="sp-3" aria-pressed="true">Three lunations</button>
           <button type="button" id="sp-13" aria-pressed="false">About a year</button>
+        </div>
+        <div class="clearall" id="clearall" hidden>
+          <button type="button" id="clearask">Clear all my days</button>
+          <div id="clearsure" role="group" aria-labelledby="clearsay" hidden>
+            <p id="clearsay"></p>
+            <button type="button" id="clearno"></button><button type="button" id="clearyes"></button>
+          </div>
         </div>
       </div>
       <div class="side">

@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="/shape-v1.css?v=20261223a">
   <link rel="stylesheet" href="/motion-v1.css?v=3">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols&family=Noto+Sans+Symbols+2&text=%E2%99%88%E2%99%89%E2%99%8A%E2%99%8B%E2%99%8C%E2%99%8D%E2%99%8E%E2%99%8F%E2%99%90%E2%99%91%E2%99%92%E2%99%93%E2%98%89%E2%98%BD%E2%9C%A6&display=swap">
-  <link rel="stylesheet" href="/The-Living-Year/true-calendar/true-calendar-v1.css?v=3e8909b013">
+  <link rel="stylesheet" href="/The-Living-Year/true-calendar/true-calendar-v1.css?v=b491098fee">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the calendar</a>
@@ -77,6 +77,16 @@
         <div class="modes" role="group" aria-label="What stands in the ring of the signs">
           <button type="button" id="decans-off" aria-pressed="false">The 12 signs</button>
           <button type="button" id="decans-on" aria-pressed="true">With the 36 decans</button>
+        </div>
+        <div class="modes" role="group" aria-label="What else stands on the rim">
+          <button type="button" id="nodes-off" aria-pressed="true">The Sun and the Moon</button>
+          <button type="button" id="nodes-on" aria-pressed="false">With Rāhu and Ketu</button>
+        </div>
+        <div class="card nodecard" id="nodecard" hidden>
+          <h2>Rāhu and Ketu</h2>
+          <p class="nodeline" id="nodeline"></p>
+          <p>Two places in the sky, always across from each other, where the Moon’s path crosses the Sun’s. At Rāhu the Moon crosses going north, at Ketu going south. Little by little they move backwards through the signs, once round in about 18½ years.</p>
+          <p class="hint" id="nodenext"></p>
         </div>
         <div class="card clock">
           <h2>By the clock</h2>
@@ -149,6 +159,13 @@
         <div class="modes" role="group" aria-label="How many lunations" style="margin-top:12px">
           <button type="button" id="sp-3" aria-pressed="true">Three lunations</button>
           <button type="button" id="sp-13" aria-pressed="false">About a year</button>
+        </div>
+        <div class="clearall" id="clearall" hidden>
+          <button type="button" id="clearask">Clear all my days</button>
+          <div id="clearsure" role="group" aria-labelledby="clearsay" hidden>
+            <p id="clearsay"></p>
+            <button type="button" id="clearno"></button><button type="button" id="clearyes"></button>
+          </div>
         </div>
       </div>
       <div class="side">
@@ -289,6 +306,6 @@
   <script src="/theme-v1.js" defer></script>
   <script src="/navigation-v2.js" defer></script>
   <script src="/sky-v1.js?v=20261226a" defer></script>
-  <script src="/The-Living-Year/true-calendar/true-calendar-v1.js?v=3e8909b013" defer></script>
+  <script src="/The-Living-Year/true-calendar/true-calendar-v1.js?v=b491098fee" defer></script>
 </body>
 </html>

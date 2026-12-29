@@ -196,3 +196,16 @@ const drawMoment0 = drawMoment, marksDraw0 = marksDraw;
 drawMoment = function () { drawMoment0(); signsDraw(EPH.sun(mom.t), EPH.moon(mom.t)); phasesDraw(EPH.elong(mom.t)); };
 marksDraw = function () { marksDraw0(); spiralDraw(); };
 
+/* clear all the kept days at once: asked once more, since they live only on this device */
+function clearFold() {
+  const one = marks.length === 1;
+  $('clearall').hidden = !marks.length; $('clearask').hidden = false; $('clearsure').hidden = true;
+  $('clearsay').textContent = `${one ? 'The one day kept here goes' : `All ${marks.length} days go`}, from the wheel and from the spiral, and can’t be brought back.`;
+  $('clearno').textContent = one ? 'Keep it' : 'Keep them'; $('clearyes').textContent = one ? 'Clear it' : 'Clear them';
+}
+const marksDraw1 = marksDraw;
+marksDraw = function () { marksDraw1(); clearFold(); };
+$('clearask').addEventListener('click', () => { $('clearask').hidden = true; $('clearsure').hidden = false; $('clearno').focus({ preventScroll: true }); });
+$('clearno').addEventListener('click', () => { clearFold(); $('clearask').focus({ preventScroll: true }); });
+$('clearyes').addEventListener('click', () => { marks = []; picked = null; marksSave(); marksDraw(); drawMoment(); $('sp-3').focus({ preventScroll: true }); });
+

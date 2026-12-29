@@ -16,5 +16,5 @@ const DECL = (() => {
   /* the lean of the Earth's axis */
   const tilt = ms => { const T = Tof(ms); return 23.4392911 - .0130042 * T + 9.2 / 3600 * Math.cos((125.04452 - 1934.136261 * T) * R); };
   const dec = (l, b, e) => Math.asin(Math.sin(b * R) * Math.cos(e * R) + Math.cos(b * R) * Math.sin(e * R) * Math.sin(l * R)) / R;
-  return { tilt, sun: ms => dec(EPH.sun(ms), 0, tilt(ms)), moon: ms => dec(EPH.moon(ms), lat(ms), tilt(ms)) };
+  return { lat, tilt, sun: ms => dec(EPH.sun(ms), 0, tilt(ms)), moon: ms => dec(EPH.moon(ms), lat(ms), tilt(ms)) };
 })();

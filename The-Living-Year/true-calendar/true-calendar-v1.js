@@ -914,6 +914,19 @@ const drawMoment0 = drawMoment, marksDraw0 = marksDraw;
 drawMoment = function () { drawMoment0(); signsDraw(EPH.sun(mom.t), EPH.moon(mom.t)); phasesDraw(EPH.elong(mom.t)); };
 marksDraw = function () { marksDraw0(); spiralDraw(); };
 
+/* clear all the kept days at once: asked once more, since they live only on this device */
+function clearFold() {
+  const one = marks.length === 1;
+  $('clearall').hidden = !marks.length; $('clearask').hidden = false; $('clearsure').hidden = true;
+  $('clearsay').textContent = `${one ? 'The one day kept here goes' : `All ${marks.length} days go`}, from the wheel and from the spiral, and can’t be brought back.`;
+  $('clearno').textContent = one ? 'Keep it' : 'Keep them'; $('clearyes').textContent = one ? 'Clear it' : 'Clear them';
+}
+const marksDraw1 = marksDraw;
+marksDraw = function () { marksDraw1(); clearFold(); };
+$('clearask').addEventListener('click', () => { $('clearask').hidden = true; $('clearsure').hidden = false; $('clearno').focus({ preventScroll: true }); });
+$('clearno').addEventListener('click', () => { clearFold(); $('clearask').focus({ preventScroll: true }); });
+$('clearyes').addEventListener('click', () => { marks = []; picked = null; marksSave(); marksDraw(); drawMoment(); $('sp-3').focus({ preventScroll: true }); });
+
 /* ---- a day entered by its sky, the Sun's degree and the Moon's, read backward to its moment ---- */
 /* the moment the Sun reaches a longitude in the year that opens at Aries of a common year */
 const sunIn = (ce, l) => whenSunNear(l % 360, Date.UTC(ce, 2, 20) + l * 1.01456 * DAY);
@@ -1036,8 +1049,46 @@ const DECL = (() => {
   /* the lean of the Earth's axis */
   const tilt = ms => { const T = Tof(ms); return 23.4392911 - .0130042 * T + 9.2 / 3600 * Math.cos((125.04452 - 1934.136261 * T) * R); };
   const dec = (l, b, e) => Math.asin(Math.sin(b * R) * Math.cos(e * R) + Math.cos(b * R) * Math.sin(e * R) * Math.sin(l * R)) / R;
-  return { tilt, sun: ms => dec(EPH.sun(ms), 0, tilt(ms)), moon: ms => dec(EPH.moon(ms), lat(ms), tilt(ms)) };
+  return { lat, tilt, sun: ms => dec(EPH.sun(ms), 0, tilt(ms)), moon: ms => dec(EPH.moon(ms), lat(ms), tilt(ms)) };
 })();
+/* ---- Rāhu and Ketu: where the Moon's path crosses the Sun's ---- */
+/* Taken from the Moon's own motion: the plane it moves in at that moment, met with the Sun's path. Rāhu is the crossing northward,
+   Ketu stands opposite. This is the true place, not the mean one; the two can differ by up to about 1¾º. */
+const NODE = (() => {
+  const R = Math.PI / 180, H = 1800000;
+  const v = t => { const l = EPH.moon(t) * R, b = DECL.lat(t) * R; return [Math.cos(b) * Math.cos(l), Math.cos(b) * Math.sin(l), Math.sin(b)]; };
+  const rahu = t => { const a = v(t - H), b = v(t + H); return wrap(Math.atan2(a[1] * b[2] - a[2] * b[1], a[0] * b[2] - a[2] * b[0]) / R); };
+  return { rahu, ketu: t => wrap(rahu(t) + 180) };
+})();
+let nodesOn = false;
+/* their signs, drawn rather than typed, since not every device has them: Rāhu's opens downward, Ketu's upward */
+const nodeSign = (x, y, k, up) => `<g class="nsign" transform="translate(${n1(x)} ${n1(y)}) scale(${up ? k : -k})"><path d="M-5.6 5.4C-13-1.5-9.5-12 0-12S13-1.5 5.6 5.4"/><circle cx="-8" cy="8" r="3.4"/><circle cx="8" cy="8" r="3.4"/></g>`;
+const nodeInline = up => `<svg class="nicon" viewBox="-14 -14 28 28" aria-hidden="true">${nodeSign(0, 0, 1, up)}</svg>`;
+function nodesDraw() {
+  const t = mom.t, sun = wrap(EPH.sun(t)), moon = wrap(EPH.moon(t)), ra = NODE.rahu(t), ke = wrap(ra + 180);
+  $('nodes-off').setAttribute('aria-pressed', String(!nodesOn)); $('nodes-on').setAttribute('aria-pressed', String(nodesOn));
+  $('nodecard').hidden = !nodesOn;
+  if (!nodesOn) return;
+  /* the line shows the true place; the sign beside it gives way when the Sun or the Moon is there */
+  const near = (a, b) => ((a - b + 540) % 360) - 180;
+  const small = svg.clientWidth < 430, k = small ? 1.75 : 1.2, room = small ? 6 : 4.5;
+  const clear = l => { for (const d of [0, 3, -3, 5, -5, 7, -7, 9, -9, 11, -11, 13, -13]) if ([sun, moon].every(o => Math.abs(near(l + d, o)) >= room)) return l + d; return l; };
+  let s = '';
+  for (const [l, up] of [[ra, true], [ke, false]]) { const [x, y] = pt(clear(l), 527); s += line(l, 296, 508, 'nline') + `<g><title>${up ? 'Rāhu' : 'Ketu'}</title><circle class="nback" cx="${n1(x)}" cy="${n1(y)}" r="${n1(15 * k)}"/>${nodeSign(x, y, k, up)}</g>`; }
+  $('liveg').querySelector('.mover').insertAdjacentHTML('beforebegin', s); /* over the gold arc, under the Sun and the Moon */
+  $('nodeline').innerHTML = `<span class="nb">${nodeInline(true)} Rāhu ${place(ra)}</span> <span class="nb">${nodeInline(false)} Ketu ${place(ke)}</span>`;
+  /* where the Sun next meets one of the two */
+  const gap = x => near(2 * EPH.sun(x), 2 * NODE.rahu(x)); let a = t, b = t, g = gap(a);
+  for (let i = 0; i < 60; i++) { b = a + 4 * DAY; const h = gap(b); if (g < 0 && h >= 0) break; a = b; g = h; }
+  for (let i = 0; i < 30; i++) { const m = (a + b) / 2; if (gap(m) < 0) a = m; else b = m; }
+  const who = Math.abs(near(EPH.sun(b), NODE.rahu(b))) < 90 ? 'Rāhu' : 'Ketu';
+  $('nodenext').textContent = `The Sun next meets ${who} around ${dmy(b, true)}. The New and Full Moons near that day bring the eclipses.`;
+}
+$('nodes-off').addEventListener('click', () => { nodesOn = false; drawMoment(); });
+$('nodes-on').addEventListener('click', () => { nodesOn = true; drawMoment(); });
+const drawMoment2 = drawMoment;
+drawMoment = function () { drawMoment2(); nodesDraw(); };
+
 (function heights() {
   const box = $('heights'), TOP = 31, C1 = new Map(), C2 = new Map();
   let long = false;
@@ -1112,7 +1163,7 @@ const DECL = (() => {
     const next = c && n ? c < n[0] ? `${cr}, and ${tn}` : `${tn}, and ${cr}` : cr || tn || '';
     $('htnow').innerHTML = `<h2>At this moment</h2><p class="v"><span class="g">${SUN}</span> ${deg(ds)} <small>${way(DECL.sun)}</small></p><p class="v"><span class="g">${MOON}</span> ${deg(dm)} <small>${way(DECL.moon)}</small></p><p>${Math.abs(dm) > e ? 'The Moon stands further out than the Sun ever goes. ' : ''}The Moon ${next}.</p>`;
     $('httitle').textContent = long ? 'The Moon’s reach' : 'Two waves';
-    if (long) { const r = C2.get(cur); $('httext').innerHTML = `The Sun always turns at the same two heights, the gold lines. The Moon’s turning places open and close over about 18½ years. In these years they reach ${deg(r.hi[1]).replace(' north', '')} at the widest, in ${amOf(r.hi[0])} (${zp(r.hi[0]).y}), and ${deg(r.lo[1]).replace(' north', '')} at the narrowest, in ${amOf(r.lo[0])} (${zp(r.lo[0]).y}).`; }
+    if (long) { const r = C2.get(cur); $('httext').innerHTML = `The Sun always turns at the same two heights, the gold lines. The Moon’s turning places open and close over about 18½ years. In these years they reach ${deg(r.hi[1]).replace(' north', '')} at the widest, in ${amOf(r.hi[0])} (${zp(r.hi[0]).y}), and ${deg(r.lo[1]).replace(' north', '')} at the narrowest, in ${amOf(r.lo[0])} (${zp(r.lo[0]).y}).${nodesOn ? ' They are widest when Rāhu comes to the beginning of Aries, and narrowest when Ketu does.' : ''}`; }
     else $('httext').innerHTML = 'The gold line is the Sun, and the thin one is the Moon, passing through every height the Sun has in a year in less than one month. Where they cross, the two stand at the same height.';
     $('hthint').textContent = long ? 'The shaded part is everywhere the Moon goes in these years. The gold band is everywhere the Sun goes. Each upright line is the Sun entering Aries, when a year of the world begins, with the common year under it.' : 'Touch a day, and the wheel goes there. A star shows the Sun of a day that was kept, and the small Moon under or over it, the Moon of that same day. In northern skies, further north is higher and longer above the horizon. In southern skies it is the other way round.';
   }

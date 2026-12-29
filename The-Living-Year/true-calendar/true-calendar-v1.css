@@ -347,3 +347,20 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .keycol{display:grid;gap:16px;min-width:0}
 @media(min-width:960px){.tc .keygrid{grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr)}}
 .tc #spiralband{padding-top:0}
+/* clear all the kept days, asked once more before they go */
+.tc .clearall{margin-top:8px;text-align:center}
+.tc .clearall button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 16px;display:inline-flex;align-items:center;color:var(--gold);font-size:16px;border-radius:3px}
+.tc .clearall button:hover{text-decoration:underline;text-underline-offset:4px}
+.tc .clearall button:focus-visible{outline:2px solid var(--gold)}
+.tc .clearall p{margin:8px auto 4px;max-width:34em}
+.tc .clearall #clearno{border:1px solid var(--gold);margin-right:8px}
+.tc .clearall [hidden],.tc .clearall[hidden]{display:none}
+/* Rāhu and Ketu: the line where the two paths cross, and a sign at each end */
+.tc .nline{stroke:var(--ink);stroke-width:2;stroke-dasharray:7 6;opacity:.75}
+.tc .nback{fill:var(--paper)}
+.tc .nsign path{fill:none;stroke:var(--ink);stroke-width:2.2}
+.tc .nsign circle{fill:none;stroke:var(--ink);stroke-width:2}
+.tc .nicon{width:22px;height:22px;vertical-align:-4px;overflow:visible}
+.tc .nodecard p{margin:0}.tc .nodecard p+p{margin-top:10px}
+.tc .nodeline{font:500 25px/1.35 var(--display);font-variant-numeric:lining-nums;display:flex;flex-wrap:wrap;gap:2px 26px}
+.tc .nodecard[hidden]{display:none}
