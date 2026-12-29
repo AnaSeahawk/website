@@ -36,7 +36,13 @@ it was first called A Timeless Calendar, and the old address forwards here.
 - `nodes.js` (live 29 Dec 2026, Ana's yes): Rāhu and Ketu, by a switch under the wheel. The page always opens on the Sun and the
   Moon alone; the choice is not kept. The true place, not the mean one (they can differ by about 1¾º), taken from the Moon's own
   motion. Against NASA's Moon, 1810 to 2389: within about 3′. Not printed. In the Moon's 18½ years they add one sentence.
-- *Clear all my days* (the same day; end of `parts.js`): under the spiral, only when there are days to clear. It asks once more,
+- `planets.js` (live 29 Dec 2026, Ana's yes): Mercury, Venus, Mars, Jupiter and Saturn, by a switch of their own under the wheel; the
+  choice is not kept. They stand on a thin ring outside the rim, so the wheel draws in a little while they are shown. The dot is the true
+  place; gathered signs move apart, with a fine line back. One too close to the Sun to be seen is fainter. The card gives degree, sign,
+  where to look (broadly, from the distance to the Sun, for no particular place) and whether it is going back. No meanings: those would be
+  Ana's words. The places come from short series fitted to the Swiss Ephemeris, 1805 to 2398. Against NASA's: within 1′ to 2100, within
+  2½′ to 2396. Uranus, Neptune and Pluto are left out. Not printed.
+- *Clear all my days* (29 Dec 2026; end of `parts.js`): under the spiral, only when there are days to clear. It asks once more,
   since the days are kept only on the device.
 - The order (Ana, 28 Dec 2026): the charts together, then what explains them. The wheel, *What comes back*, *North and south*,
   then *The signs and the phases* (the signs, the four sizes of time, the phases), then *Reading the wheel*. A touch on a phase

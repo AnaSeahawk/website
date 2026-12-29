@@ -25,6 +25,16 @@
           <p>Two places in the sky, always across from each other, where the Moon’s path crosses the Sun’s. At Rāhu the Moon crosses going north, at Ketu going south. Little by little they move backwards through the signs, once round in about 18½ years.</p>
           <p class="hint" id="nodenext"></p>
         </div>
+        <div class="modes" role="group" aria-label="Whether the planets stand around the wheel">
+          <button type="button" id="planets-off" aria-pressed="true">Without the planets</button>
+          <button type="button" id="planets-on" aria-pressed="false">With the five planets</button>
+        </div>
+        <div class="card planetcard" id="planetcard" hidden>
+          <h2>The five planets</h2>
+          <ul id="planetlist"></ul>
+          <p>These are the five that can be seen with the eye alone. On the wheel, those counter-clockwise from the Sun are in the evening sky, and those clockwise from it in the morning sky.</p>
+          <p class="hint">Mercury and Venus always stay near the Sun. Mars, Jupiter and Saturn travel all the way round. Each of the five turns now and then, and goes back through the signs for a while.</p>
+        </div>
         <div class="card clock">
           <h2>By the clock</h2>
           <p class="clockday" id="clockday"></p>
