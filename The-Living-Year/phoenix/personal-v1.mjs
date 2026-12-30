@@ -21,7 +21,6 @@ const position = app.querySelector('[data-position]');
 const measured = app.querySelector('[data-measured]');
 const detail = app.querySelector('[data-detail]');
 const presets = Array.from(app.querySelectorAll('[data-step]'));
-const december = app.querySelector('[data-example-only]');
 const restore = app.querySelector('[data-reset]');
 const natal = app.querySelector('[data-natal]');
 const progress = app.querySelector('[data-progress]');
@@ -35,7 +34,7 @@ const formatter = new Intl.NumberFormat(document.documentElement.lang);
 const center = [180, 169];
 const radius = 120;
 let anchor = EXAMPLE;
-let passage = 0;
+let passage = CYCLE_LENGTH;
 let isExample = true;
 
 function svg(tag, attributes, label) {
@@ -126,27 +125,23 @@ function draw() {
   const start = formatPosition(anchor);
   const arc = passage * STEP_DEGREES;
   const turnIndex = passage % CYCLE_LENGTH;
-  const decemberExample = isExample && passage === 136;
-  const sliderPosition = decemberExample ? turnIndex : shown;
-  position.textContent = 'Passage ' + formatter.format(passage) + ' · ' + current.ordinal;
+  const sliderPosition = shown;
+  position.textContent = (passage === 0 ? 'Birth' : 'Passage ' + formatter.format(passage)) + ' · ' + current.ordinal;
   measured.textContent = current.measured;
-  natal.textContent = (isExample ? 'Example natal Sun' : 'Your natal Sun') + ' · ' + start.measured;
+  natal.textContent = (isExample ? 'The Sun at Ana’s birth' : 'Your Sun at birth') + ' · ' + start.measured;
   const exampleDate = isExample && passage === 0 ? 'November 2, 1974' : '';
-  detail.textContent = decemberExample ? '19 Dec 2026 · 12:42 p.m. Oaxaca' : exampleDate;
+  detail.textContent = exampleDate;
   detail.hidden = detail.textContent === '';
-  december.hidden = !isExample;
   restore.hidden = isExample;
   progress.textContent = sliderPosition + ' / ' + CYCLE_LENGTH;
   total.textContent = formatter.format(arc) + '°';
   revolutions.textContent = formatter.format(Math.floor(arc / 360));
-  cycle.textContent = turnIndex === 0 ? '0 · natal point' : turnIndex + ' of ' + CYCLE_LENGTH;
+  cycle.textContent = turnIndex === 0 ? '0 · the birth Sun' : turnIndex + ' of ' + CYCLE_LENGTH;
   wheelDescription.textContent = position.textContent + ' (' + current.measured + '). ' +
     natal.textContent + '. ' + shown + ' of ' + CYCLE_LENGTH + ' connections drawn.';
   if (!detail.hidden) wheelDescription.textContent += ' ' + detail.textContent + '.';
   slider.value = sliderPosition;
-  slider.setAttribute('aria-valuetext', decemberExample
-    ? '16, position of passage 136 within the repeating figure'
-    : 'Passage ' + shown);
+  slider.setAttribute('aria-valuetext', 'Passage ' + shown);
   for (const button of presets) {
     button.setAttribute('aria-pressed', String(Number(button.dataset.step) === passage));
   }
@@ -179,15 +174,15 @@ app.querySelector('[data-anchor-form]').addEventListener('submit', event => {
   anchor = (Number(sign.value) * DEGREES_PER_SIGN + degrees.valueAsNumber) * ARCSECONDS_PER_DEGREE +
     minutes.valueAsNumber * 60 + seconds.valueAsNumber;
   isExample = false;
-  setPassage(0);
+  setPassage(CYCLE_LENGTH);
   revealResult();
 });
 restore.addEventListener('click', () => {
   anchor = EXAMPLE;
   isExample = true;
   loadAnchorFields(anchor);
-  setPassage(0);
-  app.querySelector('[data-step="0"]').focus({ preventScroll: true });
+  setPassage(CYCLE_LENGTH);
+  app.querySelector('[data-step="60"]').focus({ preventScroll: true });
 });
 app.querySelector('[data-passage-form]').addEventListener('submit', event => {
   event.preventDefault();
@@ -201,4 +196,3 @@ for (const button of presets) {
   button.addEventListener('click', () => setPassage(Number(button.dataset.step)));
 }
 root.hidden = false;
-document.querySelector('[href="#phoenix-visual-study"]').hidden = false;
