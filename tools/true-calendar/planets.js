@@ -47,7 +47,8 @@ function whereToLook(on, near, lost) {
   return on < 70 ? 'in the west after sunset' : on < 110 ? 'high at sunset, sets around the middle of the night' : on < 165 ? 'up at sunset, and most of the night' : on < 195 ? 'across from the Sun, up all night'
     : on < 250 ? 'rises in the evening, up until dawn' : on < 290 ? 'rises around the middle of the night, high at dawn' : 'in the east before sunrise';
 }
-const wheelBox = wide => svg.setAttribute('viewBox', wide ? '-68 -68 1236 1236' : '0 0 1100 1100');
+/* the room round the wheel: for the planets, for the stars of kept days, or for both */
+function wheelBox(wide = planetsOn) { const p = wide ? (marks.length ? 100 : 68) : marks.length ? 40 : 0; svg.setAttribute('viewBox', `${-p} ${-p} ${1100 + 2 * p} ${1100 + 2 * p}`); }
 function planetsDraw() {
   $('planets-off').setAttribute('aria-pressed', String(!planetsOn)); $('planets-on').setAttribute('aria-pressed', String(planetsOn));
   $('planetcard').hidden = !planetsOn; wheelBox(planetsOn);
@@ -72,9 +73,9 @@ function planetsDraw() {
   $('liveg').insertAdjacentHTML('beforeend', s);
   $('planetlist').innerHTML = P.map(p => `<li${p.dim ? ' class="dim"' : ''}><span class="pname"><span class="g">${p.g}</span> ${p.name}</span> <span class="pplace">${place(p.l)}</span> <span class="plook">${p.look}${p.back ? `<span class="pback">, going back through <span class="g">${GL[sg(p.l)]}</span></span>` : ''}</span></li>`).join('');
 }
-$('planets-off').addEventListener('click', () => { planetsOn = false; drawMoment(); });
-$('planets-on').addEventListener('click', () => { planetsOn = true; drawMoment(); });
+$('planets-off').addEventListener('click', () => { planetsOn = false; starsDraw(); drawMoment(); });
+$('planets-on').addEventListener('click', () => { planetsOn = true; starsDraw(); drawMoment(); });
 /* only the wheel is printed, at its full size */
-addEventListener('beforeprint', () => wheelBox(false)); addEventListener('afterprint', () => wheelBox(planetsOn));
+addEventListener('beforeprint', () => starsDraw(false)); addEventListener('afterprint', () => starsDraw());
 const drawMoment3 = drawMoment;
 drawMoment = function () { drawMoment3(); planetsDraw(); };

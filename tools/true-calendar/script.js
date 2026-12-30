@@ -374,10 +374,32 @@ function markTime(m) {
   return inRange(t) ? t : NaN;
 }
 function markDay(m) { const [y, mo, d] = m.date.split('-').map(Number); return `${d} ${MON[mo - 1]} ${y}${m.time ? ', ' + m.time : ''}`; }
+/* The stars stand outside the ring, clear of the Sun's and the Moon's track, so they can be picked (Ana, 30 Dec 2026).
+   Days close together move apart, and a fine line leads each back to its degree. With the planets on, they stand outside those too. */
+let stars = [];
+const STARROOM = 3.4;
+function starsDraw(wide = planetsOn) {
+  const R = wide ? 634 : 574, n = marks.length, room = Math.min(STARROOM, 330 / Math.max(1, n));
+  const Q = marks.map(m => ({ m, l: m.deg + 0.5 })).sort((a, b) => a.l - b.l);
+  /* begin after the widest empty stretch, then the nearest places that keep the order and the room */
+  let from = 0, widest = -1;
+  Q.forEach((q, i) => { const gap = n > 1 ? wrap(q.l - Q[(i + n - 1) % n].l) : 360; if (gap > widest) { widest = gap; from = i; } });
+  const row = Q.map((q, i) => Q[(from + i) % n]), L0 = n ? row[0].l : 0, runs = [];
+  row.forEach((q, i) => {
+    runs.push({ sum: wrap(q.l - L0) - i * room, k: 1 });
+    while (runs.length > 1 && runs[runs.length - 1].sum / runs[runs.length - 1].k < runs[runs.length - 2].sum / runs[runs.length - 2].k) { const r = runs.pop(), p = runs[runs.length - 1]; p.sum += r.sum; p.k += r.k; }
+  });
+  let i = 0; stars = [];
+  for (const r of runs) for (let j = 0; j < r.k; j++, i++) { const at = L0 + r.sum / r.k + i * room, [x, y] = pt(at, R); stars.push({ m: row[i].m, l: row[i].l, at, x, y }); }
+  $('retg').innerHTML = stars.map(q => {
+    const [x1, y1] = pt(q.l, 550), [x2, y2] = pt(q.at, R - 15);
+    return line(q.l, 296, 410, 'retl') + (Math.abs(q.at - q.l - 360 * Math.round((q.at - q.l) / 360)) > (wide ? 0.6 : 3) ? `<line class="retto" x1="${n1(x1)}" y1="${n1(y1)}" x2="${n1(x2)}" y2="${n1(y2)}"/>` : '')
+      + `<g class="retstar"><title>${esc(q.m.name || 'A day')}</title><circle cx="${n1(q.x)}" cy="${n1(q.y)}" r="17"/><polygon class="ret" points="${star(q.x, q.y, 15, 4.8)}"/></g>`;
+  }).join('');
+  wheelBox(wide);
+}
 function marksDraw() {
-  let s = '';
-  for (const m of marks) { const l = m.deg + 0.5, [x, yy] = pt(l, 527); s += line(l, 296, 410, 'retl') + `<polygon class="ret" points="${star(x, yy, 11, 3.4)}"/>`; }
-  $('retg').innerHTML = s;
+  starsDraw();
   /* the day itself first; under it the Sun's return, always in the present year,
      whatever year the wheel is on, so going from star to star never carries a year along */
   const ry = yearOf(amOf(Date.now()));
@@ -390,7 +412,8 @@ function marksDraw() {
       : `<button type="button" class="go" data-go="${back}"><span>${head}</span><span class="w">In ${ry.am} the Sun comes to it ${on}. Show it on the wheel&nbsp;→</span></button>`;
     return `<li><div>${lines}</div><button type="button" data-i="${i}" aria-label="Remove ${nm}">×</button></li>`;
   }).join('');
-  $('markkept').hidden = !marks.length;
+  $('listfold').hidden = !marks.length;
+  $('listsay').textContent = marks.length === 1 ? 'Your day' : `Your ${marks.length} days`;
 }
 /* marks keep the key they were first saved under, so none are lost */
 function marksSave() { try { localStorage.setItem('timeless-marks', JSON.stringify(marks)); } catch (e) { } }
@@ -454,11 +477,13 @@ function pointAt(ev) {
   return { l: wrap(Math.atan2(q.y - C, C - q.x) / RAD), r: Math.hypot(q.x - C, q.y - C) };
 }
 function degreeAt(ev) { const a = pointAt(ev); return a.r < 280 || a.r > 548 ? null : Math.floor(a.l) % 360; }
-/* the gold star under the pointer, on the rim: touched, it opens its own day and year */
+/* the gold star under the pointer, outside the ring: touched, it opens its own day and year. A finger is given more room than a mouse */
 function starAt(ev) {
-  const a = pointAt(ev); if (a.r < 502 || a.r > 552) return null;
-  const off = m => Math.abs(((a.l - m.deg - 0.5 + 540) % 360) - 180);
-  return marks.filter(m => off(m) < 2.5).sort((p, q) => off(p) - off(q))[0] || null;
+  const p = svg.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY;
+  const c = svg.getScreenCTM(), q = p.matrixTransform(c.inverse()); if (Math.hypot(q.x - C, q.y - C) < 548) return null;
+  const off = s => Math.hypot(q.x - s.x, q.y - s.y), near = Math.max(20, (ev.pointerType === 'mouse' ? 10 : 22) / c.a);
+  const best = [...stars].sort((a, b) => off(a) - off(b))[0];
+  return best && off(best) < near ? best.m : null;
 }
 /* the one that moves can be taken hold of along its line, and dragged */
 function onMover(ev) {

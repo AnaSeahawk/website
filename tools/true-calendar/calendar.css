@@ -64,6 +64,9 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .mring{fill:none;stroke:var(--ink);stroke-width:1}
 .tc .sel{fill:var(--gold);fill-opacity:.26;stroke:var(--gold);stroke-width:.9}
 .tc .ret{fill:var(--gold)}
+.tc .retstar circle{fill:transparent}
+.tc .retstar:hover .ret{fill:var(--deep)}
+.tc .retto{stroke:var(--gold);stroke-width:1.4;opacity:.8}
 .tc .retl{stroke:var(--gold);stroke-width:1.4;stroke-dasharray:5 5}
 .tc #wheel.small .fine{display:none}
 .tc #wheel.small .clun{font-size:36px}
@@ -145,6 +148,10 @@ font:17px/1.6 var(--body);color:var(--ink)}
 .tc .fold[open] summary::after{content:"−"}
 .tc .fold summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .tc .fold .ut{margin-bottom:16px}
+.tc .card .fold{margin-top:0;border-block:0;border-top:1px solid var(--line)}
+.tc .card .fold[hidden]{display:none}
+.tc .card .fold summary{min-height:46px;font-size:20px}
+.tc .card .fold[open]{padding-bottom:10px}
 .tc .ret-form .wide{grid-column:1/-1}
 .tc .ret-form button[type=submit]{text-align:center;color:var(--paper);background:var(--gold);padding:0 16px}
 .tc .ret-form button[type=submit]:hover{color:var(--paper);background:var(--gold);filter:brightness(1.08)}

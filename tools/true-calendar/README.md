@@ -15,6 +15,8 @@ it was first called A Timeless Calendar, and the old address forwards here.
   time zones, by country or region with their large cities (Ana, 27 Dec 2026), the reader's own clock first. The
   table follows it. "Keep a day of your own" takes a name and an ordinary date (a time, if
   known, with its own place from the same list; otherwise noon), finds the Sun's degree, and sets a gold star there.
+  The stars stand outside the ring, clear of the Sun's track, so they can be picked; days close together move apart, and with the
+  planets on they stand outside those too. The form and the list of days each fold away. No star is ever ready-made (Ana, 30 Dec 2026).
   Adding a star, or touching it in the list or on the wheel, opens the wheel on the day itself, in its own year and by its own
   place's clock; the Sun's return is a second line under it, always in the present year, and "Back to now" gives the reader's clock back (Ana,
   27 Dec 2026). Each star keeps the date as it was given, the Sun's exact place and the clock of its own place, so the

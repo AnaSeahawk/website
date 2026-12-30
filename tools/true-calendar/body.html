@@ -76,6 +76,8 @@
       <div class="card">
         <h2>Keep a day of your own</h2>
         <p class="hint" style="margin:0 0 10px">A birthday, a planting, a day to remember. Give its date, and a gold star marks where the Sun stood. The Sun comes back to the star once a year.</p>
+        <details class="fold" id="addfold">
+        <summary>Add a star</summary>
         <form class="ret-form" id="markform">
           <label for="markname" class="wide">Name<input id="markname" type="text" maxlength="40" placeholder="A birthday" autocomplete="off"></label>
           <label for="markdate">Date<input id="markdate" type="date" min="1806-03-21" max="2397-03-19" required></label>
@@ -87,8 +89,12 @@
           <button type="submit" id="markadd" class="wide">Add the star</button>
         </form>
         <p class="hint">The same day also appears on the spiral below, where the Moon was.</p>
+        </details>
+        <details class="fold" id="listfold" hidden>
+        <summary><span id="listsay">Your days</span></summary>
         <ul class="marks" id="marks" aria-live="polite"></ul>
-        <p class="hint" id="markkept" hidden>Touch a star here or on the wheel, and its day opens. The Sun’s return can fall a day before or after the date. The stars stay on this device, and no one else sees them.</p>
+        <p class="hint" id="markkept">Touch a star here or on the wheel, and its day opens. The Sun’s return can fall a day before or after the date. The stars stay on this device, and no one else sees them.</p>
+        </details>
       </div>
     </aside>
   </div>
