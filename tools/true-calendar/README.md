@@ -20,6 +20,7 @@ it was first called A Timeless Calendar, and the old address forwards here.
   27 Dec 2026). Each star keeps the date as it was given, the Sun's exact place and the clock of its own place, so the
   date reads back unchanged and the return is the Sun's own, by that clock, a day to either side at most (27 Dec 2026). The stars stay on the device, under their old key, `timeless-marks`.
   The year's New and Full Moons are folded at the foot (both Ana, 27 Dec 2026).
+  Under the line beside the wheel stands the ordinary calendar's day, smaller, so people can see it turn over as the Sun moves (Ana, 30 Dec 2026).
 - `parts.js` (live 28 Dec 2026, Ana's yes): the ring of the 36 decans on the wheel, which can be put away with *The 12 signs*;
   the key to the twelve signs, with their elements by the alchemical triangles; one moment in four sizes of time; the eight
   phases by picture, name and degrees, as in *Astrology*, section 9; and *What comes back*, the spiral of days. A day on the

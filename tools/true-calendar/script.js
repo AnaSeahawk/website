@@ -299,6 +299,8 @@ function dayCard(t, sun, moon, e) {
   const unit = move === 'moon' || mom.kind === 'clock' ? 'moment' : 'day';
   $('dayhead').textContent = mom.kind === 'now' ? 'Now' : mom.kind === 'hover' ? 'A ' + unit : 'A ' + unit + ' held';
   $('dayline').innerHTML = `${am} · <span class="g">${SUN}</span> ${place(sun)} <small class="mn">${amin(sun)}</small> – <span class="g">${MOON}</span> ${place(moon)}`;
+  /* the ordinary calendar's day under the line, by the clock the page is reading, so it can be seen turning over as the Sun moves (Ana, 30 Dec 2026) */
+  const q = zp(t); $('daydate').textContent = `${WD[q.wd]} ${q.d} ${MON[q.m]} ${q.y}`;
   const [ld, lg] = lunSign(e);
   $('daymore').innerHTML = `From the Sun on to the Moon, <b>${lunDeg(e)}</b>: the lunation is in <b>${SIGNS[Math.min(11, Math.floor(e / 30))]}</b>, ${ld} <span class="g">${lg}</span>, ${phase(e)}.`;
   /* the same solar day in another year: the Sun is back, the Moon is not */
