@@ -1,3 +1,37 @@
+/* The Phoenix page */
+.phoenix { --quiet: var(--ink-soft); --rule: var(--line); --accent: #80501e; --foreground: var(--ink); --background: var(--paper); --border: var(--line); }
+:root[data-theme="dark"] .phoenix { --accent: #f2bc78; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .phoenix { --accent: #f2bc78; } }
+.phoenix [hidden] { display: none !important; }
+.phoenix-cover { display: block; width: 100%; max-width: 40rem; height: auto; margin: 1.5rem auto 0; }
+@media (min-width: 62rem) { .phoenix-cover { margin: 0; justify-self: center; } }
+.phoenix h2 { font-family: var(--display); font-weight: 500; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.08; margin: 0 0 1.2rem; }
+.ph-lead { max-width: 40rem; }
+.ph-after { margin-top: 1.6rem; }
+.phoenix svg .plate-guide { fill: none; stroke: var(--ink-soft); stroke-opacity: .45; stroke-width: 1.2; }
+.phoenix svg .plate-ray { fill: none; stroke: var(--accent); stroke-width: 1.25; }
+.phoenix svg .plate-trace { opacity: .42; }
+.phoenix svg .plate-measure { stroke-width: 2.4; }
+.phoenix svg .plate-origin { fill: var(--paper); stroke: var(--ink); stroke-width: 1.6; }
+.phoenix svg .plate-point { fill: var(--accent); }
+.phoenix svg .plate-text { fill: var(--ink); font: 14px "DejaVu Sans", "Segoe UI Symbol", sans-serif; text-anchor: middle; dominant-baseline: central; }
+.ph-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1.2rem, 2.4vw, 2.2rem); }
+.ph-steps li { margin: 0; }
+.ph-steps figure, .ph-pair figure { margin: 0 0 .9rem; }
+.ph-steps svg, .ph-pair svg { display: block; width: 100%; height: auto; max-width: 19rem; margin-inline: auto; }
+.ph-steps h3 { font-family: var(--display); font-weight: 600; font-size: 1.5rem; line-height: 1.15; margin: 0 0 .4rem; }
+.ph-steps p { margin: 0; line-height: 1.6; }
+.ph-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 1.4rem; }
+.ph-pair figcaption { text-align: center; color: var(--ink-soft); font-size: .95rem; }
+.phoenix .threshold { margin-top: 2.4rem; }
+.phoenix .sources-fold { margin-top: 1.6rem; }
+@media (max-width: 62rem) { .ph-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) {
+  .ph-steps { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
+  .ph-steps svg { max-width: 15rem; }
+}
+
+/* The wheel */
 .explore-layout { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 1.8fr); gap: clamp(1.4rem, 5vw, 4rem); align-items: start; }
 .explore-inputs { padding: 1.1rem; background: var(--surface-wash,var(--paper)); border: 1px solid var(--line,var(--rule)); }
 .explore-note { font-size: .9rem; color: var(--ink-soft,var(--quiet)); margin: .65rem 0; }
@@ -19,6 +53,8 @@
 .explore-layout button { font-size: .9rem; cursor: pointer; }
 .explore-layout button:disabled { opacity: .5; cursor: default; }
 .explore-layout .primary { background: var(--gold,var(--accent)); border-color: var(--gold,var(--accent)); color: var(--on-gold,var(--paper)); }
+.explore-inputs h3 { font-family: var(--display); font-weight: 600; font-size: 1.45rem; line-height: 1.15; margin: 0 0 .2rem; }
+.explore-inputs .primary { margin-top: .4rem; width: 100%; }
 .passage-form { border-top: 1px solid var(--line,var(--rule)); margin-top: 1.15rem; padding-top: .9rem; }
 #passage-number { width: min(13rem, 100%); }
 .explore-result { min-width: 0; }
@@ -56,7 +92,6 @@
 }
 
 #phoenix-visual-study .result-heading h3 {margin:.12rem 0 .35rem}
-#phoenix-visual-study .explore-anchor summary {cursor:pointer}
 #phoenix-visual-study .explore-presets {justify-content:center;margin:.75rem 0 0}
 #phoenix-visual-study [data-step][aria-pressed="true"] {border-color:var(--accent);color:var(--ink);background:color-mix(in srgb,var(--accent) 12%,var(--paper))}
 #phoenix-visual-study .explore-date {font-size:.92rem;color:var(--ink);margin:.2rem 0}
