@@ -31,7 +31,7 @@ Golden Documents, which are private since 28 December 2026, and changes there fi
 |---|---|
 | `guide/` | A Soli Lunar Guide |
 | `true-calendar/` | The True Calendar |
-| `journal/` | The Soli Lunar Journal |
+| `journal/` | Circles Held |
 | `phoenix/` | The Phoenix |
 | `from-plant-to-body/` | From Plant to Body, the series |
 | `pulse-of-life/` | The Pulse of Life, held 21 December 2026, with its slides |

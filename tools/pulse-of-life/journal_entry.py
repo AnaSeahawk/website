@@ -9,7 +9,7 @@ def rep(old,new,count=1):
 
 # top line leads back to the Journal
 rep('<a href="/The-Living-Year/">The Living Year</a> · ',
-    '<a href="/The-Living-Year/">The Living Year</a> · <a href="/The-Living-Year/journal/">The Soli Lunar Journal</a> · ')
+    '<a href="/The-Living-Year/">The Living Year</a> · <a href="/The-Living-Year/journal/">Circles Held</a> · ')
 rep('The whole programme, free to read.','Held that afternoon; the whole programme and the slides, free to read.')
 rep('<span class="cal">A Circle · Monday 21 December 2026','<span class="cal">Held · Monday 21 December 2026')
 
@@ -75,7 +75,7 @@ assert 'cal.com' not in s and 'ev-book' not in s
 
 # leads onward: the Journal first
 rep('<a class="t-gather" href="/The-Living-Year/guide/"><span>Read</span><b>The Soli Lunar Guide →</b></a>',
-    '<a class="t-gather" href="/The-Living-Year/journal/"><span>Held</span><b>The Soli Lunar Journal →</b></a>\n          <a class="t-gather" href="/The-Living-Year/guide/"><span>Read</span><b>The Soli Lunar Guide →</b></a>')
+    '<a class="t-gather" href="/The-Living-Year/journal/"><span>Look back</span><b>Circles Held →</b></a>\n          <a class="t-gather" href="/The-Living-Year/guide/"><span>Read</span><b>The Soli Lunar Guide →</b></a>')
 s=s.replace('programme-v1.css?v=20261213a','programme-v1.css?v=20261221a')
 open(P,'w',encoding='utf-8').write(s)
 print('ok',len(s))
