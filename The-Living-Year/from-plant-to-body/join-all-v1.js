@@ -25,11 +25,16 @@
   const number = ['none', 'one', 'two', 'three', 'four', 'five'];
   const NOTICE = 2 * 60 * 60 * 1000;
   const open = kind => circles[kind].filter(c => Date.parse(c.start) - NOTICE > Date.now());
+  // The Learning Circles already held: their replay links travel in the calendar
+  // invite of every later booking. Only the names are shown here, never the links.
+  const LENGTH = 2 * 60 * 60 * 1000;
+  const past = () => circles.watch.filter(c => Date.parse(c.start) + LENGTH < Date.now());
   const whole = kind => open(kind).length === circles[kind].length;
 
   const form = box.querySelector('form');
   const list = form.querySelector('.join-dates');
   const what = form.querySelector('.join-what');
+  const replays = form.querySelector('.join-replays');
   const send = form.querySelector('.join-send');
   const note = box.querySelector('.join-note');
   const name = form.elements.name, email = form.elements.email;
@@ -67,6 +72,11 @@
     form.hidden = false;
     note.textContent = '';
     what.textContent = about[k];
+    const gone = past().map(c => c.name);
+    replays.hidden = !gone.length;
+    replays.textContent = !gone.length ? '' : 'Also sent: the replay ' + (gone.length === 1 ? 'link for ' : 'links for ')
+      + (gone.length === 1 ? gone[0] : gone.slice(0, -1).join(', ') + ' and ' + gone[gone.length - 1])
+      + ', already live. Look in the calendar invite attached to each email.';
     draw(); press();
     (name.value ? email.value ? send : email : name).focus({ preventScroll: true });
     form.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
