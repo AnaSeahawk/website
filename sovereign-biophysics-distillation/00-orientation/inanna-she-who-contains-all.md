@@ -135,13 +135,35 @@ At the end of the chain: ***ojas.*** Not a tissue — a distillate. The eighth p
 
 ***Inanna's descent is the dhatu chain running in reverse.***
 
-She enters clothed in sovereignty — the crown, the rod, the womb belt, the robe. She enters as ojas made visible: the body at the full expression of its seven-fire refinement, the me concentrated in the plasma, the codes of civilisation carried in living water. At the first gate, the outermost layer is stripped. Then the next. Gate by gate, the fires work backwards — from ojas toward the reproductive tissue, toward the marrow, toward the bone, toward the fat, toward the muscle, toward the blood. She descends. At the seventh gate, the last garment falls. She arrives at rasa: the plasma itself, stripped of everything the seven fires had ever built from it. The prima materia. Before the chain had its first chance to run.
+She enters clothed in sovereignty — the crown, the rod, the womb belt, the robe. She enters as ojas made visible: the body at the full expression of its seven-fire refinement, the me concentrated in the plasma, the codes of civilisation carried in living water. At the first gate, the outermost layer is stripped. Then the next. Gate by gate, the fires work backwards — from ojas toward the reproductive tissue, toward the marrow, toward the bone, toward the fat, toward the muscle, toward the blood. She descends. At the seventh gate, the last garment falls. She arrives at *rasa*: the plasma itself, the first fluid, stripped of everything that was ever built from it. It is the first thing the body makes, and all the rest is made from it. Beneath it there are only the waters.
 
 She is hung on the hook.
 
 ***Three days. Three nights. Three fractions.***
 
 When heat is applied to the aged fluid in the distillation vessel, three distinct substances separate and are recovered. The Solar spirit rises first — volatile, sharp, alkaline, the carrier of the breath. The Lunar essence follows — the clear middle water, the living water, the fraction holding the biological intelligence in solution. The Saturn retentate remains — fixed, mineral, the matter that will not rise. Three days in the underworld. Three fractions from one vessel. The same arithmetic of transformation, named twice by two traditions that never spoke to each other — because both were looking at the same body doing the same thing in the sealed dark.
+
+### The First Fluid and the Waters
+
+*Rasa* is already the work of a fire. What is eaten and drunk meets the heat of digestion and parts in two, the essence and the residue. *Rasa* comes from the essence, and from *rasa* the blood, the muscle, the fat, the bone, the marrow, the seed, and from the seed, the child. The clear part of the residue is *mūtra*, the body's own water (Vāgbhaṭa, *Aṣṭāṅga Hṛdaya*, Śārīrasthāna 3.61–63).
+
+Beneath *rasa* are *āpas*, the waters: there before the fire, and before the body. This is the *prima materia*. The Chāndogya Upaniṣad follows the waters in:
+
+> आपः पीतास्त्रेधा विधीयन्ते । तासां यः स्थविष्ठो धातुस्तन्मूत्रं भवति ।  
+> यो मध्यमस्तल्लोहितम् । योऽणिष्ठः स प्राणः ॥
+>
+> *āpaḥ pītās tredhā vidhīyante | tāsāṃ yaḥ sthaviṣṭho dhātus tan mūtraṃ bhavati |*  
+> *yo madhyamas tal lohitam | yo ’ṇiṣṭhaḥ sa prāṇaḥ ||*
+>
+> Water, when drunk, divides three ways. Its coarsest part becomes urine, its middle part blood, its finest part breath.
+>
+> *Chāndogya Upaniṣad 6.5.2*
+
+The body's water, its blood and its breath are poured from one cup.
+
+The old physicians knew the way down as well. Suśruta tells of a wasting in which the seed is spent first, and the tissues go after it in the reverse of the order they were made, until the person is dry (Uttaratantra 41.10 and 41.17). Inanna hangs at the end of that road, until somebody brings the water.
+
+*Rasa* is also the word the Indian alchemists gave to mercury. The first fluid of the body and the living quicksilver of the vessel carry one name. And in the Bhagavad Gītā the two words stand side by side, the savour and the waters: *raso ’ham apsu*, "I am the savour in the waters" (7.8).
 
 ---
 
