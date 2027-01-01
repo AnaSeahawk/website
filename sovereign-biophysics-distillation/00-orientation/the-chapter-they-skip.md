@@ -31,13 +31,15 @@ The question that follows — where does the nectar go, and what is it — is an
 
 **Vajroli mudra**: the preservation and return of the sexual fluid, drawn back upward through the body's channels rather than lost in expenditure. The text is explicit that the fluid is the foundation of the practice: *"By the preservation of bindu, the body of the Yogi emits a pleasing smell. There is no fear of death so long as the bindu is well established in the body."*
 
-**Amaroli**: a few verses after vajroli. The practice of drinking the midstream of the first morning urine. *"In the doctrine of the sect of the Kapalikas, the Amaroli is the drinking of the mid stream; leaving the 1st, as it is a mixture of too much bile and the last, which is useless."* The Sanskrit has one word more for that middle stream, *śītala*: cool. And the verse after it: *"He who drinks Amari, snuffs it daily, and practices Vajroli, is called practising Amaroli."*
+**Sahajoli**: the companion practice, and the next one in the text. *"Sahajoli and Amaroli are only the different kinds of Vajroli. Ashes from burnt up cowdung should be mixed with water."* Man and woman both rub it on their bodies.
+
+**Amaroli**: the third, straight after sahajoli. The practice of drinking the midstream of the first morning urine. *"In the doctrine of the sect of the Kapalikas, the Amaroli is the drinking of the mid stream; leaving the 1st, as it is a mixture of too much bile and the last, which is useless."* The Sanskrit has one word more for that middle stream, *śītala*: cool. And the verse after it: *"He who drinks Amari, snuffs it daily, and practices Vajroli, is called practising Amaroli."*
+
+Ash returns in the last of these verses. What has flowed out is mixed with it and laid on the highest parts of the body, and divine sight comes. Sinh calls what has flowed out *bindu*. The Sanskrit word is *cāndrī*: the lunar one.
 
 The word *amara* means immortal. The same root as amrita, as ambrosia, as the deathless nectar. The HYP is not using the word loosely. It is naming the substance.
 
-**Sahajoli**: the companion practice. Mixed ash with amaroli, applied externally. The same substance, the same text, a different preparation.
-
-These three practices — vajroli, amaroli, sahajoli — appear in the same chapter as khechari. They are not in a supplementary text. They are not a later addition. They are in the sequence, verse by verse, in the foundational document of hatha yoga.
+These three practices — vajroli, sahajoli, amaroli — appear in the same chapter as khechari. They are not in a supplementary text. They are not a later addition. They are in the sequence, verse by verse, in the foundational document of hatha yoga.
 
 ---
 
