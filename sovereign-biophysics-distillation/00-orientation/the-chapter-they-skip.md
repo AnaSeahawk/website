@@ -31,7 +31,7 @@ The question that follows — where does the nectar go, and what is it — is an
 
 **Vajroli mudra**: the preservation and return of the sexual fluid, drawn back upward through the body's channels rather than lost in expenditure. The text is explicit that the fluid is the foundation of the practice: *"By the preservation of bindu, the body of the Yogi emits a pleasing smell. There is no fear of death so long as the bindu is well established in the body."*
 
-**Amaroli**: immediately following vajroli. The practice of drinking the midstream of the first morning urine. *"That which is called Amar is the old precept handed down in the tantras. The first portion of urine is sharp; the last is useless. The middle portion, called 'Amari', is drunk. The Yogi who practices Vajroli Mudra, drinking Amaroli and anointing his body with its ashes, will attain liberation."*
+**Amaroli**: a few verses after vajroli. The practice of drinking the midstream of the first morning urine. *"In the doctrine of the sect of the Kapalikas, the Amaroli is the drinking of the mid stream; leaving the 1st, as it is a mixture of too much bile and the last, which is useless."* The Sanskrit has one word more for that middle stream, *śītala*: cool. And the verse after it: *"He who drinks Amari, snuffs it daily, and practices Vajroli, is called practising Amaroli."*
 
 The word *amara* means immortal. The same root as amrita, as ambrosia, as the deathless nectar. The HYP is not using the word loosely. It is naming the substance.
 
@@ -85,7 +85,7 @@ The texts are still there. They have been saying the same thing for a very long 
 
 ---
 
-*Sources: Swatmarama, Hatha Yoga Pradipika (trans. Pancham Sinh), Chapter 3: Mudras — verses on vajroli (3.81–3.96), amaroli (3.97–3.101), sahajoli (3.102–3.103), khechari (3.56–3.80). Vinaya Pitaka, Mahāvagga, medicine section: pūtimuttabhesajja among the ājīvikabhesajja. Charaka Samhita, Sutrasthana 1 (mutra varga). Damar Tantra, Shivambu Kalpa Vidhi.*
+*Sources: Swatmarama, Hatha Yoga Pradipika (trans. Pancham Sinh), Chapter 3: Mudras — verses on khechari (3.32–3.53), vajroli (3.82–3.89), sahajoli (3.90–3.93), amaroli (3.94–3.96), [text](https://archive.org/details/sacredbooksofthehindusvol15part3hathayogapradipikapanchamsinh_202002). Sanskrit: GRETIL, where the amaroli verses begin at 3.96. Vinaya Pitaka, Mahāvagga, medicine section: pūtimuttabhesajja among the ājīvikabhesajja. Charaka Samhita, Sutrasthana 1 (mutra varga). Damar Tantra, Shivambu Kalpa Vidhi.*
 
 ---
 
