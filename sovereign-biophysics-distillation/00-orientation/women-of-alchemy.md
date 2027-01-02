@@ -58,9 +58,9 @@ Most of their names are gone. What remains is fragments: a name on a water bath,
 Medieval Latin alchemists called the great work *ludus puerorum et opus mulierum*, child's play and women's work. From its first named hands, it was.
 
 ### Tapputi-Belatekallim
-*Babylon · c. 1200 BCE*
+*Assur · c. 1200 BCE*
 
-A cuneiform tablet names her as a perfumer and overseer of the royal palace. She worked flowers, oils, calamus and myrrh with water, distilling and filtering. Hers is the oldest name in the record of chemistry.
+A cuneiform tablet names her as a perfumer. She worked calamus, myrtle, myrrh and oil with water from a palace well, warming them, steeping them overnight and filtering at dawn. Hers is the oldest name in the record of chemistry.
 
 ### Isis the Prophetess
 *Hellenistic Egypt*
